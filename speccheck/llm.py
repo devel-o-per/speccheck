@@ -27,7 +27,10 @@ load_dotenv()
 T = TypeVar("T", bound=BaseModel)
 
 PROVIDER = os.getenv("LLM_PROVIDER", "gemini")
-MODEL = os.getenv("LLM_MODEL", "gemini-flash-latest")  # confirm the exact name in Google AI Studio
+MODEL = os.getenv("LLM_MODEL", "gemini-3.8-flash")
+# Used automatically if the main model stays busy (503) or out of quota (429) after retries
+FALLBACK_MODEL = os.getenv("LLM_FALLBACK_MODEL", "gemini-3.5-flash")
+RETRY_WAITS = [3, 8, 20]  # seconds to wait between retries on busy/quota errors
 PRICE_IN = float(os.getenv("PRICE_PER_M_INPUT_USD", "0"))   # fill from the provider's pricing page
 PRICE_OUT = float(os.getenv("PRICE_PER_M_OUTPUT_USD", "0"))
 CACHE_DIR = Path(os.getenv("LLM_CACHE_DIR", ".cache/llm"))
@@ -91,6 +94,30 @@ class LLM:
         return text
 
     def _call_gemini(self, prompt: str, schema: Type[BaseModel]):
+        """Call Gemini; on busy (503) or quota (429) errors wait and retry,
+        then try the fallback model. Records which model actually answered."""
+        models = [MODEL] + ([FALLBACK_MODEL] if FALLBACK_MODEL and FALLBACK_MODEL != MODEL else [])
+        last = None
+        for model in models:
+            for wait in [0] + RETRY_WAITS:
+                if wait:
+                    print(f"  [llm] {model} busy, retrying in {wait}s ...")
+                    time.sleep(wait)
+                try:
+                    out = self._call_gemini_once(prompt, schema, model)
+                    if model != MODEL:
+                        print(f"  [llm] answered by fallback model {model}")
+                        self.meta.model = f"{PROVIDER}:{MODEL} (fallback used: {model})"
+                    return out
+                except Exception as e:
+                    code = getattr(e, "code", None) or getattr(e, "status_code", None)
+                    if code in (429, 500, 503, 504) or "UNAVAILABLE" in str(e) or "RESOURCE_EXHAUSTED" in str(e):
+                        last = e
+                        continue  # retry / next model
+                    raise  # real error (bad key, bad request): stop immediately
+        raise LLMError(f"All models busy or out of quota. Last error: {str(last)[:300]}")
+
+    def _call_gemini_once(self, prompt: str, schema: Type[BaseModel], model: str):
         from google import genai
         from google.genai import types
 
@@ -102,7 +129,7 @@ class LLM:
 
         try:
             resp = self._client.models.generate_content(
-                model=MODEL,
+                model=model,
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     system_instruction=SYSTEM_RULES,
@@ -117,7 +144,7 @@ class LLM:
             # Fallback: describe the schema in the prompt, still force JSON output
             schema_text = json.dumps(schema.model_json_schema())
             resp = self._client.models.generate_content(
-                model=MODEL,
+                model=model,
                 contents=f"{prompt}\n\nReturn JSON matching this JSON Schema:\n{schema_text}",
                 config=types.GenerateContentConfig(
                     system_instruction=SYSTEM_RULES,
