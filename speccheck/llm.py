@@ -13,6 +13,8 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import urllib.error
+import urllib.request
 import threading
 import time
 from pathlib import Path
@@ -23,15 +25,19 @@ from pydantic import BaseModel, ValidationError
 
 from speccheck.schemas import RunMeta
 
-load_dotenv()
+load_dotenv(override=True)  # .env always wins over old values left in the terminal
 
 T = TypeVar("T", bound=BaseModel)
 
-PROVIDER = os.getenv("LLM_PROVIDER", "gemini")
+PROVIDER = os.getenv("LLM_PROVIDER", "gemini")  # "gemini" or "nvidia"
+NVIDIA_BASE_URL = os.getenv("NVIDIA_BASE_URL", "https://integrate.api.nvidia.com/v1")
 MODEL = os.getenv("LLM_MODEL", "gemini-3.8-flash")
 # Used automatically if the main model stays busy (503) or out of quota (429) after retries
 FALLBACK_MODEL = os.getenv("LLM_FALLBACK_MODEL", "gemini-3.5-flash")
-RETRY_WAITS = [3, 8, 20]  # seconds to wait between retries on busy/quota errors
+RETRY_WAITS = [3, 8, 20]        # seconds between retries when the model is busy (503)
+QUOTA_WAITS = [20, 40, 65]
+# Free tier allows only a few requests per minute: space calls out so we never hit the per-minute limit.
+MAX_RPM = int(os.getenv("LLM_MAX_RPM", "0"))  # 0 = no limit (paid tier); e.g. 5 or 15 on the Free tier      # longer waits for quota errors (429): per-minute limits reset after ~60 s
 PRICE_IN = float(os.getenv("PRICE_PER_M_INPUT_USD", "0"))   # fill from the provider's pricing page
 PRICE_OUT = float(os.getenv("PRICE_PER_M_OUTPUT_USD", "0"))
 CACHE_DIR = Path(os.getenv("LLM_CACHE_DIR", ".cache/llm"))
@@ -50,6 +56,52 @@ SYSTEM_RULES = (
 
 class LLMError(RuntimeError):
     pass
+
+
+class _HTTPError(Exception):
+    """HTTP error with a .code, so the retry loop treats 429/503 the same for every provider."""
+    def __init__(self, code: int, text: str):
+        super().__init__(text)
+        self.code = code
+
+
+def _extract_json(text: str) -> str:
+    """Models without strict JSON mode may wrap JSON in ```json fences or add a sentence. Keep only the JSON."""
+    t = (text or "").strip()
+    if t.startswith("```"):
+        t = t.split("\n", 1)[1] if "\n" in t else t
+        t = t.rsplit("```", 1)[0]
+    start = min([i for i in (t.find("{"), t.find("[")) if i >= 0], default=-1)
+    end = max(t.rfind("}"), t.rfind("]"))
+    return t[start:end + 1] if start >= 0 and end > start else t
+
+
+def _is_open_model(model: str) -> bool:
+    """Gemma (open-weight) models: no system instructions / strict JSON mode on the API, so we use plain prompts."""
+    return model.lower().startswith("gemma")
+
+
+class _RateLimiter:
+    """Allows at most MAX_RPM calls in any 60-second window (shared by all threads)."""
+    def __init__(self, rpm: int):
+        self.rpm, self.calls, self.lock = rpm, [], threading.Lock()
+
+    def wait(self) -> None:
+        if self.rpm <= 0:
+            return
+        while True:
+            with self.lock:
+                now = time.time()
+                self.calls = [t for t in self.calls if now - t < 60]
+                if len(self.calls) < self.rpm:
+                    self.calls.append(now)
+                    return
+                sleep_for = 60 - (now - self.calls[0]) + 0.5
+            print(f"  [llm] pacing: {self.rpm} requests/minute limit, waiting {sleep_for:.0f}s ...")
+            time.sleep(sleep_for)
+
+
+_LIMITER = _RateLimiter(MAX_RPM)
 
 
 class LLM:
@@ -73,7 +125,7 @@ class LLM:
             )
             raw = self._call(p, schema)
             try:
-                obj = schema.model_validate_json(raw)
+                obj = schema.model_validate_json(_extract_json(raw))
                 if USE_CACHE:
                     self._cache_put(key, obj.model_dump(mode="json"))
                 return obj
@@ -84,7 +136,7 @@ class LLM:
     # -- providers ----------------------------------------------------------
     def _call(self, prompt: str, schema: Type[BaseModel]) -> str:
         t0 = time.time()
-        if PROVIDER == "gemini":
+        if PROVIDER in ("gemini", "nvidia"):  # same retry/fallback loop for both
             text, tin, tout = self._call_gemini(prompt, schema)
         else:
             raise LLMError(f"Provider '{PROVIDER}' not implemented yet (add it in llm.py)")
@@ -97,15 +149,13 @@ class LLM:
         return text
 
     def _call_gemini(self, prompt: str, schema: Type[BaseModel]):
-        """Call Gemini; on busy (503) or quota (429) errors wait and retry,
-        then try the fallback model. Records which model actually answered."""
+        """Call Gemini. Busy (503): short waits. Over quota (429): longer waits (per-minute limits).
+        Then try the fallback model. Records which model actually answered."""
         models = [MODEL] + ([FALLBACK_MODEL] if FALLBACK_MODEL and FALLBACK_MODEL != MODEL else [])
         last = None
         for model in models:
-            for wait in [0] + RETRY_WAITS:
-                if wait:
-                    print(f"  [llm] {model} busy, retrying in {wait}s ...")
-                    time.sleep(wait)
+            busy_left, quota_left = list(RETRY_WAITS), list(QUOTA_WAITS)
+            while True:
                 try:
                     out = self._call_gemini_once(prompt, schema, model)
                     if model != MODEL:
@@ -114,13 +164,27 @@ class LLM:
                     return out
                 except Exception as e:
                     code = getattr(e, "code", None) or getattr(e, "status_code", None)
-                    if code in (429, 500, 503, 504) or "UNAVAILABLE" in str(e) or "RESOURCE_EXHAUSTED" in str(e):
-                        last = e
-                        continue  # retry / next model
-                    raise  # real error (bad key, bad request): stop immediately
-        raise LLMError(f"All models busy or out of quota. Last error: {str(last)[:300]}")
+                    text = str(e)
+                    if code == 429 or "RESOURCE_EXHAUSTED" in text:
+                        waits, kind = quota_left, "over quota"
+                    elif code in (500, 503, 504) or "UNAVAILABLE" in text:
+                        waits, kind = busy_left, "busy"
+                    else:
+                        raise  # real error (bad key, bad request): stop immediately
+                    last = e
+                    if not waits:
+                        break  # this model is done; try the fallback model
+                    wait = waits.pop(0)
+                    print(f"  [llm] {model} {kind}, retrying in {wait}s ...")
+                    time.sleep(wait)
+        raise LLMError(
+            "All models busy or out of quota. If this repeats, the daily Free-tier quota is used up: check "
+            "https://ai.dev/rate-limit, wait for the reset, or enable billing. Last error: " + str(last)[:700])
 
     def _call_gemini_once(self, prompt: str, schema: Type[BaseModel], model: str):
+        _LIMITER.wait()
+        if PROVIDER == "nvidia":
+            return self._call_nvidia_once(prompt, schema, model)
         from google import genai
         from google.genai import types
 
@@ -130,6 +194,18 @@ class LLM:
                 if not key:
                     raise LLMError("GEMINI_API_KEY is missing. Put it in .env")
                 self._client = genai.Client(api_key=key)
+
+        if _is_open_model(model):
+            schema_text = json.dumps(schema.model_json_schema())
+            resp = self._client.models.generate_content(
+                model=model,
+                contents=(f"{SYSTEM_RULES}\n\n{prompt}\n\nReturn ONLY one JSON object (no markdown, no comments) "
+                          f"that is valid for this JSON Schema:\n{schema_text}"),
+                config=types.GenerateContentConfig(temperature=0),
+            )
+            usage = getattr(resp, "usage_metadata", None)
+            return (resp.text or "", getattr(usage, "prompt_token_count", 0) or 0,
+                    getattr(usage, "candidates_token_count", 0) or 0)
 
         try:
             resp = self._client.models.generate_content(
@@ -160,6 +236,48 @@ class LLM:
         tin = getattr(usage, "prompt_token_count", 0) or 0
         tout = getattr(usage, "candidates_token_count", 0) or 0
         return resp.text or "", tin, tout
+
+    def _call_nvidia_once(self, prompt: str, schema: Type[BaseModel], model: str):
+        """NVIDIA API catalog (build.nvidia.com): OpenAI-compatible chat completions.
+        Asks for JSON that follows our schema; if the model rejects that option, asks in the prompt instead."""
+        key = os.getenv("NVIDIA_API_KEY")
+        if not key:
+            raise LLMError("NVIDIA_API_KEY is missing. Put it in .env")
+        schema_json = schema.model_json_schema()
+        body = {
+            "model": model,
+            "temperature": 0,
+            "max_tokens": int(os.getenv("LLM_MAX_OUTPUT_TOKENS", "16000")),
+            "messages": [{"role": "system", "content": SYSTEM_RULES}, {"role": "user", "content": prompt}],
+            "response_format": {"type": "json_schema",
+                                "json_schema": {"name": schema.__name__, "schema": schema_json}},
+            # "thinking" (step-by-step reasoning before answering): slower; off by default for form filling
+            "chat_template_kwargs": {"enable_thinking": os.getenv("LLM_THINKING", "0") == "1"},
+        }
+        try:
+            data = self._post_nvidia(body, key)
+        except _HTTPError as e:
+            if e.code != 400:
+                raise
+            body.pop("response_format")  # model does not support schema output: ask in the prompt instead
+            body["messages"][1]["content"] = (f"{prompt}\n\nReturn ONLY one JSON object valid for this JSON Schema:\n"
+                                              f"{json.dumps(schema_json)}")
+            data = self._post_nvidia(body, key)
+        msg = (data.get("choices") or [{}])[0].get("message", {})
+        usage = data.get("usage") or {}
+        return msg.get("content") or "", usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0)
+
+    @staticmethod
+    def _post_nvidia(body: dict, key: str) -> dict:
+        req = urllib.request.Request(
+            f"{NVIDIA_BASE_URL}/chat/completions", data=json.dumps(body).encode(), method="POST",
+            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "Accept": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=int(os.getenv("LLM_TIMEOUT_S", "600"))) as r:
+                return json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode(errors="ignore")[:500]
+            raise _HTTPError(e.code, f"{e.code} {detail}") from None
 
     # -- cache --------------------------------------------------------------
     def _cache_key(self, prompt: str, schema: Type[BaseModel]) -> str:

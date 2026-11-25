@@ -208,3 +208,239 @@ def extract_submittal(path: str | Path, llm: LLM | None = None, model: str | Non
 
     return SubmittalExtraction(manufacturer=manufacturer, model_number=model,
                                equipment_type=equipment, facts=_merge(items))
+
+
+# ===========================================================================
+# Day 3: MATCHING + VERDICTS + EVIDENCE GATE
+#
+#   1. AI pairs each requirement with the product facts that answer it and reads the
+#      product value from those facts (the AI is good at "which fact is about poles?").
+#   2. CODE decides numeric verdicts (units.py), never the AI.
+#   3. The Evidence Gate checks both citations and computes a confidence from evidence;
+#      anything unsure becomes "needs_review" (human review queue).
+# ===========================================================================
+
+from typing import Literal, Optional  # noqa: E402
+
+from pydantic import BaseModel  # noqa: E402
+
+from speccheck.citations import verify_citation  # noqa: E402
+from speccheck.schemas import ComplianceReport, Finding, GateResult, ProductFact, Requirement  # noqa: E402
+from speccheck.units import compare, numbers_in, voltage_options  # noqa: E402
+
+CONFIDENCE_THRESHOLD = float(os.getenv("CONFIDENCE_THRESHOLD", "0.7"))
+MATCH_BATCH = 25  # requirements per AI call
+
+
+class _Match(BaseModel):
+    req_id: str
+    fact_ids: list[int] = []
+    product_value: Optional[float] = None
+    product_value_max: Optional[float] = None
+    product_value_text: Optional[str] = None
+    product_unit: Optional[str] = None
+    judgement: Literal["complies", "deviates", "missing", "unclear"]
+    reason: str
+
+
+class _MatchPlan(BaseModel):
+    matches: list[_Match]
+
+
+MATCH_INSTRUCTIONS = """You compare a construction spec with ONE submitted product.
+For EACH requirement below, find the product facts (by F-number) that answer it.
+
+Rules:
+- fact_ids: 0 to 3 facts that directly answer the requirement. Empty if the product data does not address it.
+- product_value / product_value_max / product_value_text / product_unit: the product's value for this
+  requirement, copied ONLY from the matched facts (never from your own knowledge). Numbers as printed.
+- Rating types matter: a "standby" requirement is answered by the standby rating, not prime.
+- Facts whose parameter starts with "optional" are options, not standard equipment: still match them,
+  and say "only offered as an option" in the reason.
+- "one_of" requirements (e.g. acceptable models): complies only if the submitted manufacturer/model is in the list.
+- Use the "printed" text of each fact too: it often holds details missing from the short value
+  (e.g. "3-phase" printed next to a list of voltages).
+- judgement: complies | deviates | missing (no fact addresses it) | unclear (facts are ambiguous or partial).
+- reason: one short sentence a procurement manager understands.
+Return one entry per requirement, using the exact req_id.
+"""
+
+
+def _fact_line(i: int, f: ProductFact) -> str:
+    val = f.value_text if f.value is None else f"{f.value:g}" + (f"-{f.value_max:g}" if f.value_max is not None else "")
+    quote = " ".join(f.citation.quote.split())[:160]
+    return f"F{i} | {f.parameter} | {val or ''} {f.unit or ''} | printed: \"{quote}\""
+
+
+def _req_line(r: Requirement) -> str:
+    val = r.value_text if r.value is None else f"{r.value:g}" + (f"-{r.value_max:g}" if r.value_max is not None else "")
+    return f"{r.req_id} | {r.parameter} | {r.operator} | {val or ''} {r.unit or ''}".rstrip()
+
+
+def _match(llm: LLM, spec: SpecExtraction, sub: SubmittalExtraction) -> dict[str, _Match]:
+    facts_block = "\n".join(_fact_line(i, f) for i, f in enumerate(sub.facts))
+    header = (f"{MATCH_INSTRUCTIONS}\nSubmitted product: manufacturer={sub.manufacturer or 'not stated'}, "
+              f"model={sub.model_number or 'not stated'}, equipment={sub.equipment_type}\n\n"
+              f"PRODUCT FACTS:\n{facts_block}\n\nREQUIREMENTS:\n")
+    batches = [spec.requirements[i:i + MATCH_BATCH] for i in range(0, len(spec.requirements), MATCH_BATCH)]
+    prompts = [header + "\n".join(_req_line(r) for r in b) for b in batches]
+    with ThreadPoolExecutor(max_workers=max(1, PARALLEL)) as pool:
+        plans = list(pool.map(lambda p: llm.extract(p, _MatchPlan), prompts))
+    return {m.req_id: m for plan in plans for m in plan.matches}
+
+
+def _is_optional(f: ProductFact) -> bool:
+    return f.parameter.strip().lower().startswith("optional")
+
+
+def _value_is_printed(m: _Match, facts: list[ProductFact]) -> bool:
+    """The AI's product number must be printed in the matched facts (value, text or quote)."""
+    if m.product_value is None:
+        return True
+    printed = set()
+    for f in facts:
+        for x in (f.value, f.value_max):
+            if x is not None:
+                printed.add(round(x, 6))
+        printed.update(round(n, 6) for n in numbers_in(f"{f.value_text or ''} {f.citation.quote}"))
+    need = [m.product_value] + ([m.product_value_max] if m.product_value_max is not None else [])
+    return all(round(abs(x), 6) in {abs(p) for p in printed} for x in need)
+
+
+def _model_fact(model: str | None, sub_pages: list[Page]) -> ProductFact | None:
+    """Find the line where the submitted model is printed in the data sheet (evidence for 'acceptable models')."""
+    if not model:
+        return None
+    key = re.sub(r"[^a-z0-9]", "", model.lower())
+    for p in sub_pages:
+        for line in p.raw_text.splitlines():
+            if key and key in re.sub(r"[^a-z0-9]", "", line.lower()):
+                return ProductFact(parameter="submitted model", value_text=model,
+                                   citation={"doc_id": p.doc_id, "page": p.page, "quote": line.strip()})
+    return None
+
+
+def _is_model_list(req: Requirement) -> bool:
+    p = req.parameter.lower()
+    return req.operator == "one_of" and any(w in p for w in ("manufacturer", "model", "make"))
+
+
+def _decide_model_list(req: Requirement, model_fact: ProductFact | None, spec_pages, sub_pages) -> Finding:
+    """'Acceptable manufacturers/models' is checked by code: is the submitted model in the list?"""
+    cite_ok = verify_citation(req.citation, spec_pages).verified
+    reasons = ["acceptable-models list checked by code"]
+    if model_fact is None:
+        verdict, conf, expl = "needs_review", 0.4, "Submitted model not stated or not printed in the data sheet."
+        cite_ok = cite_ok and True
+    else:
+        cite_ok = cite_ok and verify_citation(model_fact.citation, sub_pages).verified
+        key = re.sub(r"[^a-z0-9]", "", (model_fact.value_text or "").lower())
+        options = [re.sub(r"[^a-z0-9]", "", o.lower()) for o in (req.value_text or "").split("|")]
+        listed = any(key and (key in o or o.endswith(key)) for o in options if o)
+        verdict, conf = ("complies", 0.95) if listed else ("deviates", 0.9)
+        expl = (f"Submitted model {model_fact.value_text} is on the acceptable list." if listed else
+                f"Submitted model {model_fact.value_text} is not on the acceptable list: substitution needs approval.")
+    if not cite_ok:
+        conf = min(conf, 0.3)
+        reasons.append("citation not verified")
+    passed = cite_ok and conf >= CONFIDENCE_THRESHOLD and verdict != "needs_review"
+    if not passed and verdict != "needs_review":
+        expl, verdict = f"Proposed: {verdict}. {expl}", "needs_review"
+    return Finding(requirement=req, product_fact=model_fact, verdict=verdict, explanation=expl,
+                   gate=GateResult(citations_verified=cite_ok, confidence=conf, passed=passed, reasons=reasons))
+
+
+def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
+            spec_pages: list[Page], sub_pages: list[Page]) -> Finding:
+    reasons: list[str] = []
+
+    # --- Evidence Gate part 1: citations -----------------------------------
+    cite_ok = verify_citation(req.citation, spec_pages).verified
+    if not cite_ok:
+        reasons.append("spec quote not found in spec")
+    for f in facts:
+        if not verify_citation(f.citation, sub_pages).verified:
+            cite_ok = False
+            reasons.append(f"product quote for '{f.parameter}' not found in data sheet")
+
+    # --- verdict -------------------------------------------------------------
+    if m is None:
+        verdict, conf, expl = "needs_review", 0.3, "Not assessed by the matcher."
+    elif not facts:
+        if m.judgement == "missing":
+            verdict, conf, expl = "missing", 0.8, m.reason or "The data sheet does not state this."
+        else:  # an opinion without any product fact as evidence is never trusted
+            verdict, conf, expl = "needs_review", 0.4, m.reason
+            reasons.append("AI gave a judgement without matching any product fact")
+    else:
+        verdict, conf, expl = None, 0.8, m.reason
+        numeric = req.value is not None and req.operator in (">=", "<=", "==", "range")
+        if numeric and m.product_value is not None:
+            if not _value_is_printed(m, facts):
+                verdict, conf = "needs_review", 0.3
+                reasons.append("product value not printed in the matched facts")
+            else:
+                ok = compare(req.operator, req.value, req.value_max, req.unit,
+                             m.product_value, m.product_value_max, m.product_unit)
+                if ok is None:
+                    reasons.append("units could not be compared by code; AI judgement used")
+                    conf = 0.6
+                else:
+                    verdict, conf = ("complies" if ok else "deviates"), 0.95
+                    reasons.append("numeric check by code")
+        elif "volt" in req.parameter.lower() and req.value_text and len(numbers_in(req.value_text)) >= 2:
+            need = frozenset(numbers_in(req.value_text))
+            offered = [o for f in facts for o in voltage_options(f"{f.value_text or ''} {f.value or ''}")]
+            if offered:
+                verdict, conf = ("complies" if need in offered else "deviates"), 0.9
+                reasons.append("voltage options checked by code")
+        if verdict is None:  # text requirement: AI judgement
+            verdict = {"complies": "complies", "deviates": "deviates"}.get(m.judgement, "needs_review")
+            conf = 0.8 if verdict != "needs_review" else 0.4
+            reasons.append("text requirement judged by AI")
+        elif m.judgement in ("complies", "deviates") and verdict in ("complies", "deviates") and m.judgement != verdict:
+            conf = min(conf, 0.5)
+            reasons.append(f"code says {verdict} but AI said {m.judgement}")
+        if verdict == "complies" and facts and all(_is_optional(f) for f in facts):
+            conf = min(conf, 0.6)
+            expl = (expl + " " if expl else "") + "Only offered as an option: confirm it is included in the order."
+            reasons.append("met only by an optional feature")
+
+    # --- Evidence Gate part 2: confidence ------------------------------------
+    if not cite_ok:
+        conf = min(conf, 0.3)
+    passed = cite_ok and conf >= CONFIDENCE_THRESHOLD and verdict != "needs_review"
+    if not passed and verdict in ("complies", "deviates", "missing"):
+        expl = f"Proposed: {verdict}. {expl}"
+        verdict = "needs_review"
+    gate = GateResult(citations_verified=cite_ok, confidence=round(conf, 2), passed=passed, reasons=reasons)
+    return Finding(requirement=req, product_fact=facts[0] if facts else None, verdict=verdict,
+                   explanation=expl.strip(), gate=gate)
+
+
+def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: str | None = None,
+                    llm: LLM | None = None) -> ComplianceReport:
+    """S1 end to end: extract both documents, match, decide, gate."""
+    llm = llm or LLM()
+    spec = extract_spec(spec_path, llm)
+    sub = extract_submittal(submittal_path, llm, model)
+    spec_pages, sub_pages = read_pdf(spec_path), read_pdf(submittal_path)
+    matches = _match(llm, spec, sub)
+
+    model_fact = _model_fact(model or sub.model_number, sub_pages)
+    findings = []
+    for r in spec.requirements:
+        if _is_model_list(r):
+            findings.append(_decide_model_list(r, model_fact, spec_pages, sub_pages))
+            continue
+        m = matches.get(r.req_id)
+        ids = [i for i in (m.fact_ids if m else []) if 0 <= i < len(sub.facts)]
+        findings.append(_decide(r, m, [sub.facts[i] for i in ids], spec_pages, sub_pages))
+
+    counts: dict[str, int] = {}
+    for f in findings:
+        counts[f.verdict] = counts.get(f.verdict, 0) + 1
+    counts["citations_blocked"] = sum(1 for f in findings if not f.gate.citations_verified)
+    return ComplianceReport(spec_doc=Path(spec_path).name, submittal_doc=Path(submittal_path).name,
+                            vendor=sub.manufacturer, model_number=sub.model_number or model,
+                            findings=findings, counts=counts)
