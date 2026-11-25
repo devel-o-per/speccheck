@@ -66,6 +66,12 @@ Extract every PRODUCT FACT stated: ratings (kW/kVA, V, A, Hz, phases, kA), perfo
 (efficiency, regulation, voltage dip, temperature rise, sound level), construction (insulation class,
 enclosure, cooling, materials), standards/listings/certifications, fuel, included components and options.
 
+Always extract the power ratings from ratings tables: one fact per rating, with the rating type and
+frequency in the parameter (e.g. "standby rating 60 Hz", "prime rating 60 Hz"), in kW and kVA as printed.
+Only extract facts that have a value. Skip headings or labels with no value next to them.
+If a feature or listing is described as optional, "available", "option" or "consult factory", put "optional"
+at the start of the parameter (e.g. "optional UL 2200 listing"), so it is not mistaken for standard equipment.
+
 How to fill each fact:
 - parameter: short plain words, lower case, the same style a spec would use (e.g. "rated voltage").
 - value/unit as printed; multi-part values like "480/277" go in value_text with the unit in unit.
@@ -73,6 +79,7 @@ How to fill each fact:
 - manufacturer and model_number: ONLY if printed in the document. Never guess.
 - citation.page MUST be the number in the "--- PAGE n ---" marker the text appears under.
 - citation.quote MUST be copied word for word from that page (one line or less, under 30 words).
+  For a table value, quote the row as printed (row label and the value).
 """
 
 
@@ -165,12 +172,28 @@ def extract_spec(path: str | Path, llm: LLM | None = None) -> SpecExtraction:
     return SpecExtraction(equipment_type=equipment, spec_style=style, requirements=merged)
 
 
-def extract_submittal(path: str | Path, llm: LLM | None = None) -> SubmittalExtraction:
-    """Read a whole product data sheet PDF and return one de-duplicated list of product facts."""
+def _model_instructions(model: str | None) -> str:
+    if model:
+        return (SUBMITTAL_INSTRUCTIONS +
+                f"\nThe SUBMITTED MODEL is \"{model}\". This document may describe several models. "
+                f"Filter ONLY the values that differ by model (ratings, weights, dimensions, fuel consumption): "
+                f"keep them for {model} alone, quoting the row or sentence that names it. "
+                f"Everything else in the document applies to {model} too and MUST still be extracted in full: "
+                f"engine (cycle, design, governor), alternator (poles, pitch, insulation, excitation, temperature rise), "
+                f"regulation, voltages, controls, cooling, fuel tanks, enclosures, options, standards and certifications. "
+                f"Set model_number to \"{model}\" only if that exact text is printed in the document.\n")
+    return (SUBMITTAL_INSTRUCTIONS +
+            "\nIf this document lists several models with different values, put the model name at the start "
+            "of the parameter (e.g. \"C60D6C standby rating 60 hz\").\n")
+
+
+def extract_submittal(path: str | Path, llm: LLM | None = None, model: str | None = None) -> SubmittalExtraction:
+    """Read a whole product data sheet PDF and return one de-duplicated list of product facts.
+    model = the model the vendor actually submitted (data sheets often cover a whole series)."""
     llm = llm or LLM()
     pages = _load(path)
     doc_id = Path(path).name
-    parts = _run_chunks(llm, SUBMITTAL_INSTRUCTIONS, doc_id, chunk_pages(pages), SubmittalExtraction)
+    parts = _run_chunks(llm, _model_instructions(model), doc_id, chunk_pages(pages), SubmittalExtraction)
 
     manufacturer = model = None
     equipment, items = "other", []
