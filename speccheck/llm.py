@@ -13,6 +13,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import threading
 import time
 from pathlib import Path
 from typing import Type, TypeVar
@@ -55,6 +56,7 @@ class LLM:
     def __init__(self, meta: RunMeta | None = None):
         self.meta = meta or RunMeta(model=f"{PROVIDER}:{MODEL}")
         self._client = None
+        self._lock = threading.Lock()  # chunks may be extracted in parallel
 
     # -- public -------------------------------------------------------------
     def extract(self, prompt: str, schema: Type[T]) -> T:
@@ -86,11 +88,12 @@ class LLM:
             text, tin, tout = self._call_gemini(prompt, schema)
         else:
             raise LLMError(f"Provider '{PROVIDER}' not implemented yet (add it in llm.py)")
-        self.meta.llm_calls += 1
-        self.meta.input_tokens += tin
-        self.meta.output_tokens += tout
-        self.meta.cost_usd += tin / 1e6 * PRICE_IN + tout / 1e6 * PRICE_OUT
-        self.meta.seconds += time.time() - t0
+        with self._lock:
+            self.meta.llm_calls += 1
+            self.meta.input_tokens += tin
+            self.meta.output_tokens += tout
+            self.meta.cost_usd += tin / 1e6 * PRICE_IN + tout / 1e6 * PRICE_OUT
+            self.meta.seconds += time.time() - t0  # sum of call times (wall time is shorter when parallel)
         return text
 
     def _call_gemini(self, prompt: str, schema: Type[BaseModel]):
@@ -121,11 +124,12 @@ class LLM:
         from google import genai
         from google.genai import types
 
-        if self._client is None:
-            key = os.getenv("GEMINI_API_KEY")
-            if not key:
-                raise LLMError("GEMINI_API_KEY is missing. Put it in .env")
-            self._client = genai.Client(api_key=key)
+        with self._lock:
+            if self._client is None:
+                key = os.getenv("GEMINI_API_KEY")
+                if not key:
+                    raise LLMError("GEMINI_API_KEY is missing. Put it in .env")
+                self._client = genai.Client(api_key=key)
 
         try:
             resp = self._client.models.generate_content(
