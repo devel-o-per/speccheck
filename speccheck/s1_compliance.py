@@ -226,7 +226,7 @@ from pydantic import BaseModel  # noqa: E402
 
 from speccheck.citations import verify_citation  # noqa: E402
 from speccheck.schemas import ComplianceReport, Finding, GateResult, ProductFact, Requirement  # noqa: E402
-from speccheck.units import compare, numbers_in, voltage_options  # noqa: E402
+from speccheck.units import compare, numbers_in, to_base, upper_limit_covers, voltage_options  # noqa: E402
 
 CONFIDENCE_THRESHOLD = float(os.getenv("CONFIDENCE_THRESHOLD", "0.7"))
 MATCH_BATCH = 25  # requirements per AI call
@@ -307,6 +307,95 @@ def _value_is_printed(m: _Match, facts: list[ProductFact]) -> bool:
     return all(round(abs(x), 6) in {abs(p) for p in printed} for x in need)
 
 
+# --- Day 4 fixes (found by Person B's scoring run) ----------------------------
+
+_NUM_UNIT = re.compile(r"(-?\d+(?:\.\d+)?)\s*([°º]\s*[cf]\b|%|[a-z]+)", re.I)
+
+
+def _printed_units(x: float, facts: list[ProductFact]) -> dict[str, str]:
+    """Which units is the number x printed with in the matched facts? {dimension: unit as printed}.
+    A fact's own value+unit wins; the quote text is only used if no fact holds x as its value.
+    E.g. fact 'standby rating 60 hz' = 60 kW -> {'power_kw': 'kW'} (so 60 is NOT a frequency)."""
+    found: dict[str, str] = {}
+    for f in facts:
+        for v in (f.value, f.value_max):
+            if v is not None and abs(abs(v) - abs(x)) < 1e-6 and f.unit:
+                b = to_base(1, f.unit)
+                if b and b[0] != "count":
+                    found[b[0]] = f.unit
+    if found:
+        return found
+    for f in facts:
+        text = f"{f.value_text or ''} {f.citation.quote}".replace(",", "")
+        for num, unit in _NUM_UNIT.findall(text):
+            if abs(abs(float(num)) - abs(x)) < 1e-6:
+                unit = re.sub(r"\s+", "", unit) if unit[0] in "°º" else unit
+                b = to_base(1, unit)
+                if b and b[0] != "count":
+                    found[b[0]] = unit
+    return found
+
+
+def _evidence_fact(m: _Match, facts: list[ProductFact]) -> ProductFact | None:
+    """The fact shown as the citation must be the one that actually holds the product value
+    (e.g. 'Random frequency variation ± 0.50%', not 'Frequency regulation Isochronous')."""
+    if not facts:
+        return None
+    if m is not None and m.product_value is not None:
+        for f in facts:
+            nums = [v for v in (f.value, f.value_max) if v is not None]
+            nums += numbers_in(f"{f.value_text or ''} {f.citation.quote}")
+            if any(abs(abs(n) - abs(m.product_value)) < 1e-6 for n in nums):
+                return f
+    if m is not None and m.product_value_text:
+        want = _norm_text(m.product_value_text)
+        for f in facts:
+            if want and want in _norm_text(f"{f.value_text or ''} {f.citation.quote}"):
+                return f
+    non_optional = [f for f in facts if not _is_optional(f)]
+    return (non_optional or facts)[0]
+
+
+_SITE_WORDS = ("ambient", "site", "altitude", "elevation", "environment", "humidity", "operating temperature")
+
+
+def _is_site_condition(req: Requirement) -> bool:
+    return req.operator == "range" and any(w in req.parameter.lower() for w in _SITE_WORDS)
+
+
+# Identifiers of standards/regulations. If the spec names one, the data sheet must print it.
+_ID_PATTERNS = [
+    (re.compile(r"\bsubpart\s+([a-z]{1,5})\b", re.I), lambda g: f"Subpart {g[0].upper()}"),
+    (re.compile(r"\b(\d+)\s*cfr\s*,?\s*(?:part\s*)?(\d+)", re.I), lambda g: f"{g[0]} CFR {g[1]}"),
+    (re.compile(r"\b(ul|nfpa|ieee|ansi|nema|iec|csa|iso|astm)\s*[-:]?\s*([a-z]{0,3})\s*(\d+)", re.I),
+     lambda g: f"{g[0].upper()} {g[1].upper()}{g[2]}".replace("  ", " ")),
+    (re.compile(r"\bIS\s*[-:]?\s*(\d{3,5})\b"), lambda g: f"IS {g[0]}"),  # Indian Standard (upper case only)
+    (re.compile(r"\btier\s*(\d)\b", re.I), lambda g: f"Tier {g[0]}"),
+]
+_COMPLIANCE_WORDS = ("standard", "listing", "listed", "emission", "certif", "complian", "code", "regulation")
+
+
+def _standard_ids(text: str | None) -> set[str]:
+    """'40 CFR Part 60, Subpart IIII' -> {'40 CFR 60', 'Subpart IIII'}; 'Listed to UL2200' -> {'UL 2200'}."""
+    ids = set()
+    for pat, fmt in _ID_PATTERNS:
+        for g in pat.findall(text or ""):
+            ids.add(fmt(g if isinstance(g, tuple) else (g,)))
+    return ids
+
+
+def _missing_ids(req: Requirement, facts: list[ProductFact]) -> set[str]:
+    """Standard/regulation identifiers the spec requires but the matched facts never print."""
+    is_compliance = req.operator == "present" or any(w in req.parameter.lower() for w in _COMPLIANCE_WORDS)
+    if not is_compliance:
+        return set()
+    need = _standard_ids(f"{req.parameter} {req.value_text or ''}")
+    have = set()
+    for f in facts:
+        have |= _standard_ids(f"{f.parameter} {f.value_text or ''} {f.citation.quote}")
+    return need - have
+
+
 def _model_fact(model: str | None, sub_pages: list[Page]) -> ProductFact | None:
     """Find the line where the submitted model is printed in the data sheet (evidence for 'acceptable models')."""
     if not model:
@@ -376,9 +465,34 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
         verdict, conf, expl = None, 0.8, m.reason
         numeric = req.value is not None and req.operator in (">=", "<=", "==", "range")
         if numeric and m.product_value is not None:
+            printed_units = _printed_units(m.product_value, facts)
+            ai_dim = to_base(1, m.product_unit)
             if not _value_is_printed(m, facts):
                 verdict, conf = "needs_review", 0.3
                 reasons.append("product value not printed in the matched facts")
+            elif printed_units and (ai_dim is None or ai_dim[0] not in printed_units):
+                verdict, conf = "needs_review", 0.3
+                shown = ", ".join(sorted(set(printed_units.values())))
+                reasons.append(f"product number {m.product_value:g} is printed in {shown}, "
+                               f"not {m.product_unit or 'no unit'}: wrong fact matched")
+            elif _is_site_condition(req) and m.product_value_max is None:
+                # site conditions: the product's rated limit must reach the site maximum
+                site_max = req.value_max if req.value_max is not None else req.value
+                ok = upper_limit_covers(site_max, req.unit, m.product_value, m.product_unit)
+                if ok is None:
+                    reasons.append("units could not be compared by code; AI judgement used")
+                    conf = 0.6
+                elif not ok:
+                    verdict, conf = "deviates", 0.9
+                    reasons.append("site maximum is above the product's rated limit (checked by code)")
+                elif "temp" in req.parameter.lower() and req.value_max is not None:
+                    verdict, conf = "needs_review", 0.6
+                    expl = (f"The product's rated limit covers the site maximum, but the data sheet does not "
+                            f"state the lowest temperature it is rated for (site minimum {req.value:g} {req.unit or ''}).")
+                    reasons.append("upper limit checked by code; lower limit not stated")
+                else:
+                    verdict, conf = "complies", 0.9
+                    reasons.append("product's rated limit covers the site maximum (checked by code)")
             else:
                 ok = compare(req.operator, req.value, req.value_max, req.unit,
                              m.product_value, m.product_value_max, m.product_unit)
@@ -401,6 +515,12 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
         elif m.judgement in ("complies", "deviates") and verdict in ("complies", "deviates") and m.judgement != verdict:
             conf = min(conf, 0.5)
             reasons.append(f"code says {verdict} but AI said {m.judgement}")
+        missing_ids = _missing_ids(req, facts) if verdict == "complies" else set()
+        if missing_ids:
+            verdict, conf = "needs_review", 0.5
+            expl = (f"The spec names {', '.join(sorted(missing_ids))}; the data sheet does not print it, "
+                    f"so compliance cannot be confirmed.")
+            reasons.append("standard named in the spec not printed in the data sheet (checked by code)")
         if verdict == "complies" and facts and all(_is_optional(f) for f in facts):
             conf = min(conf, 0.6)
             expl = (expl + " " if expl else "") + "Only offered as an option: confirm it is included in the order."
@@ -414,7 +534,7 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
         expl = f"Proposed: {verdict}. {expl}"
         verdict = "needs_review"
     gate = GateResult(citations_verified=cite_ok, confidence=round(conf, 2), passed=passed, reasons=reasons)
-    return Finding(requirement=req, product_fact=facts[0] if facts else None, verdict=verdict,
+    return Finding(requirement=req, product_fact=_evidence_fact(m, facts), verdict=verdict,
                    explanation=expl.strip(), gate=gate)
 
 

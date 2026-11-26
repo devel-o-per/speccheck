@@ -117,3 +117,16 @@ def compare(op: str, req_value: float | None, req_max: float | None, req_unit: s
             return lo - tol <= pv <= hi + tol
         return plo <= lo + tol and phi >= hi - tol  # product's rated range must cover the required range
     return None
+
+
+def upper_limit_covers(req_max: float | None, req_unit: str | None,
+                       prod_limit: float | None, prod_unit: str | None, rel_tol: float = 0.01) -> bool | None:
+    """Site conditions (ambient temperature, altitude): the product's rated LIMIT must reach the
+    site maximum. E.g. site 0-100 °F, product 'runs up to 50 °C (122 °F)' -> True.
+    None = cannot compare (missing value, unknown or incompatible units)."""
+    if req_max is None or prod_limit is None:
+        return None
+    r, p = to_base(req_max, req_unit), to_base(prod_limit, prod_unit)
+    if r is None or p is None or r[0] != p[0]:
+        return None
+    return p[1] >= r[1] - (abs(r[1]) * rel_tol + 1e-9)

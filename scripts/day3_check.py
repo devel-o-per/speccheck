@@ -2,8 +2,9 @@
 Day 3 checkpoint: S1 end to end (spec + submittal -> verdict per requirement).
 
 Usage:
-    python scripts/day3_check.py <spec.pdf> <submittal.pdf> [MODEL]
+    python scripts/day3_check.py <spec.pdf> <submittal.pdf> [MODEL] [--out FOLDER]
     e.g. python scripts/day3_check.py data/specs/spec_generator_us_vre.pdf data/submittals/ds_generator_cummins_c60d6c_60hz.pdf C60D6C
+         python scripts/day3_check.py ... C60D6C --out out/haiku     (keeps each AI model's results apart)
 
 Prints every requirement with its verdict, confidence and reason; saves JSON to out/.
 """
@@ -26,11 +27,20 @@ def short(v, unit, text):
 
 
 def main():
-    if len(sys.argv) < 3:
+    args = sys.argv[1:]
+    out = Path("out")
+    if "--out" in args:
+        i = args.index("--out")
+        if i + 1 >= len(args):
+            print("--out needs a folder name, e.g. --out out/haiku")
+            sys.exit(1)
+        out = Path(args[i + 1])
+        del args[i:i + 2]
+    if len(args) < 2:
         print(__doc__)
         sys.exit(1)
-    spec, sub = Path(sys.argv[1]), Path(sys.argv[2])
-    model = sys.argv[3] if len(sys.argv) > 3 else None
+    spec, sub = Path(args[0]), Path(args[1])
+    model = args[2] if len(args) > 2 else None
 
     llm = LLM()
     t0 = time.time()
@@ -47,15 +57,15 @@ def main():
         if f.verdict != "complies":
             print(f"            -> {f.explanation[:150]}")
 
-    out = Path("out")
-    out.mkdir(exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     fp = out / f"{spec.stem}__{sub.stem}.compliance.json"
-    fp.write_text(json.dumps(report.model_dump(mode="json"), indent=2))
+    fp.write_text(json.dumps(report.model_dump(mode="json"), indent=2), encoding="utf-8")
 
     m = llm.meta
     print(f"\nCounts: {report.counts}")
     print(f"Saved {fp}")
-    print(f"Model {m.model} | calls {m.llm_calls} | tokens {m.input_tokens}/{m.output_tokens} | wall time {wall:.1f}s")
+    print(f"Model {m.model} | calls {m.llm_calls} | tokens {m.input_tokens}/{m.output_tokens} | "
+          f"cost ${m.cost_usd:.4f} | wall time {wall:.1f}s")
 
 
 if __name__ == "__main__":
