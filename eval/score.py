@@ -13,6 +13,9 @@ How a label row is matched to an S1 finding (same test pair only):
     1. Same spec page, and the quotes overlap: after lowercasing and keeping only
        letters and digits, one quote contains the other, or they share 30+ characters.
        If several findings overlap, the one with the closest requirement name wins.
+       Exception: if that name fits poorly (< 0.6) and another finding's name fits
+       clearly better, the other finding is used (S1 took the requirement from a
+       different sentence or page).
     2. Otherwise, the most similar requirement name (difflib ratio >= 0.6).
     A label row with no matching finding counts as wrong ("not_found": S1 missed it).
     Rows matched by name only are counted in the report, so they can be checked by eye.
@@ -142,33 +145,40 @@ def run_s1(spec_doc: str, submittal_doc: str, model: str, out_file: Path) -> Non
 def match_finding(label: dict, findings: list[dict]):
     """Return (finding, method) for one label row, or (None, 'not_found')."""
     page = int(label["spec_page"])
-    best, best_key = None, None
+
+    # 1. same page + overlapping quote; among those, the closest requirement name wins
+    #    (one spec sentence can hold several requirements, e.g. kW, V and Hz)
+    by_quote, by_quote_key = None, None
     for f in findings:
         cit = (f.get("requirement") or {}).get("citation") or {}
         if cit.get("page") != page:
             continue
         ov = quote_overlap(label["spec_quote"], cit.get("quote", ""))
         if ov:
-            # one spec sentence can hold several requirements (e.g. kW and Hz):
-            # among overlapping findings, the closest requirement name wins
             ratio = round(param_ratio(label["parameter"], f["requirement"].get("parameter", "")), 2)
             key = (ratio, ov)
-            if best_key is None or key > best_key:
-                best, best_key = f, key
-    if best is not None:
-        return best, "page+quote"
+            if by_quote_key is None or key > by_quote_key:
+                by_quote, by_quote_key = f, key
 
-    best, best_key = None, None
+    # 2. most similar requirement name anywhere in the report
+    by_name, by_name_key = None, None
     for f in findings:
         req = f.get("requirement") or {}
-        ratio = param_ratio(label["parameter"], req.get("parameter", ""))
+        ratio = round(param_ratio(label["parameter"], req.get("parameter", "")), 2)
         if ratio >= PARAM_MIN_RATIO:
             same_page = (req.get("citation") or {}).get("page") == page
             key = (ratio, same_page)
-            if best_key is None or key > best_key:
-                best, best_key = f, key
-    if best is not None:
-        return best, "parameter"
+            if by_name_key is None or key > by_name_key:
+                by_name, by_name_key = f, key
+
+    # A quote match wins, unless its name fits poorly and another finding's name fits
+    # clearly better (S1 took that requirement from a different sentence or page).
+    if by_quote is not None:
+        quote_ratio = by_quote_key[0]
+        if quote_ratio >= PARAM_MIN_RATIO or by_name is None or by_name_key[0] <= quote_ratio:
+            return by_quote, "page+quote"
+    if by_name is not None:
+        return by_name, "parameter"
     return None, "not_found"
 
 
