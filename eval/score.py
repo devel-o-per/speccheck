@@ -1,0 +1,381 @@
+"""SpecCheck scoring script: compares S1 results with the expected answers.
+
+Answer key : eval/dev_labels.csv (or eval/heldout_labels.csv)
+S1 results : out/<spec_stem>__<submittal_stem>.compliance.json (ComplianceReport, from schemas.py)
+
+Usage (from the repo root):
+    python eval/score.py                                   # dev labels, results in out/
+    python eval/score.py --pairs P01,P02                   # only some test pairs
+    python eval/score.py --labels eval/heldout_labels.csv  # held-out run (once)
+    python eval/score.py --run                             # first run S1 for each pair, then score
+
+How a label row is matched to an S1 finding (same test pair only):
+    1. Same spec page, and the quotes overlap: after lowercasing and keeping only
+       letters and digits, one quote contains the other, or they share 30+ characters.
+       If several findings overlap, the one with the closest requirement name wins.
+    2. Otherwise, the most similar requirement name (difflib ratio >= 0.6).
+    A label row with no matching finding counts as wrong ("not_found": S1 missed it).
+    Rows matched by name only are counted in the report, so they can be checked by eye.
+    Findings that no label row points to are not scored (they only count in the
+    "needs_review rate, all findings" line).
+
+Scoring rules:
+    - A row is correct only when S1's verdict equals the expected verdict.
+    - Expected "deviates" but S1 said "needs_review" is a "safe miss": not correct,
+      but reported separately, because a human still sees it.
+    - Test pairs with no result file are skipped and listed (they do not count).
+
+Outputs: a printed report, plus two files in the results folder:
+    score_details_<labels>.csv  (one line per label row: expected, got, how matched)
+    score_summary_<labels>.json (the headline numbers, for the README and deck)
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from datetime import datetime
+from difflib import SequenceMatcher
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+VERDICTS = ["complies", "deviates", "missing", "needs_review"]
+REQUIRED_COLUMNS = ["case_id", "spec_doc", "submittal_doc", "submitted_model", "parameter",
+                    "spec_page", "spec_quote", "product_page", "product_quote",
+                    "expected_verdict", "is_trap", "notes"]
+DOC_FOLDERS = ["data/specs", "data/submittals", "data/heldout"]
+BUCKETS = [(0.0, 0.5), (0.5, 0.7), (0.7, 0.8), (0.8, 0.9), (0.9, 1.0001)]
+QUOTE_MIN_SHARED = 30      # characters shared by two quotes to count as "overlapping"
+QUOTE_MIN_CONTAINED = 8    # a contained quote must be at least this long
+PARAM_MIN_RATIO = 0.6
+
+
+# --------------------------------------------------------------------------- helpers
+
+def norm(text: str) -> str:
+    """Lowercase, keep only letters and digits."""
+    return re.sub(r"[^a-z0-9]", "", (text or "").lower())
+
+
+def clean_param(text: str) -> str:
+    """'voltage regulation (max 2%)' -> 'voltage regulation'."""
+    return re.sub(r"\(.*?\)", "", text or "").strip().lower()
+
+
+def quote_overlap(a: str, b: str) -> int:
+    """Strength of overlap between two quotes: 0 none, else a score (bigger = better)."""
+    na, nb = norm(a), norm(b)
+    if not na or not nb:
+        return 0
+    short, long_ = (na, nb) if len(na) <= len(nb) else (nb, na)
+    if len(short) >= QUOTE_MIN_CONTAINED and short in long_:
+        return 10_000 + len(short)
+    m = SequenceMatcher(None, na, nb, autojunk=False).find_longest_match(0, len(na), 0, len(nb))
+    return m.size if m.size >= QUOTE_MIN_SHARED else 0
+
+
+def param_ratio(a: str, b: str) -> float:
+    return SequenceMatcher(None, clean_param(a), clean_param(b)).ratio()
+
+
+def find_doc(name: str) -> Path | None:
+    for folder in DOC_FOLDERS:
+        p = ROOT / folder / name
+        if p.exists():
+            return p
+    return None
+
+
+def result_path(results_dir: Path, spec_doc: str, submittal_doc: str) -> Path:
+    return results_dir / f"{Path(spec_doc).stem}__{Path(submittal_doc).stem}.compliance.json"
+
+
+# --------------------------------------------------------------------------- loading
+
+def load_labels(path: Path) -> list[dict]:
+    if not path.exists():
+        sys.exit(f"Label file not found: {path}")
+    # utf-8-sig also accepts a file that was re-saved with a byte-order mark
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        reader = csv.DictReader(f)
+        missing = [c for c in REQUIRED_COLUMNS if c not in (reader.fieldnames or [])]
+        if missing:
+            sys.exit(f"{path.name} is missing columns: {', '.join(missing)}")
+        rows = [{k: (v or "").strip() for k, v in r.items()} for r in reader]
+    problems = []
+    for r in rows:
+        if r["expected_verdict"] not in VERDICTS:
+            problems.append(f"{r['case_id']}: unknown verdict '{r['expected_verdict']}'")
+        if not r["spec_page"].isdigit():
+            problems.append(f"{r['case_id']}: spec_page is not a number")
+    if problems:
+        sys.exit("Label file problems:\n  " + "\n  ".join(problems))
+    return rows
+
+
+def load_report(path: Path) -> dict:
+    with open(path, encoding="utf-8") as f:
+        data = json.load(f)
+    if "findings" not in data:
+        raise ValueError(f"{path.name} has no 'findings' list (is it a ComplianceReport?)")
+    return data
+
+
+def run_s1(spec_doc: str, submittal_doc: str, model: str, out_file: Path) -> None:
+    """Run Person A's S1 for one pair and save the report where the scorer expects it."""
+    sys.path.insert(0, str(ROOT))
+    from speccheck.s1_compliance import check_submittal  # Person A's code
+    spec, sheet = find_doc(spec_doc), find_doc(submittal_doc)
+    if not spec or not sheet:
+        raise FileNotFoundError(f"cannot find {spec_doc if not spec else submittal_doc} in {DOC_FOLDERS}")
+    report = check_submittal(str(spec), str(sheet), model or None)
+    out_file.parent.mkdir(parents=True, exist_ok=True)
+    with open(out_file, "w", encoding="utf-8") as f:
+        json.dump(report.model_dump(mode="json"), f, indent=2, ensure_ascii=False)
+
+
+# --------------------------------------------------------------------------- matching
+
+def match_finding(label: dict, findings: list[dict]):
+    """Return (finding, method) for one label row, or (None, 'not_found')."""
+    page = int(label["spec_page"])
+    best, best_key = None, None
+    for f in findings:
+        cit = (f.get("requirement") or {}).get("citation") or {}
+        if cit.get("page") != page:
+            continue
+        ov = quote_overlap(label["spec_quote"], cit.get("quote", ""))
+        if ov:
+            # one spec sentence can hold several requirements (e.g. kW and Hz):
+            # among overlapping findings, the closest requirement name wins
+            ratio = round(param_ratio(label["parameter"], f["requirement"].get("parameter", "")), 2)
+            key = (ratio, ov)
+            if best_key is None or key > best_key:
+                best, best_key = f, key
+    if best is not None:
+        return best, "page+quote"
+
+    best, best_key = None, None
+    for f in findings:
+        req = f.get("requirement") or {}
+        ratio = param_ratio(label["parameter"], req.get("parameter", ""))
+        if ratio >= PARAM_MIN_RATIO:
+            same_page = (req.get("citation") or {}).get("page") == page
+            key = (ratio, same_page)
+            if best_key is None or key > best_key:
+                best, best_key = f, key
+    if best is not None:
+        return best, "parameter"
+    return None, "not_found"
+
+
+# --------------------------------------------------------------------------- scoring
+
+def pct(a: int, b: int) -> str:
+    return f"{100 * a / b:5.1f}%" if b else "   n/a"
+
+
+def score(labels: list[dict], results_dir: Path, details_path: Path, summary_path: Path,
+          labels_name: str) -> dict:
+    pairs = defaultdict(list)
+    for r in labels:
+        pairs[r["case_id"][:3]].append(r)
+
+    rows_out, skipped, blocked, all_findings = [], [], 0, Counter()
+    model_warnings = []
+    for pair_id, rows in sorted(pairs.items()):
+        spec_doc, sheet_doc = rows[0]["spec_doc"], rows[0]["submittal_doc"]
+        path = result_path(results_dir, spec_doc, sheet_doc)
+        if not path.exists():
+            skipped.append(f"{pair_id} (no file {path.name})")
+            continue
+        try:
+            report = load_report(path)
+        except (ValueError, json.JSONDecodeError) as e:
+            skipped.append(f"{pair_id} (unreadable: {e})")
+            continue
+        findings = report.get("findings") or []
+        blocked += int((report.get("counts") or {}).get("citations_blocked", 0) or 0)
+        all_findings.update(f.get("verdict") for f in findings)
+        want = rows[0]["submitted_model"]
+        got = report.get("model_number") or ""
+        if want and norm(want) != norm(got):
+            model_warnings.append(f"{pair_id}: labels expect model '{want}', report says '{got or 'none'}'")
+
+        for r in rows:
+            f, method = match_finding(r, findings)
+            got_v = f.get("verdict") if f else "not_found"
+            conf = (f.get("gate") or {}).get("confidence") if f else None
+            rows_out.append({
+                "case_id": r["case_id"], "pair": pair_id, "parameter": r["parameter"],
+                "is_trap": r["is_trap"].lower() == "yes",
+                "expected": r["expected_verdict"], "got": got_v,
+                "correct": got_v == r["expected_verdict"],
+                "safe_miss": r["expected_verdict"] == "deviates" and got_v == "needs_review",
+                "confidence": conf, "match": method,
+                "matched_req_id": (f.get("requirement") or {}).get("req_id", "") if f else "",
+                "matched_quote": ((f.get("requirement") or {}).get("citation") or {}).get("quote", "") if f else "",
+            })
+
+    n = len(rows_out)
+    correct = sum(r["correct"] for r in rows_out)
+    per = {}
+    for v in VERDICTS:
+        tp = sum(r["expected"] == v and r["got"] == v for r in rows_out)
+        exp = sum(r["expected"] == v for r in rows_out)
+        pred = sum(r["got"] == v for r in rows_out)
+        per[v] = {"expected": exp, "predicted": pred, "correct": tp,
+                  "recall": tp / exp if exp else None, "precision": tp / pred if pred else None}
+    false_alarms = [r for r in rows_out if r["got"] == "deviates" and r["expected"] != "deviates"]
+    safe_misses = [r for r in rows_out if r["safe_miss"]]
+    not_found = [r for r in rows_out if r["got"] == "not_found"]
+    traps = [r for r in rows_out if r["is_trap"]]
+    nr_labeled = sum(r["got"] == "needs_review" for r in rows_out)
+    total_findings = sum(all_findings.values())
+
+    calib = []
+    with_conf = [r for r in rows_out if isinstance(r["confidence"], (int, float))]
+    for lo, hi in BUCKETS:
+        b = [r for r in with_conf if lo <= r["confidence"] < hi]
+        calib.append({"bucket": f"{lo:.1f}-{min(hi, 1.0):.1f}", "rows": len(b),
+                      "correct": sum(x["correct"] for x in b),
+                      "avg_confidence": sum(x["confidence"] for x in b) / len(b) if b else None})
+
+    # ---------------------------------------------------------------- printed report
+    line = "-" * 72
+    print(line)
+    print(f"SpecCheck score  |  {labels_name}  |  {datetime.now():%Y-%m-%d %H:%M}")
+    print(line)
+    if not n:
+        print("No test pair had a result file, so there is nothing to score.")
+        for s in skipped:
+            print(f"  skipped: {s}")
+        print(f"Expected result files in: {results_dir}")
+        return {}
+    print(f"Pairs scored   : {len(pairs) - len(skipped)} of {len(pairs)}   |   label rows scored: {n}")
+    for s in skipped:
+        print(f"  skipped: {s}")
+    for w in model_warnings:
+        print(f"  WARNING model: {w}")
+    print()
+    print(f"ACCURACY                     {correct}/{n}  = {pct(correct, n)}")
+    d = per["deviates"]
+    print(f"Deviations caught (recall)   {d['correct']}/{d['expected']}  = {pct(d['correct'], d['expected'])}")
+    print(f"False alarms (said deviates, was not)   {len(false_alarms)}")
+    print(f"Safe misses (deviates -> needs_review)  {len(safe_misses)}")
+    print(f"Requirements S1 did not find (not_found) {len(not_found)}")
+    by_name = sum(r["match"] == "parameter" for r in rows_out)
+    print(f"Rows matched by requirement name only    {by_name}   (check 'match' in the details file)")
+    print(f"needs_review rate, labeled rows   {nr_labeled}/{n} = {pct(nr_labeled, n)}")
+    print(f"needs_review rate, all findings   {all_findings['needs_review']}/{total_findings} = "
+          f"{pct(all_findings['needs_review'], total_findings)}")
+    print(f"Citations blocked by the Evidence Gate   {blocked}")
+    print(f"Trap cases correct            {sum(t['correct'] for t in traps)}/{len(traps)}")
+    print()
+    print("Per verdict        expected  predicted  correct   recall  precision")
+    for v in VERDICTS:
+        p = per[v]
+        print(f"  {v:<14} {p['expected']:>8} {p['predicted']:>10} {p['correct']:>8}   "
+              f"{pct(p['correct'], p['expected'])}   {pct(p['correct'], p['predicted'])}")
+    print()
+    print("Calibration        rows  correct  share correct  avg confidence")
+    for c in calib:
+        avg = f"{c['avg_confidence']:.2f}" if c["avg_confidence"] is not None else " n/a"
+        print(f"  {c['bucket']:<14} {c['rows']:>6} {c['correct']:>8}   {pct(c['correct'], c['rows'])}"
+              f"          {avg}")
+    if len(with_conf) < n:
+        print(f"  ({n - len(with_conf)} rows have no confidence: not found by S1)")
+    print()
+    per_pair = defaultdict(lambda: [0, 0])
+    for r in rows_out:
+        per_pair[r["pair"]][0] += r["correct"]
+        per_pair[r["pair"]][1] += 1
+    print("Per pair: " + "   ".join(f"{p} {c}/{t}" for p, (c, t) in sorted(per_pair.items())))
+    wrong = [r for r in rows_out if not r["correct"]]
+    if wrong:
+        print()
+        print("Wrong rows (expected -> got, how matched):")
+        for r in wrong:
+            tag = "  TRAP" if r["is_trap"] else ""
+            tag += "  SAFE MISS" if r["safe_miss"] else ""
+            print(f"  {r['case_id']}  {r['expected']} -> {r['got']}  [{r['match']}]  {r['parameter']}{tag}")
+    print(line)
+    print(f"Details: {details_path}")
+
+    # ---------------------------------------------------------------- files
+    details_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(details_path, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows_out[0].keys()))
+        w.writeheader()
+        w.writerows(rows_out)
+    summary = {
+        "labels": labels_name, "time": datetime.now().isoformat(timespec="seconds"),
+        "pairs_scored": len(pairs) - len(skipped), "pairs_total": len(pairs), "skipped": skipped,
+        "rows": n, "correct": correct, "accuracy": correct / n,
+        "deviation_recall": per["deviates"]["recall"], "false_alarms": len(false_alarms),
+        "safe_misses": len(safe_misses), "not_found": len(not_found),
+        "needs_review_rate_labeled": nr_labeled / n,
+        "needs_review_rate_all_findings": all_findings["needs_review"] / total_findings if total_findings else None,
+        "citations_blocked": blocked,
+        "traps_correct": sum(t["correct"] for t in traps), "traps_total": len(traps),
+        "per_verdict": per, "calibration": calib,
+    }
+    with open(summary_path, "w", encoding="utf-8") as f:
+        json.dump(summary, f, indent=2)
+    return summary
+
+
+# --------------------------------------------------------------------------- main
+
+def main() -> None:
+    try:  # never crash on a console that cannot print a character
+        sys.stdout.reconfigure(errors="replace")
+    except AttributeError:
+        pass
+    ap = argparse.ArgumentParser(description="Score SpecCheck S1 results against the label file.")
+    ap.add_argument("--labels", default="eval/dev_labels.csv", help="label CSV (default: eval/dev_labels.csv)")
+    ap.add_argument("--results", default="out", help="folder with *.compliance.json (default: out)")
+    ap.add_argument("--pairs", default="", help="only these pairs, e.g. P01,P02")
+    ap.add_argument("--run", action="store_true", help="run S1 for each pair first (uses the AI quota)")
+    args = ap.parse_args()
+
+    labels_path = Path(args.labels)
+    if not labels_path.is_absolute():
+        labels_path = ROOT / labels_path
+    results_dir = Path(args.results)
+    if not results_dir.is_absolute():
+        results_dir = ROOT / results_dir
+
+    labels = load_labels(labels_path)
+    if args.pairs:
+        wanted = {p.strip().upper() for p in args.pairs.split(",") if p.strip()}
+        labels = [r for r in labels if r["case_id"][:3].upper() in wanted]
+        if not labels:
+            sys.exit(f"No label rows for pairs: {args.pairs}")
+
+    if args.run:
+        done = set()
+        for r in labels:
+            key = (r["spec_doc"], r["submittal_doc"])
+            if key in done:
+                continue
+            done.add(key)
+            out_file = result_path(results_dir, *key)
+            print(f"Running S1: {key[0]} vs {key[1]} (model: {r['submitted_model'] or 'none'}) ...")
+            try:
+                run_s1(key[0], key[1], r["submitted_model"], out_file)
+            except Exception as e:  # keep going with the other pairs
+                print(f"  FAILED: {type(e).__name__}: {e}")
+                if out_file.exists():
+                    print(f"  NOTE: scoring the older result file {out_file.name} for this pair")
+
+    stem = labels_path.stem
+    score(labels, results_dir, results_dir / f"score_details_{stem}.csv",
+          results_dir / f"score_summary_{stem}.json", labels_path.name)
+
+
+if __name__ == "__main__":
+    main()
