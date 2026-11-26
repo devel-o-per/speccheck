@@ -37,9 +37,18 @@ product data sheet could confirm or contradict. Include, for example:
 - included components the product must have (e.g. day tank with leak detection, battery charger, circuit breaker type)
 - fuel type, rating category (standby / prime)
 
+Also extract, each as its own requirement:
+- the rating basis: prime / standby / continuous (operator "==", value_text e.g. "prime"), separate from the size.
+- the quantity of units if stated (e.g. "1 x 2250 kVA DG set": parameter "number of DG sets", value 1).
+- capacity required at site conditions / after derating (operator "present", value_text = what must be met).
+- limits given in a table by size (e.g. sound level per kVA): one requirement per row, with the size in the
+  parameter (e.g. "sound level for 750 kVA"), unit as printed.
+- "±X" or "+/- X" limits (regulation, variation, tolerance): operator "<=", value X (the allowed deviation).
+
 Do NOT extract items that only appear in a list of referenced standards (e.g. under "REFERENCES" or
-"Reference Standards", where a standard is only named). Extract a standard only where the text says the
-product shall comply with it, be listed to it, or be built to it.
+"Reference Standards", where a standard is only named). Extract a standard where the text says the
+product shall comply with it, be listed to it, or be built to it. A list introduced by words like "shall
+conform to the following standards" counts: one requirement per standard in that list.
 Ambient/site conditions (temperature range, elevation) are one "range" requirement, not two "==" items.
 
 Do NOT extract: contractor duties, installation work, scheduling, submittal paperwork, site visits,
@@ -101,18 +110,33 @@ def _norm_text(t) -> str:
     return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
 
 
+_RATING_WORDS = {"rating", "rated", "power", "output", "capacity", "kw", "kva"}
+_FILLER = {"type", "the", "a", "an", "and", "or", "of", "for", "with", "to", "in", "on", "shall", "be"}
+
+
+def _content_words(t) -> set[str]:
+    return {w for w in _norm_text(t).split() if w not in _FILLER and len(w) > 1}
+
+
 def _same_item(a, b) -> bool:
     """True if two extracted items state the same requirement/fact in different words.
     Conservative: different values are never merged; similar values merge only when
-    the parameters are near-identical, or both are 'present' standards/listings."""
+    the parameters are near-identical, both name the same standards, or both are the
+    main power rating ('generator rating' 60 kW = 'rated power' 60 kW)."""
     pa, pb = _norm_text(a.parameter), _norm_text(b.parameter)
     param_sim = SequenceMatcher(None, pa, pb).ratio()
     op_a, op_b = getattr(a, "operator", None), getattr(b, "operator", None)
+    ids_a = _standard_ids(f"{a.parameter} {a.value_text or ''}")
+    if ids_a and ids_a == _standard_ids(f"{b.parameter} {b.value_text or ''}") \
+            and a.value is None and b.value is None:
+        return True  # e.g. 'listing: UL 2200' (present) = 'standard compliance: UL 2200' (one_of)
     if op_a != op_b:
         return False
     if a.value is not None or b.value is not None:
         same_val = (a.value == b.value and a.value_max == b.value_max
                     and _norm_text(a.unit) == _norm_text(b.unit))
+        if same_val and set(pa.split()) & _RATING_WORDS and set(pb.split()) & _RATING_WORDS:
+            return True
         return same_val and param_sim >= 0.85
     ta, tb = _norm_text(a.value_text), _norm_text(b.value_text)
     if not ta or not tb:
@@ -120,6 +144,9 @@ def _same_item(a, b) -> bool:
     contained = ta in tb or tb in ta
     if ta == tb and (param_sim >= 0.85 or op_a == "present"):
         return True
+    if op_a == "present" and param_sim >= 0.95 and len(_content_words(ta) & _content_words(tb)) >= 2:
+        return True  # 'day tank leak detection': 'leak detection alarm ...' = 'day tank leak alarm'
+
     if op_a == "present" and (contained or SequenceMatcher(None, ta, tb).ratio() >= 0.85):
         return True  # e.g. "EPA 40 CFR Part 60 Subpart IIII" vs "USEPA NSPS 40 CFR Part 60 Subpart IIII"
     return contained and param_sim >= 0.85  # e.g. fuel type "diesel" vs "No. 2 Diesel"
@@ -166,10 +193,23 @@ def extract_spec(path: str | Path, llm: LLM | None = None) -> SpecExtraction:
             r.citation.doc_id = doc_id
             items.append(r)
 
-    merged = _merge(items)
+    merged = [r for r in _merge(items) if not _is_contractor_item(r)]
     for i, r in enumerate(merged, 1):
         r.req_id = f"R{i}"
     return SpecExtraction(equipment_type=equipment, spec_style=style, requirements=merged)
+
+
+_CONTRACTOR = re.compile(
+    r"\b(test|tests|testing|load bank|spare parts?|training|instruct\w*|submittals?|installation|installed|"
+    r"field|start-?up|commissioning|measuring instrument|drawings?|manuals?|delivery|shipping|warranty administration)\b")
+_PRODUCT_RATING = re.compile(r"\b(voltage|kv|withstand|impulse|bil|dielectric)\b")
+
+
+def _is_contractor_item(r) -> bool:
+    """Contractor duties (tests, training, spare parts, submittals) are not product properties a data
+    sheet can confirm. Kept out of S1. Ratings like 'impulse test voltage' are kept."""
+    p = r.parameter.lower()
+    return bool(_CONTRACTOR.search(p)) and not _PRODUCT_RATING.search(p)
 
 
 def _model_instructions(model: str | None) -> str:
@@ -187,6 +227,15 @@ def _model_instructions(model: str | None) -> str:
             "of the parameter (e.g. \"C60D6C standby rating 60 hz\").\n")
 
 
+_PLACEHOLDERS = {"", "unknown", "not stated", "not printed", "none", "null", "n/a", "na", "not specified", "various"}
+
+
+def _real(text: str | None) -> str | None:
+    """The AI sometimes fills '<UNKNOWN>' or 'not stated' instead of leaving a field empty."""
+    t = (text or "").strip()
+    return None if t.strip("<>[]() .").lower() in _PLACEHOLDERS else t
+
+
 def extract_submittal(path: str | Path, llm: LLM | None = None, model: str | None = None) -> SubmittalExtraction:
     """Read a whole product data sheet PDF and return one de-duplicated list of product facts.
     model = the model the vendor actually submitted (data sheets often cover a whole series)."""
@@ -198,8 +247,8 @@ def extract_submittal(path: str | Path, llm: LLM | None = None, model: str | Non
     manufacturer = model = None
     equipment, items = "other", []
     for part in parts:
-        manufacturer = manufacturer or part.manufacturer
-        model = model or part.model_number
+        manufacturer = manufacturer or _real(part.manufacturer)
+        model = model or _real(part.model_number)
         if equipment == "other" and part.equipment_type != "other":
             equipment = part.equipment_type
         for f in part.facts:
@@ -226,7 +275,8 @@ from pydantic import BaseModel  # noqa: E402
 
 from speccheck.citations import verify_citation  # noqa: E402
 from speccheck.schemas import ComplianceReport, Finding, GateResult, ProductFact, Requirement  # noqa: E402
-from speccheck.units import compare, numbers_in, to_base, upper_limit_covers, voltage_options  # noqa: E402
+from speccheck.units import (compare, fractions_to_decimals, mva_to_ka, numbers_in, split_unit_lists,  # noqa: E402
+                             to_base, upper_limit_covers, voltage_options)
 
 CONFIDENCE_THRESHOLD = float(os.getenv("CONFIDENCE_THRESHOLD", "0.7"))
 MATCH_BATCH = 25  # requirements per AI call
@@ -239,8 +289,8 @@ class _Match(BaseModel):
     product_value_max: Optional[float] = None
     product_value_text: Optional[str] = None
     product_unit: Optional[str] = None
+    reason: str  # written BEFORE the judgement, so the judgement follows from the reason
     judgement: Literal["complies", "deviates", "missing", "unclear"]
-    reason: str
 
 
 class _MatchPlan(BaseModel):
@@ -260,8 +310,13 @@ Rules:
 - "one_of" requirements (e.g. acceptable models): complies only if the submitted manufacturer/model is in the list.
 - Use the "printed" text of each fact too: it often holds details missing from the short value
   (e.g. "3-phase" printed next to a list of voltages).
-- judgement: complies | deviates | missing (no fact addresses it) | unclear (facts are ambiguous or partial).
-- reason: one short sentence a procurement manager understands.
+- Short-circuit ratings in MVA and in kA are the same quantity: match them (code converts).
+- If facts only partly answer the requirement (e.g. "Delta primary, Wye-N secondary" for vector group
+  "Dyn11"; NEMA enclosure types for an IP rating), give their ids and judgement "unclear".
+  Use "missing" only when NO fact is about the requirement.
+- reason: one short sentence a procurement manager understands. Write it FIRST.
+- judgement: must agree with your reason. complies | deviates | missing (no fact addresses it, and then
+  fact_ids is empty) | unclear (facts are ambiguous or partial).
 Return one entry per requirement, using the exact req_id.
 """
 
@@ -302,7 +357,7 @@ def _value_is_printed(m: _Match, facts: list[ProductFact]) -> bool:
         for x in (f.value, f.value_max):
             if x is not None:
                 printed.add(round(x, 6))
-        printed.update(round(n, 6) for n in numbers_in(f"{f.value_text or ''} {f.citation.quote}"))
+        printed.update(round(n, 6) for n in numbers_in(fractions_to_decimals(f"{f.value_text or ''} {f.citation.quote}")))
     need = [m.product_value] + ([m.product_value_max] if m.product_value_max is not None else [])
     return all(round(abs(x), 6) in {abs(p) for p in printed} for x in need)
 
@@ -336,6 +391,95 @@ def _printed_units(x: float, facts: list[ProductFact]) -> dict[str, str]:
     return found
 
 
+_RANGE_TAIL = re.compile(r"\s*(?:to|-|–|—)\s*\+?(-?\d+(?:\.\d+)?)\s*([°º]\s*[cf]\b|%|[a-z]+)?", re.I)
+
+
+def _norm_unit(unit: str) -> str:
+    return re.sub(r"\s+", "", unit) if unit and unit[0] in "°º" else unit
+
+
+_SHORT_CIRCUIT = re.compile(r"short[- ]?circuit|fault level|withstand|interrupting|breaking|rupturing", re.I)
+
+
+def _effective_rule(req: Requirement, prod_unit):
+    """Domain rules that change HOW a spec number is compared (all by code):
+    - '±1%' / '+/- 1%' stated as '== 1' means 'at most 1' (compare the size of the product's deviation);
+    - a short-circuit / withstand / interrupting rating means 'at least';
+    - a fault level in MVA 'at 415 V' becomes kA, so it can be compared with a kA rating.
+    Returns (operator, value, value_max, unit, use_abs, note)."""
+    op, v, vmax, unit, use_abs, note = req.operator, req.value, req.value_max, req.unit, False, None
+    text = f"{req.citation.quote} {req.value_text or ''}"
+    if op == "==" and v is not None and re.search(rf"(±|\+\s*/\s*-|plus or minus)\s*{v:g}", text.replace(" .", ".")):
+        op, use_abs, note = "<=", True, f"'±{v:g}' read as 'at most {v:g}'"
+    if _SHORT_CIRCUIT.search(req.parameter) or _SHORT_CIRCUIT.search(req.citation.quote):
+        if op == "==":
+            op, note = ">=", "a short-circuit rating means 'at least'"
+        rd, pd = to_base(1, unit), to_base(1, prod_unit)
+        if rd and pd and rd[0] == "apparent_kva" and pd[0] == "current_a" and v is not None:
+            mt = re.search(r"at\s+(\d+(?:\.\d+)?)\s*(kv|v\b|volts?)", text, re.I)
+            if mt:
+                kv = float(mt.group(1)) / (1 if mt.group(2).lower() == "kv" else 1000)
+                v = round(mva_to_ka(to_base(v, unit)[1] / 1000, kv), 1)
+                unit, note = "kA", f"{req.value:g} {req.unit} at {mt.group(1)} {mt.group(2)} = {v:g} kA (I = S / (√3·V))"
+    return op, v, vmax, unit, use_abs, note
+
+
+def _count_word(unit) -> str:
+    return (unit or "").lower().strip().rstrip("s")
+
+
+def _same_count(req: Requirement, prod_unit) -> bool:
+    """'4 pole' answers '4 poles' or 'number of poles == 4'; '1-7 cycles' (start attempts) does NOT answer
+    'cranking termination means >= 2': different things are being counted."""
+    wr, wp = _count_word(req.unit), _count_word(prod_unit)
+    if wr == wp or not wp:
+        return True
+    return not wr and wp in req.parameter.lower()
+
+
+def _number_from_facts(req: Requirement, facts: list[ProductFact]):
+    """When the AI matched facts but gave no number: code reads a printed number whose unit is the same
+    kind as the requirement's (163 ºC for a temperature rise, never the 60 Hz next to it).
+    Returns (value, value_max, unit, source) or None. source 'fact' = a fact's own value field,
+    'text' = read from printed text (weaker: the caller needs the AI to agree)."""
+    rd = to_base(1, req.unit)
+    if rd is None:
+        return None
+    for f in facts:
+        if f.value is not None:
+            fd = to_base(1, f.unit)
+            if fd and fd[0] == rd[0] and (fd[0] != "count" or _same_count(req, f.unit)):
+                return f.value, f.value_max, f.unit, "fact"
+    cands = []
+    for f in facts:
+        text = split_unit_lists(fractions_to_decimals(
+            f"{f.parameter} {f.value_text or ''} {f.citation.quote}".replace(",", "")))
+        for mt in _NUM_UNIT.finditer(text):
+            unit = _norm_unit(mt.group(2))
+            b = to_base(1, unit)
+            if not b or b[0] != rd[0]:
+                continue
+            if b[0] == "count" and unit.lower().rstrip("s") != (req.unit or "").lower().strip().rstrip("s"):
+                continue  # counts only when the same word is printed: "4 pole" for "4 poles"
+            v, vmax = float(mt.group(1)), None
+            tail = _RANGE_TAIL.match(text, mt.end())  # "-40°C to +70°C" is one range
+            if tail and (tail.group(2) is None or (to_base(1, _norm_unit(tail.group(2))) or ("",))[0] == b[0]):
+                vmax = float(tail.group(1))
+            cands.append((v, vmax, unit, "text"))
+        # "4-cycle", "4 pole": the number sits before the word with a hyphen
+        if rd[0] == "count" and req.unit:
+            word = re.escape(req.unit.lower().strip().rstrip("s"))
+            for mt in re.finditer(rf"(\d+)\s*-\s*{word}s?\b", text.lower()):
+                cands.append((float(mt.group(1)), None, req.unit, "text"))
+    if not cands:
+        return None
+    if req.operator == "==" and req.value is not None:  # "50 Hz or 60 Hz": take the option that matches
+        for c in cands:
+            if compare("==", req.value, None, req.unit, c[0], c[1], c[2]):
+                return c
+    return cands[0]
+
+
 def _evidence_fact(m: _Match, facts: list[ProductFact]) -> ProductFact | None:
     """The fact shown as the citation must be the one that actually holds the product value
     (e.g. 'Random frequency variation ± 0.50%', not 'Frequency regulation Isochronous')."""
@@ -360,7 +504,8 @@ _SITE_WORDS = ("ambient", "site", "altitude", "elevation", "environment", "humid
 
 
 def _is_site_condition(req: Requirement) -> bool:
-    return req.operator == "range" and any(w in req.parameter.lower() for w in _SITE_WORDS)
+    """Ambient temperature, altitude/elevation...: the spec states the SITE, the product states its LIMIT."""
+    return req.operator in ("range", "==", "<=", ">=") and any(w in req.parameter.lower() for w in _SITE_WORDS)
 
 
 # Identifiers of standards/regulations. If the spec names one, the data sheet must print it.
@@ -464,10 +609,38 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
     else:
         verdict, conf, expl = None, 0.8, m.reason
         numeric = req.value is not None and req.operator in (">=", "<=", "==", "range")
+        read_from_text = False
+        if numeric and m.product_value is None:
+            got = _number_from_facts(req, facts)
+            if got:
+                m = m.model_copy(update={"product_value": got[0], "product_value_max": got[1], "product_unit": got[2]})
+                read_from_text = got[3] == "text"
+                reasons.append("product number read by code from the matched fact"
+                               + (" text" if read_from_text else ""))
         if numeric and m.product_value is not None:
             printed_units = _printed_units(m.product_value, facts)
             ai_dim = to_base(1, m.product_unit)
-            if not _value_is_printed(m, facts):
+            if printed_units and (ai_dim is None or ai_dim[0] not in printed_units):
+                # AI took a number printed with another unit (60 kW for 60 Hz): look for the right one
+                got = _number_from_facts(req, facts)
+                if got and got[3] == "text":
+                    m = m.model_copy(update={"product_value": got[0], "product_value_max": got[1],
+                                             "product_unit": got[2]})
+                    read_from_text = True
+                    reasons.append("AI's number had the wrong unit; code read the right one from the fact text")
+                    printed_units, ai_dim = {}, to_base(1, got[2])
+            if req.operator == "range" and m.product_value_max is None:
+                # AI gave one end of a printed range ("0-3600 sec"): use the whole range
+                got = _number_from_facts(req, facts)
+                if got and got[1] is not None and m.product_value in (got[0], got[1]):
+                    m = m.model_copy(update={"product_value": got[0], "product_value_max": got[1],
+                                             "product_unit": got[2]})
+                    reasons.append("code used the full printed range")
+            count_clash = (ai_dim is not None and ai_dim[0] == "count" and to_base(1, req.unit) is not None
+                           and to_base(1, req.unit)[0] == "count" and not _same_count(req, m.product_unit))
+            if count_clash:
+                reasons.append(f"different things counted ({m.product_unit} vs {req.unit or req.parameter})")
+            elif not _value_is_printed(m, facts):
                 verdict, conf = "needs_review", 0.3
                 reasons.append("product value not printed in the matched facts")
             elif printed_units and (ai_dim is None or ai_dim[0] not in printed_units):
@@ -475,10 +648,11 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                 shown = ", ".join(sorted(set(printed_units.values())))
                 reasons.append(f"product number {m.product_value:g} is printed in {shown}, "
                                f"not {m.product_unit or 'no unit'}: wrong fact matched")
-            elif _is_site_condition(req) and m.product_value_max is None:
+            elif _is_site_condition(req) and not (req.operator == "range" and m.product_value_max is not None):
                 # site conditions: the product's rated limit must reach the site maximum
                 site_max = req.value_max if req.value_max is not None else req.value
-                ok = upper_limit_covers(site_max, req.unit, m.product_value, m.product_unit)
+                limit = m.product_value_max if m.product_value_max is not None else m.product_value
+                ok = upper_limit_covers(site_max, req.unit, limit, m.product_unit)
                 if ok is None:
                     reasons.append("units could not be compared by code; AI judgement used")
                     conf = 0.6
@@ -494,20 +668,37 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                     verdict, conf = "complies", 0.9
                     reasons.append("product's rated limit covers the site maximum (checked by code)")
             else:
-                ok = compare(req.operator, req.value, req.value_max, req.unit,
-                             m.product_value, m.product_value_max, m.product_unit)
+                op, rv, rmax, runit, use_abs, note = _effective_rule(req, m.product_unit)
+                pv, pmax = m.product_value, m.product_value_max
+                if use_abs:
+                    pv, pmax = abs(pv), (abs(pmax) if pmax is not None else None)
+                ok = compare(op, rv, rmax, runit, pv, pmax, m.product_unit)
+                if note:
+                    reasons.append(f"rule: {note}")
                 if ok is None:
                     reasons.append("units could not be compared by code; AI judgement used")
                     conf = 0.6
                 else:
-                    verdict, conf = ("complies" if ok else "deviates"), 0.95
+                    verdict, conf = ("complies" if ok else "deviates"), (0.85 if read_from_text else 0.95)
                     reasons.append("numeric check by code")
+                    if not ok and op == "==" and "impedance" in req.parameter.lower() and rv:
+                        # IEC 60076-1: impedance tolerance +-10% of the declared value (+-7.5% if >= 10%)
+                        tol = 0.075 if rv >= 10 else 0.10
+                        if abs(pv - rv) <= tol * abs(rv):
+                            verdict, conf = "needs_review", 0.6
+                            expl = (f"Product impedance {pv:g}% differs from the specified {rv:g}% but is within the "
+                                    f"standard tolerance of ±{tol * 100:g}% of the declared value (IEC 60076-1). "
+                                    f"Engineer to decide.")
+                            reasons.append("within standard impedance tolerance (checked by code)")
         elif "volt" in req.parameter.lower() and req.value_text and len(numbers_in(req.value_text)) >= 2:
             need = frozenset(numbers_in(req.value_text))
             offered = [o for f in facts for o in voltage_options(f"{f.value_text or ''} {f.value or ''}")]
             if offered:
                 verdict, conf = ("complies" if need in offered else "deviates"), 0.9
                 reasons.append("voltage options checked by code")
+        if verdict is None and numeric:  # code could not check the number: the AI may not decide it
+            verdict, conf = "needs_review", 0.4
+            reasons.append("number requirement not checked by code (no comparable product number)")
         if verdict is None:  # text requirement: AI judgement
             verdict = {"complies": "complies", "deviates": "deviates"}.get(m.judgement, "needs_review")
             conf = 0.8 if verdict != "needs_review" else 0.4
@@ -515,7 +706,15 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
         elif m.judgement in ("complies", "deviates") and verdict in ("complies", "deviates") and m.judgement != verdict:
             conf = min(conf, 0.5)
             reasons.append(f"code says {verdict} but AI said {m.judgement}")
-        missing_ids = _missing_ids(req, facts) if verdict == "complies" else set()
+        elif read_from_text and verdict == "deviates":
+            conf = min(conf, 0.6)  # a number picked out of printed text may be the wrong number
+            reasons.append("deviation based on a number read from printed text: a person confirms")
+        elif read_from_text and verdict == "complies" and m.judgement in ("deviates", "missing"):
+            conf = min(conf, 0.5)
+            reasons.append(f"number read from text; AI did not confirm ({m.judgement})")
+        text_judged = "text requirement judged by AI" in reasons
+        missing_ids = _missing_ids(req, facts) if (verdict == "complies" or
+                                                   (verdict == "deviates" and text_judged)) else set()
         if missing_ids:
             verdict, conf = "needs_review", 0.5
             expl = (f"The spec names {', '.join(sorted(missing_ids))}; the data sheet does not print it, "
@@ -538,6 +737,24 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                    explanation=expl.strip(), gate=gate)
 
 
+def _val(r: Requirement) -> str:
+    return (r.value_text or "") if r.value is None else f"{r.value:g} {r.unit or ''}".strip()
+
+
+def _spec_contradictions(reqs: list[Requirement]) -> dict[str, Requirement]:
+    """Two '==' requirements with the same parameter but different values (e.g. '1 x' vs '2 x 2250 kVA
+    DG sets'): the spec contradicts itself, so neither can be checked without a person."""
+    out: dict[str, Requirement] = {}
+    for i, a in enumerate(reqs):
+        for b in reqs[i + 1:]:
+            if a.operator == b.operator == "==" and _norm_text(a.parameter) == _norm_text(b.parameter) \
+                    and a.value is not None and b.value is not None and a.value != b.value \
+                    and _norm_text(a.unit) == _norm_text(b.unit):
+                out.setdefault(a.req_id, b)
+                out.setdefault(b.req_id, a)
+    return out
+
+
 def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: str | None = None,
                     llm: LLM | None = None) -> ComplianceReport:
     """S1 end to end: extract both documents, match, decide, gate."""
@@ -548,6 +765,7 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
     matches = _match(llm, spec, sub)
 
     model_fact = _model_fact(model or sub.model_number, sub_pages)
+    contradictions = _spec_contradictions(spec.requirements)
     findings = []
     for r in spec.requirements:
         if _is_model_list(r):
@@ -555,7 +773,16 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
             continue
         m = matches.get(r.req_id)
         ids = [i for i in (m.fact_ids if m else []) if 0 <= i < len(sub.facts)]
-        findings.append(_decide(r, m, [sub.facts[i] for i in ids], spec_pages, sub_pages))
+        f = _decide(r, m, [sub.facts[i] for i in ids], spec_pages, sub_pages)
+        if r.req_id in contradictions:
+            other = contradictions[r.req_id]
+            f.explanation = (f"The spec states different values for this: {_val(r)} (p.{r.citation.page}) and "
+                             f"{_val(other)} (p.{other.citation.page}). Engineer to confirm which applies. "
+                             + (f"Proposed: {f.verdict}." if f.verdict != "needs_review" else ""))
+            f.verdict = "needs_review"
+            f.gate.passed = False
+            f.gate.reasons.append("spec contradicts itself (checked by code)")
+        findings.append(f)
 
     counts: dict[str, int] = {}
     for f in findings:

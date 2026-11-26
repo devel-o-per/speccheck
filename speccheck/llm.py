@@ -29,7 +29,8 @@ load_dotenv(override=True)  # .env always wins over old values left in the termi
 
 T = TypeVar("T", bound=BaseModel)
 
-PROVIDER = os.getenv("LLM_PROVIDER", "gemini")  # "gemini" or "nvidia"
+PROVIDER = os.getenv("LLM_PROVIDER", "gemini")  # "gemini", "nvidia" or "anthropic"
+ANTHROPIC_URL = "https://api.anthropic.com/v1/messages"
 NVIDIA_BASE_URL = os.getenv("NVIDIA_BASE_URL", "https://integrate.api.nvidia.com/v1")
 MODEL = os.getenv("LLM_MODEL", "gemini-3.8-flash")
 # Used automatically if the main model stays busy (503) or out of quota (429) after retries
@@ -136,7 +137,7 @@ class LLM:
     # -- providers ----------------------------------------------------------
     def _call(self, prompt: str, schema: Type[BaseModel]) -> str:
         t0 = time.time()
-        if PROVIDER in ("gemini", "nvidia"):  # same retry/fallback loop for both
+        if PROVIDER in ("gemini", "nvidia", "anthropic"):  # same retry/fallback loop for all
             text, tin, tout = self._call_gemini(prompt, schema)
         else:
             raise LLMError(f"Provider '{PROVIDER}' not implemented yet (add it in llm.py)")
@@ -185,6 +186,8 @@ class LLM:
         _LIMITER.wait()
         if PROVIDER == "nvidia":
             return self._call_nvidia_once(prompt, schema, model)
+        if PROVIDER == "anthropic":
+            return self._call_anthropic_once(prompt, schema, model)
         from google import genai
         from google.genai import types
 
@@ -266,6 +269,40 @@ class LLM:
         msg = (data.get("choices") or [{}])[0].get("message", {})
         usage = data.get("usage") or {}
         return msg.get("content") or "", usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0)
+
+    def _call_anthropic_once(self, prompt: str, schema: Type[BaseModel], model: str):
+        """Claude API (Messages). Structured output via a forced tool call whose input schema is our form,
+        so the answer is always JSON in our format."""
+        # Named CLAUDE_API_KEY (not ANTHROPIC_API_KEY) on purpose: if ANTHROPIC_API_KEY ends up in the terminal,
+        # Claude Code would bill API credits instead of the Claude Pro subscription.
+        key = os.getenv("CLAUDE_API_KEY")
+        if not key:
+            raise LLMError("CLAUDE_API_KEY is missing. Put it in .env")
+        tool = {"name": "fill_form", "description": f"Return the {schema.__name__} form.",
+                "input_schema": schema.model_json_schema()}
+        body = {
+            "model": model,
+            "max_tokens": int(os.getenv("LLM_MAX_OUTPUT_TOKENS", "16000")),
+            # no "temperature": newer Claude models reject it (400 "temperature is deprecated")
+            "system": SYSTEM_RULES,
+            "messages": [{"role": "user", "content": prompt}],
+            "tools": [tool],
+            "tool_choice": {"type": "tool", "name": "fill_form"},
+        }
+        req = urllib.request.Request(
+            ANTHROPIC_URL, data=json.dumps(body).encode(), method="POST",
+            headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=int(os.getenv("LLM_TIMEOUT_S", "600"))) as r:
+                data = json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:
+            code = 503 if e.code == 529 else e.code  # 529 = overloaded: treat like busy
+            raise _HTTPError(code, f"{e.code} {e.read().decode(errors='ignore')[:500]}") from None
+        block = next((b for b in data.get("content", []) if b.get("type") == "tool_use"), None)
+        text = json.dumps(block["input"]) if block else "".join(
+            b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
+        usage = data.get("usage") or {}
+        return text, usage.get("input_tokens", 0), usage.get("output_tokens", 0)
 
     @staticmethod
     def _post_nvidia(body: dict, key: str) -> dict:

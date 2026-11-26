@@ -46,6 +46,9 @@ _add("time_s", 3600.0, "h", "hr", "hour", "hours")
 _add("time_s", 31_557_600.0, "year", "years", "yr")
 _add("sound_dba", 1.0, "dba", "db(a)", "db")
 _add("speed_mph", 1.0, "mph")
+# counted things: "4 poles", "4-cycle", "3 phase", "4 wire" are plain counts
+_add("count", 1.0, "pole", "poles", "cycle", "cycles", "stroke", "phase", "phases", "ph",
+     "wire", "wires", "w/", "cylinder", "cylinders", "bearing", "bearings")
 
 _TEMP_C = {"c", "°c", "ºc", "degc", "deg c", "degree c", "degrees c", "celsius"}
 _TEMP_F = {"f", "°f", "ºf", "degf", "deg f", "degree f", "degrees f", "fahrenheit"}
@@ -70,6 +73,10 @@ def to_base(value: float, unit: str | None) -> tuple[str, float] | None:
     if u in _UNITS:
         dim, f = _UNITS[u]
         return (dim, value * f)
+    # "% of rated speed" -> "%", "feet above sea level" -> "feet"; but never "ampere hour" -> "ampere"
+    words = u.split()
+    if len(words) > 1 and words[1] not in ("hour", "hours", "h", "hr") and words[0] != u:
+        return to_base(value, words[0])
     return None
 
 
@@ -130,3 +137,27 @@ def upper_limit_covers(req_max: float | None, req_unit: str | None,
     if r is None or p is None or r[0] != p[0]:
         return None
     return p[1] >= r[1] - (abs(r[1]) * rel_tol + 1e-9)
+
+
+def mva_to_ka(mva: float, kv: float) -> float:
+    """Three-phase fault level in MVA at a voltage (kV) -> short-circuit current in kA.
+    I = S / (sqrt(3) * V). E.g. 31 MVA at 0.415 kV = 43.1 kA."""
+    return mva / (3 ** 0.5 * kv)
+
+
+def fractions_to_decimals(text: str) -> str:
+    """'2-1/2%' -> '2.5%', '1/2%' -> '0.5%'. Leaves '120/208' alone (no single-digit fraction)."""
+    import re as _re
+    text = _re.sub(r"(\d+)[- ](\d)/(\d)(?!\d)", lambda m: f"{int(m.group(1)) + int(m.group(2)) / int(m.group(3)):g}", text)
+    return _re.sub(r"(?<![\d/])(\d)/(\d)(?=\s*%)", lambda m: f"{int(m.group(1)) / int(m.group(2)):g}", text)
+
+
+def split_unit_lists(text: str) -> str:
+    """'50/60 Hz' -> '50 Hz / 60 Hz' so each number carries its unit. Only for units where '/'
+    means 'or' (frequency, power, current); voltages like '120/208 V' are handled elsewhere."""
+    import re as _re
+    pat = _re.compile(r"(\d+(?:\.\d+)?)\s*/\s*(\d+(?:\.\d+)?)\s*(hz|kva|kw|ka|a)\b", _re.I)
+    prev = None
+    while prev != text:
+        prev, text = text, pat.sub(lambda m: f"{m.group(1)} {m.group(3)} / {m.group(2)} {m.group(3)}", text)
+    return text

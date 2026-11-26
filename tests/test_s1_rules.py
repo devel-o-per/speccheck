@@ -1,0 +1,106 @@
+"""Domain rules found on the dev set (Thu Nov 26), tested on the real PDFs with fixed AI answers.
+Quotes are copied from eval/dev_labels.csv and the S1 output (machine-checked on their pages)."""
+from pathlib import Path
+
+import pytest
+
+from speccheck.pdf_reader import read_pdf
+from speccheck.s1_compliance import _decide, _Match, _spec_contradictions
+from speccheck.schemas import ProductFact, Requirement
+
+D = Path("data")
+DOCS = {
+    "aiims": D / "specs/spec_generator_in_aiims.pdf", "d5p": D / "submittals/ds_generator_cummins_c2250d5p_50hz.pdf",
+    "iitk": D / "specs/spec_switchgear_in_iitk.pdf", "iem": D / "submittals/ds_switchboard_iem_ul891.pdf",
+    "siemens": D / "submittals/ds_transformer_siemens_geafol_50hz.pdf",
+    "snopud": D / "specs/spec_transformer_us_snopud.pdf", "eaton": D / "submittals/ds_transformer_eaton_padmount.pdf",
+    "cws": D / "submittals/ds_transformer_cws_750kva_60hz.pdf",
+}
+pytestmark = pytest.mark.skipif(not all(p.exists() for p in DOCS.values()), reason="dev PDFs missing")
+_pages: dict = {}
+
+
+def pages(k):
+    if k not in _pages:
+        _pages[k] = read_pdf(DOCS[k])
+    return _pages[k]
+
+
+def req(doc, page, quote, param, op, value=None, unit=None, text=None, value_max=None, rid="R1"):
+    return Requirement(req_id=rid, parameter=param, operator=op, value=value, value_max=value_max, unit=unit,
+                       value_text=text, citation={"doc_id": DOCS[doc].name, "page": page, "quote": quote})
+
+
+def fact(doc, page, quote, param, value=None, unit=None, text=None):
+    return ProductFact(parameter=param, value=value, unit=unit, value_text=text,
+                       citation={"doc_id": DOCS[doc].name, "page": page, "quote": quote})
+
+
+def m(**kw):
+    base = dict(req_id="R1", fact_ids=[0], judgement="complies", reason="r")
+    base.update(kw)
+    return _Match(**base)
+
+
+def test_plus_minus_limit_is_at_most():
+    """P03-04: '+/- 1%' required, product '± 0.5%' -> complies (was a false deviation)."""
+    r = req("aiims", 39, "Voltage Regulation : +/- 1%", "voltage regulation", "==", 1, "%")
+    f = fact("d5p", 3, "Voltage Regulation ± 0.5% ± 0.5% ± 0.5% ± 0.5%", "voltage regulation", 0.5, "%")
+    out = _decide(r, m(product_value=0.5, product_unit="%"), [f], pages("aiims"), pages("d5p"))
+    assert out.verdict == "complies" and out.gate.passed, out
+
+
+def test_fault_level_mva_converted_to_ka():
+    """P05-04: 31 MVA at 415 V = 43.1 kA; product 200 kA -> complies, with the conversion shown."""
+    r = req("iitk", 49, "short circuit level withstand of 31 MVA at 415 volts", "short circuit withstand", "==", 31, "MVA")
+    f = fact("iem", 2, "UL 200kA ratings at 480V through 12,000A", "short circuit rating", 200, "kA")
+    out = _decide(r, m(product_value=200, product_unit="kA"), [f], pages("iitk"), pages("iem"))
+    assert out.verdict == "complies" and any("43.1 kA" in x for x in out.gate.reasons), out
+
+
+def test_impedance_within_tolerance_goes_to_review():
+    """P09-04 (trap): 6% vs 6.25% is inside the IEC 60076-1 tolerance -> engineer decides, not 'deviates'."""
+    r = req("iitk", 34, "% Impedance- 6.25", "percentage impedance", "==", 6.25, "%")
+    f = fact("siemens", 7, "± 5% 6", "short circuit impedance", 6, "%")
+    out = _decide(r, m(product_value=6, product_unit="%", judgement="deviates"), [f], pages("iitk"), pages("siemens"))
+    assert out.verdict == "needs_review" and "tolerance" in out.explanation
+    far = _decide(r, m(product_value=4, product_unit="%", judgement="deviates"),
+                  [fact("siemens", 7, "± 5% 6", "short circuit impedance", 4, "%")], pages("iitk"), pages("siemens"))
+    assert "within standard impedance tolerance (checked by code)" not in far.gate.reasons
+
+
+def test_frequency_list_50_60():
+    """P09-02: '50/60 Hz' meets '== 50 Hz' (was review: code read only the 60)."""
+    r = req("iitk", 34, "Frequency 50 Hz (± 5%)", "frequency", "==", 50, "Hz")
+    f = fact("siemens", 6, "50/60 Hz or or 0.4 3/- Yyn0", "frequency", text="50/60 Hz")
+    out = _decide(r, m(), [f], pages("iitk"), pages("siemens"))
+    assert out.verdict == "complies" and out.gate.passed, out
+
+
+TAPS = "shallhavetwo(2)2.5%tapsaboveandbelowratedvoltageunless"
+
+
+def test_fraction_taps_read():
+    """P08-02: '2-1/2% above and below' meets '2.5%' taps (AI unsure, code reads 2.5)."""
+    r = req("snopud", 5, TAPS, "primary tap configuration", "==", 2.5, "%")
+    f = fact("eaton", 2, "HV Taps: 2–2-1/2% above and below on the source voltage normal, or 4–2-1/2% below normal",
+             "HV taps", text="2–2-1/2% above and below normal")
+    out = _decide(r, m(judgement="unclear"), [f], pages("snopud"), pages("eaton"))
+    assert out.verdict == "complies" and out.gate.passed, out
+
+
+def test_text_read_deviation_goes_to_a_person():
+    """P07-04: '5 Taps Center @ 100%' has no step size; code reading '100%' must not make a deviation."""
+    r = req("snopud", 5, TAPS, "primary tap configuration", "==", 2.5, "%")
+    f = fact("cws", 1, "2.6 Taps 5 Taps Center @ 100%", "taps", text="5 Taps Center @ 100%")
+    out = _decide(r, m(judgement="deviates"), [f], pages("snopud"), pages("cws"))
+    assert out.verdict == "needs_review", out
+
+
+def test_spec_contradiction_detected():
+    """P03-06 (trap): '1 x 2250 KVA DG Set' on p.1 and '2 x 2250 KVA DG Sets' on p.6."""
+    a = req("aiims", 1, "x", "number of DG sets", "==", 1, rid="R1")
+    b = req("aiims", 6, "y", "number of DG sets", "==", 2, rid="R2")
+    c = req("aiims", 6, "z", "rated power", "==", 2250, "kVA", rid="R3")
+    out = _spec_contradictions([a, b, c])
+    assert set(out) == {"R1", "R2"} and out["R1"].citation.page == 6
