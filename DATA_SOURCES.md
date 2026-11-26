@@ -2,7 +2,7 @@
 
 This file lists every document used to develop and evaluate SpecCheck, with its origin, version and download date.
 
-All documents in `data/specs/`, `data/submittals/` and `data/heldout/` are public documents, downloaded from the publisher's or manufacturer's website. No values, model numbers or vendors outside these documents are used in tests or outputs. Synthetic documents (bids, schedules, submittal logs) are listed separately in Section 5.
+All documents in `data/specs/`, `data/submittals/` and `data/heldout/` are public documents, downloaded from the publisher's or manufacturer's website. No values, model numbers or vendors outside these documents are used in tests or outputs. Synthetic documents (bids, schedules, submittal logs) are listed separately in Section 6.
 
 The "Text extraction" column records the result of a manual copy-paste check. Notes describe layout issues relevant to PDF parsing and citation matching.
 
@@ -31,7 +31,7 @@ The "Text extraction" column records the result of a manual copy-paste check. No
 
 ## 3. Held-out evaluation set (`data/heldout/`)
 
-These documents are reserved for the final held-out evaluation and are not used during development. Details below are taken from the download pages only.
+These documents are reserved for the final held-out evaluation. They were opened only to prepare the held-out labels and are not used to develop or tune SpecCheck.
 
 | File | Type | Equipment | Publisher / manufacturer | Title | Source URL | Retrieved |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -41,24 +41,42 @@ These documents are reserved for the final held-out evaluation and are not used 
 
 ## 4. Evaluation pairs
 
-Each evaluation case compares one specification with one data sheet. The full case list, with expected results, is in `eval/dev_labels.csv` and `eval/heldout_labels.csv`.
+Each evaluation case compares one specification with one data sheet. The full case list, with expected results, is in `eval/dev_labels.csv`. The held-out cases (`eval/heldout_labels.csv`) are added to the repository after the held-out run (see Section 5).
 
 | ID | Specification | Data sheet | Purpose |
 | --- | --- | --- | --- |
 | P01 | spec_generator_us_vre.pdf | ds_generator_cummins_c60d6c_60hz.pdf | Matching product; qualified listing wording |
-| P02 | spec_generator_us_vre.pdf | ds_generator_cummins_c60d6r_60hz.pdf | Missing certification; multi-model sheet |
-| P03 | spec_generator_in_aiims.pdf | ds_generator_cummins_c2250d5p_50hz.pdf | Prime vs standby rating |
-| P04 | spec_generator_in_aiims.pdf | ds_generator_cummins_c2250d5s_50hz.pdf | Prime vs standby rating |
+| P02 | spec_generator_us_vre.pdf | ds_generator_cummins_c60d6r_60hz.pdf | Model not on the acceptable list; missing certification; multi-model sheet |
+| P03 | spec_generator_in_aiims.pdf | ds_generator_cummins_c2250d5p_50hz.pdf | Prime rating as required; quantity stated two ways; site derating not stated |
+| P04 | spec_generator_in_aiims.pdf | ds_generator_cummins_c2250d5s_50hz.pdf | Standby rating offered against a prime requirement; site derating not stated |
 | P05 | spec_switchgear_in_iitk.pdf | ds_switchboard_iem_ul891.pdf | US product against Indian 415 V / 50 Hz requirement |
 | P06 | spec_switchgear_in_iitk.pdf | ds_switchboard_abb_tmaxlink.pdf | Incomplete product information |
-| P07 | spec_transformer_us_snopud.pdf | ds_transformer_cws_750kva_60hz.pdf | Primary connection mismatch; missing impedance |
+| P07 | spec_transformer_us_snopud.pdf | ds_transformer_cws_750kva_60hz.pdf | Primary connection mismatch; missing sound level |
 | P08 | spec_transformer_us_snopud.pdf | ds_transformer_eaton_padmount.pdf | Selecting the correct rating from a catalog |
-| P09 | spec_switchgear_in_iitk.pdf | ds_transformer_siemens_geafol_50hz.pdf | Secondary voltage; merged-cell values |
-| P10 | spec_switchgear_in_iitk.pdf | ds_transformer_cws_750kva_60hz.pdf | 60 Hz product against 50 Hz requirement |
+| P09 | spec_switchgear_in_iitk.pdf | ds_transformer_siemens_geafol_50hz.pdf | Dry-type product against an oil-immersed requirement; merged-cell values |
+| P10 | spec_switchgear_in_iitk.pdf | ds_transformer_cws_750kva_60hz.pdf | 60 Hz product against 50 Hz requirement; voltage and rating mismatch |
 | H01 | spec_transformer_us_columbus.pdf | ds_transformer_prolecge_padmount.pdf | Held-out |
 | H02 | spec_transformer_us_columbus.pdf | ds_transformer_ermco_padmount.pdf | Held-out |
 
-## 5. Synthetic data
+## 5. Test labels (`eval/`)
+
+Expected results for each evaluation pair, prepared by the team from the documents above.
+
+| File | Pairs | Checks | complies | deviates | missing | needs_review | Trap cases |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `dev_labels.csv` | P01–P10 | 49 | 24 | 7 | 9 | 9 | 5 |
+| `heldout_labels.csv` | H01–H02 | 26 | published after the held-out run | | | | 3 |
+
+Method:
+
+- Each check records the requirement and the product statement as exact quotes with page numbers. Page numbers are PDF page positions (first page = 1), not the numbers printed in page footers.
+- Rows were drafted with AI assistance and then checked. Every quote was matched automatically against the text of its stated page using two text extractors (pdfplumber and pdftotext). Tables with merged cells or mixed columns were checked against the rendered page image. About 30 development rows were reviewed by a team member against the PDF.
+- A requirement the data sheet does not address is labelled `missing`. A feature listed only as "available" or "optional" is not treated as standard equipment. Cases that depend on interpretation are labelled `needs_review`.
+- Trap cases cover situations where a confident answer would be wrong, such as qualified listing wording, a quantity stated two ways, a standby rating offered against a prime requirement and values in merged table cells.
+- `submitted_model` names the model under test when a data sheet covers several models. It is blank for catalogs and product-family sheets.
+- The held-out labels are kept out of the repository until the held-out run, so they cannot influence development.
+
+## 6. Synthetic data
 
 Bids, schedules and submittal logs created for this project. Vendor names are fictional, and each file is marked "SYNTHETIC SAMPLE FOR HACKATHON".
 
@@ -66,6 +84,6 @@ Bids, schedules and submittal logs created for this project. Vendor names are fi
 | --- | --- | --- | --- | --- |
 | – | – | – | – | – |
 
-## 6. Usage
+## 7. Usage
 
 The documents are used only to test SpecCheck for the Kaya AI Grand Challenge. Each finding produced by SpecCheck cites the source file, page number and an exact quote. Copyright remains with the original publishers.
