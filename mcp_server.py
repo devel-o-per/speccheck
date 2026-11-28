@@ -2,6 +2,7 @@
 
 Tools (more are added as the agents are built):
     check_submittal(spec_path, submittal_path, model=None) -> ComplianceReport JSON   (S1)
+    level_bids(spec_path, bid_paths)                       -> S2 report JSON          (S2)
     list_documents()                                       -> available documents
 
 Run (stdio, as Claude Desktop starts it):
@@ -10,6 +11,8 @@ Run (stdio, as Claude Desktop starts it):
 Every call is written to the audit log (out/audit_log.jsonl). Results of
 check_submittal are also saved to out/<spec>__<submittal>.compliance.json,
 the same place scripts/day3_check.py uses, so eval/score.py can score them.
+level_bids reuses those saved S1 reports for the same spec, so run
+check_submittal for each offered product first to get deviations and conflicts.
 
 Note: the MCP protocol uses stdout. Anything the agents print during a tool
 call is sent to stderr instead, so it cannot break the connection.
@@ -52,8 +55,12 @@ server = _Server(
         "transformers) for procurement teams. check_submittal compares a product data sheet "
         "against a specification and returns one verdict per requirement (complies, deviates, "
         "missing, needs_review), each with page-cited quotes from both documents and a "
-        "confidence score. Items marked needs_review must be checked by a person. Use "
-        "list_documents to see which files are available. File names alone are accepted."
+        "confidence score. Items marked needs_review must be checked by a person. "
+        "level_bids compares supplier bids for the same spec on a common scope: it finds "
+        "excluded scope (including fine print), prices it from another bidder's quoted price, "
+        "flags bids that claim full compliance although check_submittal found deviations, and "
+        "recommends an award. Run check_submittal for each offered product before level_bids. "
+        "Use list_documents to see which files are available. File names alone are accepted."
     ),
 )
 
@@ -125,6 +132,58 @@ async def check_submittal(spec_path: str, submittal_path: str, model: str | None
     except OSError as e:
         print(f"[mcp_server] could not save report: {e}", file=sys.stderr)
     log_call(tool, inputs, result, seconds=seconds, meta=getattr(report, "meta", None))
+    return result
+
+
+def load_compliance_reports(spec: Path) -> list:
+    """Saved S1 reports (out/*.compliance.json) for this spec, as ComplianceReport objects."""
+    from speccheck.schemas import ComplianceReport
+    reports = []
+    for path in sorted((ROOT / "out").glob("*.compliance.json")):
+        try:
+            report = ComplianceReport.model_validate_json(path.read_text(encoding="utf-8"))
+        except Exception as e:  # a broken or old file must not stop the tool
+            print(f"[mcp_server] skipped {path.name}: {e}", file=sys.stderr)
+            continue
+        if Path(report.spec_doc).name == spec.name:
+            reports.append(report)
+    return reports
+
+
+@server.tool()
+async def level_bids(spec_path: str, bid_paths: list[str]) -> dict:
+    """Level supplier bids for one specification (bid leveling).
+
+    Args:
+        spec_path: the specification PDF (file name, e.g. 'spec_generator_us_vre.pdf', or a path).
+        bid_paths: the bid PDFs to compare (file names or paths), e.g.
+            ['bid_vregen_vendora_synthetic.pdf', 'bid_vregen_vendorb_synthetic.pdf'].
+
+    Uses the check_submittal results already saved for this spec, so run check_submittal
+    for each offered product first. Returns the S2 report: each bid's quoted and leveled
+    price, plugs for excluded scope (priced from another bidder, cited), unpriced gaps,
+    lead time, the common scope table, the recommendation with reasons, conflicts (e.g. a
+    bid claims full compliance but deviations were found) and labeled assumptions.
+    On a problem it returns {"error": ..., "error_type": ..., "tool": "level_bids"}.
+    """
+    tool = "level_bids"
+    inputs = {"spec_path": spec_path, "bid_paths": bid_paths}
+    start = time.perf_counter()
+    try:
+        if isinstance(bid_paths, str):  # tolerate a single name or a comma-separated string
+            bid_paths = [b for b in bid_paths.split(",") if b.strip()]
+        if not bid_paths:
+            raise ToolInputError("bid_paths is empty: give at least one bid file")
+        spec = resolve_doc(spec_path, "spec_path")
+        bids = [str(resolve_doc(b, "bid_paths")) for b in bid_paths]
+        reports = load_compliance_reports(spec)
+        from speccheck.s2_bids import level_bids_report  # Person A's S2
+        report = await anyio.to_thread.run_sync(_run_agent, level_bids_report, str(spec), bids, reports)
+        result = report.model_dump(mode="json")
+    except Exception as e:  # always answer with JSON, never crash the server
+        return _error(tool, inputs, e, start)
+    inputs["compliance_reports_used"] = len(reports)
+    log_call(tool, inputs, result, seconds=time.perf_counter() - start, meta=getattr(report, "meta", None))
     return result
 
 
