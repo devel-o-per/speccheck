@@ -1,0 +1,287 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts describe a single transformer unit; no number of units is stated, so this is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        45
+      ],
+      "product_value": 2500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Facts list a 2500 kVA rated power with no-load loss 3.87 kW, so the 2500 kVA rating is covered.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "6, 6.3, 6.6, 10, 10.5, 11 kV",
+      "product_unit": null,
+      "reason": "Rated primary voltage list includes 11 kV, but the list also includes 6, 6.3, 6.6, 10, 10.5 kV and the 2500 kVA-specific voltage is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        25
+      ],
+      "product_value": 0.4,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Secondary voltage is printed as 0.4 kV; the required 0.433 kV is not stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        45
+      ],
+      "product_value": 2500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "The product rating is given in kVA (2500 kVA); the 2.5 MVA equivalent is the same quantity, so it complies.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        8,
+        81
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is an oil-immersed or cast-resin type is not stated; facts describe a cast resin (epoxy) insulated transformer with IP20 enclosure, not outdoor oil-immersed with OCTC.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not explicitly state the number of phases, though the Yyn0 and Dyn11 vector groups imply three-phase design; this is not stated directly.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": null,
+      "reason": "Product is rated for 50/60 Hz, which includes 50 Hz.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No frequency tolerance is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        79
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AN, AN/AF, AFWF",
+      "product_unit": null,
+      "reason": "Cooling method options listed are AN, AN/AF and AFWF; ONAN (oil natural) is not offered, and the design is not oil-immersed.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Mounting on wheels or rails is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "6, 6.3, 6.6, 10, 10.5, 11 kV",
+      "product_unit": null,
+      "reason": "HV winding rated voltage 11 kV is listed among the rated primary voltages.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        25
+      ],
+      "product_value": 0.4,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Secondary voltage is printed as 0.4 kV, not 0.433 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        23,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "11 kV / 0.4 kV",
+      "product_unit": null,
+      "reason": "Ratio 11 kV/0.433 kV: HV 11 kV is listed but LV is 0.4 kV, so the ratio is not matched exactly.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Highest continuous system voltage of 12 kV / 0.600 kV is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rated HV current is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rated LV current is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        6,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "HV winding and LV winding",
+      "product_unit": null,
+      "reason": "Product facts describe two windings (HV and LV), which is consistent with a two-winding transformer.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dyn11, Yyn0, Dyn5",
+      "product_unit": null,
+      "reason": "Dyn11 is listed among vector group options for the product.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit impedance for 2500 kVA is not stated; listed values are 4%, 6% and 8% for other ratings, none at 75 C on 2.5 MVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        80
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Off-load, On-load",
+      "product_unit": null,
+      "reason": "Product offers off-load tap changer as an option, not an OCTC specifically; off-load is the same category but OCTC is not named.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Overvoltage capability is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Overvoltage capability for five minutes is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Overvoltage capability for two minutes is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        22,
+        50,
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "28/75 kV; 20/60 kV; 50/125 kV; 70/170 kV",
+      "product_unit": null,
+      "reason": "Insulation level HV for the 11 kV class is not given; listed levels are 28/75, 20/60, 50/125 and 70/170 kV, none with 75 kVP impulse withstand for this unit.",
+      "judgement": "deviates"
+    }
+  ]
+}

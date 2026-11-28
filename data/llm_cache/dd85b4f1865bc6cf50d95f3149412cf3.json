@@ -1,0 +1,358 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "tank leak test",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "transformer tank with coolers tested for leaks at normal head of oil + 35 KN/m2 for 12 hours",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 89,
+        "quote": "Transformer tank with coolers shall be tested for leaks with normal head of oil + 35 KN/m\u00b2",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "vacuum test internal pressure",
+      "operator": "==",
+      "value": 3.33,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KN/m\u00b2",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 89,
+        "quote": "tested at an internal pressure of 3.33 KN/m\u00b2",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "excitation loss and current measurement voltage levels",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "measured at 90%, 100% and 110% of rated voltage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 89,
+        "quote": "Excitation loss and current measurements shall be made at 90%, 100% and 110% of the",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "type test certificate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "impulse withstand test; temperature rise test",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 89,
+        "quote": "Type test certificate of the following on any transformer, shall be furnished,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "system fault level",
+      "operator": "==",
+      "value": 25.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 91,
+        "quote": "21.0 System fault level : 25 kA",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "over fluxing capability",
+      "operator": ">=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 91,
+        "quote": "Core shall be suitable for over fluxing up to 10%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "oil conservator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "oil conservator with filler cap, drain plug and plain oil level gauge",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Oil conservator with filler cap, drain plug and plain oil level gauge.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "pressure release device type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "double diaphragm type explosion vent",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Explosion vent, should be of double diaphragm type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "oil level gauge dial size",
+      "operator": "==",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "150mm dial magnetic oil level gauge with low level alarm contacts.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "oil temperature indicator dial size",
+      "operator": "==",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "150mm dial oil temperature indicator with maximum reading pointer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "winding temperature indicator dial size",
+      "operator": "==",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "150mm dial winding temperature indicator with maximum reading pointer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "buchholz relay type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "double float Bucholz relay with gas release cock, shut-off valve on either side and separate sets of contacts for trip and alarm",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Double float Bucholz relay with gas release cock, shut-off valve on either side",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "cooling system",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ONAN cooling system complete with isolator valves and all necessary accessories",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "ONAN cooling system complete with isolator valves and all necessary accessories.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "provision for ONAF cooling",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "provision for ONAF cooling complete with fans, control cabinet and all necessary accessories",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Provision for ONAF cooling complete with fans, control cabinet and all necessary",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "tap changer type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "externally electrically operated lockable ON circuit tap changer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Externally electrical operated lockable ON circuit tap changer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "alarm and trip contact rating",
+      "operator": "==",
+      "value": 0.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "All indication, alarm, trip contacts provided shall be rated for 0.5A at 110V DC.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "alarm and trip contact voltage",
+      "operator": "==",
+      "value": 110.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V DC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "All indication, alarm, trip contacts provided shall be rated for 0.5A at 110V DC.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "neutral bushing current transformer ratio",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "5000 / 5A",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "5000 / 5A Current transformer -- 1 No",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "REF protection current transformer knee point voltage",
+      "operator": ">=",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "CLPS VK \u2265 100 V Im \u2264 166 mA at 50 V.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "REF protection current transformer magnetizing current at 50 V",
+      "operator": "<=",
+      "value": 166.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "CLPS VK \u2265 100 V Im \u2264 166 mA at 50 V.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "REF protection current transformer resistance",
+      "operator": "<=",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Ohms",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "RCT \u2264 0.8 Ohms",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "spare parts warranty period",
+      "operator": ">=",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "years",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 90,
+        "quote": "for three (3) years satisfactory",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "engine rating category",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "prime",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "Prime rated diesel engine suitable to give desired alternator output at site",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "engine fuel system included",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fuel system, lubrication system, cooling system, air intake and exhaust system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "complete with fuel system, lubrication system, cooling system, air intake and exhaust system",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "battery and battery charger included",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "battery and battery charger",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "battery and battery charger, instruments and protection system, annunciations",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "alternator voltage",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "415V, 50Hz alternator with exciter, automatic Digital voltage regulator etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "alternator frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "415V, 50Hz alternator with exciter, automatic Digital voltage regulator etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "alternator voltage regulator type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "automatic digital voltage regulator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "automatic Digital voltage regulator etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "alternator exciter included",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "exciter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "415V, 50Hz alternator with exciter, automatic Digital voltage regulator etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "conformity to Indian Standard Specifications",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "relevant and latest Indian Standard Specifications",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "All components shall conform to relevant and latest Indian Standard Specifications, wherever existing, amended to date.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "electrical works compliance with Indian Electricity Act and Rules",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indian Electricity Act, 2003 and Indian Electricity Rules, 1956",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "All electrical works shall be carried out in accordance with the provisions of Indian Electricity Act,",
+        "verified": false
+      }
+    }
+  ]
+}

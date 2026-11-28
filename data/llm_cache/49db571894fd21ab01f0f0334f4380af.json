@@ -1,0 +1,144 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state voltage regulator mounting or vibration isolators; only a digital voltage regulator is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        50,
+        54,
+        84
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Sound Level 1 or Level 2 enclosure",
+      "product_unit": null,
+      "reason": "Enclosure is aluminum with hinged doors and wind rating, but NEMA 3R is not stated; Level 2 sound enclosure is listed only as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Time delay start and cooldown",
+      "product_unit": null,
+      "reason": "Product states a time delay start and cooldown function but gives no cooldown time range.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a low engine water temperature alarm threshold; only high coolant temperature and low coolant temperature warning are listed without a value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the remote annunciator circuit voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state an interposing relay voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions a standard cooling package rated to 50 \u00b0C but does not address site derating factors applied to test data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives an ambient operating range of -40\u00b0C to +70\u00b0C but no coolant freeze protection temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "accepts full rated load in a single step",
+      "product_unit": null,
+      "reason": "Product accepts full rated load in a single step per NFPA 110 Level 1, but no percentage pickup value is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a cycle crank cranking limiter time.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a cycle crank automatic crank period.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a cycle crank rest period.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cycle cranking",
+      "product_unit": null,
+      "reason": "Product lists cycle cranking as a control function but does not state a number of cranking termination means.",
+      "judgement": "unclear"
+    }
+  ]
+}

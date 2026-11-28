@@ -1,0 +1,262 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "type test certificate age",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "years",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 44,
+        "quote": "shall not be older than 5 years as on the date of bid opening",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "type test standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "relevant I.S.",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 44,
+        "quote": "The type test certificates shall be complete as per the relevant I.S.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "certification",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "BIS certified equipment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 45,
+        "quote": "BIS certified equipment shall be used as a part of the Contract",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "switch fuse unit rated voltage",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Switch fuse units shall be suitable for 415 Volts 3 Phase 50 HZ AC supply",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "switch fuse unit rated frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "suitable for 415 Volts 3 Phase 50 HZ AC supply",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "switch fuse unit utilization category",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "AC-23A",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "shall be suitable for AC - 23 A duty",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "switch fuse unit conformance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 13947",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "shall conform in all respects to IS 13947 : 1993",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "switch fuse unit poles/breaks",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "double break per phase",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Units shall have double break per phase in order to isolate fuse links",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "switch fuse unit handle operation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "rotary operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Operating handle shall be suitable for rotary operation unless otherwise specified.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "switch fuse unit integral cable sockets",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "required for units above 100 A",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "All units above 100 A shall be provided with integral cable sockets.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "MCCB conformance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 13947",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "shall conform to IS 13947 : 1993 in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "MCCB rated voltage",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "240 V single phase|415 V three phase",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "MCCBs shall be suitable either for single phase 240 Volts or 3 Phase 415 Volts AC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "MCCB rated frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "3 Phase 415 Volts AC 50 HZ supply",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "MCCB cover and case material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high strength heat resisting and flame retardant thermosetting insulating material",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "MCCB cover and case shall be made of high strength heat resisting and flame retard-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "MCCB tripping unit type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "thermal/magnetic with IDMT characteristics",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Thermal/magnetic tripping device shall have IDMT characteristics for sustained over loads and short circuits.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "low voltage switchgear enclosure degree of protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 2147",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 45,
+        "quote": "Degree of Protection of Enclosures for low voltage switchgear IS 2147 : 1962",
+        "verified": false
+      }
+    }
+  ]
+}

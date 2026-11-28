@@ -1,0 +1,268 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data is a switchboard with no transformer hotspot temperature stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No radiator material or thickness is listed in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No insulating oil is listed; the switchboard facts do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No defect liability period is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a switchboard; no transformer kVA rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No distribution transformer voltage ratio is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        6
+      ],
+      "product_value": 5000.0,
+      "product_value_max": null,
+      "product_value_text": "up to 5000A",
+      "product_unit": "A",
+      "reason": "Rated horizontal bus up to 5000 A is listed, but the spec asks for busduct rating of 4000 A; the product's stated bus rating is a maximum of 5000 A and the distribution bus ratings are 1600 A and 2000 A, so a 4000 A busduct rating is not explicitly confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "UL891",
+      "product_unit": null,
+      "reason": "Product is certified to UL891, not BIS; BIS certification is not stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac|480Vac|600Vac",
+      "product_unit": "Vac",
+      "reason": "Product rated operated voltages are 240Vac, 480Vac and 600Vac; 415 V is not listed.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50 Hz|60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product frequency options include 50 Hz and 60 Hz, so 50 Hz is supported.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No utilization category (AC-23A) is stated for a switch fuse unit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No moulded case circuit breaker standard IS 13947 is stated; product lists UL 489 for breakers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No switch fuse unit poles/breaks information is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No switch fuse unit handle operation is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No integral cable socket information is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac|480Vac|600Vac",
+      "product_unit": "Vac",
+      "reason": "Product rated operated voltages 240Vac, 480Vac, 600Vac; 240 V and 415 V three phase are not both matched, and 415 V is not listed.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No MCCB cover and case material is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        13,
+        16,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "TM / ELT trip types",
+      "product_unit": null,
+      "reason": "Tripping unit type is given only as UL 489 trip units (TM/ELT); thermal/magnetic with IDMT characteristics is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No degree of protection standard for the enclosure is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer standard compliance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer voltage rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer secondary current is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer protection accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer short circuit withstand is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No direct reading instrument standard is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

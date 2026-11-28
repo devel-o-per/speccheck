@@ -1,0 +1,262 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "bus trunking enclosure protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP55",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "Bus Trunking enclosure shall be made of 1.6mm thick G.I., IP55 for Indoor application",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "bus trunking enclosure material thickness",
+      "operator": "==",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "Bus Trunking enclosure shall be made of 1.6mm thick G.I.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "bus trunking insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class-F",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "multi layer insultaion of Class-F",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "bus trunking system",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "4 pole, 3 Ph 4 W system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "Sandwich 4 pole bus trunking (3 Ph 4 W system )",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "bus trunking busbar material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Aluminium",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "of Aluminium busbars with 50 %",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "bus trunking integral earth",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "with 50 % integral G. I. housing earth",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "bus duct current rating",
+      "operator": "==",
+      "value": 5000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "5000A Indoor type (IP68) (Straight Length )",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "bus duct enclosure protection (indoor type)",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP68",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "5000A Indoor type (IP68) (Straight Length )",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "bus duct temperature rise standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 60439-1 & 60439-2",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "Temperature rise as per IEC 60439-I & 60439-2",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "number of DG sets",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "CEIG Approval for 2x 2250 KVA DG set",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "DG set rating",
+      "operator": "==",
+      "value": 2250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "CEIG Approval for 2x 2250 KVA DG set",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "day tank capacity",
+      "operator": "==",
+      "value": 990.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ltrs",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 92,
+        "quote": "First fill up of 990 Ltrs day tank",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "fuel piping material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "MS Class C Pipe 50 mm",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 90,
+        "quote": "Supply and Installation of MS Class C Pipe 50 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "ball valve size",
+      "operator": "==",
+      "value": 80.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 90,
+        "quote": "Supply and fixing of CS Ball valve of 80 mm dia.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "buffer tank capacity",
+      "operator": "==",
+      "value": 990.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ltrs",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 90,
+        "quote": "1 No. of buffer tank of 990",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "overflow tank capacity",
+      "operator": "==",
+      "value": 990.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ltrs",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 90,
+        "quote": "1 No of over flow tank of 990 ltrs",
+        "verified": false
+      }
+    }
+  ]
+}

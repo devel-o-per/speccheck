@@ -104,3 +104,62 @@ def test_spec_contradiction_detected():
     c = req("aiims", 6, "z", "rated power", "==", 2250, "kVA", rid="R3")
     out = _spec_contradictions([a, b, c])
     assert set(out) == {"R1", "R2"} and out["R1"].citation.page == 6
+
+
+
+def test_different_quantity_deviation_goes_to_review():
+    """Person B's R40: 'steady state voltage modulation <= 0.5%' vs 'random voltage variation ±1.0%'."""
+    from speccheck.s1_compliance import _same_quantity
+    assert not _same_quantity("steady state voltage modulation", "random voltage variation")
+    assert _same_quantity("voltage regulation", "voltage regulation, no load to full load")
+    assert _same_quantity("temperature rise", "standard temperature rise")
+    assert _same_quantity("LV winding voltage", "secondary voltage")
+    assert _same_quantity("governor speed control accuracy", "random frequency variation")
+    assert _same_quantity("generator rating", "standby power")
+
+
+# --- Sat Nov 28: acceptable-makes safety net -----------------------------------------
+from speccheck.s1_compliance import _LIST_TRIGGER, _decide_model_list, _find_model_list, _model_fact  # noqa: E402
+from speccheck.schemas import SpecExtraction  # noqa: E402
+
+VRE = D / "specs/spec_generator_us_vre.pdf"
+C60D6R = D / "submittals/ds_generator_cummins_c60d6r_60hz.pdf"
+LIST_LINE = "A. Subject to compliance with the Contract Documents, the following manufacturers are"
+
+
+class ListLLM:
+    def __init__(self):
+        self.prompts = []
+
+    def extract(self, prompt, schema):
+        self.prompts.append(prompt)
+        return SpecExtraction(equipment_type="generator", spec_style="US", requirements=[Requirement(
+            req_id="X", parameter="acceptable manufacturers", operator="one_of",
+            value_text="Bobcat PG70|Generac MDG75DF4|Cummins C60D6C|Atlas Copco QAS-70|Multiquip DCA85US",
+            citation={"doc_id": "x", "page": 3, "quote": LIST_LINE})])
+
+
+def test_model_list_found_when_main_read_missed_it():
+    spec_pages, llm = read_pdf(VRE), ListLLM()
+    r = _find_model_list(VRE, spec_pages, llm, [])
+    assert r is not None and r.parameter == "acceptable manufacturer/model" and r.citation.doc_id == VRE.name
+    assert "--- PAGE 3 ---" in llm.prompts[0]                      # only the pages that announce a list
+    f = _decide_model_list(r, _model_fact("C60D6R", read_pdf(C60D6R)), spec_pages, read_pdf(C60D6R))
+    assert f.verdict == "deviates" and f.gate.passed               # C60D6R is not on the list
+    assert _find_model_list(VRE, spec_pages, llm, [r]) is None and len(llm.prompts) == 1  # not asked twice
+
+
+def test_makes_only_list_checks_the_manufacturer():
+    """P09-03: IIT Kanpur 'Make ABB/Schneider /CGL/ Siemens'; the Siemens sheet prints the maker."""
+    r = req("iitk", 34, "1 Make ABB/Schneider /CGL", "approved make", "one_of",
+            text="ABB|Schneider|CGL (Crompton Greaves Ltd.)|Siemens")
+    maker = _model_fact("Siemens", pages("siemens"))
+    maker.value_text = "Siemens"
+    f = _decide_model_list(r, None, pages("iitk"), pages("siemens"), maker)
+    assert f.verdict == "complies" and f.gate.passed, f
+
+
+def test_list_trigger():
+    assert _LIST_TRIGGER.search("the following manufacturers are\nacceptable:")
+    assert _LIST_TRIGGER.search("1 Make ABB/Schneider /CGL")
+    assert not _LIST_TRIGGER.search("in accordance with manufacturer's recommendations")

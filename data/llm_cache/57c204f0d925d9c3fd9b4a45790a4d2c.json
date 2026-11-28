@@ -1,0 +1,260 @@
+{
+  "matches": [
+    {
+      "req_id": "R276",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses circuit breaker spring charging motor voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R277",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses earthing equipment.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R278",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses tap voltage variation; only tap configuration (5 taps center at 100%) is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R279",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states operation at rated kVA on any tap; only tap configuration is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R280",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses extra first filling of oil.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R281",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses oil preservation method; product is listed as mineral oil cooled only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R282",
+      "fact_ids": [
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Safe Break Bushings",
+      "product_unit": null,
+      "reason": "No fact addresses bushing type as solid porcelain oil communicating; product lists only Safe Break Bushings.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R283",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses marshalling box enclosure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R284",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses terminal blocks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R285",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses minimum control wire size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R286",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses spare terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R287",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses neutral bushing current transformer type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product finish is Munsell 7.0 GY 3.29/1.5 Bell Green, not battle ship gray (IS shade 632) synthetic enamel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R289",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses grounding pad tapped holes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R290",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses cable end box type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses no-load losses penalty rate.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R292",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses load losses penalty rate.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses auxiliary losses penalty rate.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses excitation loss and current measurement voltage levels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a system fault level in kA or MVA; the product lists only BIL values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R296",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses over fluxing capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R297",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses oil conservator; product lists only mineral oil cooling.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R298",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses pressure release device type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses oil level gauge dial size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R300",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses oil temperature indicator dial size.",
+      "judgement": "missing"
+    }
+  ]
+}

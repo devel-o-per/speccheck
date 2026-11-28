@@ -1,0 +1,260 @@
+{
+  "matches": [
+    {
+      "req_id": "R201",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts cover transformer frequency (60 Hz), not circuit breaker rated frequency; no breaker data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R202",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No short-circuit breaking capacity data for incomer or bus coupler in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R203",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No outgoing rated current data for breakers is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R204",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No ultimate short circuit breaking capacity for outgoings is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No number of poles data is provided; the product is a three-phase transformer, which does not state breaker poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R206",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No trip/close coil auxiliary voltage data is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R207",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spring charging motor voltage data is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R208",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No protection unit is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R209",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP24 Rated",
+      "product_unit": null,
+      "reason": "Product states IP24 rating, which does not match the required IP 55 for the bus duct enclosure.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R210",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA Type 3R Heavy Duty Ventilated",
+      "product_unit": null,
+      "reason": "Product enclosure material is NEMA Type 3R heavy duty ventilated, not sheet steel as required for bus duct.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R211",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct cooling data is provided; the product is mineral oil cooled transformer, not the bus duct cooling requirement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R212",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct type data is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R213",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus conductor material data is provided; the copper winding material does not address the bus conductor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R214",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No contact surface plating data is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R215",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No minimum clearance between disconnected bus sections data is provided.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R216",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus support insulator type data is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R217",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No misalignment tolerance at equipment termination data is provided.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No ground bus size data is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R219",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No support tolerance data is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R220",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No steel member finish data is provided; the product finish is a paint color (Bell Green).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R221",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No space heater wiring conductor data is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R222",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare terminals in terminal block data is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R223",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product finish is Munsell 7.0 GY 3.29/1.5 Bell Green, which is not the battleship gray shade 632 required.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No name plate material data is provided in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R225",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No power cable spacing in cable tray data is provided in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product facts only state mineral oil cooling, not an insulating oil standard (IS 335), so it is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses transformer overloading per IS 2026 part 7.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Wye-N",
+      "product_unit": null,
+      "reason": "No product fact states how the LV neutral is earthed; only the secondary connection Wye-N is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product is a single transformer unit; no fact states a count of distribution transformers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives an LT busduct current rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a standard for 11 kV switchgear compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a switch fuse unit standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a switch fuse unit rated voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product frequency is 60 Hz, not the required 50 Hz for the switch fuse unit.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a switch fuse unit utilization category.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives the number of breaks per phase for a switch fuse unit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions integral cable sockets or a 100 A rating for units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product rated voltage facts cover the transformer (12470 V primary, 480Y/277 V secondary), not an MCCB rated voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives an MCCB frequency; the 60 Hz rating belongs to the transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives an MCCB enclosure material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives an MCCB thermal/magnetic tripping characteristic.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a low voltage switchgear assemblies standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP24 Rated",
+      "product_unit": null,
+      "reason": "Product ingress protection is IP24, but the requirement asks for IS 2147 : 1962 degree of protection; no fact cites that standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a C/T compliance standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a medium voltage CT rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a CT rated secondary current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a CT minimum accuracy class for measurement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a CT protection class.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives CT short circuit withstand; the product's 750 KVA and 95 kV BIL do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a direct reading instrument compliance standard.",
+      "judgement": "missing"
+    }
+  ]
+}

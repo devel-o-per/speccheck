@@ -1,0 +1,486 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "current transformer standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 2705 (part -I, II and III)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "C/Ts shall confirm to IS 2705 (part -I, II and III) in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "current transformer voltage rating for medium voltage application",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "All C/Ts used for medium voltage application shall be rated for 1 kV.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "current transformer secondary current",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Rated secondary current shall be 5A unless otherwise stated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "current transformer protection accuracy class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "SP 10",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "for protection class SP 10.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "current transformer short circuit withstand",
+      "operator": "==",
+      "value": 31.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "withstanding magnetic and thermal stresses due to short circuit faults of 31 MVA on medium voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "potential transformer standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 3156 (Part-I,II and III)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "PTs shall confirm to IS 3156 (Part-I,II and III) in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "direct reading instrument standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 1248",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Direct reading electrical instruments shall conform to IS 1248 or in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "voltmeter accuracy",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Accuracy of direct reading shall be 1.0 of voltmeter and 1.5 for ammeters.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "ammeter accuracy",
+      "operator": "==",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Accuracy of direct reading shall be 1.0 of voltmeter and 1.5 for ammeters.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "meter operating temperature range",
+      "operator": "range",
+      "value": -10.0,
+      "value_max": 50.0,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Meters shall be suitable for continuous operation between -10o C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "meter enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "dust tight housing",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "enclosed in dust tight housing",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "ammeter secondary current compatibility",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Ammeters shall normally be suitable for 5 A secondary of current transformers.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "voltmeter range for 3 phase 415 V system",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "0-500",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "range of 3 phase 415 volt voltmeters shall be 0-500.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "energy meter standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 170",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Meters shall confirm to IEC 170 in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "over current relay setting range",
+      "operator": "range",
+      "value": 50.0,
+      "value_max": 200.0,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "Setting for current shall be 50 to 200 % insteps of 25%.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "IDMT relay time lag range",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 3.0,
+      "value_text": null,
+      "unit": "seconds",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "The IDMT relay shall have time lag (delay) of 0 to 3 seconds.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "over current relay trip coil rating",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "trip coil being suitable for operation on 5 Amps.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "earth fault relay current setting range",
+      "operator": "range",
+      "value": 10.0,
+      "value_max": 40.0,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "the current setting shall be 10% to 40% in steps of 10%.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "under voltage relay pickup voltage range",
+      "operator": "range",
+      "value": 50.0,
+      "value_max": 90.0,
+      "value_text": null,
+      "unit": "% of rated voltage",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "pickup voltage range of 50 to 90% of the rated voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "capacitor supply voltage",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "Capacitors shall be suitable for 3 phase 415 volts 50 HZ supply",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "capacitor supply frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "Capacitors shall be suitable for 3 phase 415 volts 50 HZ supply",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "capacitor loss factor",
+      "operator": "<=",
+      "value": 0.005,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "The loss factor of capacitor shall not exceed 0.005 for capacitors with synthetic",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "capacitor power frequency test voltage",
+      "operator": "==",
+      "value": 2500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V AC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "withstand power frequency test voltage of 2500 volts AC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "capacitor residual voltage after disconnection",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "reduce the residual voltage from crest value of the rated voltage to 50 volts or less within one minute",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "medium voltage switchboard operating voltage",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "suitable for operation at three phase/three phase 4 wire, 415 volt, 50 Hz",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "medium voltage switchboard frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "three phase/three phase 4 wire, 415 volt, 50 Hz",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "medium voltage switchboard short circuit withstand",
+      "operator": "==",
+      "value": 31.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "short circuit level withstand of 31 MVA at 415 volts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "insulation resistance of capacitors",
+      "operator": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "meg.ohms",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 49,
+        "quote": "shall not be less than 50 meg.ohms.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "MCCB rupturing capacity",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "as specified in drawings/schedule of quantities",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "MCCBs shall have rupturing capacity as specified in drawings/schedule of quantities.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "MCCB interlocking devices",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "handle interlock|door interlock|deinterlocking device",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Handle interlock to prevent unnecessary manipulations of the breaker.",
+        "verified": false
+      }
+    }
+  ]
+}

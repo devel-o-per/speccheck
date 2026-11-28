@@ -1,0 +1,134 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "voltage regulation",
+      "operator": "<=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "SCR type, to maintain 2% voltage regulation from 0 to full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "steady state modulation",
+      "operator": "<=",
+      "value": 0.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "steady state modulation not exceeding plus 1/2%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "voltage level control range",
+      "operator": "range",
+      "value": 5.0,
+      "value_max": 5.0,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Provide voltage level control with minimum range of plus or minus 5%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "instrument and control panel enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Generator mounted NEMA 3R type, illuminated vibration isolated",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "cool down time delay",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 15.0,
+      "value_text": null,
+      "unit": "minute",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Cool down time delay 0-15 minute adjustable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "remote annunciator enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Surface mounted NEMA 3R enclosure.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "remote annunciator circuit voltage",
+      "operator": "==",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "VDC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "24 VDC powered from starting batteries.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Level 2 Sound Attenuating, NEMA 3R Enclosure:",
+        "verified": false
+      }
+    }
+  ]
+}

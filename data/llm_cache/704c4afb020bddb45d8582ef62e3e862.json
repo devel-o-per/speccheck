@@ -1,0 +1,246 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "rated power",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "procurement and installation of a new 60 kW, diesel-fueled generator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "fuel type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "diesel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "procurement and installation of a new 60 kW, diesel-fueled generator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "mounting type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "trailer mounted",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "mounted on a permanent trailer assembly for mobile use.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "fuel tank capacity",
+      "operator": "==",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "gallon",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "provided with a sub-base, 100-gallon fuel tank",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "level 2 sound-attenuated weatherproof",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "level 2 sound-attenuated, weatherproof enclosure suitable for outdoor installation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "output cable type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Type DLO",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "flexible output cabling, consisting of appropriately sized Type DLO",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "connector type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "inline cam-lock",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "Inline cam-lock (single-pole) connectors rated for the system voltage and current.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "EPA 40 CFR Part 60 Subpart IIII",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "40 CFR Part 60, Subpart IIII, Protection of Environment",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 250",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "250, Enclosures for Electrical Equipment (1000 Volts Maximum).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA MG 1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "MG 1, Motors and Generators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NFPA 70 Article 702",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "Article 702, Optional Standby Systems.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "2200, Standard for Stationary Engine Generator Assemblies.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "minimum ambient temperature",
+      "operator": "==",
+      "value": 0.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Minimum: 0 degrees F.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "maximum ambient temperature",
+      "operator": "==",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Maximum: 100 degrees F.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "acceptable manufacturer model",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bobcat PG70|Generac MDG75DF4|Cummins C60D6C|Atlas Copco QAS-70|Multiquip DCA85US",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Bobcat PG70",
+        "verified": false
+      }
+    }
+  ]
+}

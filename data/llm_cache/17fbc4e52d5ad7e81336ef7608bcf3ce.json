@@ -1,0 +1,438 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "gen-1",
+      "parameter": "rated power",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "new 60 kW, diesel-fueled generator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-2",
+      "parameter": "fuel type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "diesel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "diesel-fueled generator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-3",
+      "parameter": "mounting",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "permanent trailer assembly for mobile use",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "mounted on a permanent trailer assembly for mobile use",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-4",
+      "parameter": "sub-base fuel tank capacity",
+      "operator": "==",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "gallon",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "provided with a sub-base, 100-gallon fuel tank",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-5",
+      "parameter": "enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "level 2 sound-attenuated, weatherproof enclosure suitable for outdoor installation and operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "level 2 sound-attenuated, weatherproof enclosure suitable for outdoor installation and operation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-6",
+      "parameter": "output cable type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Type DLO (Diesel Locomotive Cable)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "Type DLO (Diesel Locomotive Cable) conductors",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-7",
+      "parameter": "output cable rating",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "rated for the generator's full load output",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "rated for the generator's full load output",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-8",
+      "parameter": "output cable conductors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all required phase conductors, neutral, and equipment grounding conductor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "Cables shall include all required phase conductors, neutral, and equipment grounding conductor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-9",
+      "parameter": "load bank test duration",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hour",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "4-hour load bank test at full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-10",
+      "parameter": "load bank test load level",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "full load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "4-hour load bank test at full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-11",
+      "parameter": "load bank test compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NFPA 101 requirements",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "in compliance with NFPA 101 requirements",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-12",
+      "parameter": "air permitting compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Virginia Department of Environmental Quality",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "comply with all air permitting requirements in accordance with Virginia Department of Environmental Quality",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-13",
+      "parameter": "disconnect means in portable cabling",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "inline cam-lock (single-pole) connectors rated for the system voltage and current",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "Inline cam-lock (single-pole) connectors rated for the system voltage and current",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-14",
+      "parameter": "connection solution scope",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "complete and functional connection solution from the generator to the ATS, including all cabling, connectors, and terminations",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "providing a complete and functional connection solution from the generator to the ATS, including all cabling, connectors, and terminations required for operation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-15",
+      "parameter": "ambient air temperature range",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 100.0,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "Minimum: 0 degrees F. Maximum: 100 degrees F.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-16",
+      "parameter": "site elevation",
+      "operator": "==",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "feet above sea level",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "Site Elevation: 35 feet above sea level",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-17",
+      "parameter": "acceptable manufacturers",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bobcat PG70|Generac MDG75DF4|Cummins C60D6C (with mobile capable platform option to include trailer package)|Atlas Copco QAS-70|Multiquip DCA85US",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Bobcat PG70 Generac MDG75DF4 Cummins C60D6C (with mobile capable platform option to include trailer package) Atlas Copco QAS-70 Multiquip DCA85US",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-18",
+      "parameter": "silencer",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "generator equipment manufacturer's standard",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Generator equipment manufacturer's standard",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-19",
+      "parameter": "battery charger",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "generator equipment manufacturer's standard",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Generator equipment manufacturer's standard",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-20",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "EPA 40 CFR Part 60 Subpart IIII",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "40 CFR Part 60, Subpart IIII, Protection of Environment, Standards of Performance for New Stationary Sources, Standards for Performance for Stationary Compression Ignition Internal Combustion Engines",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-21",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 250",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "250, Enclosures for Electrical Equipment (1000 Volts Maximum)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-22",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA MG 1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "MG 1, Motors and Generators",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-23",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NFPA 70 Article 702",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "Article 702, Optional Standby Systems",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-24",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "2200, Standard for Stationary Engine Generator Assemblies",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-25",
+      "parameter": "USEPA certification documentation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engine USEPA certification including USEPA family name and generator equipment model designation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "Generator equipment manufacturer's documentation of engine USEPA certification including USEPA family name and generator equipment model designation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-26",
+      "parameter": "spare parts and extra materials",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sufficient for one year of operation as recommended by generator system manufacturer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "Furnish spare parts and extra materials sufficient for one year of operation as recommended by generator system manufacturer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-27",
+      "parameter": "keys for enclosure locks",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "not less than two sets of keys",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "furnish to Owner or facility manager (if any) not less than two sets of keys for locks on generator system enclosures",
+        "verified": false
+      }
+    }
+  ]
+}

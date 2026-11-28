@@ -1,0 +1,111 @@
+{
+  "manufacturer": "Cummins Inc.",
+  "model_number": null,
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "control system model",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerStart 600",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Control system PS0600 \u2013 Standard Controller",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "control system configurable frequency",
+      "value": null,
+      "value_max": null,
+      "value_text": "50 Hz | 60 Hz",
+      "unit": "Hz",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "can be configured for either 50 Hz or 60 Hz",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "control system voltage connection",
+      "value": 190.0,
+      "value_max": 600.0,
+      "value_text": null,
+      "unit": "VAC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "voltage and power connection from 190-600 VAC line-to-line.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "control system operating voltage",
+      "value": 8.0,
+      "value_max": 16.0,
+      "value_text": null,
+      "unit": "VDC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "functions over a voltage range from 8VDC to 16 VDC.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "control display resolution",
+      "value": null,
+      "value_max": null,
+      "value_text": "128x64 pixel",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Integrated 128x64 Pixel monochrome graphic LCD Display",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "control battery operation voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "12V | 24V",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "12 and 24V battery operation",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "fuel level sensor input signal",
+      "value": null,
+      "value_max": null,
+      "value_text": "4-20mA",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Fuel level measurement using 4-20mA input sensor",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "cycle cranking starting cycles",
+      "value": 1.0,
+      "value_max": 7.0,
+      "value_text": null,
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 5,
+        "quote": "Configurable for the number of starting cycles (1 to 7)",
+        "verified": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a cooling class (ONAN, ONAF, KNAN/KNAF or LNAN/LNAF), so it cannot be verified.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        10,
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Standard average winding temperature rise is 65 \u00b0C, which matches the 65 option; optional 55 \u00b0C and 75 \u00b0C rises are also offered.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        48,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Envirotemp FR3",
+      "product_unit": null,
+      "reason": "Standard fluid is Envirotemp FR3 (esther fluid) per the product facts, with mineral oil offered as an option, so the fluid type matches the FR3 / EnviroTemp option.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        179
+      ],
+      "product_value": 385.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "gallons",
+      "reason": "The product data gives fluid quantities only in gallons (e.g., 385 gallons for 3000 kVA), not in liters or a unit of measure that is the requirement's GL/LT option in a clear way; the unit is gallons (GAL), which is not one of the accepted units.",
+      "judgement": "deviates"
+    }
+  ]
+}

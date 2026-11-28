@@ -1,0 +1,258 @@
+{
+  "matches": [
+    {
+      "req_id": "R226",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address control cable layers per tray.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R227",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address cable tag intervals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R228",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address maximum bends between pull points.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R229",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address cables of different voltages in the same tray.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R230",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state a site maximum temperature; it is a transformer, not a site condition.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R231",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product is a single step-down transformer, but the product data does not explicitly state the number of transformers fed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R232",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product states a 65 \u00b0C temperature rise but does not state it is within the permissible values of the referenced standards or specification.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R233",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state short-circuit withstand capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R234",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP24 Rated",
+      "product_unit": null,
+      "reason": "Product gives IP24 rating, but the requirement is IP 42; the product data does not state IP 42.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R235",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not give front door or partition sheet steel thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R236",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state the bus material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R237",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state a bus rated current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R238",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state a bus maximum temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R239",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state bus current density.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R240",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address flame-retardant bus insulators.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R241",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product is a pad-mount transformer and the data does not mention a circuit breaker or VCB.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R242",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address circuit breaker mounting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R243",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address a circuit breaker trip mechanism.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R244",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address circuit breaker safety shutters.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R245",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not reference Indian standards for LV switchgear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R246",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address auxiliary switch contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R247",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address position or cell switch contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R248",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address trip and close push buttons.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R249",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address indicating lights on compartments.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R250",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address the indicating lamp type.",
+      "judgement": "missing"
+    }
+  ]
+}

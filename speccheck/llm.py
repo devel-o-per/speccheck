@@ -42,6 +42,9 @@ MAX_RPM = int(os.getenv("LLM_MAX_RPM", "0"))  # 0 = no limit (paid tier); e.g. 5
 PRICE_IN = float(os.getenv("PRICE_PER_M_INPUT_USD", "0"))   # fill from the provider's pricing page
 PRICE_OUT = float(os.getenv("PRICE_PER_M_OUTPUT_USD", "0"))
 CACHE_DIR = Path(os.getenv("LLM_CACHE_DIR", ".cache/llm"))
+# Shared, committed answers (scripts/share_cache.py): read FIRST, so every laptop gets the same
+# result for the same document and prompt (Claude has no temperature setting). Never written to.
+SHARED_CACHE_DIR = Path(os.getenv("LLM_SHARED_CACHE_DIR", "data/llm_cache"))
 USE_CACHE = os.getenv("LLM_CACHE", "1") == "1"
 
 SYSTEM_RULES = (
@@ -323,9 +326,12 @@ class LLM:
         return h.hexdigest()[:32]
 
     def _cache_get(self, key: str):
-        f = CACHE_DIR / f"{key}.json"
-        return json.loads(f.read_text()) if f.exists() else None
+        for d in (SHARED_CACHE_DIR, CACHE_DIR):
+            f = d / f"{key}.json"
+            if f.exists():
+                return json.loads(f.read_text(encoding="utf-8"))
+        return None
 
     def _cache_put(self, key: str, data) -> None:
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
-        (CACHE_DIR / f"{key}.json").write_text(json.dumps(data, indent=2))
+        (CACHE_DIR / f"{key}.json").write_text(json.dumps(data, indent=2), encoding="utf-8")

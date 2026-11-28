@@ -1,0 +1,279 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the battery type (lead acid is not printed).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battery charger",
+      "product_unit": null,
+      "reason": "Battery charger is only offered as an option; no charger output current is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charger input voltage is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Brushless, single bearing, revolving field",
+      "product_unit": null,
+      "reason": "Product states a brushless, single bearing, revolving field alternator but does not mention permanent magnet or drip-proof; only partly matches.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Product alternator insulation system is Class H, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the standby rating standard as NEMA MG 1; only ISO 8528 is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Low waveform distortion with non-linear loads",
+      "product_unit": null,
+      "reason": "Product states low waveform distortion with non-linear loads but gives no percentage for non-linear load capability of 50%.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the generator minimum efficiency.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states instantaneous voltage dip at full load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Standby 50/60 Hz \u2013 163 \u00baC/27 \u00baC ambient",
+      "product_unit": null,
+      "reason": "Standby temperature rise is 163 \u00baC at 27 \u00baC ambient, which exceeds the 130 degree limit.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Class H insulation is stated, but 100 percent epoxy impregnation of stator and rotor is not mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a low water level cutoff switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states auxiliary contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spin on full flow filter",
+      "product_unit": null,
+      "reason": "Product states a spin on full flow lube oil filter but not the element material (resin-impregnated cellulose).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states whether electrolyte is furnished separately.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [
+        0,
+        1
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": "Standby 60 kW / 75 kVA",
+      "product_unit": "kW",
+      "reason": "Product gives standby and prime ratings but does not state the rating basis as minimum continuous standby.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a semiflexible driving flange.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct drive centrifugal fan",
+      "product_unit": null,
+      "reason": "Product has a direct injection engine with a direct drive centrifugal fan for alternator cooling; a self-ventilating blower is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Circuit breaker (4 Pole)",
+      "product_unit": null,
+      "reason": "No fact states the generator mounted main circuit breaker type; only an optional 4-pole circuit breaker is listed without molded case or solid state details.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the voltage regulator type as SCR.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 0.63,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Voltage regulation no load to full load is \u00b10.63%, which is within the 2% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Random voltage variation is \u00b10.50%, which is within the 0.5% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states unbalance in kVA load sharing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a voltage level control range.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "bus trunking ingress protection for exposed/outdoor use",
+      "operator": ">=",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP-65",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "For exposed/ outdoor bus trunking protection requirement should be IP-65 or above",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "multicore cable conductor material for engine control interconnection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "copper",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "Multi-core copper cables should be used for inter connecting the engine controls",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "AMF control cable size",
+      "operator": "==",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sq.mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "multicore 1.5 sq.mm flexible stranded copper cable for control cabling should be used",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "external wiring shielding",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "screened sheathed type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "External wirings, when provided for remote voltage / excitation monitoring/ droop CT etc. shall be screened sheathed type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "maximum external wiring length",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "meters",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "Maximum length of such wiring shall not exceed 5 meters.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "foundation concrete grade",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "PCC 1:2:4, M-20 grade",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "A PCC foundation (1:2:4, M-20 grade) of approximate depth 150 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "acoustic enclosure type test",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "type tested at climatic conditions in para 2.1.4 through authorized laboratory",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "acoustic enclosure should be type tested at the climatic",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "temperature rise inside acoustic enclosure (ambient above 50 C)",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Temperature rise inside the enclosure should not be more than 5\u00b0C for maximum ambient above 50\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "temperature rise inside acoustic enclosure (ambient below 50 C)",
+      "operator": "<=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "it should be below 10\u00b0C for ambient below 50\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "overall noise level at 1 m from enclosure",
+      "operator": "<=",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "dB(A)",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "to limit overall noise level to 75 dB (A) at a distance of 1 mtr.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "enclosure outside sheet thickness",
+      "operator": ">=",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "fabricated out the CRCA sheet of thickness not less than",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "enclosure inside sheet thickness",
+      "operator": ">=",
+      "value": 0.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "inside cover having not less than 0.6 mm thick perforated powder coated CRCA sheet",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "radiator sealing to canopy",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "durable sealing between radiator and canopy",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "durable sealing between radiator and canopy is must",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "ventilation fans for heat-exchanger/cooling tower cooled gensets",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ventilation fans",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Ventilation fans are must for the Gensets cooled by heat-exchanger/cooling tower system.",
+        "verified": false
+      }
+    }
+  ]
+}

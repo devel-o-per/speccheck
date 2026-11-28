@@ -1,0 +1,276 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a frequency regulation value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        16,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford brushless alternator, separately excited, self-regulated; Excitation - PMG based brushless",
+      "product_unit": null,
+      "reason": "Product states Stamford brushless alternator with PMG based excitation, but not separately excited static excitation; the 'separately excited' wording appears in F16 while excitation is PMG based (F20), so this is ambiguous.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts state electronic governor but no AVR type is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Single bearing, re-greasable deep groove",
+      "product_unit": null,
+      "reason": "Product has a single re-greasable deep groove bearing on the alternator, which is anti-friction with grease lubrication.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528, IS 13018, ISO 3046, ISO 9001",
+      "product_unit": null,
+      "reason": "Submitted standards are IS/IEC 60034-1, BS 5000, IS 1460, etc.; IS 4722 and IEC:34 are not listed.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Space heaters, RTD/BTD - (without scanner)",
+      "product_unit": null,
+      "reason": "Product includes space heaters with RTD/BTD, though without scanner.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state voltage dip on step or transient load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency at full load is not stated; only fuel consumption is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        66
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Better than 2%",
+      "product_unit": "%",
+      "reason": "Total harmonic factor is better than 2%, which is within the 3% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state short-time overload capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528, IS 13018, ISO 3046, ISO 9001",
+      "product_unit": null,
+      "reason": "Submitted standards are IS/IEC 60034-1, BS 5000, IS 1460, etc.; none of IS 4722, IS 4889, BS 2613, or BS 269 is listed, though IS 1460 is present.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Space heaters, RTD/BTD - (without scanner)",
+      "product_unit": null,
+      "reason": "Space heaters are provided, but heater terminal box rating for 230 V AC is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control panel degree of protection is not stated; only alternator enclosure IP 23 is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Synchronizing panel degree of protection is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control panel sheet steel thickness is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "battery charger (optional)",
+      "product_unit": null,
+      "reason": "Battery charger is only offered as an option within an optional AMF package; voltage regulator and meters are not detailed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a composite digital meter; only a PowerCommand PC 3.3 panel with bargraph option is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a fuel water separator; only fuel filters are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a silencer optimized to reduce noise, but no muffler grade is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control wiring conductor size is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control wiring insulation voltage grade is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Panel painting finish is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AMF control panel (optional)",
+      "product_unit": null,
+      "reason": "Control relays, contactors and timers for automatic mains failure operation are not stated; only AMF control panel as an option is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Metering instruments in one energy analyzer unit are not stated; only a bargraph option on PC3.3 is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [
+        20,
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Excitation - PMG based brushless; Control panel: PowerCommand PC 3.3 with MLD",
+      "product_unit": null,
+      "reason": "Product lists a PowerCommand controller and a Stamford alternator with PMG excitation, but does not explicitly state excitation and voltage regulating equipment.",
+      "judgement": "unclear"
+    }
+  ]
+}

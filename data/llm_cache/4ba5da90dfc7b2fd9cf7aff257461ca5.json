@@ -1,0 +1,274 @@
+{
+  "matches": [
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No metering CT accuracy class is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control MCB breaking capacity is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No emergency stop push button type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cranking relay rating is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R180",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product lists standard enclosure IP 23, not the required IP 52.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R181",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No enclosure type (indoor) is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No busduct temperature rise compliance is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No paint shade is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R184",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet thickness of load bearing members is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No door and cover sheet thickness is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar material is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R187",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "standby",
+      "product_unit": null,
+      "reason": "Product is rated standby (2250 kVA); the requirement is prime, which is not offered.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R188",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "RPM",
+      "reason": "Product engine is rated at 1500 RPM, matching the required rated speed.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R189",
+      "fact_ids": [
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "0.8 (lag)",
+      "product_unit": null,
+      "reason": "Product power factor is 0.8 (lag), matching 0.8 lagging.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R190",
+      "fact_ids": [
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "415V/ *3.3/ *6.6/ 11KV - 50Hz",
+      "product_unit": null,
+      "reason": "Product output frequency is 50Hz, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R191",
+      "fact_ids": [
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3 phase",
+      "product_unit": null,
+      "reason": "Product is 3 phase, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R192",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No load factor of 0.85 is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R193",
+      "fact_ids": [
+        3,
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 stroke, water cooled",
+      "product_unit": null,
+      "reason": "Product engine is a 4 stroke water cooled engine, matching the 4 stroke type; radiator cooling is not stated, only water cooled.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R194",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No engine starting method is stated; only an optional air starter is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R195",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No engine overload capability is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R196",
+      "fact_ids": [
+        22,
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 / IS 13018; IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528",
+      "product_unit": null,
+      "reason": "Product conformance standards are ISO 3046 / IS 13018 and IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528; none is BS 5514, BS 649 or IS 10000 by name.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R197",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No altitude rating is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R198",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No relative humidity rating is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No alternator enclosure type is stated; only standard enclosure IP 23 is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R200",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "separately excited, self-regulated; PMG based brushless",
+      "product_unit": null,
+      "reason": "Product alternator is separately excited, self-regulated, PMG based brushless, not self-excited through AVR as specified.",
+      "judgement": "deviates"
+    }
+  ]
+}

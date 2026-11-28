@@ -1,0 +1,290 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "judgement": "complies",
+      "reason": "Standby rating of 60 kW matches the required 60 kW generator rating."
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fuel type information is stated in the product facts."
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fuel tank capacity is stated; only an optional dual wall sub-base fuel tank type is listed."
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        53,
+        52,
+        80
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Aluminum weather protective enclosure, green color; Sound Level 1 or Level 2 enclosure",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Level 2 sound-attenuated enclosure is only offered as an option and weatherproof enclosure is listed, but not explicitly as a level 2 weatherproof enclosure combined."
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No mounting or trailer assembly information is stated."
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No output cable type information is stated."
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No load bank test duration is stated."
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "-40\u00b0C to +70\u00b0C",
+      "product_unit": null,
+      "judgement": "deviates",
+      "reason": "Product ambient operating range is -40\u00b0C to +70\u00b0C, which is not the required 0-100 \u00b0F range (about -18\u00b0C to 38\u00b0C)."
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        61
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "13,000 feet (5,000 meters)",
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Only a maximum altitude is stated; no site elevation of 35 feet is addressed."
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No enclosure standard such as NEMA 250 is stated."
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        94,
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "U.S. EPA SI Stationary Emission Regulation 40 CFR, Part 60; EPA Tier 3",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product cites 40 CFR Part 60 for SI engines and EPA Tier 3, but does not mention Subpart IIII or NSPS explicitly."
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        92
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Listed to UL 2200, Stationary Engine Generator Assemblies",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Optional UL 2200 listing for Stationary Engine Generator Assemblies is available."
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        55
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2 year/400 hours standby",
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Only a base warranty is listed; no spare parts supply period is stated."
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins Power Generation C60D6C",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Submitted manufacturer and model Cummins C60D6C is in the accepted list."
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NFPA 110 Level 1 compliance",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product mentions NFPA 110 compliance but nothing about standby power during utility outage or NFPA 70 Article 702."
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        92
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Listed to UL 2200, Stationary Engine Generator Assemblies",
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "UL 2200 is only an optional listing; the product does not state it as standard compliance."
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "judgement": "complies",
+      "reason": "Standby rating of 60 kW matches the required 60 kW rated power."
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "120/240; 120/208; 277/480; 347/600; 127/220",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "120/208 is listed among available voltages, but the product does not specify it as the rated voltage."
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "120/208",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Voltage list implies a three-phase system but phase count is not explicitly stated."
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No wire count information is stated."
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "judgement": "complies",
+      "reason": "Ratings are stated for 60 Hz, matching the required frequency."
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4-cycle",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Engine is a 4-cycle diesel, matching the 4 cycle requirement."
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        15,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 8528 Part 1 Class G3; Isochronous \u00b1 0.50%",
+      "product_unit": null,
+      "judgement": "deviates",
+      "reason": "Frequency regulation of \u00b10.50% is within 1% of rated speed, so this complies with the accuracy limit."
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No low level warning alarm setpoint is stated."
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dual wall sub-base fuel tanks are offered as optional features",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Double wall sub-base fuel tank is only offered as an option; steel construction is not stated."
+    }
+  ]
+}

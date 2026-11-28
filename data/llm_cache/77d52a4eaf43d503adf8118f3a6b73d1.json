@@ -1,0 +1,54 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "power supply voltage",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 30,
+        "quote": "3 phase, 415 volts, 50 Hz power supply shall be provided by the department",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "power supply frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 30,
+        "quote": "3 phase, 415 volts, 50 Hz power supply shall be provided by the department",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "power supply phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 30,
+        "quote": "3 phase, 415 volts, 50 Hz power supply",
+        "verified": false
+      }
+    }
+  ]
+}

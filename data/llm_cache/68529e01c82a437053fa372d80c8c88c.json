@@ -1,0 +1,282 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        4,
+        51
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "full authority electronic fuel system; Electronic / A1",
+      "product_unit": null,
+      "reason": "Product has full authority electronic fuel system and electronic governor class A1, which addresses electronic speed governing.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins QSK60 series diesel engine",
+      "product_unit": null,
+      "reason": "Product facts state the Cummins QSK60 diesel engine, so fuel type is diesel.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions a 990 ltr free standing fuel tank but not a daily service tank with the required fabrication and fittings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention an acoustic enclosure; only a silencer optimized to reduce noise is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Full flow paper element filters for fuel, lube oil and by-pass",
+      "product_unit": null,
+      "reason": "Lube oil filters are full flow paper element filters, which are replaceable elements.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Batteries with connecting leads and terminals",
+      "product_unit": null,
+      "reason": "Product lists batteries with connecting leads and terminals but gives no starting time or winter ambient capability.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a battery charger input voltage; the battery charger is only listed as an optional item.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charger is only offered as an option and no ammeter or voltmeter is specified.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state exhaust back pressure values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state exhaust pipe material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state exhaust pipe conformance to IS standards; conformance list covers engine and alternator only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a design ambient temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dry type replaceable paper element air cleaner with restriction indicator",
+      "product_unit": null,
+      "reason": "Product air cleaner is dry type paper element, which does not state medium or heavy duty.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state exhaust stack height.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state battery capacity for multiple starting attempts or auxiliary loads.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        16,
+        20,
+        18,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford brushless alternator, PMG based brushless excitation, single bearing (double bearing optional)",
+      "product_unit": null,
+      "reason": "Product uses a Stamford brushless alternator with PMG based excitation and single bearing, while the requirement asks for self excited with double bearing; double bearing is only an option.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [
+        36
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": "0.8 (lag)",
+      "product_unit": null,
+      "reason": "Product rated power factor is 0.8 lag, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        37
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "3 phase",
+      "product_unit": "phase",
+      "reason": "Product is 3 phase, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product standard enclosure is IP 23, not SPDP; no SPDP enclosure type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product standard enclosure is IP 23, which matches the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the ventilation method.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a design ambient temperature for comparison.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class F",
+      "product_unit": null,
+      "reason": "Product alternator insulation is Class F with Class H printed in another row, so the stated class is ambiguous against the requirement of H.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state temperature rise limits.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        58
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 0.5%",
+      "product_unit": "%",
+      "reason": "Product voltage regulation is \u00b10.5%, which is within the 1% maximum.",
+      "judgement": "complies"
+    }
+  ]
+}

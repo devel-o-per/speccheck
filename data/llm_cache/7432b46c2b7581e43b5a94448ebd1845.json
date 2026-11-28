@@ -1,0 +1,272 @@
+{
+  "matches": [
+    {
+      "req_id": "R176",
+      "fact_ids": [
+        71
+      ],
+      "product_value": 16546.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kg",
+      "reason": "Product genset wet weight is 16546 kg, far above the 1500 kg maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a DG incomer breaker rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a DG incomer breaker short-circuit rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a breaker protection release; only the genset controller PowerCommand PC 3.3 is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R180",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a metering CT ratio.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R181",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a metering CT accuracy class.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a control MCB short-circuit rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a digital multifunction meter communication port; only PCCNet and Modbus communications are listed for the control.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R184",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact lists multifunction meter parameters.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a DG incomer breaker count.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "battery charger (optional)",
+      "product_unit": null,
+      "reason": "Battery charger is only offered as an option in the AMF control panel package, not as standard equipment.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R187",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions an energy analyzer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R188",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact lists overload, short circuit, restricted earth fault or under frequency protection provisions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R189",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions an emergency stop push button.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R190",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "RPM",
+      "reason": "Engine rated speed is 1500 RPM, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R191",
+      "fact_ids": [
+        36
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": "0.8 (lag)",
+      "product_unit": null,
+      "reason": "Power factor is 0.8 lagging, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R192",
+      "fact_ids": [
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "415V/ *3.3/ *6.6/ 11KV - 50Hz",
+      "product_unit": null,
+      "reason": "Output frequency is 50 Hz, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R193",
+      "fact_ids": [
+        37
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "phase",
+      "reason": "Product is 3 phase, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R194",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a load factor of 0.85; only fuel consumption at 75% and 100% load is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R195",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the engine cycle (stroke count).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R196",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "water cooled, 2 pump 2 loop coolant system",
+      "product_unit": null,
+      "reason": "Engine is water cooled with a 2 pump 2 loop coolant system, not radiator cooled as required.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R197",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "electric starting motor",
+      "product_unit": null,
+      "reason": "Engine starting is by electric starting motor, matching electric start.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R198",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an engine overload capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 / IS 13018",
+      "product_unit": null,
+      "reason": "No fact states the engine standard; the listed conformance is ISO 3046 / IS 13018, which is not one of BS 5514, BS 649 or IS 10000.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R200",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states site conditions of 50 \u00b0C, 95% RH or 1000 m altitude.",
+      "judgement": "missing"
+    }
+  ]
+}

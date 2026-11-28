@@ -1,0 +1,261 @@
+{
+  "matches": [
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists only UL891 certification; no Indian Standards compliance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists only UL891 certification; no Bureau of Indian Standards compliance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare space provision is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No IP rating is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No mounting type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No enclosure construction details are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet steel thickness is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R108",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet steel thickness for doors and covers is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R109",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Interior height up to 68.75 in is given, but overall height is not stated; interior height is not the same as overall height.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R110",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No blank space between floor and bottom unit is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No operating handle height is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R112",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No base channel size is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R113",
+      "fact_ids": [
+        7,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tin Plated Aluminum; Silver/Tin Plated Copper",
+      "product_unit": null,
+      "reason": "No busbar material is stated; only tin plated aluminum and silver/tin plated copper bus finishes are listed, which does not confirm electrolytic copper or aluminium.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R114",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current density for copper busbars is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R115",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current density for aluminium busbars is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kA",
+      "reason": "Short circuit current of 200 kA is given, but the busbar fault withstand rating is not explicitly stated as a busbar rating in MVA or kA; the 200 kA is a short-circuit current rating of the equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac, 480Vac, 600Vac",
+      "product_unit": null,
+      "reason": "Rated operated voltages of 240Vac, 480Vac, 600Vac are listed; no busbar fault withstand voltage of 415 V is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No neutral busbar current rating is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R119",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No busbar colour coding is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No space heater information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No paint shade is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No earth bar material is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control wire size is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R124",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No clearance between phases is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No clearance between phases and neutral is stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "judgement": "complies",
+      "reason": "The product standby power rating matches the required 60 kW."
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses the fuel type requirement."
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses the mounting requirement."
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses the fuel tank capacity."
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses the specific enclosure type."
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses minimum ambient temperature."
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses maximum ambient temperature."
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "deviates",
+      "reason": "The submitted model is Cummins C60D6C, which is listed without the required mobile capable platform option and trailer package."
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "judgement": "complies",
+      "reason": "The standby power rating is 60 kW."
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses rated voltage."
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses the number of phases."
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses the number of wires."
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "hz",
+      "judgement": "complies",
+      "reason": "The frequency is 60 Hz."
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 1.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Voltage regulation is within 1 percent."
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses battery charger output current rating."
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses insulation class."
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses non-linear load capability."
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses minimum efficiency."
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses instantaneous voltage dip."
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        15
+      ],
+      "product_value": 120.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00baC",
+      "judgement": "deviates",
+      "reason": "Standard temperature rise is 120 \u00baC, which deviates from the required 130 degrees C."
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 1.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Voltage regulation is 1 percent, which is less than or equal to 2 percent."
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Random frequency variation is 0.5 percent."
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses voltage level control range."
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses instrument and control panel enclosure type."
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fact addresses cool down time delay."
+    }
+  ]
+}

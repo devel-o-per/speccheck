@@ -1,0 +1,72 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "C60D6R",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "operating ambient temperature min",
+      "value": -15.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "The control is designed for proper operation without recalibration in ambient temperatures from -15 \u00b0C (5 \u00b0F)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "operating ambient temperature max",
+      "value": 70.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "to +70\u00b0 C (158 \u00b0F), and for storage from -20 \u00b0C (-4 \u00b0F) to",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "storage temperature min",
+      "value": -20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "to +70\u00b0 C (158 \u00b0F), and for storage from -20 \u00b0C (-4 \u00b0F) to",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "storage temperature max",
+      "value": 80.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "+80 \u00b0C (176 \u00b0F). Control will operate with humidity up to",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "operating humidity max",
+      "value": 95.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "+80 \u00b0C (176 \u00b0F). Control will operate with humidity up to 95%, non-condensing.",
+        "verified": true
+      }
+    }
+  ]
+}

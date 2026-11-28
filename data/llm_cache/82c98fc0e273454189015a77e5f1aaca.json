@@ -1,0 +1,278 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "control and small wiring conductor size",
+      "operator": ">=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sqmm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "not less than 2.5 sqmm copper conductor PVC insulated and 660/ 1100 volts grade",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "control wiring insulation voltage grade",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "660/1100 V grade",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "660/ 1100 volts grade for AC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "panel painting finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "primer coat followed by powder coating with 7 tanks process",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "The entire panel shall be given primer coat after proper treatment and powder coating with 7 tanks",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "included control equipment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "control relays, contactors, timers for automatic operation on mains failure and manual operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Control system equipments and components such as relays, contactors, timers, etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "included metering instruments",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "voltmeter, power factor meter, KW meter, KWH meter, ammeter, frequency meter in one energy analyzer unit",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Necessary instruments and accessories such as voltmeter, power factor meter, KW meter, KWH meter,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "included battery charger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "battery charger",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Necessary battery charger.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "included excitation and voltage regulating equipment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "excitation control and voltage regulating equipment (alternatively provided on the alternator itself)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Necessary excitation control and voltage regulating equipment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "line voltage monitor set point",
+      "operator": "range",
+      "value": 80.0,
+      "value_max": 95.0,
+      "value_text": "percent of normal mains voltage",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "falls below set value (variable between 80 to 95% of the normal value) on any phase",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "start-up time delay adjustment",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 5.0,
+      "value_text": null,
+      "unit": "s",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "a time delay adjustment between 0 to 5 second shall be incorporated in start-up initiation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "starting attempts",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "A three attempt starting facility shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "return to mains transfer timer setting",
+      "operator": "range",
+      "value": 1.0,
+      "value_max": 10.0,
+      "value_text": null,
+      "unit": "minutes",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "can be set between 1 minute to 10 minutes for the load to be transferred automatically",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "engine shutdown protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "low lubricating oil pressure, high coolant temperature, engine over speed shutdown",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "Low lubricating oil pressure shut down.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "alternator protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "over load, short circuit, earth fault, over voltage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "Following protection arrangement shall be made:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "PLC compatibility",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "PLC compatibility with BMS and required Input/Output terminal points in synchronizing panel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "PLC compatibility and required nos. of Input/ Output terminals points should be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "battery charger type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "boost/trickle selector, DC voltmeter and DC ammeter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "Necessary battery charger with boost/ trickle selector, DC voltmeter and DC ammeter.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "battery charger for AMF applications",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "static battery charger working on mains supply",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "a static battery charger working on mains supply is recommended to keep the batteries",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "wiring between junction box and control panel conductor size",
+      "operator": ">=",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sq.mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "1.5 sq.mm copper wire should be used for wiring between junction box and Control Panel.",
+        "verified": false
+      }
+    }
+  ]
+}

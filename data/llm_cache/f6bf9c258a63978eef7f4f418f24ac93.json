@@ -1,0 +1,262 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "control wiring conductor size",
+      "operator": ">=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sqmm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "not less than 2.5 sqmm copper conductor PVC insulated and 660/ 1100 volts grade",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "control wiring voltage grade",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "660/1100",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "660/ 1100 volts grade for AC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "painting process",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "primer coat and powder coating with 7 tanks process",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "primer coat after proper treatment and powder coating with 7 tanks",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "included battery charger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Necessary battery charger",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "(g) Necessary battery charger.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "included excitation control and voltage regulating equipment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Necessary excitation control and voltage regulating equipment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "(h) Necessary excitation control and voltage regulating equipment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "low voltage monitor setting range lower bound",
+      "operator": "range",
+      "value": 80.0,
+      "value_max": 95.0,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "variable between 80 to 95% of the normal value",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "start-up time delay adjustment",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 5.0,
+      "value_text": null,
+      "unit": "second",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "time delay adjustment between 0 to 5 second shall be incorporated",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "starting attempts",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "A three attempt starting facility shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "engine crank ON/OFF adjustment period",
+      "operator": "range",
+      "value": 1.0,
+      "value_max": 10.0,
+      "value_text": null,
+      "unit": "seconds",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "vary independently ON-OFF setting periods from 1-10 seconds",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "transfer timer setting range",
+      "operator": "range",
+      "value": 1.0,
+      "value_max": 10.0,
+      "value_text": null,
+      "unit": "minutes",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "can be set between 1 minute to 10 minutes",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "engine shut down devices",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "low lubricating oil pressure, high coolant temperature, engine over speed shut down",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "Low lubricating oil pressure shut down.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "alternator protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "over load, short circuit, earth fault, over voltage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "(b) Alternator Protection: Following protection arrangement shall be made:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "instruments in energy analyzer unit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "voltmeter, power factor meter, KW meter, KWH meter, Ammeter, Frequency meter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "voltmeter, power factor meter, KW meter, KWH meter,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "battery cable size for DG set above 500 KVA",
+      "operator": "==",
+      "value": 70.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sq mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "Above 500 KVA 360 70 24",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "battery capacity for DG set above 500 KVA",
+      "operator": "==",
+      "value": 360.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "AH",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "Above 500 KVA 360 70 24",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "electrical system voltage for DG set above 500 KVA",
+      "operator": "==",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "Above 500 KVA 360 70 24",
+        "verified": false
+      }
+    }
+  ]
+}

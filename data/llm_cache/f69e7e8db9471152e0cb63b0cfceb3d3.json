@@ -1,0 +1,276 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "reason": "Standby rating is 60 kW, which matches the 60 kW requirement exactly.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the fuel type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists fuel tank options of 12hrs and 24hrs runtime only, not a 100 gallon capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe a level 2 sound-attenuated weatherproof enclosure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions chassis lifting and drag bars but does not state a permanent trailer assembly for mobile use.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the output cable type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives a 55 \u00baC ambient radiator rating, not an ambient air temperature range of 0-100 F.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a site elevation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention NEMA 250 enclosure standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "EPA Tier 3",
+      "product_unit": null,
+      "reason": "Product lists EPA Tier 3 compliance, not USEPA NSPS 40 CFR Part 60 Subpart IIII.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state UL 2200 listing; it only cites BS EN and ISO standards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins C60D6R",
+      "product_unit": null,
+      "reason": "Submitted manufacturer/model Cummins C60D6R is not in the list; the list contains Cummins C60D6C, a different model.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        70
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists an optional standby application only in terms of a PowerStart control and AMF, not NFPA 70 Article 702 compliance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "208/120",
+      "product_unit": null,
+      "reason": "Product data lists 208/120 among available 60 Hz voltages, with a note that some voltages may not be available on all models.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "A (U), B (V), C (W)",
+      "product_unit": null,
+      "reason": "Product data does not explicitly state 3 phase; it only shows phase rotation A, B, C.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the number of wires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "60 Hz",
+      "product_unit": null,
+      "reason": "Product rating is configurable for 50 Hz or 60 Hz, and the 60 Hz standby rating is listed.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 cycle",
+      "product_unit": null,
+      "reason": "Engine is a 4 cycle design.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Isochronous for 60 Hz",
+      "product_unit": null,
+      "reason": "Product gives governor frequency regulation as isochronous for 60 Hz, but no speed control accuracy percentage is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        103
+      ],
+      "product_value": 30.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product gives a low fuel level warning threshold default of 30%, not 50%.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe a double wall sub-base day tank; only optional dual wall fuel tanks are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state leak detection alarm contacts for the fuel tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives battery capacity and voltage but does not state battery type as lead acid.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [
+        18
+      ],
+      "product_value": 37.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Amp",
+      "reason": "Product data gives a 37 Amp battery charging alternator but no battery charger output current in relation to ampere-hour capacity.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Alternator insulation is Class H, matching the requirement.",
+      "judgement": "complies"
+    }
+  ]
+}

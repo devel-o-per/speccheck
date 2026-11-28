@@ -1,0 +1,296 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0,
+        34
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": "2000-2250 kVA Prime",
+      "product_unit": "kVA",
+      "reason": "Product is rated 2000-2250 kVA Prime, with 2250 kVA prime power rating, which matches the 2250 kVA requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "prime",
+      "product_unit": null,
+      "reason": "Product rating type is prime, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        10,
+        11,
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Full flow paper element filters for fuel, lube oil and bypass; dry type air cleaner; 2 pump 2 loop coolant system",
+      "product_unit": null,
+      "reason": "Product data does not state a fuel system, lubrication system, cooling system, air intake and exhaust system as a complete included package; only individual components are listed (e.g., full flow paper element filters, outboard aftercoolers, air cleaner), so this is unclear.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        32,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Batteries with connecting leads and terminals; battery charger (optional)",
+      "product_unit": null,
+      "reason": "Batteries with connecting leads and terminals are included, but a battery charger is only offered as an option (battery charger in AMF/remote panel option).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 415.0,
+      "product_value_max": null,
+      "product_value_text": "415V/ *3.3/ *6.6/ 11KV - 50Hz",
+      "product_unit": "V",
+      "reason": "Product output voltage is 415V at 50Hz, matching the 415 V alternator voltage requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product output frequency is 50Hz, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a PMG based brushless excitation and a self-regulated alternator, but does not state an automatic digital voltage regulator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Excitation - PMG based brushless",
+      "product_unit": null,
+      "reason": "Product lists PMG based brushless excitation, which is an exciter system, so the exciter is included.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528, IS 13018, ISO 3046, ISO 9001",
+      "product_unit": null,
+      "reason": "Product conformance standards list IS/IEC 60034-1, IS 1460, IS 13018 among others, but no statement of relevant and latest Indian Standard Specifications compliance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention the Indian Electricity Act or Rules.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 415.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Product output voltage is 415V, matching the power supply voltage requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product output frequency is 50Hz, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        37
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "3 phase",
+      "product_unit": "phase",
+      "reason": "Product is 3 phase, matching the 3-phase requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        33
+      ],
+      "product_value": 2.0,
+      "product_value_max": null,
+      "product_value_text": "2 years / 5000 hrs warranty",
+      "product_unit": "years",
+      "reason": "Product warranty is 2 years / 5000 hrs, which is 24 months and meets the 12 month minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the engine stroke cycle.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "water cooled",
+      "product_unit": null,
+      "reason": "Product engine is water cooled, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "RPM",
+      "reason": "Engine rated speed is 1500 RPM, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 8528 (in conformance standards list)",
+      "product_unit": null,
+      "reason": "Product data does not state the ISO 8528-Part-1 power rating standard; ISO 8528 appears only in a general conformance list.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        36
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": "0.8 (lag)",
+      "product_unit": null,
+      "reason": "Product power factor is 0.8 lag, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state an average load factor for prime power over 24 hours.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 / IS 13018",
+      "product_unit": null,
+      "reason": "Engine conforms to ISO 3046 / IS 13018, which is in the acceptable list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state frequency variation at constant load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        51
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Electronic / A1",
+      "product_unit": null,
+      "reason": "Product governor class is A1, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the starting battery voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "diesel",
+      "product_unit": null,
+      "reason": "Product is a diesel engine (Cummins QSK60 series diesel engine), matching the fuel type requirement.",
+      "judgement": "complies"
+    }
+  ]
+}

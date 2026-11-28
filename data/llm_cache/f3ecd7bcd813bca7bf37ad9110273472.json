@@ -1,0 +1,166 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "battery starting capability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "capable of starting the DG set within 20-30 sec. in winter condition with ambient temperature down to 0\u00b0C",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "The system shall be capable of starting the DG set within 20-30 sec., even in winter condition with an ambient temperature down to 0\u00b0C.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "battery charger input voltage for batteries",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "12V|24 volts",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "The battery charger shall be suitable to charge required numbers of batteries at 12V/ 24 volts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "battery charger ammeter and voltmeter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "indicating ammeter & voltmeter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "charge rate selector switch, indicating ammeter & voltmeter etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "exhaust back pressure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Exhaust system should create minimum back pressure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "Exhaust system should create minimum back pressure.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "exhaust pipe material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Schedule B MS pipes",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 38,
+        "quote": "\u2018Schedule B\u2019 MS pipes and long bend/elbows should be used.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "exhaust pipe conformance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "conforming to relevant IS",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "All M.S. Pipes for exhaust lines shall be conforming to relevant IS.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "design ambient temperature",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Deg.C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 38,
+        "quote": "System should be designed for ambient temperature of 50 Deg.C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "air cleaner type",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "medium duty|heavy duty",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 38,
+        "quote": "Gensets should be supplied with medium duty/ heavy duty air cleaners (specify one only).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "exhaust stack height",
+      "operator": ">=",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "m",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 38,
+        "quote": "30 m High or as per latest norms of CPCB.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "battery capacity for starting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable for three attempt starting, plus control panel, indications and auxiliaries such as priming pump",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "Battery capacity shall be suitable for meeting the needs of starting system (as three attempt starting)",
+        "verified": false
+      }
+    }
+  ]
+}

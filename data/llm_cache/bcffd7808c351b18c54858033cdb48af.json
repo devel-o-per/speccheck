@@ -1,0 +1,278 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists primary BIL of 95 kV and secondary BIL of 30 kV only; no LV impulse value of 28 KVP is stated, so it is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists primary BIL and voltage but no HV power frequency withstand value of 28 KVrms is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists secondary BIL of 30 kV but no LV power frequency withstand value is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No short-circuit withstand time is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data contains no noise level information.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives a temperature rise of 65 \u00b0C but not a top oil temperature rise value, so this cannot be confirmed against the 40 \u00b0C limit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product gives a temperature rise of 65 \u00b0C, which exceeds the 45 \u00b0C winding rise limit; the fact is not clearly the winding rise over 45 \u00b0C ambient.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Product lists winding material as Copper, but does not state electrolytic copper specifically.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state current density for the windings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state total loss at 50% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state total loss at 100% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product gives only a rating label of 2016 DOE Compliant, with no efficiency percentage at 100% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product gives only a rating label of 2016 DOE Compliant, with no efficiency percentage at 75% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product gives only a rating label of 2016 DOE Compliant, with no efficiency percentage at 50% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product gives only a rating label of 2016 DOE Compliant, with no efficiency percentage at 25% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product gives only a rating label of 2016 DOE Compliant, with no efficiency percentage at 0.8 power factor, 100% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product gives only a rating label of 2016 DOE Compliant, with no efficiency percentage at 0.8 power factor, 75% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product gives only a rating label of 2016 DOE Compliant, with no efficiency percentage at 0.8 power factor, 50% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product gives only a rating label of 2016 DOE Compliant, with no efficiency percentage at 0.8 power factor, 25% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product gives only a rating label of 2016 DOE Compliant, with no maximum efficiency percentage at unity power factor.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the load at which maximum efficiency occurs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state percent regulation values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state percent regulation at 0.8 power factor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a hotspot temperature; only insulation rating of 220 \u00b0C is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product paint is Munsell 7.0 GY 3.29/1.5 Bell Green, which is not the specified PU (As per IS 1180) scheme.",
+      "judgement": "deviates"
+    }
+  ]
+}

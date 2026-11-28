@@ -1,0 +1,292 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a single transformer model; no fact states a count of two units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 750.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "KVA",
+      "reason": "Product rating is 750 KVA, not 2500 KVA.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 12470.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Product primary voltage is 12470 V (12.47 kV), not 11 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V",
+      "product_unit": "V",
+      "reason": "Product secondary voltage is 480Y/277 V, not 0.433 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 750.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "KVA",
+      "reason": "Product is rated 750 KVA (0.75 MVA), not 2.5 MVA; no ONAN MVA rating is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        0,
+        1,
+        26,
+        13,
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a pad-mount, three-phase, mineral oil cooled transformer with dead front construction; it is not stated as energy efficient Level-2 with OCTC, and the spec requires outdoor oil-immersed distribution type with OCTC.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is three-phase, matching the requirement of 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product frequency is 60 Hz, not 50 Hz.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No frequency tolerance is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled, which is not stated as ONAN cooling.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad-Mounted",
+      "product_unit": null,
+      "reason": "Product is pad-mounted; no wheels or rails are mentioned.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 12470.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Product primary voltage is 12470 V, not 11 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V",
+      "product_unit": "V",
+      "reason": "Product secondary voltage is 480Y/277 V, not 0.433 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        4,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12470 V / 480Y/277 V",
+      "product_unit": null,
+      "reason": "Product voltage ratio is 12470 V to 480Y/277 V, not 11 kV/0.433 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No highest continuous system voltage is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No rated HV current is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No rated LV current is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a transformer with primary and secondary windings, but the number of windings is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        6,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives Delta primary and Wye-N secondary, which only partly answers the Dyn 11 vector group.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No percentage impedance is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "5 Taps Center @ 100%",
+      "product_unit": null,
+      "reason": "Product lists 5 taps center at 100% but does not state an OFF circuit tap changer type.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No continuous overvoltage capability is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No five-minute overvoltage capability is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No two-minute overvoltage capability is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 95.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Product primary BIL is 95 kV, not 75 KVP.",
+      "judgement": "deviates"
+    }
+  ]
+}

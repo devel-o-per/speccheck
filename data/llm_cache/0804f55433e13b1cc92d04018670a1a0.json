@@ -1,0 +1,293 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three-phase",
+      "product_unit": null,
+      "reason": "Product is three-phase pad-mounted distribution transformer, matching 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No frequency rating (60 Hz) is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        0,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "liquid-filled; mineral oil or less flammable natural esther fluid",
+      "product_unit": null,
+      "reason": "Product is liquid-filled, but self-cooled cooling type is not explicitly stated; mineral oil is only one of the fluid options (mineral oil or FR3).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 10000.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Product kVA range runs to 10,000 kVA, exceeding the 2500 kVA maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4160 Grd. Y/2400 through 43,800 GY/25,300; 2400i through 46,000i",
+      "product_unit": null,
+      "reason": "Primary rating is 4160 Grd. Y/2400 through 43,800 GY/25,300; 12.47GrdY/7.2 kV is not listed as a stated rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No loop feed transformer type is stated; product is described as pad-mounted distribution transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No-load loss reference temperature of 20 \u00b0C is not stated; facts give 75 \u00b0C and 85 \u00b0C references only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        161
+      ],
+      "product_value": 85.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Load loss reference temperature of 85 \u00b0C appears for 65 \u00b0C rise 75 kVA units.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "DOE 10 CFR Part 431",
+      "product_unit": null,
+      "reason": "Product lists DOE 10 CFR Part 431 among industry standards met, supporting DOE efficiency compliance.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        166
+      ],
+      "product_value": 99.03,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 75 kVA is 99.03%, meeting the 99.03% minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        167
+      ],
+      "product_value": 99.11,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 112.5 kVA is 99.11%, meeting the minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        168
+      ],
+      "product_value": 99.16,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 150 kVA is 99.16%, meeting the minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        169
+      ],
+      "product_value": 99.23,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 225 kVA is 99.23%, meeting the minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        170
+      ],
+      "product_value": 99.27,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 300 kVA is 99.27%, meeting the minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        171
+      ],
+      "product_value": 99.35,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 500 kVA is 99.35%, meeting the minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        172
+      ],
+      "product_value": 99.4,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 750 kVA is 99.40%, meeting the minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        173
+      ],
+      "product_value": 99.43,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 1000 kVA is 99.43%, meeting the minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        174
+      ],
+      "product_value": 99.48,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 1500 kVA is 99.48%, meeting the minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        175
+      ],
+      "product_value": 99.51,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 2000 kVA is 99.51%, meeting the minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        176
+      ],
+      "product_value": 99.53,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Efficiency at 2500 kVA is 99.53%, meeting the minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No roof load capacity is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "hinged, lift-off cabinet doors",
+      "product_unit": null,
+      "reason": "Product lists hinged, lift-off cabinet doors, which does not specify side-hinged horizontal swing.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bolt material is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "pad-mounted green [Munsell Green (#7GY3.29/1.5)]",
+      "product_unit": null,
+      "reason": "Standard color is pad-mounted green Munsell Green (#7GY3.29/1.5); semi-gloss finish is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No lead content information is stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "manufacturer": "Cummins Inc.",
+  "model_number": null,
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "time delay prior to shutdown",
+      "value": 0.0,
+      "value_max": 600.0,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Time delay of 0-600 seconds prior to shutdown",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "default time delay prior to shutdown",
+      "value": 0.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Default for both time delay periods is 0 seconds.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "undervoltage sensor pickup range",
+      "value": 85.0,
+      "value_max": 100.0,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Three phase LL and LN under voltage sensing for pickup 85-100%",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "undervoltage sensor dropout range",
+      "value": 75.0,
+      "value_max": 98.0,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "dropout adjustable from 75-98% of nominal",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "undervoltage sensor dropout delay",
+      "value": 0.1,
+      "value_max": 30.0,
+      "value_text": null,
+      "unit": "sec",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "dropout adjustable delay from 0.1-30 sec",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "overvoltage sensor dropout range",
+      "value": 105.0,
+      "value_max": 135.0,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "dropout adjustable from 105-135% of nominal",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "overvoltage sensor dropout delay",
+      "value": 0.5,
+      "value_max": 120.0,
+      "value_text": null,
+      "unit": "sec",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "dropout adjustable delay from 0.5-120 sec",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "underfrequency sensor pickup range",
+      "value": 85.0,
+      "value_max": 100.0,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Underfrequency sensing for pickup 85-100%",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "underfrequency sensor dropout range",
+      "value": 70.0,
+      "value_max": 85.0,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "dropout adjustable from 70-85% of nominal",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "underfrequency sensor dropout delay",
+      "value": 0.1,
+      "value_max": 15.0,
+      "value_text": null,
+      "unit": "sec",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "dropout adjustable delay from 0.1-15 sec",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "time delay start",
+      "value": 0.0,
+      "value_max": 300.0,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Configurable for time delay of 0-300 seconds prior to starting after receiving a remote start signal",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "retransfer time delay emergency to normal",
+      "value": 0.0,
+      "value_max": 1800.0,
+      "value_text": null,
+      "unit": "sec",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "time delay emergency to normal (0-1800 sec)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "programmed transition delay",
+      "value": 0.0,
+      "value_max": 600.0,
+      "value_text": null,
+      "unit": "sec",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "programmed transition delay (0-600 sec)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "time delay engine cooldown",
+      "value": 0.0,
+      "value_max": 3600.0,
+      "value_text": null,
+      "unit": "sec",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "time delay engine cooldown (0-3600 sec)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "maximum configurable alarm inputs",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "The control accepts maximum three alarm inputs",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "low fuel level warning threshold default",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Low Fuel Level Warning Threshold (30% by default).",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "overfrequency sensor dropout range",
+      "value": 105.0,
+      "value_max": 115.0,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Over frequency sensing for dropout adjustable from 105-115% of nominal",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "overfrequency sensor dropout delay",
+      "value": 0.1,
+      "value_max": 15.0,
+      "value_text": null,
+      "unit": "sec",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "dropout adjustable delay from 0.1-15 sec",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "time delay engine start",
+      "value": 0.0,
+      "value_max": 3600.0,
+      "value_text": null,
+      "unit": "sec",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Time delay engine start (0-3600 sec)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "time delay normal to emergency",
+      "value": 0.0,
+      "value_max": 300.0,
+      "value_text": null,
+      "unit": "sec",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "time delay normal to emergency (0-300 sec)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "high ac voltage shutdown range",
+      "value": 105.0,
+      "value_max": 125.0,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Values adjustable from 105-125% of nominal voltage",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "high ac voltage shutdown time delay",
+      "value": 1.0,
+      "value_max": 10.0,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "with time delay adjustable from 1-10 seconds.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "high ac voltage shutdown default threshold",
+      "value": 110.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Default value is 110% for 5 seconds.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "high ac voltage shutdown default delay",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Default value is 110% for 5 seconds.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "low ac voltage shutdown range",
+      "value": 50.0,
+      "value_max": 95.0,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Adjustable over a range of 50-95% of voltage",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "low ac voltage shutdown time delay",
+      "value": 2.0,
+      "value_max": 20.0,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "time delay 2-20 seconds.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "low ac voltage shutdown default threshold",
+      "value": 90.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Default value is 90% for 5 seconds.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "low ac voltage shutdown default delay",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Default value is 90% for 5 seconds.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "underfrequency shutdown adjustment range below nominal",
+      "value": 2.0,
+      "value_max": 10.0,
+      "value_text": null,
+      "unit": "Hz",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Settings are adjustable from 2-10 Hz below nominal governor set point",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "underfrequency shutdown delay range",
+      "value": 500.0,
+      "value_max": 2000.0,
+      "value_text": null,
+      "unit": "half cycles",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "for a 500-2000 half cycles delay.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "underfrequency shutdown default threshold",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Default: 5 Hz, 1000 half cycles.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "underfrequency shutdown default delay",
+      "value": 1000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "half cycles",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Default: 5 Hz, 1000 half cycles.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "operating ambient temperature range",
+      "value": null,
+      "value_max": null,
+      "value_text": "-15 to +70",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "ambient temperatures from -15 \u00b0C (5 \u00b0F) to +70\u00b0 C (158 \u00b0F)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "storage temperature range",
+      "value": null,
+      "value_max": null,
+      "value_text": "-20 to +80",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "storage from -20 \u00b0C (-4 \u00b0F) to +80 \u00b0C (176 \u00b0F).",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "operating humidity maximum",
+      "value": 95.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Control will operate with humidity up to 95%, non-condensing.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "configurable diagnostic input signals",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Control includes 3 input signals which can be configured for diagnostic inputs.",
+        "verified": true
+      }
+    }
+  ]
+}

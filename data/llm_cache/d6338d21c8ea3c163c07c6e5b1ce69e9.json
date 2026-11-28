@@ -1,0 +1,182 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "cable tray clamp spacing horizontal run",
+      "operator": "<=",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "clamped to the trays rungs by means of clamp made up to 25 x 3 mm fabricated G.S flat at an interval of 1500 mm for horizontal run",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "cable tray clamp spacing vertical or inclined run",
+      "operator": "<=",
+      "value": 1000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "1000 mm for vertical / inclined cable run",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "maximum bend between pull points",
+      "operator": "<=",
+      "value": 270.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 72,
+        "quote": "no more than 270 degree bend between the pull points",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "cable tray vertical spacing",
+      "operator": ">=",
+      "value": 300.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 72,
+        "quote": "The cable trays shall be run with a vertical spacing of 300 mm cable trenches",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "control cable layers per tray",
+      "operator": "<=",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "layers",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 72,
+        "quote": "Control cable can be laid upto a maximum of three layers in each tray.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "separation between power and control cables in common tray",
+      "operator": ">=",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 72,
+        "quote": "where a gap of 150 mm shall be maintained between power & control cables",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "minimum clearance between top of tray and beams or cold piping",
+      "operator": ">=",
+      "value": 300.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 72,
+        "quote": "A minimum of 300 mm clearance shall be provided between the top of tray & beams, cold piping",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "minimum clearance from hot piping or object",
+      "operator": ">=",
+      "value": 500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 72,
+        "quote": "500 mm clearance for hot piping / object to facilitate installation of cables in tray",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "cable tag interval on straight run",
+      "operator": "<=",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "m",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "at interval of 30 M on straight run of cable",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "cable bending radius",
+      "operator": ">=",
+      "value": null,
+      "value_max": null,
+      "value_text": "not less than manufacturer recommended minimum",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "care shall be taken so that actually binding radius of each cable is not less than the one recommended by the cable manufacturer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "voltage separation of cables in same tray",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cables with different voltage shall not be installed in the same cable tray",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "The contractor shall not installs cables with different voltage in the same cable tray.",
+        "verified": false
+      }
+    }
+  ]
+}

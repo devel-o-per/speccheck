@@ -1,0 +1,166 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "busduct enclosure protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP55",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "Bus Trunking enclosure shall be made of 1.6mm thick G.I., IP55 for Indoor application",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "busduct insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class-F",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "multi layer insultaion of Class-F",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "busduct temperature rise compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 60439-1 & 60439-2",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "Temperature rise as per IEC 60439-I & 60439-2",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "busduct rated current",
+      "operator": "==",
+      "value": 5000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "5000A Indoor type (IP68) (Straight Length )",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "busduct busbar material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Aluminium",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "Sandwich 4 pole bus trunking (3 Ph 4 W system ) of Aluminium busbars",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "busduct system phases and wires",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "3 Ph 4 W",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "4 pole bus trunking (3 Ph 4 W system )",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "busduct number of poles",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "poles",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "Sandwich 4 pole bus trunking",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "busduct enclosure material thickness",
+      "operator": "==",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "Bus Trunking enclosure shall be made of 1.6mm thick G.I.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "busduct earth housing",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "with 50 % integral G. I. housing earth",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "dg set load trial duration",
+      "operator": "==",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 91,
+        "quote": "Load testing of assembled DG Set at our manufactures works for load trial of 12 Hours",
+        "verified": false
+      }
+    }
+  ]
+}

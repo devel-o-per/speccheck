@@ -1,0 +1,86 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "number of distribution transformers",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 43,
+        "quote": "2 no. of 11/0.4kV 2.5MVA distribution transformers OCTC shall be controlled by Low",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "distribution transformer rating",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 43,
+        "quote": "2 no. of 11/0.4kV 2.5MVA distribution transformers OCTC shall be controlled by Low",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "LT busduct current rating",
+      "operator": "==",
+      "value": 4000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 43,
+        "quote": "4000A LT busduct from distribution transformers to LT panels.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "primary voltage",
+      "operator": "==",
+      "value": 11.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 43,
+        "quote": "Construction of new 11/0.433 kV substation with 2x2500 KVA transformers",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "secondary voltage",
+      "operator": "==",
+      "value": 0.433,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 43,
+        "quote": "Construction of new 11/0.433 kV substation with 2x2500 KVA transformers",
+        "verified": false
+      }
+    }
+  ]
+}

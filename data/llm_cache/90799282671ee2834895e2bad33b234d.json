@@ -1,0 +1,202 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "C60D6R",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "rs-485 communication port count",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Control provides one RS-485 port which can be used",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable outputs count",
+      "value": 6.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Control includes 6 configurable outputs which can be",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emissions certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "EN 50081-1,2",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "EN 50081-1,2 residential/light industrial emissions or",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "immunity certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "EN 50082-1,2",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "EN 50082-1,2 residential/light industrial or industrial",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dc supply surge voltage test standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 7637-2, level 2",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "ISO 7637-2, level 2; DC supply surge voltage test.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "manufacturing quality standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 9001",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Power Start control and generator sets are designed",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard warranty",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "year",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "All components and subsystems are covered by an",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional extended warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "available",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Other optional and extended factory warranties and",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "length",
+      "value": 2277.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "width",
+      "value": 1038.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "height",
+      "value": 1937.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dry weight",
+      "value": 1490.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "wet weight",
+      "value": 2000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "lifting points",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": "Four point chassis lifting arrangement",
+      "unit": "point",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 10,
+        "quote": "Four point chassis lifting arrangement ensures the safe",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "design standard compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 10,
+        "quote": "This generator set has been designed to comply with ISO 8528 regulation.",
+        "verified": false
+      }
+    }
+  ]
+}

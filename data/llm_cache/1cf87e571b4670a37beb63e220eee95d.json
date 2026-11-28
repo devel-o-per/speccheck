@@ -1,0 +1,277 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "reason": "Standby rating is 60 kW, which equals the required 60 kW output.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the fuel type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the number of generator units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions chassis lifting and drag bars but not a permanent trailer assembly for mobile use.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a sub-base is included; the set is described with a set-mounted radiator and chassis.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the fuel tank capacity in gallons; only optional 12hrs and 24hrs tank runtimes are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes the enclosure as level 2 sound-attenuated or weatherproof.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the output cabling type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes portable cabling disconnect connectors; only quick connector Powersafe boxes are listed as options without cam-lock detail.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "EPA Tier 3",
+      "product_unit": null,
+      "reason": "Product is listed as EPA Tier 3, which is an emissions standard but not the USEPA NSPS 40 CFR Part 60 Subpart IIII citation.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a site ambient air temperature range; only the control operating range and radiator rating at 55 \u00baC are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a site elevation capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        47,
+        48,
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12hrs. dual wall fuel tank; 24hrs. single wall fuel tank; 24hrs. dual wall fuel tank",
+      "product_unit": null,
+      "reason": "Product lists optional 12hrs and 24hrs fuel tanks, which addresses a fuel storage tank being offered only as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        0,
+        2
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "reason": "Product gives standby and prime ratings but does not state a minimum continuous standby rating basis.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact cites UL 2200 certification.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "208/120",
+      "product_unit": null,
+      "reason": "Product lists 208/120 among 60 Hz available voltages, but notes some voltages may not be available on all models.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "A (U), B (V), C (W)",
+      "product_unit": null,
+      "reason": "No product fact explicitly states three phases for this set; phase rotation A, B, C is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the number of wires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50 Hz or 60 Hz",
+      "product_unit": null,
+      "reason": "Product is rated for 60 Hz frequency configuration.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 cycle, in-line, turbocharged after-cooled",
+      "product_unit": null,
+      "reason": "Engine is a 4 cycle design.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Isochronous for 60 Hz",
+      "product_unit": null,
+      "reason": "Frequency regulation is isochronous for 60 Hz, but no governor speed control percentage is stated for steady state.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the oil cooler type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a double wall sub-base day tank; only optional fuel tanks are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a leak detection alarm for the day tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        103
+      ],
+      "product_value": 30.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "No product fact states a low fuel level warning setpoint of 50%; the default shown is 30%.",
+      "judgement": "deviates"
+    }
+  ]
+}

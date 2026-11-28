@@ -1,0 +1,475 @@
+{
+  "manufacturer": "ABB",
+  "model_number": "Tmax Link",
+  "equipment_type": "switchboard",
+  "facts": [
+    {
+      "parameter": "certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL891",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Certification UL891",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "rated operated voltages",
+      "value": null,
+      "value_max": null,
+      "value_text": "240Vac|480Vac|600Vac",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Rated Operated Voltages 240Vac, 480Vac, 600Vac",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "frequency",
+      "value": null,
+      "value_max": null,
+      "value_text": "50 Hz|60 Hz",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Frequency 50 Hz, 60 Hz",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "system phases",
+      "value": null,
+      "value_max": null,
+      "value_text": "3 phases, 3 wires|3 phases, 4 wires (100% neutral)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "3 phases, 3 wires",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "short circuit current",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": "up to 200ka",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Short Circuit Current up to 200ka",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dielectric test voltage",
+      "value": 2.2,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV RMS",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Dielectric Test Voltage 2.2kV RMS",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "rated horizontal bus",
+      "value": 5000.0,
+      "value_max": null,
+      "value_text": "up to 5000A",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Rated Horizontal Bus up to 5000A",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "distribution bus tin plated aluminum",
+      "value": 1600.0,
+      "value_max": null,
+      "value_text": "up to 1600A",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Tin Plated Aluminum up to 1600A",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "distribution bus silver/tin plated copper",
+      "value": 2000.0,
+      "value_max": null,
+      "value_text": "up to 2000A",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Silver/Tin Plated Copper up to 2000A",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "connection options",
+      "value": null,
+      "value_max": null,
+      "value_text": "MCB|MLO|THROUGH BUS",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Connection Options MCB, MLO, THROUGH BUS",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "interior height",
+      "value": 68.75,
+      "value_max": null,
+      "value_text": "up to 68.75\"",
+      "unit": "in",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Interior Height up to 68.75\"",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "hole spacing",
+      "value": null,
+      "value_max": null,
+      "value_text": "1.25\"|1.38\"",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Hole Spacing 1.25\", 1.38\"",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "minimum width",
+      "value": 32.0,
+      "value_max": null,
+      "value_text": "32\" (38\"w/T5 400A dual mounted)",
+      "unit": "in",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "Minimum Width 32\" (38\"w/T5 400A dual mounted)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T1 100A dual N TM 3-pole UL 489 interrupting capacity 240V",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": "50kA(1)",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T1 100A Dual N TM 3 100% 50kA(1) 22kA(1) \u2014 10kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T1 100A dual N TM 3-pole UL 489 interrupting capacity 480V",
+      "value": 22.0,
+      "value_max": null,
+      "value_text": "22kA(1)",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T1 100A Dual N TM 3 100% 50kA(1) 22kA(1) \u2014 10kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T1 100A dual N TM 3-pole UL 489 interrupting capacity 600/347V",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": "10kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T1 100A Dual N TM 3 100% 50kA(1) 22kA(1) \u2014 10kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T2 100A dual H TM/ELT 3-pole UL 489 interrupting capacity 240V",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": "150kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T2 100A Dual H TM/ELT 3 100% 150kA 65kA \u2014 \u2014",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T2 100A dual H TM/ELT 3-pole UL 489 interrupting capacity 480V",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": "65kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T2 100A Dual H TM/ELT 3 100% 150kA 65kA \u2014 \u2014",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T3 225A dual S TM 3-pole UL 489 interrupting capacity 240V",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": "65kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T3 225A Dual S TM 3 100% 65kA 35kA \u2014 10kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T3 225A dual S TM 3-pole UL 489 interrupting capacity 480V",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": "35kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T3 225A Dual S TM 3 100% 65kA 35kA \u2014 10kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T3 225A dual S TM 3-pole UL 489 interrupting capacity 600/347V",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": "10kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T3 225A Dual S TM 3 100% 65kA 35kA \u2014 10kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T4 250A single/dual V TM/ELT 3-pole UL 489 interrupting capacity 240V",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": "200kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T4 250A Single/Dual V TM/ELT 3 100% 200kA 150kA 100kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T4 250A single/dual V TM/ELT 3-pole UL 489 interrupting capacity 480V",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": "150kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T4 250A Single/Dual V TM/ELT 3 100% 200kA 150kA 100kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T4 250A single/dual V TM/ELT 3-pole UL 489 interrupting capacity 600V",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": "100kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T4 250A Single/Dual V TM/ELT 3 100% 200kA 150kA 100kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T5 400A single/dual V TM/ELT 3-pole UL 489 interrupting capacity 240V",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": "200kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T5 400A Single/Dual V TM/ELT 3 100% 200kA 150kA 100kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T5 400A single/dual V TM/ELT 3-pole UL 489 interrupting capacity 480V",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": "150kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T5 400A Single/Dual V TM/ELT 3 100% 200kA 150kA 100kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T5 400A single/dual V TM/ELT 3-pole UL 489 interrupting capacity 600V",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": "100kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T5 400A Single/Dual V TM/ELT 3 100% 200kA 150kA 100kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T6 600A single L TM/ELT 3-pole UL 489 interrupting capacity 240V",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": "200kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T6 600A Single L TM/ELT 3 100% 200kA 100kA 42kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T6 600A single L TM/ELT 3-pole UL 489 interrupting capacity 480V",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": "100kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T6 600A Single L TM/ELT 3 100% 200kA 100kA 42kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T6 600A single L TM/ELT 3-pole UL 489 interrupting capacity 600V",
+      "value": 42.0,
+      "value_max": null,
+      "value_text": "42kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T6 600A Single L TM/ELT 3 100% 200kA 100kA 42kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T6 800A single L TM/ELT 3-pole UL 489 interrupting capacity 240V",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": "200kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T6 800A Single L TM/ELT 3 100% 200kA 100kA 42kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T6 800A single L TM/ELT 3-pole UL 489 interrupting capacity 480V",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": "100kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T6 800A Single L TM/ELT 3 100% 200kA 100kA 42kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T6 800A single L TM/ELT 3-pole UL 489 interrupting capacity 600V",
+      "value": 42.0,
+      "value_max": null,
+      "value_text": "42kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T6 800A Single L TM/ELT 3 100% 200kA 100kA 42kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T7 1200A single L ELT 3-pole UL 489 interrupting capacity 240V",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": "150kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T7 1200A Single L ELT 3 100% 150kA 100kA 65kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T7 1200A single L ELT 3-pole UL 489 interrupting capacity 480V",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": "100kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T7 1200A single L ELT 3 100% 150kA 100kA 65kA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "T7 1200A single L ELT 3-pole UL 489 interrupting capacity 600V",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": "65kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_switchboard_abb_tmaxlink.pdf",
+        "page": 2,
+        "quote": "T7 1200A single L ELT 3 100% 150kA 100kA 65kA",
+        "verified": false
+      }
+    }
+  ]
+}

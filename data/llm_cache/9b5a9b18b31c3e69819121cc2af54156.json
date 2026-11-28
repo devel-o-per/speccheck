@@ -1,0 +1,470 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "gland plate minimum thickness",
+      "operator": ">=",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "Gland plate shall be minimum 4 mm thick.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "bus connections continuous rating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "same continuous rating as associated switchgear bus",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "All connecting bus work shall have the same continuous rating as associated switchgear bus",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "ground bus rating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "rated to carry maximum fault current",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "A ground bus, rated to carry maximum fault current, shall external full length",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "nameplate material thickness",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "The material shall be lamicoid or approved equal, 3mm thick with white letter",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "nameplate size for instrument device",
+      "operator": ">=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": "20 x 75 mm",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "Nameplate size shall be minimum 20 x 75 mm for instrument device",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "nameplate size for panels",
+      "operator": ">=",
+      "value": 40.0,
+      "value_max": null,
+      "value_text": "40 x 150mm",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "40 x 150mm for panels",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "space heater control",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "thermostat controlled space heater in each vertical section",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "Each vertical section shall be provided with thermostat controlled space heater",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "plug socket rating",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "5A, 3 pin plug socket.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "auxiliary AC supply",
+      "operator": "==",
+      "value": 240.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "a reliable 240V, 1 Ph. AC bus shall be obtained using auto changeover scheme",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "control DC supply voltage",
+      "operator": "==",
+      "value": 110.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V DC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "convert the 250V AC supply to 110V DC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "incoming supply isolating switch for AC",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "2-pole, single throw",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "2-pole, single throw for A.C. & 2-pole, double throw for D.C.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "incoming supply isolating switch for DC",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "2-pole, double throw",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "2-pole, single throw for A.C. & 2-pole, double throw for D.C.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "finish color",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "light gray (IS shade # 631)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "finished in light gray ( IS shade # 631 ) with two coats of synthetic",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "spare parts supply period",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "years",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "list of recommended spare parts for three (3) years satisfactory",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "circuit breaker type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Microprocessor release air circuit breaker",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Type - Microprocessor release air - circuit breaker",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "circuit breaker rated voltage",
+      "operator": "==",
+      "value": 433.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Rated voltage - 433 Volts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "circuit breaker rated frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Rated frequency - 50 Hz",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "rated current for incomer and bus coupler",
+      "operator": "==",
+      "value": 4000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Rated current for incomer and bus coupler -",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "ultimate short circuit breaking capacity for incomer and bus coupler",
+      "operator": "==",
+      "value": 70.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "4000A ( Icu=Icf=1sec 70 kA)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "rated current for outgoings",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "2500|1600|800",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "2500/1600/800A(Icu=Icf=1sec 50 kA)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "ultimate short circuit breaking capacity for outgoings",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "2500/1600/800A(Icu=Icf=1sec 50 kA)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "number of poles",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "No. of pole - 3",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "trip/close coil auxiliary voltage",
+      "operator": "==",
+      "value": 110.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V DC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Aux. Voltage for trip/close coil - 110 V DC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "spring charging motor voltage",
+      "operator": "==",
+      "value": 240.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V AC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Motor for spring charging Voltage- 240 V AC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "protection unit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Equivalent to SR-18G with fault indication & thermal masonry",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Protection unit - Equivalent to SR-18G with fault",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "bus duct enclosure degree of protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP 55",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "conforming to degree of protection of IP 55.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "bus duct enclosure material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "sheet steel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "Bus duct enclosure shall be of sheet steel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "bus duct cooling",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "self-cooled, no blower or forced ventilation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "The bus ducts shall be self-cooled and shall not be equipped with blower or any other type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "bus duct type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "non-phase segregated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "The LT bus duct shall be non-phase segregated enclosure type.",
+        "verified": false
+      }
+    }
+  ]
+}

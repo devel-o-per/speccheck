@@ -1,0 +1,280 @@
+{
+  "matches": [
+    {
+      "req_id": "R126",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state any additional engine power or overload margin for governing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give standby rating only; no statement of continuous (COP) rating basis.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention the installation location.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts cite ISO 3046, IS 13018, IS/IEC 60034-1, BS 5000, IS 1460 and ISO 8528 but not the CPWD specification.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state acoustic enclosure lining material or make.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": "1500 RPM",
+      "product_unit": "RPM",
+      "reason": "Product engine rated speed is printed as 1500 RPM.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the method of starting; only an optional air starter is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R133",
+      "fact_ids": [
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Turbocharged - LTA Aftercooled",
+      "product_unit": null,
+      "reason": "Product engine aspiration is printed as Turbocharged - LTA Aftercooled.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state CPCB emission compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [
+        33
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": "Standby Power Rating kVA 2250 2500",
+      "product_unit": "kVA",
+      "reason": "Standby rating is printed as 2250 kVA; prime rating is not stated.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [
+        33,
+        35
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": "Standby Power Rating kVA 2250 2500; Power Factor 0.8 (lag)",
+      "product_unit": "kVA",
+      "reason": "Product facts give kVA ratings and 0.8 power factor but no kW output at 0.8 pf is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state alternator efficiency at full load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Product alternator insulation class is printed as Class H, but rotor insulation class is not separately stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R139",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Standard alternator enclosure is printed as IP 23.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state noise level at one metre.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state running hours or fuel tank autonomy; only the 990 ltrs tank capacity is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins",
+      "product_unit": null,
+      "reason": "Submitted manufacturer Cummins is in the acceptable list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [
+        55
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford-LT",
+      "product_unit": null,
+      "reason": "Submitted alternator make Stamford-LT is in the acceptable list (Stamford).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [
+        22,
+        66
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 /IS 13018",
+      "product_unit": null,
+      "reason": "Product cites ISO 3046 and IS 13018 standards, matching the listed ISO 3046 Chapter 1 option.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R145",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state single step block load capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state alternator efficiency value at full load and 0.8 pf.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R147",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Alternator standard enclosure is printed as IP 23.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R148",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Alternator insulation is printed as Class H.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50Hz",
+      "product_unit": "Hz",
+      "reason": "Product facts do not state rated frequency variation; only output frequency 50Hz is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R150",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state permissible overload or its duration.",
+      "judgement": "missing"
+    }
+  ]
+}

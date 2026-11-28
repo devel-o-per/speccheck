@@ -1,0 +1,406 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "number of DG sets",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "SUPPLY & INSTALLATION OF 1 NOS OF 2250 KVA",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rating basis",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "prime",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "having Prime Power Rating of 2250",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "prime power rating",
+      "operator": "==",
+      "value": 2250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "having Prime Power Rating of 2250",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "rated voltage",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "volts",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "KVA, 415 volts at 1500 RPM, 0.8 lagging power",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "rated speed",
+      "operator": "==",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "RPM",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "KVA, 415 volts at 1500 RPM, 0.8 lagging power",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "power factor",
+      "operator": "==",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "lagging",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "0.8 lagging power factor at 415 V suitable for 50 Hz",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "suitable for 50 Hz, 3 phase system",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "suitable for 50 Hz, 3 phase system",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "load factor",
+      "operator": "==",
+      "value": 0.85,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "for 0.85 Load Factor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "engine cycle",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "4 stroke",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "Diesel engine 4",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "engine cooling",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "radiator cooled",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "Diesel engine 4",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "engine starting",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "electric start",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "electric start, of suitable BHP",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "engine overload capability",
+      "operator": "present",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": "10% over loading for one hour after 12 hours of continuous operation",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "capable of taking 10% over loading for one hour after 12 hours",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "engine standard",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "BS 5514|BS 649|IS 10000",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "conforming to BS 5514, BS 649, IS 10000",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "site conditions (temperature)",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "50 Degree C, 95% RH & at 1000 Meter MSL",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "at 50 Degree C, 95% RH & at 1000 Meter MSL",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "alternator rated apparent power",
+      "operator": "==",
+      "value": 2250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "Synchronous alternator rated at 2250",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "alternator enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "SPDP",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "The alternator shall be having SPDP enclosure",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "alternator construction",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "brushless, continuous duty, self-excited, self-regulated through AVR",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "brushless, continuous duty, self-excited and self-regulated through AVR",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "alternator standard",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS: 4722|BS 2613",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "conforming to IS: 4722/BS 2613",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "alternator insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "class-H",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "with class- H insulation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "fuel tank capacity",
+      "operator": "==",
+      "value": 990.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Ltrs",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "Fuel tank 990 Ltrs. (Outside Enclosure)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "batteries",
+      "operator": "==",
+      "value": 7.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Leads",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "Batteries 7 Leads.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "acoustic enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Supply and Installation of Acoustic Enclosure for 2250 KVA DG Set",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 88,
+        "quote": "Supply and Installation of Acoustic Enclosure for",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "exhaust chimney height",
+      "operator": "==",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "meteres",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "Chimey height 30 meteres as per Local pollution",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "exhaust pipe standard",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 3589",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "MS pipe B class IS 3589 of suitable diameter",
+        "verified": false
+      }
+    }
+  ]
+}

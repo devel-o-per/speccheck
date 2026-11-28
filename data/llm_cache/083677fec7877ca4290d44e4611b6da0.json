@@ -1,0 +1,22 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "acceptable manufacturer/model",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bobcat PG70|Generac MDG75DF4|Cummins C60D6C|Atlas Copco QAS-70|Multiquip DCA85US",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "A. Subject to compliance with the Contract Documents, the following manufacturers are acceptable:",
+        "verified": false
+      }
+    }
+  ]
+}

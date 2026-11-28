@@ -1,0 +1,124 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        24,
+        179,
+        178
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "nameplate listed; oil and weight given only for 3000/3750/5000 kVA units",
+      "product_unit": null,
+      "reason": "Product facts only give gallons of oil and weight for specific 3000, 3750 and 5000 kVA units, not a nameplate content statement; the nameplate is listed but its content is not specified.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No guarantee period is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three-phase",
+      "product_unit": null,
+      "reason": "Product is a three-phase pad-mounted transformer, which is one of the allowed phase counts.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 45.0,
+      "product_value_max": 10000.0,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Product kVA range is 45-10000 kVA, which does not include 37.5 kVA.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4160 Grd. Y/2400 through 43,800 GY/25,300",
+      "product_unit": null,
+      "reason": "Primary voltage range starts at 4160 Grd. Y/2400 and does not state 12470GrdY/7200 V; the range is not shown to include it.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "All voltages through 15 kV class",
+      "product_unit": null,
+      "reason": "Low voltage rating is stated only as all voltages through 15 kV class, which covers 240/120 V but is not an explicit 240/120 V rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a cooling class (ONAN, ONAF, KNAN/KNAF or LNAN/LNAF).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "degrees C",
+      "reason": "Standard temperature rise is 65 \u00b0C, which matches one allowed value; 55 \u00b0C and 75 \u00b0C are optional.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        17,
+        48
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "mineral oil or Envirotemp FR3",
+      "product_unit": null,
+      "reason": "Standard fluid is mineral oil or Envirotemp FR3 (less flammable natural ester), both allowed options in the list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [
+        156,
+        160
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "175 W at 75 C ref temp (55 C rise); 190 W at 85 C ref temp (65 C rise) for 75 kVA",
+      "product_unit": "W",
+      "reason": "No-load loss is only given for 75 kVA units (175 W or 190 W) and larger units, not a 45 W quoted value.",
+      "judgement": "deviates"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        25,
+        52
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Brushless, single bearing, revolving field; PMG (optional)",
+      "product_unit": null,
+      "reason": "Product is brushless revolving field with single bearing, but no fact states 4-pole or drip-proof permanent magnet design; permanent magnet only appears as an optional PMG.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data states design to ISO 8528, not conformance to NEMA MG 1.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "low waveform distortion with non-linear loads",
+      "product_unit": null,
+      "reason": "Product states low waveform distortion with non-linear loads but gives no percentage non-linear load capability.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency value is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No instantaneous voltage dip value is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        29
+      ],
+      "product_value": 163.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00baC",
+      "reason": "Product standard temperature rise is 163 \u00baC for standby, which exceeds the 130 degree limit.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives insulation class H but does not state epoxy impregnation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No oil cooler type is stated; product lists a standard integral set-mounted radiator cooling system only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "turbocharged after-cooled",
+      "product_unit": null,
+      "reason": "Product is a 4 cycle turbocharged after-cooled engine, not naturally aspirated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No engine-mounted instruments are listed in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No auxiliary contacts rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No silencer type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Single bearing, flexible disc coupling",
+      "product_unit": null,
+      "reason": "No drive coupling type is stated; only alternator flexible disc coupling is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct drive centrifugal fan",
+      "product_unit": null,
+      "reason": "Product has direct drive centrifugal fan cooling, which is not explicitly self-ventilating with a suitable blower.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Circuit breaker (4 Pole), optional",
+      "product_unit": null,
+      "reason": "No generator-mounted main circuit breaker type is stated; only an optional 4 pole circuit breaker is listed without molded case or solid state detail.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product control is microprocessor-based; no voltage regulator type of SCR is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 0.63,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product voltage regulation is \u00b10.63%, which complies with the 2% maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Random voltage variation is \u00b10.50%, which meets the 0.5% maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No kVA load sharing unbalance value is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No voltage level control range is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No volts per hertz regulator type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sound attenuating enclosure type is stated; only enclosure dimensions are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        89
+      ],
+      "product_value": 3600.0,
+      "product_value_max": 3600.0,
+      "product_value_text": null,
+      "product_unit": "sec",
+      "reason": "Product cooldown time delay range is 0-3600 sec, which is 0-60 minutes, not 0-15 minutes.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No low engine water temperature alarm threshold is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

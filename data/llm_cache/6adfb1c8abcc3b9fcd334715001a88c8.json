@@ -1,0 +1,198 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "permissible overload",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "10% for 1 Hr in any 12 Hrs operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 77,
+        "quote": "10% for 1 Hr",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "day tank capacity",
+      "operator": "==",
+      "value": 990.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "L",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "DAY TANK ( 990 L Capacity )",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "day tank design and construction standard",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS: 10987:1992",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "IS: 10987:1992 and the other complimentary and reference standards stated there in.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "HSD tank minimum wall thickness",
+      "operator": ">=",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "shall be of min 3 mm thick M S construction",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "fuel storage maximum temperature",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "suitable for storage of fuel upto a maximum temperature of 50 Deg C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "day tank design pressure",
+      "operator": "==",
+      "value": 0.05,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MPa",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "The tank shall be designed for a pressure of 0.05 MPA when full of water.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "minimum corrosion allowance",
+      "operator": ">=",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "Minimum corrosion allowance of 1.5 mm shall be considered.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "manhole diameter",
+      "operator": ">=",
+      "value": 550.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "550 mm dia manhole with cover and locking arrangement.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "day tank included components",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Filling point and Drain off point|Dip Connection|Vent pipe|Over flow pipe|Drain-pipe|Continuous Level gauge with dial type indicator|High /Low level sensors|Lifting lugs|Spill tray|Metal Support structure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "The following accessories shall be part of the tank:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "fuel piping minimum diameter",
+      "operator": ">=",
+      "value": 25.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "All fuel piping shall be minimum 25mm dia M.S Class B",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "flange rating",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ASA-Class 150",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "Flanges shall conform to ASA-Class 150",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "chimney design code",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 6533",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "Design code : IS 6533",
+        "verified": false
+      }
+    }
+  ]
+}

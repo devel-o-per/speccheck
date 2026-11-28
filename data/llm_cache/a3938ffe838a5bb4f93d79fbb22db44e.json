@@ -1,0 +1,22 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "other",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "classification society additional requirements",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 53,
+        "quote": "the additional requirements of the classification society shall be observed",
+        "verified": false
+      }
+    }
+  ]
+}

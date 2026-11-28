@@ -1,0 +1,197 @@
+{
+  "matches": [
+    {
+      "req_id": "R201",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product lists alternator enclosure only as standard IP 23, not SPDP; NEMA/IP types are not SPDP, so this is partial at best.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R202",
+      "fact_ids": [
+        10,
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford brushless alternator; separately excited, self-regulated; PMG based brushless",
+      "product_unit": null,
+      "reason": "Facts show Stamford brushless alternator, separately excited and self-regulated, which matches the construction wording (brushless, self-regulated), though 'continuous duty' and 'self-excited' are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R203",
+      "fact_ids": [
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1 | BS 5000 | IS 1460 | ISO 8528",
+      "product_unit": null,
+      "reason": "Product lists alternator standards as IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528, not IS 4722 or BS 2613.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R204",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Alternator insulation is Class H per the printed specification, matching class-H.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "ltrs",
+      "reason": "Product fuel tank capacity is 990 litres, matching 990 Ltrs.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R206",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "batteries with connecting leads and terminals",
+      "product_unit": null,
+      "reason": "Product lists batteries with connecting leads and terminals but does not state a count of 7 leads.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R207",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No exhaust chimney height is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R208",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No exhaust pipe standard is stated in the product data; only ISO 3046 and IS 13018 are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R209",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus trunking data is included in the generator product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R210",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus trunking enclosure material thickness is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R211",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus trunking insulation class is stated; the Class H and Class F facts refer to the alternator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R212",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus trunking system configuration is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R213",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus trunking busbar material is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R214",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus trunking integral earth value is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R215",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct current rating is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R216",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct enclosure protection is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R217",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel piping material is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No ball valve size is stated in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

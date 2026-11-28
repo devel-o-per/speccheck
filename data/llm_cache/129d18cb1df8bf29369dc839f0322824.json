@@ -1,0 +1,38 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "engine make",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "CUMMINS|CATERPILLAR|MTU|PERKINS",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 69,
+        "quote": "1. ENGINE : CUMMINS / CATERPILLAR / MTU / PERKINS",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "alternator make",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "STAMFORD|LEROYSOMER|DPS|KIRLOSKAR",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 69,
+        "quote": "2. ALTERNATOR : STAMFORD/LEROYSOMER DPS/KIRLOSKAR",
+        "verified": false
+      }
+    }
+  ]
+}

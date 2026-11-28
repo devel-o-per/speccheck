@@ -1,0 +1,276 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives the voltage variation limit; only voltage regulation facts exist (F57 \u00b10.5% is a regulation figure, not voltage variation).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states overload capability of 10% for one hour in every 12 hours.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a frequency variation or regulation value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Seperately excited, self-regulated",
+      "product_unit": null,
+      "reason": "Product alternator is separately excited, self-regulated, matching the required separately excited excitation.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Product uses an integrated digital electronic voltage regulator, which is an electronic AVR.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        14,
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Re-greasable deep groove Single bearing",
+      "product_unit": null,
+      "reason": "Product has a single re-greasable deep groove bearing (anti-friction, grease lubricated); a double bearing is only offered as an option.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data cites efficiency declaration standard IS 4889/BS 269 nowhere; only conformance standards IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528 are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives standby output ratings but no statement about delivering rating at actual site conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "RTD/BTD (without scanner)",
+      "product_unit": null,
+      "reason": "Product includes space heaters with RTD/BTD (without scanner), matching the RTD and BTD requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [
+        10,
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford brushless alternator; Seperately excited, self-regulated",
+      "product_unit": null,
+      "reason": "Product alternator is brushless and separately excited, self-regulated; static excitation facility is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        57
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 0.5%",
+      "product_unit": "%",
+      "reason": "Only a voltage regulation figure of \u00b10.5% is given, which is within the 1% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a voltage dip value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency value at full load and 0.8 PF is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [
+        64
+      ],
+      "product_value": 2.0,
+      "product_value_max": null,
+      "product_value_text": "Better than 2%",
+      "product_unit": "%",
+      "reason": "Product states total harmonic factor better than 2%, which is within the 3% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a short-time overload capability of 50% for 15 seconds.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives the space heater terminal supply voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives control panel sheet steel thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives the synchronizing panel degree of protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a synchronizing panel standard; IS 2147 is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives control wiring conductor size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives control wiring voltage grade.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes the painting process.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [
+        20,
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Batteries with connecting leads and terminals; Battery charger (optional AMF control panel)",
+      "product_unit": null,
+      "reason": "Product includes batteries with connecting leads and terminals, but no battery charger is listed as standard; the battery charger appears only as part of an optional AMF control panel.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [
+        31,
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic voltage regulator; Integrated digital electronic isochronous governor",
+      "product_unit": null,
+      "reason": "Product includes an integrated digital electronic voltage regulator and isochronous governor, providing excitation and voltage regulation equipment.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a low voltage monitor setting range.",
+      "judgement": "missing"
+    }
+  ]
+}

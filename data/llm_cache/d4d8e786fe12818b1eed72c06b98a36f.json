@@ -1,0 +1,207 @@
+{
+  "matches": [
+    {
+      "req_id": "R276",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Submitted manufacturer is IEM, which is not in the approved CT/PT list (Kappa, AE, Matrix); no CT/PT facts given.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R277",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Submitted manufacturer IEM is not in the approved digital meter list and no meter facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R278",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved indicating lamp manufacturers and no lamp facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R279",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved power capacitor manufacturers and no capacitor facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R280",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved automatic power factor correction relay manufacturers and no relay facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R281",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not address battery type; no battery facts are provided.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R282",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved battery manufacturers and no battery facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R283",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved battery charger manufacturers and no charger facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R284",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved UPS manufacturers and no UPS facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R285",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved AMF panel manufacturers and no AMF panel facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R286",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved HT panel manufacturers and the product is a switchboard with no HT panel facts.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R287",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved bus duct manufacturers and no bus duct facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved bus trunking manufacturers and no bus trunking facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R289",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved HT/LT transformer manufacturers and no transformer facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R290",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IEM is not among the approved HT SF-6 circuit breaker/VCB manufacturers and no such facts are provided.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data contains no statement about compliance with CPWD or B.I.S. specifications; F12 only cites UL/cUL listing and ANSI/IEEE/NEMA standards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R292",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not address conformance to approved manufacturer specifications; the manufacturer model is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R293",
+      "fact_ids": [
+        4,
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give enclosure types, seismic and salt spray testing but do not state suitability for the site's environmental conditions.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention BIS certification marks or material certification.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state that materials are new and of good quality.",
+      "judgement": "missing"
+    }
+  ]
+}

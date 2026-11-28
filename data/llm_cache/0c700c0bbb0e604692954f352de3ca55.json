@@ -1,0 +1,262 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "generator output power",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "procurement and installation of a new 60 kW, diesel-fueled generator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "fuel type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "diesel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "60 kW, diesel-fueled generator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "number of generator units",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "procurement and installation of a new 60 kW, diesel-fueled generator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "mounting",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "permanent trailer assembly for mobile use",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "mounted on a permanent trailer assembly for mobile use",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "included sub-base",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sub-base",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "The generator shall be provided with a sub-base, 100-gallon fuel tank",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "fuel tank capacity",
+      "operator": "==",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "gallon",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "a sub-base, 100-gallon fuel tank",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "enclosure type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "level 2 sound-attenuated, weatherproof enclosure suitable for outdoor installation and operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "a level 2 sound-attenuated, weatherproof enclosure suitable for outdoor installation and operation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "output cabling type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Type DLO (Diesel Locomotive Cable) conductors rated for the generator's full load output",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "consisting of appropriately sized Type DLO (Diesel Locomotive Cable) conductors rated for the generator\u2019s full load output",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "load bank test duration",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hour",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "Independent testing agency shall provide a 4-hour load bank test at full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "load bank test load",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "full load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "provide a 4-hour load bank test at full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "disconnect method in portable cabling",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "inline cam-lock (single-pole) connectors rated for the system voltage and current",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "Inline cam-lock (single-pole) connectors rated for the system voltage and current.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "compliance with EPA standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "40 CFR Part 60, Subpart IIII",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "40 CFR Part 60, Subpart IIII, Protection of Environment, Standards of Performance for",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "site ambient air temperature",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 100.0,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Ambient Air Temperature",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "site elevation",
+      "operator": "==",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "feet above sea level",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "Site Elevation: 35 feet above sea level.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "spare parts coverage",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "spare parts and extra materials sufficient for one year of operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "Furnish spare parts and extra materials sufficient for one year of operation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "fuel storage tank capacity",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fuel storage tank",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 2,
+        "quote": "fuel storage tank capacity, and other pertinent data.",
+        "verified": false
+      }
+    }
+  ]
+}

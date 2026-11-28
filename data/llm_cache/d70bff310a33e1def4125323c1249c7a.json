@@ -1,0 +1,273 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact mentions day tank leak detection or remote leak alarm contacts."
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Battery type (lead acid) is not stated; only capacity, alternator and voltage are given."
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battery charger",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "A battery charger is offered as an option but its output current is not stated, so the 1/20th of ampere-hour check cannot be made."
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Insulation system is Class H, matching the required Class H."
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        25,
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Brushless, single bearing, revolving field; 2/3 pitch winding",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Brushless revolving field is stated, but no 4-pole or permanent magnet pilot exciter is printed (exciter is self-excited)."
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Number of poles is not stated in the product facts; only 4 cylinder engine is given."
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No statement of conformance to NEMA MG 1; the product cites ISO 8528 and BS/EN standards instead."
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 5.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "unclear",
+      "reason": "Product states THD of 5% with non-distorting balanced linear load, but no non-linear load capability is given."
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Generator minimum efficiency is not stated in the product facts."
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Instantaneous voltage dip at full load is not stated."
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Standby 50/60 Hz \u2013 163 \u00baC/27 \u00baC ambient",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Standard temperature rise is 163 \u00baC for standby, which exceeds the 130 degrees C maximum."
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No statement on stator and rotor epoxy impregnation."
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Oil cooler type is not stated; only the standard cooling system (radiator) is given."
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 cycle, in-line, turbocharged after-cooled",
+      "product_unit": null,
+      "judgement": "deviates",
+      "reason": "Product is turbocharged with after-cooling, not naturally aspirated."
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Engine-mounted instruments (gauges, run time meter, battery voltage meter) are not listed."
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Auxiliary contacts are not stated."
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Silencer type is not stated."
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Drive coupling is described only as alternator flexible disc coupling; no statement of a semiflexible driving flange for the engine."
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct drive centrifugal fan",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Alternator is cooled by a direct drive centrifugal fan, which is not clearly self-ventilating with a suitable blower."
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Generator-mounted main circuit breaker type is not stated; only an optional 4-pole circuit breaker is listed."
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Voltage regulator type (SCR) is not stated."
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 0.63,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Voltage regulation no load to full load is \u00b10.63%, within the 2% maximum."
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Random voltage variation is \u00b10.50%, within the 0.5% maximum."
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "kVA load sharing unbalance is not stated."
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Voltage level control range is not stated; only the 190-600 VAC configuration range is given."
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "three-phase",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "three-phase, 60-Hz, mineral-oil-immersed, self-cooled, compartmental-type, pad-mounted distribution transformer(s)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "frequency",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "three-phase, 60-Hz, mineral-oil-immersed",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "cooling type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "self-cooled, mineral-oil-immersed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "mineral-oil-immersed, self-cooled, compartmental-type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "maximum kVA rating",
+      "operator": "<=",
+      "value": 2500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "rated 2500kVA and smaller",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "high voltage rating",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.47GrdY/7.2",
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "suitable for use on a 12.47 Grounded Y/7.2kV electrical distribution system",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "transformer type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "loop feed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "Transformers shall be loop feed type unless otherwise specified",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "no-load losses reference temperature",
+      "operator": "==",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "No-load losses (core losses) shall be quoted in watts, referenced at 20\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "load losses reference temperature",
+      "operator": "==",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "Load losses (winding losses) shall be quoted in watts, referenced at 85\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "efficiency compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "meet DOE efficiency requirements (10 CFR Part 431)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "Transformers shall meet the efficiency requirements of the U.S. Department of Energy",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "efficiency at 75 kVA",
+      "operator": ">=",
+      "value": 99.03,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "75 12.47GrdY/7.2 208Y/120 636318 99.03%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "efficiency at 112.5 kVA",
+      "operator": ">=",
+      "value": 99.11,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "112.5 12.47GrdY/7.2 208Y/120 636516 99.11%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "efficiency at 150 kVA",
+      "operator": ">=",
+      "value": 99.16,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "150 12.47GrdY/7.2 208Y/120 636714 99.16%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "efficiency at 225 kVA",
+      "operator": ">=",
+      "value": 99.23,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "225 12.47GrdY/7.2 208Y/120 636912 99.23%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "efficiency at 300 kVA",
+      "operator": ">=",
+      "value": 99.27,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "300 12.47GrdY/7.2 208Y/120 637019 99.27%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "efficiency at 500 kVA",
+      "operator": ">=",
+      "value": 99.35,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "500 12.47GrdY/7.2 208Y/120 637217 99.35%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "efficiency at 750 kVA",
+      "operator": ">=",
+      "value": 99.4,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "750 12.47GrdY/7.2 208Y/120 637415 99.40%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "efficiency at 1000 kVA",
+      "operator": ">=",
+      "value": 99.43,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "1000 12.47GrdY/7.2 208Y/120 637605 99.43%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "efficiency at 1500 kVA",
+      "operator": ">=",
+      "value": 99.48,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "1500 12.47GrdY/7.2 480Y/277 637811 99.48%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "efficiency at 2000 kVA",
+      "operator": ">=",
+      "value": 99.51,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "2000 12.47GrdY/7.2 480Y/277 638017 99.51%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "efficiency at 2500 kVA",
+      "operator": ">=",
+      "value": 99.53,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "2500 12.47GrdY/7.2 480Y/277 638215 99.53%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "construction standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.34-2009|ANSI C57.12.28-2014",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "shall meet the construction and security requirements of ANSI C57.12.34-2009 and ANSI C57.12.28-2014",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "roof load capacity",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "approximately 500 pounds distributed load with 200 pound concentrated load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "support approximately 500 pounds of weight distributed over the entire top with a concentrated load of 200 pounds applied at any point",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "door hinge type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "side-hinged, swing open horizontally",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "Side-hinged to swing open horizontally. Top-hinged, clam-shell type doors are unacceptable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "bolts material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "stainless steel|bronze",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "Bolts shall be stainless steel or bronze",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "finish topcoat color",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "semi-gloss Munsell 7GY3.29/1.5, pad-mount green",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "The top coat color of paint shall be semi-gloss Munsell Number 7GY3.29/1.5, pad-mount green.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "finish components lead content",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "lead free",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "All finish components shall be leadfree.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "high-voltage bushing rating",
+      "operator": "==",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": "8.3/14.4kV 200A load-break bushing inserts",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "designed to accommodate 8.3/14.4kV 200A load-break bushings",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "high-voltage bushing wells standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEEE 386",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "high-voltage connectors shall be provided. The connectors shall consist of bushing wells conforming to IEEE 386",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "maximum width",
+      "operator": "<=",
+      "value": 5.8333,
+      "value_max": null,
+      "value_text": "5'-10\" for 75-500 kVA",
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "75-500 5'-10\" 5'-10\" 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "maximum depth",
+      "operator": "<=",
+      "value": 5.8333,
+      "value_max": null,
+      "value_text": "5'-10\" for 75-500 kVA",
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "75-500 5'-10\" 5'-10\" 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "maximum height",
+      "operator": "<=",
+      "value": 6.5,
+      "value_max": null,
+      "value_text": "6'-6\" for 75-500 kVA",
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "75-500 5'-10\" 5'-10\" 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "maximum width",
+      "operator": "<=",
+      "value": 7.5,
+      "value_max": null,
+      "value_text": "7'-6\" for 750-2500 kVA",
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "750-2500 7'-6\" 8'-10 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "maximum depth",
+      "operator": "<=",
+      "value": 8.8333,
+      "value_max": null,
+      "value_text": "8'-10 for 750-2500 kVA",
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "750-2500 7'-6\" 8'-10 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "maximum height",
+      "operator": "<=",
+      "value": 6.5,
+      "value_max": null,
+      "value_text": "6'-6\" for 750-2500 kVA",
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "750-2500 7'-6\" 8'-10 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R35",
+      "parameter": "ANSI C57.12.00 compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.00-2010",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "referenced at 20\u00b0C in accordance with ANSI C57.12.00-2010",
+        "verified": false
+      }
+    }
+  ]
+}

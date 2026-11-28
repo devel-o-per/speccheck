@@ -1,0 +1,214 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "approved makes for air circuit breaker",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Siemens|Schneider|L&T|Legrand|C&S|ABB",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "43 Air Circuit Breaker Siemens / Schneider/ L&T/ Legrand/ C&S/ ABB",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "approved makes for surge voltage protection",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Siemens|L&T|Schneider|ABB",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "44 Surge Voltage Protection Siemens/L&T/Schneider / ABB",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "approved makes for earth fault module",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Siemens|Schneider|L&T|Legrand",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "45 Earth fault module Siemens/Schneider/L&T/Legrand",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "approved makes for protection relays",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Siemens|Areva|L&T|Legrand",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "46 Protection relays Siemens/ Areva/ L&T/ Legrand",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "approved makes for C.Ts and PTs",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Kappa|AE|Matrix",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "47 C.Ts and PTs Kappa / AE/ Matrix",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "approved makes for battery charger",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Caldyne|Chhabi Electricals|Statcon|Max Power",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "53 Battery charger Caldyne/Chhabi Electricals/Statcon/Max Power",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "approved makes for sealed maintenance free batteries",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Exide|Panasonic|Amara Raja|HBL",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "52 Sealed Maintenance Free Exide/Panasonic/Amara Raja/HBL",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "approved makes for HT/LT transformers",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ABB|Schneider|CGL (Crompton Greaves Ltd.)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 108,
+        "quote": "78 HT/LT transformers ABB/Schneider /CGL (Crompton Greaves Ltd.)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "approved makes for alternator",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "STAMFORD|Crompton Greaves|Kirlosker|Leroy Somer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 108,
+        "quote": "94 Alternator STAMFORD/Crompton Greaves/Kirlosker/Leroy",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "approved makes for DG set engine",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Kirlosker|Cummins|Greaves Cotton|Baudouin|Caterpillar|Perkins",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 108,
+        "quote": "95 DG set engine Kirlosker/ Cummins/ Greaves",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "approved makes for UPS",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "APC (Schneider)|Vertiv|ABB|Numeric|Delta|Tmec",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 109,
+        "quote": "102 UPS APC(Schneider)/Vertiv/ABB/Numeric/Delta/Tmei",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "approved makes for AMF panel",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "L&T|Siemens|ABB|Excel Control|Modern Switchgear",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 109,
+        "quote": "103 AMF Panel L&T/ Siemens/ ABB/ Excel Control/ Modern Switchgear",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "approved makes for HT panel 11 kV",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ABB|Schneider|CGL (Crompton Greaves Ltd.)|Siemens",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 109,
+        "quote": "99 HT panel 11 KV ABB/ Schneider/ CGL (Crompton Greaves Ltd.)",
+        "verified": false
+      }
+    }
+  ]
+}

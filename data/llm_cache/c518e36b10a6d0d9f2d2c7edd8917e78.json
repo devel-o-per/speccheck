@@ -1,0 +1,189 @@
+{
+  "manufacturer": "Cummins Power Generation",
+  "model_number": "C60D6C",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "control system ambient operating temperature range",
+      "value": -40.0,
+      "value_max": 70.0,
+      "value_text": "-40\u00b0C to +70\u00b0C",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Suitable for operation in ambienet temperatures from -40\u00b0C to +70\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control system maximum operating altitude",
+      "value": 13000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ft",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "and altitudes to 13,000 feet (5,000 meters).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "display panel ambient operating temperature range",
+      "value": -20.0,
+      "value_max": 70.0,
+      "value_text": "-20\u00b0C to +70\u00b0C",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Suitable for operation in ambient temperatures from -20\u00b0C to +70\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "open set length",
+      "value": 2482.0,
+      "value_max": null,
+      "value_text": "2482 mm (98 in)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C | 2482 (98) | 965 (38) | 1321 (52) | 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "open set width",
+      "value": 965.0,
+      "value_max": null,
+      "value_text": "965 mm (38 in)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C | 2482 (98) | 965 (38) | 1321 (52) | 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "open set height",
+      "value": 1321.0,
+      "value_max": null,
+      "value_text": "1321 mm (52 in)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C | 2482 (98) | 965 (38) | 1321 (52) | 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "open set wet weight",
+      "value": 1006.0,
+      "value_max": null,
+      "value_text": "1006 kg (2217 lbs)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C | 2482 (98) | 965 (38) | 1321 (52) | 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "weather protective enclosure set wet weight",
+      "value": 1087.0,
+      "value_max": null,
+      "value_text": "1087 kg (2396 lbs)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C | 2482 (98) | 1016 (40) | 1473 (58) | 1087 (2396)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sound attenuated enclosure level 1 set wet weight",
+      "value": 1137.0,
+      "value_max": null,
+      "value_text": "1137 kg (2507 lbs)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C | 3016 (119) | 1016 (40) | 1473 (58) | 1137 (2507)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sound attenuated enclosure level 2 set wet weight",
+      "value": 1144.0,
+      "value_max": null,
+      "value_text": "1144 kg (2522 lbs)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C | 3456 (136) | 1016 (40) | 1473 (58) | 1144 (2522)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "building code certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "IBC 2012",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "The generator set is certified to International Building Code (IBC) 2012.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ul certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "The generator set is available Listed to UL 2200, Stationary Engine Generator Assemblies.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "csa certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "CSA class 4215-01",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "All low voltage models are CSA certified to product class 4215-01.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "epa emission regulation certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "U.S. EPA SI Stationary Emission Regulation 40 CFR, Part 60",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "Engine certified to U.S. EPA SI Stationary Emission Regulation 40 CFR, Part 60.",
+        "verified": false
+      }
+    }
+  ]
+}

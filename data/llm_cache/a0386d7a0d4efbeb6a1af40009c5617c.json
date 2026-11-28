@@ -1,0 +1,230 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "bus trunking protection for exposed/outdoor installation",
+      "operator": ">=",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "IP",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "For exposed/ outdoor bus trunking protection requirement should be IP-65 or above",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "control cable conductor size for AMF application",
+      "operator": "==",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": "multicore flexible stranded copper",
+      "unit": "sq.mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "multicore 1.5 sq.mm flexible stranded copper cable for control cabling should be used",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "external wiring screening",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "screened sheathed type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "External wirings ... shall be screened sheathed type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "maximum length of external wiring",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "meters",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "Maximum length of such wiring shall not exceed 5 meters.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "temperature rise inside acoustic enclosure at maximum ambient above 50 C",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Temperature rise inside the enclosure should not be more than 5\u00b0C for maximum ambient above 50\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "temperature rise inside acoustic enclosure at ambient below 50 C",
+      "operator": "<=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "it should be below 10\u00b0C for ambient below 50\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "overall noise level at 1 m from enclosure",
+      "operator": "<=",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "dB(A)",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "to limit overall noise level to 75 dB (A) at a distance of 1 mtr.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "acoustic enclosure outer cover sheet thickness",
+      "operator": ">=",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": "CRCA sheet",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "fabricated out the CRCA sheet of thickness not less than 1.6 mm on the outside cover",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "acoustic enclosure inner cover sheet thickness",
+      "operator": ">=",
+      "value": 0.6,
+      "value_max": null,
+      "value_text": "perforated powder coated CRCA sheet",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "inside cover having not less than 0.6 mm thick perforated powder coated CRCA sheet",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "acoustic enclosure type test",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "type tested at climatic conditions specified in para 2.1.4 through an authorized laboratory",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "acoustic enclosure should be type tested at the climatic conditions specified in para 2.1.4 through one of the authorized laboratory",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "acoustic enclosure anti vibration mountings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "built in anti vibration mountings (AVMs)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Acoustic enclosures are supplied with built in Anti Vibration Mountings (AVMs)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "ventilation fans for gensets cooled by heat-exchanger/cooling tower system",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ventilation fans",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Ventilation fans are must for the Gensets cooled by heat-exchanger/cooling tower system.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "exhaust piping inside enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "lagged (except bellow)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Exhaust piping inside the enclosure must be lagged (except bellow).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "air requirement of enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "total air requirement for the DG set at full load at site conditions as recommended by engine manufacturer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "The enclosure should be designed to meet the total air requirement for the D.G. Set at full load at site conditions",
+        "verified": false
+      }
+    }
+  ]
+}

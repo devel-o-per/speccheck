@@ -1,0 +1,214 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "low-voltage terminal arrangement",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.34-2009, Figure 8(a)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Low-voltageterminalsshallbearrangedinaccordancewithANSIC57.12.34-2009,Figure8(a).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "primary tap configuration for 480Y/277 V units",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "shallhavetwo(2)2.5%tapsaboveandbelowratedvoltageunless",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "oil standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ASTM D3487 Type II (inhibited) oil",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "OilshallmeettherequirementsofASTMD",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "PCB content of insulating oil",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ppm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "shallcontainlessthan(1)ppmPCBcertifiablebya",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "fuse holder type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "bayonet style fuseholder with oil-saving valve",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "Eachtransformershallbeprovidedwithabayonetstylefuseholderassembliesequippedwithavalvetominimizeoilspillage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "fuse compatibility",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cooper Bay-O-Net fuses",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "FuseholdershallbefullycompatiblewithCooperBay-O-Netfuses.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "fuse contact plating for 1000 kVA and larger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "silver plated contacts",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "Fuseassembliesfor1000kVAand",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "sound level limit for 0-50 kVA two-winding",
+      "operator": "<=",
+      "value": 48.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "0-50 48",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "sound level measurement standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.90-2010",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "TransformersoundlevelsshallnotexceedthevalueslistedbelowwhenmeasuredinaccordancewithANSIC57.12.90-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "nameplate standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.00-2010",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "Acorrosion-resistantnameplateshallbeprovidedwhichconformstoANSIC57.12.00-2010.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "nameplate content",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "gallons of oil and total transformer weight with oil",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "thenameplateshallshowgallonsofoilandtotaltransformerweightwithoil.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "short-circuit test standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI/IEEE C57.12.00-2010 and C57.12.90-2010",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 9,
+        "quote": "Short-circuittestsshallbeinaccordancewithANSI/IEEEC57.12.00-2010andC57.12.90-2010.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "guarantee period after energization",
+      "operator": ">=",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 9,
+        "quote": "within12monthsafterbeingenergized",
+        "verified": false
+      }
+    }
+  ]
+}

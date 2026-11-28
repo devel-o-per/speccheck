@@ -1,0 +1,86 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "power cable spacing in cable tray",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "single layer with spacing equal to the diameter of cable",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "H.T & L.T power cables shall be laid in cable trays in single layer & with spacing equal to the diameter of cable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "maximum control cable layers per tray",
+      "operator": "<=",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "layers",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "Control cable can be laid upto a maximum of three layers in each tray.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "maximum cable tag interval on straight run",
+      "operator": "<=",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "M",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 74,
+        "quote": "at interval of 30 M on straight run of cable",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "maximum bend between pull points",
+      "operator": "<=",
+      "value": 270.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 72,
+        "quote": "no more than 270 degree bend between the pull",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "cables with different voltage in same cable tray",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "shall not be installed in the same cable tray",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "The contractor shall not installs cables with different voltage in the same cable tray.",
+        "verified": false
+      }
+    }
+  ]
+}

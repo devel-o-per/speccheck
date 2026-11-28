@@ -1,0 +1,198 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "battery starting time",
+      "operator": "range",
+      "value": 20.0,
+      "value_max": 30.0,
+      "value_text": null,
+      "unit": "sec",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "The system shall be capable of starting the DG set within 20-30 sec., even in winter condition with an ambient",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "starting ambient temperature",
+      "operator": ">=",
+      "value": 0.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "with an ambient temperature down to 0\u00b0C.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "battery charger voltage",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "12V|24V",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "The battery charger shall be suitable to charge required numbers of batteries at 12V/ 24 volts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "battery charger components",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "transformer, rectifier, charge rate selector switch, indicating ammeter & voltmeter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "complete with, transformer, rectifier, charge rate selector switch, indicating ammeter & voltmeter etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "exhaust pipe material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "M.S. pipes",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "However, only M.S. pipes for the exhaust shall be used.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "exhaust piping standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "All M.S. Pipes for exhaust lines shall be conforming to relevant IS.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "exhaust silencer pipe schedule",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Schedule B MS pipes",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 38,
+        "quote": "\u2018Schedule B\u2019 MS pipes and long bend/elbows should be used.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "cooling system design ambient temperature",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 38,
+        "quote": "System should be designed for ambient temperature of 50 Deg.C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "exhaust stack height",
+      "operator": ">=",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "m",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 38,
+        "quote": "30 m High or as per latest norms of CPCB.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "air cleaner type",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "medium duty|heavy duty",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 38,
+        "quote": "Gensets should be supplied with medium duty/ heavy duty air cleaners (specify one only).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "vacuum indicator on engine air filter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "vacuum indicator",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 38,
+        "quote": "It is preferable to provide vacuum indicator with all engines to indicate choked filter.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "engine and alternator mounting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "common bed plate",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "both units shall be mounted on a common bed plate together with all auxiliaries",
+        "verified": false
+      }
+    }
+  ]
+}

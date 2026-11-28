@@ -1,0 +1,54 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "transformer rating",
+      "operator": "==",
+      "value": 2500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 43,
+        "quote": "Construction of new 11/0.433 kV substation with 2x2500 KVA transformers near SS No.9",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "distribution transformer voltage ratio",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "11/0.4kV",
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 43,
+        "quote": "2 no. of 11/0.4kV 2.5MVA distribution transformers OCTC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "busduct current rating",
+      "operator": "==",
+      "value": 4000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 43,
+        "quote": "4000A LT busduct from distribution transformers to LT panels.",
+        "verified": false
+      }
+    }
+  ]
+}

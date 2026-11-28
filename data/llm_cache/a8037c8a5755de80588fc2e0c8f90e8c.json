@@ -1,0 +1,166 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "enclosure degree of protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP4x",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Switchgear enclosure shall conform to the degree of protection IP4x minimum",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "sheet metal thickness",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "minimum thickness of sheet metal used shall be 2 mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "bus material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "high conductivity aluminium alloy",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "The main buses & connections shall be of high conductivity aluminium alloy, as",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "bus construction standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS : 5082",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "as per IS : 5082 sized for specification current rating",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "maximum bus temperature",
+      "operator": "<=",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degree C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "with maximum temperature limited to 85 degree C ( i.e., 35 degree C rise over 50 degree C ambient)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "bus temperature rise",
+      "operator": "<=",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degree C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "i.e., 35 degree C rise over 50 degree C ambient",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "maximum bus current density",
+      "operator": "<=",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A/sq.mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Bus bars shall be designed for a maximum current density of 0.8A/ sq.mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "circuit breaker poles",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Circuit breaker shall be three poles, single throw, air breaker type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "circuit breaker type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "air breaker with stored energy, trip free mechanism and shunt trip",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "air breaker type with stored energy, trip free mechanism & shunt trip",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "working height range",
+      "operator": "range",
+      "value": 750.0,
+      "value_max": 1800.0,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Working height shall be limited between 750 mm to 1800 mm from the",
+        "verified": false
+      }
+    }
+  ]
+}

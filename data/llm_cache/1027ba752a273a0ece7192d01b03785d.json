@@ -1,0 +1,134 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "rating basis",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "prime",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "Prime rated diesel engine suitable to give desired alternator output at site",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "alternator output capacity at site",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "desired alternator output at site",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "suitable to give desired alternator output at site",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "rated voltage",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "415V, 50Hz alternator with exciter",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "rated frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "415V, 50Hz alternator with exciter",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "voltage regulation device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "automatic Digital voltage regulator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "automatic Digital voltage regulator etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "included components",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fuel system, lubrication system, cooling system, air intake and exhaust system, battery and battery charger, instruments and protection system, annunciations, coupling arrangements",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "complete with fuel system, lubrication system, cooling system, air intake and exhaust system, battery and battery charger",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "conformance to Indian Standard Specifications",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "relevant and latest Indian Standard Specifications",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "All components shall conform to relevant and latest Indian Standard Specifications, wherever existing, amended to date.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "conformance to Indian Electricity Act and Rules",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indian Electricity Act, 2003 and Indian Electricity Rules, 1956",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 28,
+        "quote": "All electrical works shall be carried out in accordance with the provisions of Indian Electricity Act, 2003 and Indian Electricity Rules, 1956 as amended up to date.",
+        "verified": false
+      }
+    }
+  ]
+}

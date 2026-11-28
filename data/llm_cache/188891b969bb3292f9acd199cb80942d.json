@@ -1,0 +1,214 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "standard for design tests",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one certified copy of all design tests as called for in ANSI C57.12.00-2010, Table 18",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "OnecertifiedcopyofalldesigntestsascalledforinANSIC57.12.00-2010,Table18.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "test data dataset standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "standard and extended datasets per ANSI C57.12.37-2006 as modified",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "Thedatasetshallincludethestandardandextendeddatasets perANSIC57.12.37-2006modifiedasgiven:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "number of phases",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "1|2|3",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "NumberofPhases Int(1) 1 1,2or3",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "kVA rating (nominal ONAN)",
+      "operator": "present",
+      "value": 37.5,
+      "value_max": null,
+      "value_text": "37.5 kVA sample value; nominal ONAN kVA to one decimal point",
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "kVARating Numeric(7,1) 37.5 NominalONANkVAto1decimalpoint.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "primary voltage",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "12470GrdY/7200 sample; see ANSI C57.12.00-2006",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "PrimaryVoltage Char(47) 12470GrdY/7200 SeeANSIC57.12.00-2006.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "secondary voltage",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "240/120 sample; see ANSI C57.12.00-2006",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "SecondaryVoltage Char(28) 240/120 SeeANSIC57.12.00-2006.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "frequency",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "Frequency Int(2) 60 Nominaloperatingfrequencyinhertz,0to99.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "cooling class",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ONAN|ONAN/ONAF|KNAN/KNAF|LNAN/LNAF",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "CoolingClass Char(9) ONAN ONAN,ONAN/ONAF,KNAN/KNAForLNAN/LNAF.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "average winding temperature rise",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "55|55/65|65",
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "AverageWindingTemperature Char(5) 65 55,55/65,65orotherasspecified.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "type of insulating fluid",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "MIN_OIL|FR3|EnviroTemp|RTEMP",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "TypeofInsulatingFluid Char(8) MIN_OIL MIN_OIL,FR3,EnviroTemp,RTEMPorasspe-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "no-load loss reference temperature",
+      "operator": "==",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "No-LoadLossReferenceTem- Int(2) 20 0to99.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "load loss reference temperature",
+      "operator": "==",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "LoadLossReferenceTem- Int(2) 85 0to99.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "volume unit of measure for oil",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "GL|LT",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "VolumeUnitofMeasure Char(2) GL GL(gallons)orLT(liters).",
+        "verified": false
+      }
+    }
+  ]
+}

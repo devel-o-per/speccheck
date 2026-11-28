@@ -1,0 +1,272 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        29
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": "externally clamped high voltage epoxy bushing wells for 200 A load-break, or 600 A non-load-break inserts",
+      "product_unit": "A",
+      "reason": "Product facts give no high-voltage bushing rating of 200 A for the transformer; F29 mentions 200 A only for a load-break insert in deadfront bushing wells, which is not the same specification.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [
+        38,
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEEE C57.12.34",
+      "product_unit": null,
+      "reason": "Product data says deadfront construction dimensions are covered in IEEE C57.12.34, not IEEE 386 bushing wells.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no transformer width dimension.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no transformer depth dimension.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no transformer height dimension.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no transformer width dimension.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no transformer depth dimension.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not describe low-voltage terminal type (spades, holes).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2\u20132-1/2% above and below normal, or 4\u20132-1/2% below normal",
+      "product_unit": null,
+      "reason": "Product facts give HV taps of 2-2-1/2% above and below normal, or 4-2-1/2% below normal, which includes 2% but is not specific to 480Y/277 V units.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [
+        17,
+        48
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "mineral oil or less flammable natural esther fluid (Envirotemp FR3)",
+      "product_unit": null,
+      "reason": "Product facts state mineral oil or Envirotemp FR3 fluid, but not ASTM D3487 Type II inhibited oil.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state PCB content of the insulating oil.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        68
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Flapper Bay-O-Net Assembly (available as sidewall-mounted only) includes a flapper valve inside the housing",
+      "product_unit": null,
+      "reason": "Product facts do not describe a bayonet fuse holder with valve; only a Flapper Bay-O-Net assembly with a flapper valve that is optional and sidewall-mounted only.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "expulsion fuses, Bay-O-Net mounted with drip shield",
+      "product_unit": null,
+      "reason": "Product facts say Bay-O-Net fuses are offered and expulsion fuses are Bay-O-Net mounted, but do not name Cooper fuses.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state fuse contact plating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no sound level data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no sound level data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no sound level data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no sound level data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no sound level data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no sound level data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no sound level data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no sound level data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no sound level data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three-phase",
+      "product_unit": null,
+      "reason": "Product facts list three-phase transformers only, which is one of the accepted phase counts (3).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 45.0,
+      "product_value_max": 10000.0,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Product kVA range is 45-10000 kVA, which does not include 37.5 kVA.",
+      "judgement": "deviates"
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "circuit breaker type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "draw out type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Circuit breakers shall be draw out type, having SERVICE, TEST & ISOLATED position",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "motor voltage for spring charging motor",
+      "operator": "==",
+      "value": 240.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "motor voltage should be 240 V AC.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "emergency manual trip",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Each breaker shall be provided with an emergency manual trip",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "operation counter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "an operation counter & mechanism charge/ discharge indicator.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "automatic safety shutters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Automatic safety shutters shall be provided to fully cover the female primary disconnects",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "mechanical safety interlocking",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Mechanical safety interlocking shall be provided to prevent the circuit breaker from being racked in or out",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "control supply voltage for closing, tripping and indication",
+      "operator": "==",
+      "value": 230.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Control Supply:- 230V AC for closing,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "moulded case circuit breaker supply voltage (single phase)",
+      "operator": "==",
+      "value": 240.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "MCCBs shall be suitable either for single phase 240 Volts or 3 Phase 415 Volts AC 50 HZ supply.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "moulded case circuit breaker supply voltage (three phase)",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "3 Phase 415 Volts AC 50 HZ supply.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "moulded case circuit breaker standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 13947 : 1993",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "shall conform to IS 13947 : 1993 in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "MCCB pole configuration",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "triple pole air break",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "MCCB shall be triple pole air break.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "MCCB tripping unit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "microprocessor based electronic release with over current, earth fault & short circuit protection",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "microprocessor base electronic release with over current, earth fault & short circuit protection",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "MCCB enclosure material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high strength heat resisting and flame retardant thermosetting insulating material",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "MCCB cover and case shall be made of high strength heat resisting and flame retardant",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "fuse type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "HRC",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Fuses shall be HRC, preferably link type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "fuse minimum interrupting capacity",
+      "operator": ">=",
+      "value": null,
+      "value_max": null,
+      "value_text": "equal to the short circuit current",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "minimum interrupting capacity equal to the short circuit current.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "current transformer type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cast-resin type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Current transformer shall be cast- resin type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "protection CT accuracy class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "5P10",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Class 5P10 for other relaying (protection).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "metering CT accuracy class",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Class 1.0, ISF < 5 for metering.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "relay secondary current rating",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Relay shall be rated for operation on 5 Amp secondary current",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "relay secondary voltage",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "110|220",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "110 / 220 V secondary voltage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "indicating instrument accuracy class",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Indicating instruments shall be switch board type & accuracy class of 2% .",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "secondary wiring conductor",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "solid copper conductors of 2.5 sq.mm for voltage circuits",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "solid copper conductors of 2.5 sq.mm for voltage circuits",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "terminal block voltage grade",
+      "operator": "==",
+      "value": 660.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Terminal blocks shall be 660V grade box clamp type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "cable entry",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "bottom",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Switchgear shall be designed for cable entry from the bottom.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "limit/auxiliary switch type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "convertible NO to NC and vice versa",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Limit / auxiliary switches shall be convertible type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "LED indicating lights",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "Three (7) LED indicating lights on front of",
+        "verified": false
+      }
+    }
+  ]
+}

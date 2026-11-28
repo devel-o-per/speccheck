@@ -1,0 +1,246 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "hinged door sheet thickness",
+      "operator": ">=",
+      "value": 16.0,
+      "value_max": null,
+      "value_text": "16 SWG (1.6 mm) CRCA sheet",
+      "unit": "SWG",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The hinged doors shall be made from not less than 16 SWG (1.6 mm) thick CRCA sheet",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "enclosure finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "powder coated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The enclosure should be powder coated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "fuel gauge calibration",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "calibrated fuel level gauge showing fuel level when DG set not running",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The gauge should be calibrated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "fuel tank cap",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "lockable cap, filled from outside",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The fuel tank should be filled from the out side as in automobiles and should be with a lockable cap.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "enclosure temperature protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high enclosure temperature safety device",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The canopy should be provided with high enclosure temperature safety device.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "sound level reduction standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "CPCB norms",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "to reduce the sound level as per CPCB norms.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "enclosure construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "modular construction",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The complete enclosure shall be of modular construction.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "ingress protection of cable/bus-trunking connection arrangements",
+      "operator": "==",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": "IP-65",
+      "unit": "IP",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "conforming to IP-65 protection.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "enclosure lighting luminaires",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": "28 W-T5 fluorescent tube light luminaire controlled by a 5A switch",
+      "unit": "nos",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "at least two nos. 28 W-T5 fluorescent tube light luminaire controlled by a 5A switch",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "forced ventilation auto stop delay",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "minutes",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "auto stop arrangement to stop after 5 minutes of the stopping of D.G sets.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "PLC panel manual override",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "total manual over ride facility",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The logic panel must be provided with a total manual over ride facility.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "protection functions in synchronization panel",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "reverse power, reverse KVAR, over current, under voltage, over voltage, under frequency, over frequency, synchro-check, earth fault relay (except differential relay)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "Reverse power, Reverse KVAR, Over Current, Under voltage, Over voltage, Under frequency, Over frequency, synchro-check & earth fault relay except differential relay.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "control wiring conductor size",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": "2.5 sq.mm PVC insulated, 1.1 KV grade copper conductor",
+      "unit": "sq.mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "with 2.5 sq.mm. PVC insulated, 1.1 KV grade copper conductor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "PLC environment withstand",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "withstand high temperature, humidity and voltage fluctuations",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The chosen equipment should be able to withstand high temperature, humidity & voltage fluctuations",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "automatic synchronisation fallback",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "automatic ACB closure if auto synchronisation fails repeatedly",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "if due to any reason auto synchronisation fails repeatedly the facility for closure of ACB must be available automatically.",
+        "verified": false
+      }
+    }
+  ]
+}

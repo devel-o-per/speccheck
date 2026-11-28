@@ -1,0 +1,276 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a high-voltage bushing rating in amperes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions IEEE 386 bushing wells; only Safe Break Bushings are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        21
+      ],
+      "product_value": 74.0,
+      "product_value_max": null,
+      "product_value_text": "74.00\"W",
+      "product_unit": "inch",
+      "reason": "Product width is 74.00 inches (6.17 ft), which exceeds the 5.8333 ft maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        21
+      ],
+      "product_value": 48.0,
+      "product_value_max": null,
+      "product_value_text": "48.00\"D",
+      "product_unit": "inch",
+      "reason": "Product depth is 48.00 inches (4.0 ft), within the 5.8333 ft maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        21
+      ],
+      "product_value": 72.0,
+      "product_value_max": null,
+      "product_value_text": "72.00\"H",
+      "product_unit": "inch",
+      "reason": "Product height is 72.00 inches (6.0 ft), within the 6.5 ft maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        21
+      ],
+      "product_value": 74.0,
+      "product_value_max": null,
+      "product_value_text": "74.00\"W",
+      "product_unit": "inch",
+      "reason": "Product width is 74.00 inches (6.17 ft), within the 7.5 ft maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        21
+      ],
+      "product_value": 48.0,
+      "product_value_max": null,
+      "product_value_text": "48.00\"D",
+      "product_unit": "inch",
+      "reason": "Product depth is 48.00 inches (4.0 ft), within the 8.8333 ft maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals for secondary, but no detail on one-piece tinned copper construction or twelve holes.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "5 Taps Center @ 100%",
+      "product_unit": null,
+      "reason": "No primary tap percentage of 2% is stated; the product lists 5 taps at center 100%.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states only mineral oil cooling; no oil standard ASTM D3487 is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Non-PCB",
+      "product_unit": null,
+      "reason": "No PCB content in ppm for the insulating oil is stated; only 'Non-PCB' construction is noted.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Fused",
+      "product_unit": null,
+      "reason": "No fact describes a bayonet fuse holder with valve; only 'Fused' construction is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states compatibility with Cooper Bay-O-Net fuses.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states fuse contact plating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sound level data is provided for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sound level data is provided for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sound level data is provided for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sound level data is provided for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sound level data is provided for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sound level data is provided for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sound level data is provided for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sound level data is provided for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sound level data is provided for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        2
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is three-phase, which is one of the accepted phase counts (3).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 750.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "KVA",
+      "reason": "Product capacity is 750 kVA; no 37.5 kVA rating is stated.",
+      "judgement": "deviates"
+    }
+  ]
+}

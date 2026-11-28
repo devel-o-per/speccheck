@@ -1,0 +1,38 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "means of cranking termination",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 10,
+        "quote": "Two means of cranking termination shall be utilized so that one will act as a backup to the other to prevent inadvertent starter engagement.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "cranking limiter time",
+      "operator": "==",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 10,
+        "quote": "Cranking limiter time shall be 75 seconds for cycle crank.",
+        "verified": true
+      }
+    }
+  ]
+}

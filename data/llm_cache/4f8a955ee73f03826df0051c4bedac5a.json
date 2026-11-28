@@ -1,0 +1,166 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "applicable engine standard",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528 Chapter 1|ISO 3046 Chapter 1|BS 5000|BS/IS",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 75,
+        "quote": "Applicable standard ISO 8528 Chapter 1,ISO 3046 Chapter 1,BS 5000 BS/IS",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "single step block load capability",
+      "operator": ">=",
+      "value": null,
+      "value_max": null,
+      "value_text": "% of prime",
+      "unit": "% of prime",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 75,
+        "quote": "Single step block load capability % of prime",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "alternator efficiency at full load and 0.8 pf",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "efficiency value to be furnished by bidder",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Efficiency of alternator at full load and 0.8 pf",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "alternator protection degree",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP rating to be furnished by bidder",
+      "unit": "IP",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Protection Degree IP",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "alternator insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "H class",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "H class with temp. rise to that of class H",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "alternator rated voltage variation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "rated voltage and variation to be furnished by bidder",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Rated Voltage, variation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "alternator rated frequency variation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "rated frequency and variations to be furnished by bidder",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Rated Frequency, variations",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "engine coolant pump flow at max allowable resistance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "value to be furnished by bidder",
+      "unit": "Ltrs/min",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Coolant pump flow at max. allowable resistance",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "battery make, type and rating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "to be furnished by bidder",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 75,
+        "quote": "Battery make, type & rating",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "engine standard test for DG set critical data",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "DG set critical technical data sheet to be filled in by bidders and submitted with bid",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 75,
+        "quote": "DG Set critical technical data sheet is mandatory to be filled\u2013in with by the bidders",
+        "verified": false
+      }
+    }
+  ]
+}
