@@ -161,3 +161,15 @@ def split_unit_lists(text: str) -> str:
     while prev != text:
         prev, text = text, pat.sub(lambda m: f"{m.group(1)} {m.group(3)} / {m.group(2)} {m.group(3)}", text)
     return text
+
+
+def within(req_value: float | None, req_unit: str | None, lo: float | None, hi: float | None,
+           prod_unit: str | None, rel_tol: float = 0.01) -> bool | None:
+    """Does a required value lie inside a range the product is offered in? (e.g. 14,400 V in 2.4-35 kV)"""
+    if req_value is None or lo is None or hi is None:
+        return None
+    r, a, b = to_base(req_value, req_unit), to_base(lo, prod_unit), to_base(hi, prod_unit)
+    if r is None or a is None or b is None or not (r[0] == a[0] == b[0]):
+        return None
+    tol = abs(r[1]) * rel_tol + 1e-9
+    return min(a[1], b[1]) - tol <= r[1] <= max(a[1], b[1]) + tol

@@ -44,6 +44,10 @@ Also extract, each as its own requirement:
 - limits given in a table by size (e.g. sound level per kVA): one requirement per row, with the size in the
   parameter (e.g. "sound level for 750 kVA"), unit as printed.
 - "±X" or "+/- X" limits (regulation, variation, tolerance): operator "<=", value X (the allowed deviation).
+- EVERY accessory or feature the equipment "shall be provided / furnished / equipped with" or "shall have"
+  (e.g. drain valve, liquid level gauge, pressure relief device, loop feed bushings, tamper-resistant
+  construction, removable sill, nameplate material, lifting lugs): one requirement each, operator "present".
+  Short one-line requirements count. Read to the last line of every page; do not skip them.
 
 Do NOT extract items that only appear in a list of referenced standards (e.g. under "REFERENCES" or
 "Reference Standards", where a standard is only named). Extract a standard where the text says the
@@ -176,12 +180,15 @@ def _run_chunks(llm: LLM, instructions: str, doc_id: str, chunks: list[list[Page
         return list(pool.map(lambda p: llm.extract(p, schema), prompts))  # results keep page order
 
 
+SPEC_CHUNK_CHARS = 6000  # smaller parts -> the AI misses fewer short "shall be provided" lines
+
+
 def extract_spec(path: str | Path, llm: LLM | None = None) -> SpecExtraction:
     """Read a whole spec PDF and return one de-duplicated, numbered list of requirements."""
     llm = llm or LLM()
     pages = _load(path)
     doc_id = Path(path).name
-    parts = _run_chunks(llm, SPEC_INSTRUCTIONS, doc_id, chunk_pages(pages), SpecExtraction)
+    parts = _run_chunks(llm, SPEC_INSTRUCTIONS, doc_id, chunk_pages(pages, max_chars=SPEC_CHUNK_CHARS), SpecExtraction)
 
     equipment, style, items = "other", "other", []
     for part in parts:
@@ -276,7 +283,7 @@ from pydantic import BaseModel  # noqa: E402
 from speccheck.citations import verify_citation  # noqa: E402
 from speccheck.schemas import ComplianceReport, Finding, GateResult, ProductFact, Requirement  # noqa: E402
 from speccheck.units import (compare, fractions_to_decimals, mva_to_ka, numbers_in, split_unit_lists,  # noqa: E402
-                             to_base, upper_limit_covers, voltage_options)
+                             to_base, upper_limit_covers, voltage_options, within)
 
 CONFIDENCE_THRESHOLD = float(os.getenv("CONFIDENCE_THRESHOLD", "0.7"))
 MATCH_BATCH = 25  # requirements per AI call
@@ -314,6 +321,8 @@ Rules:
 - If facts only partly answer the requirement (e.g. "Delta primary, Wye-N secondary" for vector group
   "Dyn11"; NEMA enclosure types for an IP rating), give their ids and judgement "unclear".
   Use "missing" only when NO fact is about the requirement.
+- A feature the sheet offers only as an option / "available" / not standard IS about the requirement:
+  give its id and judgement "unclear" (code then sends it to review as "only offered as an option").
 - reason: one short sentence a procurement manager understands. Write it FIRST.
 - judgement: must agree with your reason. complies | deviates | missing (no fact addresses it, and then
   fact_ids is empty) | unclear (facts are ambiguous or partial).
@@ -359,6 +368,8 @@ def _value_is_printed(m: _Match, facts: list[ProductFact]) -> bool:
                 printed.add(round(x, 6))
         printed.update(round(n, 6) for n in numbers_in(fractions_to_decimals(f"{f.value_text or ''} {f.citation.quote}")))
     need = [m.product_value] + ([m.product_value_max] if m.product_value_max is not None else [])
+    if m.product_value_max is not None and m.product_value == 0:
+        need = [m.product_value_max]  # "up to 600 V" is read as 0..600: only the 600 is printed
     return all(round(abs(x), 6) in {abs(p) for p in printed} for x in need)
 
 
@@ -391,7 +402,11 @@ def _printed_units(x: float, facts: list[ProductFact]) -> dict[str, str]:
     return found
 
 
-_RANGE_TAIL = re.compile(r"\s*(?:to|-|–|—)\s*\+?(-?\d+(?:\.\d+)?)\s*([°º]\s*[cf]\b|%|[a-z]+)?", re.I)
+_RANGE_TAIL = re.compile(r"\s*(?:to|through|thru|-|–|—)\s*\+?(-?\d+(?:\.\d+)?)\s*([°º]\s*[cf]\b|%|[a-z]+)?", re.I)
+# "2.4 through 35 kV", "15 to 2500 kVA": the unit is printed only after the second number
+_RANGE_FULL = re.compile(r"(-?\d+(?:\.\d+)?)\s*(?:to|through|thru|–|—)\s*\+?(-?\d+(?:\.\d+)?)\s*([°º]\s*[cf]\b|%|[a-z]+)", re.I)
+# "up to 600 V", "maximum 2500 kVA": a capability limit, read as the range 0..X
+_UP_TO = re.compile(r"\b(?:up\s+to|max(?:imum)?(?:\s+of)?|not\s+exceeding)\s+(\d+(?:\.\d+)?)\s*([°º]\s*[cf]\b|%|[a-z]+)", re.I)
 
 
 def _norm_unit(unit: str) -> str:
@@ -450,6 +465,40 @@ def _same_quantity(req_param: str, fact_param: str) -> bool:
     return any(hr in g and hf in g for g in _SAME_KIND)
 
 
+def _voltage_capability(facts: list[ProductFact]):
+    """'Voltage - Up to 600VAC', 'primary voltages 2.4 through 35 kV' -> (low, high) in volts, else None."""
+    for f in facts:
+        raw = f"{f.parameter} {f.value_text or ''} {f.citation.quote}".replace(",", "")
+        for rx, both in ((_RANGE_FULL, True), (_UP_TO, False)):
+            mt = rx.search(raw)
+            if not mt:
+                continue
+            unit = re.sub(r"(?i)ac$|dc$", "", _norm_unit(mt.groups()[-1])) or "v"
+            b = to_base(1, unit)
+            if b and b[0] == "voltage_v":
+                lo, hi = (float(mt.group(1)), float(mt.group(2))) if both else (0.0, float(mt.group(1)))
+                return lo * b[1], hi * b[1]
+    return None
+
+
+_OPT_GENERIC = {"rated", "rating", "type", "class", "standard", "system", "voltage", "current", "power", "unit",
+                "equipment", "product", "transformer", "generator", "switchgear", "provided", "required"}
+
+
+def _optional_evidence(req: Requirement, facts: list[ProductFact]) -> Optional[ProductFact]:
+    """An optional / 'available' feature that names the same thing as the requirement (code safety net
+    when the AI said 'missing'): two shared words, or one distinctive word (6+ letters)."""
+    words = {w.rstrip("s") for w in _content_words(f"{req.parameter} {req.value_text or ''}")} - _OPT_GENERIC
+    for f in facts:
+        if not _is_optional(f):
+            continue
+        fw = {w.rstrip("s") for w in _content_words(f"{f.parameter} {f.value_text or ''} {f.citation.quote}")}
+        common = words & fw
+        if len(common) >= 2 or any(len(w) >= 6 for w in common):
+            return f
+    return None
+
+
 def _count_word(unit) -> str:
     return (unit or "").lower().strip().rstrip("s")
 
@@ -478,6 +527,14 @@ def _number_from_facts(req: Requirement, facts: list[ProductFact]):
                 return f.value, f.value_max, f.unit, "fact"
     cands = []
     for f in facts:
+        raw = f"{f.parameter} {f.value_text or ''} {f.citation.quote}".replace(",", "")
+        for rx, both in ((_RANGE_FULL, True), (_UP_TO, False)):
+            for mt in rx.finditer(raw):
+                unit = _norm_unit(mt.groups()[-1])
+                b = to_base(1, unit)
+                if b and b[0] == rd[0] and b[0] != "count":
+                    lo, hi = (float(mt.group(1)), float(mt.group(2))) if both else (0.0, float(mt.group(1)))
+                    cands.append((lo, hi, unit, "text"))
         text = split_unit_lists(fractions_to_decimals(
             f"{f.parameter} {f.value_text or ''} {f.citation.quote}".replace(",", "")))
         for mt in _NUM_UNIT.finditer(text):
@@ -749,7 +806,14 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                 pv, pmax = m.product_value, m.product_value_max
                 if use_abs:
                     pv, pmax = abs(pv), (abs(pmax) if pmax is not None else None)
-                ok = compare(op, rv, rmax, runit, pv, pmax, m.product_unit)
+                capability = op == "==" and pmax is not None and pmax != pv and req.value_max is None
+                if capability:  # the product is offered across a range: the required value must lie inside it
+                    ok = within(rv, runit, pv, pmax, m.product_unit)
+                    note = (f"the product is offered from {pv:g} to {pmax:g} {m.product_unit or ''}; "
+                            f"the required {rv:g} {runit or ''} " + ("lies inside" if ok else "is outside")
+                            + " that range" + ("; confirm the rating on the order" if ok else ""))
+                else:
+                    ok = compare(op, rv, rmax, runit, pv, pmax, m.product_unit)
                 if note:
                     reasons.append(f"rule: {note}")
                 if ok is None:
@@ -773,6 +837,13 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             if offered:
                 verdict, conf = ("complies" if need in offered else "deviates"), 0.9
                 reasons.append("voltage options checked by code")
+            if verdict != "complies":
+                cap = _voltage_capability(facts)
+                if cap is not None:
+                    inside = max(need) <= cap[1] * 1.0001 and min(need) >= cap[0] * 0.9999
+                    verdict, conf = ("complies", 0.85) if inside else ("deviates", 0.85)
+                    reasons.append(f"voltage capability {cap[0]:g}-{cap[1]:g} V checked by code"
+                                   + ("; confirm the rating on the order" if inside else ""))
         if verdict is None and numeric:  # code could not check the number: the AI may not decide it
             verdict, conf = "needs_review", 0.4
             reasons.append("number requirement not checked by code (no comparable product number)")
@@ -862,6 +933,12 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
         m = matches.get(r.req_id)
         ids = [i for i in (m.fact_ids if m else []) if 0 <= i < len(sub.facts)]
         f = _decide(r, m, [sub.facts[i] for i in ids], spec_pages, sub_pages)
+        if f.verdict == "missing" and (opt := _optional_evidence(r, sub.facts)) is not None:
+            f.verdict, f.product_fact = "needs_review", opt
+            f.explanation = (f"The data sheet offers this only as an option ('{opt.citation.quote[:80]}'): "
+                             f"confirm it is included in the order.")
+            f.gate.passed, f.gate.confidence = False, 0.5
+            f.gate.reasons.append("only offered as an option (found by code)")
         if r.req_id in contradictions:
             other = contradictions[r.req_id]
             f.explanation = (f"The spec states different values for this: {_val(r)} (p.{r.citation.page}) and "

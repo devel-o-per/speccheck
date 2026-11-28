@@ -163,3 +163,49 @@ def test_list_trigger():
     assert _LIST_TRIGGER.search("the following manufacturers are\nacceptable:")
     assert _LIST_TRIGGER.search("1 Make ABB/Schneider /CGL")
     assert not _LIST_TRIGGER.search("in accordance with manufacturer's recommendations")
+
+
+# --- Sat Nov 28 evening: held-out v1 weaknesses, fixed as general rules ----------------
+from speccheck.s1_compliance import _optional_evidence  # noqa: E402
+
+UPTO = "Voltage - Up to 600VAC, Up to 250VDC maximum"
+
+
+def test_up_to_capability_covers_required_voltage():
+    """H02-04 kind: 'up to 600 V' covers 415 V (single value) and 480Y/277 (voltage pair)."""
+    r = req("iitk", 49, "4 wire, 415 volt, 50 Hz, neutral grounded at transformer system", "rated voltage", "==", 415, "V")
+    f = fact("iem", 1, UPTO, "voltage", text="Up to 600VAC")
+    out = _decide(r, m(), [f], pages("iitk"), pages("iem"))
+    assert out.verdict == "complies" and any("confirm the rating on the order" in x for x in out.gate.reasons), out
+    pair = req("snopud", 5, TAPS, "secondary voltage", "==", text="480Y/277", unit="V")
+    out = _decide(pair, m(), [f], pages("snopud"), pages("iem"))
+    assert out.verdict == "complies" and out.gate.passed, out
+
+
+def test_capability_range_inside_and_outside():
+    """H02-03 kind: product offered 2.4-35 kV; 14,400 V is inside (complies), 46 kV is outside (deviates)."""
+    q = "50/60 Hz or or 0.4 3/- Yyn0"
+    f = ProductFact(parameter="primary voltage", value=2.4, value_max=35, unit="kV",
+                    citation={"doc_id": DOCS["siemens"].name, "page": 6, "quote": q})
+    r = req("iitk", 34, "Frequency 50 Hz (± 5%)", "primary voltage", "==", 14400, "V")
+    out = _decide(r, m(product_value=2.4, product_value_max=35, product_unit="kV"), [f], pages("iitk"), pages("siemens"))
+    assert out.verdict == "complies" and out.gate.passed, out
+    r2 = req("iitk", 34, "Frequency 50 Hz (± 5%)", "primary voltage", "==", 46000, "V")
+    out2 = _decide(r2, m(product_value=2.4, product_value_max=35, product_unit="kV", judgement="deviates"),
+                   [f], pages("iitk"), pages("siemens"))
+    assert out2.verdict == "deviates"
+
+
+def test_optional_feature_is_review_not_missing():
+    """H01-09 / H02-10 kind: an optional feature that names the requirement -> evidence for review."""
+    drain = req("snopud", 5, TAPS, "drain valve", "present", text="drain valve with sampler")
+    opt = ProductFact(parameter="optional drain valve", value_text="1 inch drain valve with sampler (optional)",
+                      citation={"doc_id": "x", "page": 1, "quote": "Optional: drain valve with sampler"})
+    other = ProductFact(parameter="optional battery charger", value_text="battery charger",
+                        citation={"doc_id": "x", "page": 1, "quote": "Optional: battery charger"})
+    assert _optional_evidence(drain, [other, opt]) is opt
+    assert _optional_evidence(drain, [other]) is None
+    plate = req("snopud", 5, TAPS, "nameplate material", "present", text="stainless steel")
+    ss = ProductFact(parameter="optional stainless steel nameplate", value_text="stainless steel nameplate",
+                     citation={"doc_id": "x", "page": 1, "quote": "Optional stainless steel nameplate"})
+    assert _optional_evidence(plate, [ss]) is ss
