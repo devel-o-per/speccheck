@@ -487,14 +487,14 @@ _OPT_GENERIC = {"rated", "rating", "type", "class", "standard", "system", "volta
 
 def _optional_evidence(req: Requirement, facts: list[ProductFact]) -> Optional[ProductFact]:
     """An optional / 'available' feature that names the same thing as the requirement (code safety net
-    when the AI said 'missing'): two shared words, or one distinctive word (6+ letters)."""
+    when the AI said 'missing'): at least two shared words (one word like 'efficiency' is not enough)."""
     words = {w.rstrip("s") for w in _content_words(f"{req.parameter} {req.value_text or ''}")} - _OPT_GENERIC
     for f in facts:
         if not _is_optional(f):
             continue
         fw = {w.rstrip("s") for w in _content_words(f"{f.parameter} {f.value_text or ''} {f.citation.quote}")}
         common = words & fw
-        if len(common) >= 2 or any(len(w) >= 6 for w in common):
+        if len(common) >= 2:
             return f
     return None
 
@@ -859,9 +859,13 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             conf = min(conf, 0.5)  # the matched fact may describe a different quantity: a person checks
             ev = _evidence_fact(m, facts) or facts[0]
             reasons.append(f"matched fact '{ev.parameter}' may not be the same quantity as '{req.parameter}'")
-        elif read_from_text and verdict == "deviates":
+        elif read_from_text and verdict == "deviates" and not (
+                m.judgement == "deviates" and facts and
+                _same_quantity(req.parameter, (_evidence_fact(m, facts) or facts[0]).parameter)):
             conf = min(conf, 0.6)  # a number picked out of printed text may be the wrong number
             reasons.append("deviation based on a number read from printed text: a person confirms")
+        elif read_from_text and verdict == "deviates":
+            reasons.append("deviation read from printed text, confirmed by the AI on the same quantity")
         elif read_from_text and verdict == "complies" and m.judgement in ("deviates", "missing"):
             conf = min(conf, 0.5)
             reasons.append(f"number read from text; AI did not confirm ({m.judgement})")

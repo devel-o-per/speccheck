@@ -209,3 +209,17 @@ def test_optional_feature_is_review_not_missing():
     ss = ProductFact(parameter="optional stainless steel nameplate", value_text="stainless steel nameplate",
                      citation={"doc_id": "x", "page": 1, "quote": "Optional stainless steel nameplate"})
     assert _optional_evidence(plate, [ss]) is ss
+    eff = req("snopud", 5, TAPS, "generator efficiency", ">=", 92, "%")
+    hi = ProductFact(parameter="optional high efficiency alternator", value_text="high efficiency alternator",
+                     citation={"doc_id": "x", "page": 1, "quote": "Optional high efficiency alternator"})
+    assert _optional_evidence(eff, [hi]) is None   # one shared word is not enough (P01-06)
+
+
+def test_text_read_deviation_counts_when_ai_agrees_on_same_quantity():
+    """P10-01 kind: '60 Hz' read from text vs required 50 Hz, AI says deviates, same quantity -> deviates."""
+    r = req("iitk", 34, "Frequency 50 Hz (± 5%)", "rated frequency", "==", 50, "Hz")
+    f = fact("cws", 1, "2.6 Taps 5 Taps Center @ 100%", "frequency", text="60 Hz")
+    out = _decide(r, m(judgement="deviates"), [f], pages("iitk"), pages("cws"))
+    assert out.verdict == "deviates" and out.gate.passed, out
+    out = _decide(r, m(judgement="unclear"), [f], pages("iitk"), pages("cws"))
+    assert out.verdict == "needs_review"                     # AI unsure -> a person confirms
