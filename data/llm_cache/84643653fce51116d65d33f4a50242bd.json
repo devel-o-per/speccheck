@@ -1,0 +1,52 @@
+{
+  "matches": [
+    {
+      "req_id": "R76",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 30.0,
+      "product_value_max": 3000.0,
+      "product_value_text": "30-3000 kVA",
+      "product_unit": "kVA",
+      "reason": "Product data gives a general kVA range of 30-3000 kVA, which covers 500 kVA, but does not confirm this specific size as a stated rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 30.0,
+      "product_value_max": 3000.0,
+      "product_value_text": "30-3000 kVA",
+      "product_unit": "kVA",
+      "reason": "Product data gives a general kVA range of 30-3000 kVA, which covers 750 kVA, but does not confirm this specific size as a stated rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 30.0,
+      "product_value_max": 3000.0,
+      "product_value_text": "30-3000 kVA",
+      "product_unit": "kVA",
+      "reason": "Product data gives a general kVA range of 30-3000 kVA, which covers 2000 kVA, but does not confirm this specific size as a stated rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 30.0,
+      "product_value_max": 3000.0,
+      "product_value_text": "30-3000 kVA",
+      "product_unit": "kVA",
+      "reason": "Product data gives a general kVA range of 30-3000 kVA, which covers 2500 kVA, but does not confirm this specific size as a stated rating.",
+      "judgement": "unclear"
+    }
+  ]
+}

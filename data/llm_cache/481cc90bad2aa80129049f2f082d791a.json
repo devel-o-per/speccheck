@@ -1,0 +1,265 @@
+{
+  "matches": [
+    {
+      "req_id": "R226",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "separately excited, self-regulated",
+      "product_unit": null,
+      "reason": "Product states the alternator is separately excited and self-regulated, which answers the AVR type requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R227",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three phase sensing, FET based full wave rectified voltage regulation and a PWM output",
+      "product_unit": null,
+      "reason": "Product lists a three-phase sensing, FET based full wave rectified voltage regulation with PWM output, matching the alternator regulation requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R228",
+      "fact_ids": [
+        24,
+        26,
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "single / double bearing",
+      "product_unit": null,
+      "reason": "Product lists a single / double bearing alternator; standard is single bearing with double bearing as an option, so this is only partly clear.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R229",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives fuel consumption in ltr/hr at 75% and 100% load only, not a specific fuel consumption in ltrs/bhp-hr.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R230",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a permissible overload rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R231",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention supplier free services.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R232",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention compliance with Bureau of Indian Standards; it lists IS/IEC 60034-1, IS 1460 and other standards only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R233",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention Indian Electricity Rules compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R234",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention Indian Electricity Act compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R235",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention Fire Insurance Regulations compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R236",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention Indian Factory Act compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R237",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention State Statutory Requirement compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R238",
+      "fact_ids": [
+        31,
+        93
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "ltrs",
+      "reason": "Product has a standard fuel tank of 990 liters, which matches the 990 L day tank requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R239",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the IS: 10987:1992 design code for the fuel tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R240",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the fuel tank material thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R241",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a maximum fuel storage temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R242",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the design pressure when full of water.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R243",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the minimum corrosion allowance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R244",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a filling point or drain off point.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R245",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a dip connection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R246",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a vent pipe.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R247",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention an overflow pipe.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R248",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a drain pipe.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R249",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a continuous level gauge with dial type indicator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R250",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a manhole diameter.",
+      "judgement": "missing"
+    }
+  ]
+}

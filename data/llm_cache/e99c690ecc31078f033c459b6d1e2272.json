@@ -1,0 +1,258 @@
+{
+  "matches": [
+    {
+      "req_id": "R201",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give transformer voltages only (rated primary/secondary), no 440 V supply voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R202",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts state Yyn0/Dyn vector groups but no phase count is stated as 3 explicitly; not addressed in the same way as the requirement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R203",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses the number of wires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R204",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product is rated for 50/60 Hz, which covers 50 Hz operation but is stated as a dual rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cubicle sheet steel thickness is stated for the transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R206",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No hinged door thickness is stated for the transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R207",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No door gasket information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R208",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No door locking arrangement is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R209",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No roof construction information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R210",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No removable gland plate information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R211",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No angle iron pedestal information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R212",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No lifting hook count is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R213",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No door switch or lamp information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R214",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No interior paint or anti-condensation treatment is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R215",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No rust proofing process is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R216",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Product states a two component coating in RAL 7016 but not the required red oxide primer and epoxy finish system.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R217",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No nuts and bolts plating information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cable connection spacing to gland plate is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R219",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar material is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R220",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar insulation information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R221",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar current density is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R222",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar joint type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R223",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar support material is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No phase barrier information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R225",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuse base contact information is stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

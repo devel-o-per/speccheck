@@ -1,0 +1,294 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "compliance with CPWD General Specifications for DG Set Works",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "CPWD General Specifications for DG Set Works",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "The work shall be carried out as per latest CPWD General Specifications for DG Set Works",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "compliance with CPWD General Specifications for Electrical Works Part-IV (electrical panels)",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "CPWD General Specifications for Electrical Works Part-IV",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "For electrical panels, CPWD General Specifications for Electrical Works Part-IV shall be applicable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "whether meets CPCB norms for emission",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "CPCB norms for Emission",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Whether meets CPCB norms for Emission",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "full load output in kVA",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Full Load output in KVA",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Full Load output in KVA",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "full load output in kW at 0.8 power factor",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Full Load output in KW at 0.8 PF",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Full Load output in KW at 0.8 PF",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "designed overload capacity at max ambient temperature",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Designed over load capacity at max. ambient temp.",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Designed over load capacity at max. ambient temp.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "alternator efficiency at full load",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Efficiency at full load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Efficiency at full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "class of insulation of rotor",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class of Insulation of rotor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Class of Insulation of rotor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "class of insulation of stator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class of Insulation stator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Class of Insulation stator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "alternator enclosure details",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Enclosure Details",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Enclosure Details",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "noise level of DG set at one metre with acoustic enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Noise Level of DG Set at one Metre with Acoustic Enclosure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Noise Level of DG Set at one Metre with",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "engine specific fuel oil consumption",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Specific Fuel oil consumption (gm/BHP/hr.)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "Specific Fuel oil consumption (gm/BHP/hr.)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "engine rated speed",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Rated R.P.M.",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "Rated R.P.M.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "engine brake horsepower",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "BHP",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "BHP",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "engine number of cylinders",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "No. of cylinders",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "No. of cylinders",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "engine aspiration method",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Aspiration Method",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "Aspiration Method",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "engine method of starting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Method of Starting",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "Method of Starting",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "AMF panel type",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Floor mounted|Wall mounted",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Type (Floor/Wall mounted)",
+        "verified": false
+      }
+    }
+  ]
+}

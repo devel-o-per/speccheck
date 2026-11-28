@@ -1,0 +1,118 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "prime mover load pickup",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "pick up 100 percent of nameplate KW rating at rated power factor in one step",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "pick up 100 percent of nameplate KW rating at rated power factor in one step",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "source quality test duration",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Continuously test for a period not less than two hours.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "cooling system antifreeze solution",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "50-50 water and ethylene glycol anti-freeze to prevent freezing at temperatures as low as minus 30 degrees F",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Fill cooling system with solution of 50-50 water and ethylene glycol anti-freeze",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "sound measuring instrument standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI S1.4 Type 1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Use a precision sound measuring instrument meeting ANSI S1.4 Type 1.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "number of load tests",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 10,
+        "quote": "Provide two load tests and one cycle crank test.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "cranking limiter time for cycle crank",
+      "operator": "<=",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 10,
+        "quote": "Cranking limiter time shall be 75 seconds for cycle crank.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "cycle crank period",
+      "operator": "==",
+      "value": 15.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 10,
+        "quote": "automatic crank period of approximately 15 seconds duration",
+        "verified": false
+      }
+    }
+  ]
+}

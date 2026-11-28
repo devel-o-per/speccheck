@@ -1,0 +1,276 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states frequency variation at constant load; only voltage regulation is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "fed through engine driven fuel pump",
+      "product_unit": null,
+      "reason": "Product fuel supply is fed through an engine driven fuel pump, which matches the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Full flow paper element filters - fuel, lube oil and by-pass",
+      "product_unit": null,
+      "reason": "Engine filters include full flow paper element filters for fuel, but a replaceable fuel filter element is only implied, not explicitly stated as replaceable.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a daily service tank; the only fuel tank is a 990 ltr free standing tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions non return valves in the fuel lines.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a priming pump for the lubricating oil circuit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "batteries with connecting leads and terminals",
+      "product_unit": null,
+      "reason": "Product batteries are listed with connecting leads and terminals but no voltage is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a cranking timer in the control panel.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states battery starting time or cold-weather starting capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "battery charger (optional)",
+      "product_unit": null,
+      "reason": "Battery charger is only offered as an option (AMF/battery charger/remote start panel package), so it is not standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the battery charger output voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions copper leads with lugs between charger and batteries; only batteries with connecting leads and terminals is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states exhaust piping material or standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states exhaust piping lagging details.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "stainless steel exhaust flexible connections (4 Turbos)",
+      "product_unit": null,
+      "reason": "Product lists stainless steel exhaust flexible connections, but free length and bellows details are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states exhaust back pressure; a pulse tuned exhaust manifold is listed but no back pressure value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "sturdy base rail",
+      "product_unit": null,
+      "reason": "No fact states engine and alternator are mounted on a common bed plate; only a sturdy base rail is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        16,
+        18,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford brushless alternator, separately excited, self-regulated, single bearing (double bearing optional)",
+      "product_unit": null,
+      "reason": "Product alternator is a brushless, separately excited, self-regulated Stamford unit with single bearing standard; double bearing is only an option and horizontal foot mounting is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3 phase",
+      "product_unit": null,
+      "reason": "Product is 3 phase, matching the requirement of 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Standard enclosure is listed as IP 23; no SPDP enclosure type is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Standard enclosure is IP 23, which matches the required IP-23 degree of protection.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the ventilation method of the alternator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the ambient temperature rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class F",
+      "product_unit": null,
+      "reason": "Product alternator insulation is Class F (with Class H printed in the table), not a clear Class H match.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states temperature rise limits.",
+      "judgement": "missing"
+    }
+  ]
+}

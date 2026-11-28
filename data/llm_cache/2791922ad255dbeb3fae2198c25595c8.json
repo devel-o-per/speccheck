@@ -1,0 +1,70 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "surface finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all parts thoroughly cleaned, rust removed & surface polished",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 97,
+        "quote": "All parts shall be thoroughly cleaned all rust removed & surface polished as required.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "anti-corrosive coating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cleaned & polished parts coated with anti-corrosive paints where necessary",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 97,
+        "quote": "Cleaned & polished parts shall be coated with anti-corrosive paints where necessary",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "protective painting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all equipment & materials given protective painting after erection",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 98,
+        "quote": "all equipment & materials supplied under this specification shall be given necessary protective painting",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "materials quality",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all materials brand new & of best available quality without imperfections & blemishes",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 98,
+        "quote": "All materials shall be brand new & of best available quality without having",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "matches": [
+    {
+      "req_id": "R186",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals for primary and secondary cable termination, not cable sockets at the rear of the panel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states a capacity of 750 KVA, but no certified fuse link rupturing capacity in MVA or kA is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R209",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists dead front construction but nothing about a roof with a slanting top to shed water.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives connection types (Delta primary, Wye-N secondary) but no minimum spacing from cable connection to gland plate.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R219",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Product lists copper windings, but nothing states bus bar material is electrical grade copper.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R220",
+      "fact_ids": [
+        15
+      ],
+      "product_value": 220.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product gives a 220 \u00b0C insulation rating but does not state air insulation for the bus bars.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R223",
+      "fact_ids": [
+        14,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper; NEMA Type 3R Heavy Duty Ventilated",
+      "product_unit": null,
+      "reason": "Product lists copper and NEMA 3R enclosure materials, none of which is Hylam, Permali or Formica for bus bar supports.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is a three-phase unit, but nothing states insulating phase barriers are fitted.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R225",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper windings and a NEMA 3R enclosure, but nothing on fuse base contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R228",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper windings and a NEMA 3R enclosure, but nothing on fuse carrier material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R234",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product finish is a Munsell paint colour (Bell Green), not hot dip galvanizing.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R236",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product finish is a Munsell paint colour, not hot dip galvanized cable tray support hardware.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R250",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+      "product_unit": null,
+      "reason": "Product is dead front, loop feed, fused construction, but does not state each breaker has a separate cubicle with individual front door.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R253",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Product lists copper windings and a NEMA 3R enclosure; no aluminium alloy bus material is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R254",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is 65 \u00b0C, which is within the 85 \u00b0C maximum bus temperature limit.",
+      "judgement": "complies"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only give primary and secondary connection types (Delta, Wye-N); no hardware material or corrosion resistance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only the mounting type (Pad-Mounted) is given; nothing about insulator mounting plate design or cantilever loading.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R384",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals for primary and secondary, but no misalignment allowance in mm is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R385",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives winding material (Copper) and enclosure material only; no bi-metallic connectors are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R390",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives a Munsell paint finish color only; no hardware material or high strength steel is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R393",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives winding and enclosure materials only; no nameplate material or thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R402",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product temperature rise is 65 \u00b0C; the site maximum ambient temperature of 50 \u00b0C is not a product value to compare against the requirement's limit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R406",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product construction feature lists Dead Front, Loop Feed, Fused & Non-PCB but gives no sheet steel thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R407",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+      "product_unit": null,
+      "reason": "Product is described as Dead Front, Loop Feed, Fused & Non-PCB, which partly addresses the dead-front construction but does not confirm a continuous free-standing vertical line-up.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R408",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product construction feature does not state a front hinged door with latches.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R411",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only the mounting type (Pad-Mounted) is given; nothing about relay, meter or lamp mounting on a door.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R412",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives winding material (Copper) and enclosure material, but no main bus material is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R414",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives a 65 \u00b0C temperature rise only; no main bus maximum temperature is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R415",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is 65 \u00b0C, which is above the 35 \u00b0C limit for the main bus temperature rise.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R416",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product temperature rise of 65 \u00b0C is stated, but no ambient temperature basis for the bus rating is given.",
+      "judgement": "missing"
+    }
+  ]
+}

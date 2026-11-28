@@ -1,0 +1,279 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses skid mounting for a portable trailer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses cylinder liners.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses operation at idle or light loads for extended periods.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses individual injection pumps per cylinder.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses the oil pump type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        20,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states governor speed control accuracy; frequency regulation is isochronous and random frequency variation is \u00b10.50%, which is related but not the same measure.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product uses spin-on lube oil filters with relief valve; the spec requires replaceable resin-impregnated cellulose type, which is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a spin-on filter with relief valve, but no spring-loaded by-pass valve is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses the oil cooler.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses the fuel transfer pump.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        47
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses the air cleaner type beyond an optional normal or heavy duty engine air cleaner.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses starter motors or positive-engagement feature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses a radiator site glass.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        53
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers a low coolant level shutdown or warning as an option only, not a stated low water level cutoff switch on the radiator.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses fan guards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers a muffler only as an option (mufflers industrial, residential or critical), and the silencer type is not otherwise stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [
+        54
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Exhaust connector NPT and radiator outlet duct adapter are offered only as options; a seamless stainless steel flexible exhaust adapter is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        93
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists engine protection and data items but no engine-mounted gauges for oil pressure, water temperature, run time or battery voltage; the control shows lube oil pressure and DC voltage as data.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        111
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses auxiliary contacts count; the product lists auxiliary output relays (2).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses day tank construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses day tank connections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses a low level warning alarm setpoint of 50 %.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        85
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers fuel tanks as options only; low fuel level warning or shutdown is standard but remote alarm contacts are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        85
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists low fuel level warning or shutdown but no critical low level shutoff with remote alarm contacts.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        87
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists fuel-in-rupture-basin warning or shutdown, but leak detection alarm with remote alarm contacts is not explicitly stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

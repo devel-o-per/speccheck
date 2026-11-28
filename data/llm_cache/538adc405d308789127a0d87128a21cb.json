@@ -1,0 +1,265 @@
+{
+  "matches": [
+    {
+      "req_id": "R76",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists no MCCB operating handle or handle indicators; only switchboard-level facts are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes ON, OFF or TRIPPED handle indicators.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes a common handle for three-phase breaker operation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions arc extinguishing devices.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes thermal/magnetic tripping units or a common trip bar.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes IDMT overload or short circuit characteristics.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the contact material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact lists undervoltage or shunt trip accessories.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R84",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes a handle interlock.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R85",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes a door interlock.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R86",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes a deinterlocking device.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R87",
+      "fact_ids": [
+        4,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Short circuit current up to 200 kA; breaker interrupting capacities 10 kA to 200 kA by model",
+      "product_unit": null,
+      "reason": "Product lists interrupting capacities per breaker, but the spec requires the rupturing capacity as given in drawings or schedule, which is not printed in the product data for comparison.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact cites the IS 2705 CT standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a medium voltage CT rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a CT secondary current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a CT measurement accuracy class.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R92",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a protection CT class.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives CT withstand fault level; the 200 kA short circuit current is a switchboard rating, not a CT withstand statement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes CT primary terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes CT earthing terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes a CT rating plate.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R97",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes CT wiring conductor material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact cites the IS 1248 standard for direct reading instruments.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives voltmeter accuracy.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives ammeter accuracy.",
+      "judgement": "missing"
+    }
+  ]
+}

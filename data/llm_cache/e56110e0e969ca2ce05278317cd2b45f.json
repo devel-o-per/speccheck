@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F23 is about breaker support straps, not cable support in cable compartments; no fact addresses cable support.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give only phase count and a minimum width of 32 in, not a phase-to-phase clearance in mm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts do not state any phase-to-neutral clearance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts do not state any neutral-to-earth clearance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F3 only states the system as 3 phases, 3 wires; no bus bar cross section is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give ratings (200 kA short circuit, 2000 A silver/tin plated copper bus) but no current density in amps per sq. mm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F4 gives short circuit current only; no aluminium bus bar current density is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R173",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F23 states breaker plus straps plus breaker support, but does not describe non-breakable, non-hygroscopic insulated bus bar supports at regular intervals.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R174",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F23 names breaker support but gives no fault withstand rating for bus bar supports at 31 MVA or 415 V.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection options listed are MCB, MLO, THROUGH BUS; no mention of brass bolts, washers or nuts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F23 states breaker support, and F4 gives 200 kA; neither states fully drawout cubicles without disconnecting wires and cables.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F22 says mounting strap kits are an option purchased separately; no statement that CTs mount on solid copper or aluminum bus bars with supports.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R184",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F3 gives only the phase/wire count; no wire coding or ferrule labelling is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates give phase count, bus rating and width only; no control wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give 200 kA rating and breaker support, but nothing about cable terminations brought out to rear terminal sockets.",
+      "judgement": "missing"
+    }
+  ]
+}

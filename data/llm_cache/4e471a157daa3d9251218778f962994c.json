@@ -1,0 +1,553 @@
+{
+  "manufacturer": null,
+  "model_number": "C60D6R",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "time delay before shutdown after stop signal",
+      "value": 0.0,
+      "value_max": 600.0,
+      "value_text": "0-600 seconds",
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Time delay of 0-600 seconds prior to shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default time delay for both time delay periods",
+      "value": 0.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Default for both time delay periods is 0 seconds.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AMF transfer type",
+      "value": null,
+      "value_max": null,
+      "value_text": "open transition (Break before Make) AMF functionality only",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "PS0600 control supports only open transition (Break before Make) AMF functionality.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AMF test mode",
+      "value": null,
+      "value_max": null,
+      "value_text": "supports test mode with or without load options along with test mode duration",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "AMF supports test mode with or without load options along with test mode duration.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AMF breaker outputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "continuous (contact pair) or pulsed (GTEC) type based on load transfer switch selection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "AMF breaker outputs can be continuous (contact pair) or pulsed (GTEC) type based on load transfer switch selection",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "undervoltage sensor pickup",
+      "value": null,
+      "value_max": null,
+      "value_text": "85-100% of nominal, three phase LL and LN",
+      "unit": "percent",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Three phase LL and LN under voltage sensing for pickup 85-100% and dropout adjustable from 75-98% of nominal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "undervoltage sensor dropout",
+      "value": null,
+      "value_max": null,
+      "value_text": "adjustable from 75-98% of nominal; dropout delay adjustable 0.1-30 sec",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "dropout adjustable delay from 0.1-30 sec",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "overvoltage sensor dropout",
+      "value": null,
+      "value_max": null,
+      "value_text": "adjustable from 105-135% of nominal; dropout delay adjustable 0.5-120 sec",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Three phase LL and LN overvoltage sensing for dropout adjustable from 105-135% of nominal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "underfrequency sensor pickup",
+      "value": null,
+      "value_max": null,
+      "value_text": "85-100% of nominal; dropout adjustable from 70-85% of nominal; dropout delay 0.1-15 sec",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Underfrequency sensing for pickup 85-100% and dropout adjustable from 70-85% of nominal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "time delay engine start",
+      "value": 0.0,
+      "value_max": 300.0,
+      "value_text": "0-300 seconds after receiving remote start signal",
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Configurable for time delay of 0-300 seconds prior to starting after receiving a remote start signal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "time delay emergency to normal",
+      "value": 0.0,
+      "value_max": 1800.0,
+      "value_text": "0-1800 sec",
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "time delay emergency to normal (0-1800 sec)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "programmed transition delay",
+      "value": 0.0,
+      "value_max": 600.0,
+      "value_text": "0-600 sec",
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "programmed transition delay (0-600 sec)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "time delay engine cooldown",
+      "value": 0.0,
+      "value_max": 3600.0,
+      "value_text": "0-3600 sec",
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "time delay engine cooldown (0-3600 sec)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "protective function indication",
+      "value": null,
+      "value_max": null,
+      "value_text": "status LED illuminated, fault code and fault description displayed on LCD; nature of fault and time of occurrence logged",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "the control will indicate a fault by illuminating the appropriate status LED, as well as display the fault code and fault description on the LCD",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable alarm inputs",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "maximum three alarm inputs (contact closed to ground) causing shutdown or warning response",
+      "unit": "inputs",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "The control accepts maximum three alarm inputs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emergency stop",
+      "value": null,
+      "value_max": null,
+      "value_text": "annunciates whenever an emergency stop signal is received from external switch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Annunciate whenever an emergency stop signal is received from external switch.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low lube oil pressure",
+      "value": null,
+      "value_max": null,
+      "value_text": "warning/shutdown; level pre-set to match engine capabilities; time delays prevent nuisance shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Low lube oil pressure warning/shutdown - Level is pre-set to match the capabilities of the engine used.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "high coolant temperature",
+      "value": null,
+      "value_max": null,
+      "value_text": "warning/shutdown; level pre-set to match engine capabilities; time delays prevent nuisance shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "High coolant temperature warning/shutdown - Level is pre-set to match the capabilities of the engine used.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low coolant temperature warning",
+      "value": null,
+      "value_max": null,
+      "value_text": "indicates engine temperature may not be high enough for 1 min. and start or proper load acceptance",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Low coolant temperature warning - Indicates that engine temperature may not be high enough for 1 min.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sensor failure indication",
+      "value": null,
+      "value_max": null,
+      "value_text": "logic detects analog sensor or interconnecting wiring failures",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Sensor failure indication - Logic is provided on the base control to detect analog sensor or interconnecting wiring failures.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low fuel level warning",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": "warning at low fuel level threshold (30% by default)",
+      "unit": "percent",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Low Fuel Level Warning - Indicates that engine fuel level reached the Low Fuel Level Warning Threshold (30% by default).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "charging alternator failure warning",
+      "value": null,
+      "value_max": null,
+      "value_text": "warning when charging alternator voltage reaches low/high charging alternator threshold when charging alternator enable trim is enabled",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Charging Alternator Failure Warning - Indicates that engine charging alternator voltage reached the low/high",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low and high battery voltage warning",
+      "value": null,
+      "value_max": null,
+      "value_text": "indicates battery charging system failure by continuously monitoring battery voltage",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Low and high battery voltage warning - Indicates status of battery charging system (failure)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "weak battery warning",
+      "value": null,
+      "value_max": null,
+      "value_text": "control tests battery each time generator set is signaled to start and warns if battery indicates impending failure",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 6,
+        "quote": "Weak battery warning - The control will test the battery each time the generator set is signaled to start",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cranking lockout",
+      "value": null,
+      "value_max": null,
+      "value_text": "control will not allow starter to engage or crank when engine is running",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Cranking lockout - The control will not allow the",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fail to start shutdown",
+      "value": null,
+      "value_max": null,
+      "value_text": "fault indicated if generator set fails to start by completion of engine crank sequence",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Fail to start shutdown - The control will indicate",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battleshort mode",
+      "value": null,
+      "value_max": null,
+      "value_text": "when enabled and battle short switch active, non-critical shutdown faults are bypassed; emergency stop critical shutdown faults are not bypassed",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "When enabled and Battle short switch is active, the control will allow non-critical shutdown faults to be bypassed.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "high AC voltage shutdown (59)",
+      "value": null,
+      "value_max": null,
+      "value_text": "adjustable 105-125% of nominal, time delay 1-10 seconds; default 110% for 5 seconds",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Values adjustable from 105-125% of nominal voltage, with time delay adjustable from 1-10 seconds. Default value is 110% for 5 seconds.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low AC voltage shutdown (27)",
+      "value": null,
+      "value_max": null,
+      "value_text": "adjustable 50-95% of voltage, time delay 2-20 seconds; default 90% for 5 seconds",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Adjustable over a range of 50-95% of voltage, time delay 2-20 seconds. Default value is 90% for 5 seconds.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "under frequency shutdown (81 u)",
+      "value": null,
+      "value_max": null,
+      "value_text": "adjustable 2-10 Hz below nominal governor set point, 500-2000 half cycles delay; default 5 Hz, 1000 half cycles",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Settings are adjustable from 2-10 Hz below nominal governor set point, for a 500-2000 half cycles delay. Default: 5 Hz, 1000 half cycles.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "high current warning/shutdown (51)",
+      "value": null,
+      "value_max": null,
+      "value_text": "thermal damage curve with instantaneous trip level calculated from current transformer ratio and application power rating",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Implementation of the thermal damage curve with instantaneous trip level calculated based on current transformer ratio and application power rating.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "over frequency sensor dropout",
+      "value": null,
+      "value_max": null,
+      "value_text": "adjustable from 105-115% of nominal; dropout delay 0.1-15 sec",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Over frequency sensing for dropout adjustable from 105-115% of nominal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "breaker/ATS fail to close warning",
+      "value": null,
+      "value_max": null,
+      "value_text": "warning if ATS switch closure not sensed within adjustable time after close signal",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Breaker/ATS Switch fail to close warning",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "breaker/ATS fail to open warning",
+      "value": null,
+      "value_max": null,
+      "value_text": "warning if ATS switch open not sensed within adjustable time after open signal",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Breaker/ATS Switch fail to open warning",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control ambient operating temperature",
+      "value": null,
+      "value_max": null,
+      "value_text": "-15 \u00b0C (5 \u00b0F) to +70 \u00b0C (158 \u00b0F), without recalibration",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "The control is designed for proper operation without recalibration in ambient temperatures from -15 \u00b0C (5 \u00b0F) to +70\u00b0 C (158 \u00b0F)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control storage temperature",
+      "value": null,
+      "value_max": null,
+      "value_text": "-20 \u00b0C (-4 \u00b0F) to +80 \u00b0C (176 \u00b0F)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "for storage from -20 \u00b0C (-4 \u00b0F) to +80 \u00b0C (176 \u00b0F)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control humidity tolerance",
+      "value": null,
+      "value_max": null,
+      "value_text": "up to 95%, non-condensing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Control will operate with humidity up to 95%, non-condensing.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control board coating",
+      "value": null,
+      "value_max": null,
+      "value_text": "conformal coated to provide resistance to dust and moisture",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "The control board is conformal coated to provide resistance to dust and moisture.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control panel",
+      "value": null,
+      "value_max": null,
+      "value_text": "single membrane surface, sealed membrane, impervious to dust, moisture, oil and exhaust fumes",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "The single membrane surface, which is impervious to effects of dust, moisture, oil and exhaust fumes.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control EMC design",
+      "value": null,
+      "value_max": null,
+      "value_text": "specifically designed and tested for resistance to RFI/EMI and vibration when mounted on a generator set",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "The control is specifically designed and tested for resistance to RFI/EMI and to resist effects of",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "transient voltage surge suppression",
+      "value": null,
+      "value_max": null,
+      "value_text": "included to provide compliance to referenced standards",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "The control includes transient voltage surge suppression to provide compliance to referenced standards.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable customer inputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "3 input signals configurable for diagnostic inputs; 1st input can also be configured",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 7,
+        "quote": "Control includes 3 input signals which can be configured for diagnostic inputs.",
+        "verified": false
+      }
+    }
+  ]
+}

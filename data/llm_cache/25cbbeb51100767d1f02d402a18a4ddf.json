@@ -1,0 +1,38 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "components function under all conditions of operation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "components of the installation shall be of such design so as to satisfactorily function under all conditions of operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 31,
+        "quote": "The components of the installation shall be of such design so as to satisfactorily function under all conditions of operation.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "manufacture location",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All equipment and materials manufactured in factories of good repute having excellent track record of quality manufacturing, performance and proper after sales service",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 31,
+        "quote": "All equipment and materials to be used in work shall be manufactured in factories of good repute",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "matches": [
+    {
+      "req_id": "R76",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product voltage regulator is digital electronic; no fact states SCR type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No kVA load sharing unbalance value is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "short circuit protection",
+      "product_unit": null,
+      "reason": "Product has AmpSentry protection including short circuit protection, which answers automatic short circuit protection.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [
+        15
+      ],
+      "product_value": 1.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Voltage regulation no load to full load is \u00b11.0%, which is within the 5% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data says the voltage regulator is digital integrated, but does not state its type or mounting location on vibration isolators.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [
+        50,
+        51
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Sound Level 1 or Level 2 enclosure",
+      "product_unit": null,
+      "reason": "Product offers Sound Level 1 or Level 2 enclosures only as an option, with sandstone or green color; NEMA 3R type is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "time delay start and cooldown",
+      "product_unit": null,
+      "reason": "Product data gives cooldown time delay as a feature but no time range value.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        72
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AC output analog meters (bargraph)",
+      "product_unit": null,
+      "reason": "No AC voltmeter with phase selector switch is stated; only an optional bargraph AC meter display is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R84",
+      "fact_ids": [
+        72
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AC output analog meters (bargraph)",
+      "product_unit": null,
+      "reason": "No AC ammeter with phase selector switch is stated; only an optional bargraph AC meter display is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R85",
+      "fact_ids": [
+        72
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "frequency in AC output analog meters (bargraph)",
+      "product_unit": null,
+      "reason": "No frequency meter is stated separately; the optional bargraph display includes frequency.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R86",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No run time meter is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R87",
+      "fact_ids": [
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "remote emergency stop",
+      "product_unit": null,
+      "reason": "Product has an emergency stop listed among standard engine/control protections.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No governor control rheostat is stated; product uses isochronous frequency regulation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No voltage level adjustment rheostat is stated; product has digital voltage regulator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "cycle cranking",
+      "product_unit": null,
+      "reason": "Product control functions include cycle cranking.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No run-off-auto engine start-stop switch is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R92",
+      "fact_ids": [
+        61
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "overspeed shutdown; low oil pressure warning and shutdown; high coolant temperature warning and shutdown; fail to start (overcrank) shutdown",
+      "product_unit": null,
+      "reason": "Product lists overspeed, low oil pressure and high coolant temperature shutdowns, and fail to start overcrank shutdown, which covers the required shutdown indicators.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [
+        61
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "low coolant temperature warning; low fuel level warning or shutdown; high, low and weak battery voltage warning",
+      "product_unit": null,
+      "reason": "Product lists some alarms (low coolant temperature, low fuel level, battery voltage) but not the full required set such as control switch not in auto and day tank leak.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [
+        61
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "low oil pressure warning; high coolant temperature warning",
+      "product_unit": null,
+      "reason": "Product lists low oil pressure and high coolant temperature warnings, which match prealarm conditions.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Audible alarm",
+      "product_unit": null,
+      "reason": "Product lists an optional audible alarm but no common dry contact is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No interposing relays are stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R97",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PCCNet RS485 (standard)",
+      "product_unit": null,
+      "reason": "Product offers PCCNet network interface to remote devices, but a web-based interface is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product annunciator is RS485; no 24 VDC circuit voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Remote annunciator with (3) configurable inputs and (4) configurable outputs",
+      "product_unit": null,
+      "reason": "Product offers an optional RS485 remote annunciator with configurable outputs; signal lamps and buzzer are not specified.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [
+        10,
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Aluminum with powder coat paint; hinged doors",
+      "product_unit": null,
+      "reason": "Product enclosure is aluminum with powder coat and hinged doors; sheet steel and the other listed features are not stated.",
+      "judgement": "deviates"
+    }
+  ]
+}

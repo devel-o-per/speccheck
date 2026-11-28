@@ -1,0 +1,136 @@
+{
+  "matches": [
+    {
+      "req_id": "R324",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product exhaust data lists only a turbocharger/manifold description and exhaust temperature; no exhaust pipe diameter or wall thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product exhaust data gives no exhaust pipe wall thickness for an 18 inch pipe.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R326",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No silencer-to-atmosphere pipe insulation thickness is stated; the silencer fact only says it is suitably optimized to reduce noise.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silencer fact gives no mineral wool cladding thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silencer fact gives no mineral wool cladding density.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R329",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Turbocharger fact mentions stainless steel exhaust flexible connections but gives no count of bellows; the phase and cylinder facts are unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R330",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No flexible bellows size is stated; the turbocharger and alternator facts do not give one.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silencer fact gives no aluminum cladding sheet gauge.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R334",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard enclosure fact gives IP 23 only; no bus trunking enclosure material or gauge is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [
+        83
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product standard enclosure is IP 23, which does not match the required IP55.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Flywheel housing fact covers a single bearing alternator fit only; no housing earth provision is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Protection fact lists over current and short circuit shutdown but gives no busbar current rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R340",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts cover load sharing, transfer, MLD, fuel and air data but none states a 12 hour load trial duration.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "manufacturer": "ERMCO",
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "transformer type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Three-Phase Pad-Mounted Distribution Transformer",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 1,
+        "quote": "Three-Phase Pad-Mounted Distribution Transformer",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "design standards",
+      "value": null,
+      "value_max": null,
+      "value_text": "Three-phase pads are designed and manufactured in compliance with all applicable IEEE and RUS standards.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "designed and manufactured in compliance with all applicable IEEE and RUS standards",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cooling / insulating medium",
+      "value": null,
+      "value_max": null,
+      "value_text": "oil-filled",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "All transformers are oil-filled, 65\u00b0C rise",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "temperature rise",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": "65\u00b0C rise",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "All transformers are oil-filled, 65\u00b0C rise",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "service conditions",
+      "value": null,
+      "value_max": null,
+      "value_text": "usual service conditions per IEEE C57.12.34",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "designed for usual service conditions per IEEE C57.12.34",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "kVA range",
+      "value": 30.0,
+      "value_max": 3000.0,
+      "value_text": "30 through 3000 kVA",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "Ratings available are 30 through 3000 kVA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "primary voltage range",
+      "value": null,
+      "value_max": null,
+      "value_text": "2.4 through 35 kV (150 kV BIL)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "primary voltages 2.4 through 35 kV (150 kV BIL)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "secondary voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "up to 600 volts",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "secondary voltages up to 600 volts",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dual voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dual voltage available in most combinations.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "Dual voltage available in most combinations.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dual voltage with taps",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dual voltage with taps available (series connection only).",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "Dual voltage with taps available",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "impedance and loss options",
+      "value": null,
+      "value_max": null,
+      "value_text": "Impedance and loss options available in most designs.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "Impedance and loss options",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard tap configurations",
+      "value": null,
+      "value_max": null,
+      "value_text": "All standard tap configurations available",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "All standard tap configurations available",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tanks",
+      "value": null,
+      "value_max": null,
+      "value_text": "All bracing is internal.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "All bracing is internal.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tank cover",
+      "value": null,
+      "value_max": null,
+      "value_text": "Removable cover.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Removable cover.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tank base",
+      "value": null,
+      "value_max": null,
+      "value_text": "Pedestal base.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Pedestal base.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tank weight",
+      "value": null,
+      "value_max": null,
+      "value_text": "Reduces weight.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Reduces weight.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tank corrosion protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Improved corrosion protection.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Improved corrosion protection.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bushings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Externally clamped with stainless steel studs and plated hardware.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Externally clamped with stainless steel studs and plated hardware.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "internal leads",
+      "value": null,
+      "value_max": null,
+      "value_text": "Internal leads are sized for bushing extraction in times of maintenance or repair.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Internal leads are sized for bushing extraction in times of",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "paint finish",
+      "value": null,
+      "value_max": null,
+      "value_text": "100% of the pad-mount receives a paint finish that exceeds all IEEE requirements including 160 in-lb impact, 2000 hour salt spray, 1000 hours QUV and 20 cycle SCAB.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "100% of the pad-mount receives a paint finish that exceeds all",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "powder paint coverage",
+      "value": null,
+      "value_max": null,
+      "value_text": "ERMCO furnishes a 100% powder paint coverage.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "ERMCO furnishes a 100% powder paint coverage.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tamper resistance",
+      "value": null,
+      "value_max": null,
+      "value_text": "Unique design exceeds IEEE tamper requirements.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Unique design exceeds IEEE tamper requirements.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low profile",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low Profile.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Low Profile.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "metal parts",
+      "value": null,
+      "value_max": null,
+      "value_text": "Metal parts are rounded for improved safety and corrosion protection.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Metal parts are rounded for improved safety and corrosion",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cabinet sides",
+      "value": null,
+      "value_max": null,
+      "value_text": "Hinged for easy access. Lock in open position. Securely fastened with spring loaded locking device. Removable.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Hinged for easy access.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cabinet hood",
+      "value": null,
+      "value_max": null,
+      "value_text": "Hinged. Locks in 2 raised positions. Removable (one locking bolt). Enables cables to be pulled vertically.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Enables cables to be pulled vertically.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cabinet doors",
+      "value": null,
+      "value_max": null,
+      "value_text": "Lock in open position. Removable (easy lift handle.)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Removable (easy lift handle.)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sill",
+      "value": null,
+      "value_max": null,
+      "value_text": "Removable (five bolts).",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Removable (five bolts).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default H.V. fuse",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bay-O-Net with drip shield (dry well or internal)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "H.V. Fuse Bay-O-Net with Weak link, valve Bay-O-Net, CL fuse drip shield (dry well or internal)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional H.V. fuse",
+      "value": null,
+      "value_max": null,
+      "value_text": "Weak link, valve Bay-O-Net, CL fuse",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Weak link, valve Bay-O-Net, CL fuse",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default L.V. breaker",
+      "value": null,
+      "value_max": null,
+      "value_text": "None",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "L.V. Breaker None Magnetic & thermal trip,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional L.V. breaker",
+      "value": null,
+      "value_max": null,
+      "value_text": "Magnetic & thermal trip, emergency overload, available in certain kVA sizes only.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Magnetic & thermal trip, emergency overload, available in certain kVA sizes only.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default arrester",
+      "value": null,
+      "value_max": null,
+      "value_text": "None",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Arrester None Internal under oil HV arresters,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional arrester",
+      "value": null,
+      "value_max": null,
+      "value_text": "Internal under oil HV arresters, LV surge arrester",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Internal under oil HV arresters,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default H.V. bushings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stud and NEMA spade with jam nut",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "H.V. Bushings Stud and NEMA spade with jam nut",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional H.V. bushings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Removable stud wells, wells & inserts, integral load break bushings",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Removable stud wells, wells & inserts,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default L.V. bushings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stud and NEMA spade with jam nut",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "L.V. Bushings Stud and NEMA spade with jam",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional L.V. bushings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stud only, integral spade, variety of connectors, supported LV bushings",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Stud only, integral spade, variety of",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default markings",
+      "value": null,
+      "value_max": null,
+      "value_text": "kVA Decal",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Markings kVA Decal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional markings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Generic or customer specific decals, bar codes, stenciling customer stock codes, serial numbering, and other markings.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Generic or customer specific decals, bar",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default taps/dual voltage handle",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cap Wrench Handle",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Taps/Dual Voltage Cap Wrench Handle",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional taps/dual voltage handle",
+      "value": null,
+      "value_max": null,
+      "value_text": "Lever handle or hook stick handle",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Lever handle or hook stick handle",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default nameplate",
+      "value": null,
+      "value_max": null,
+      "value_text": "Laser etched aluminum",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Nameplate Laser etched aluminum",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional nameplate",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stainless steel, special information bar code, material stock code, or practically any purchaser data",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Stainless steel, special information bar",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default tank",
+      "value": null,
+      "value_max": null,
+      "value_text": "Mild steel (green color)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Tank Mild steel (green color)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional tank",
+      "value": null,
+      "value_max": null,
+      "value_text": "Gray or Tan color, hybrid (stainless pedestal and sill), undercoating, full 304L stainless",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Gray or Tan color, hybrid (stainless",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default fittings",
+      "value": null,
+      "value_max": null,
+      "value_text": "1\u201d drain with sampler and fill plug",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Fittings 1\u201d drain with sampler and fill plug",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional fittings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Various valves and gauges",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Various valves and gauges",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default core/coil",
+      "value": null,
+      "value_max": null,
+      "value_text": "Five-legged",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Core/Coil Five-legged Triplex",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional core/coil",
+      "value": null,
+      "value_max": null,
+      "value_text": "Triplex",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Core/Coil Five-legged Triplex",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "default front panel",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEEE minimum",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Front Panel IEEE minimum",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional front panel",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEEE specific or customer specified",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "IEEE specific or customer specified",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "quality testing",
+      "value": null,
+      "value_max": null,
+      "value_text": "All electrical testing is per IEEE standards.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 6,
+        "quote": "All electrical testing is per IEEE standards.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "All ERMCO pad-mounts carry a full 2-year warranty.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 6,
+        "quote": "All ERMCO pad-mounts carry a full 2-year warranty.",
+        "verified": false
+      }
+    }
+  ]
+}

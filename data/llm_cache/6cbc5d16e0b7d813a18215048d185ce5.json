@@ -1,0 +1,185 @@
+{
+  "matches": [
+    {
+      "req_id": "R331",
+      "fact_ids": [
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Group mounted, fix-mounted fusible switch mains and feeders or combination of fixed mounted breakers and fusible switches",
+      "product_unit": null,
+      "reason": "Product facts only give generic fusible switch mounting and breaker types, not a space heater plug socket circuit with individual switch fuse units.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Switchboard fed by cables, cable bus, bus duct, or transformer",
+      "product_unit": null,
+      "reason": "Product data only says the switchboard can be fed by cables, bus duct or transformer; no 240V single-phase two-feeder auto changeover is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R334",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Switchboard fed by cables, cable bus, bus duct, or transformer",
+      "product_unit": null,
+      "reason": "Product data gives only the switchboard supply connection options, with no 110 V control DC supply rectifier stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [
+        16,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Rigid frame construction isolating bus and breaker assemblies from enclosure; Group mounted, fix-mounted fusible switch mains and feeders",
+      "product_unit": null,
+      "reason": "Product data gives rigid frame and group-mounted fusible switch features, but no 2-pole single-throw AC or 2-pole double-throw DC isolating switch fuse unit spec.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R336",
+      "fact_ids": [
+        16,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Rigid frame construction isolating bus and breaker assemblies from enclosure; Group mounted, fix-mounted fusible switch mains and feeders",
+      "product_unit": null,
+      "reason": "Product data gives rigid frame and group-mounted fusible switch features, but does not state an isolating switch fuse unit at each cubicle for AC/DC supplies.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Variety of fully integrated component options available",
+      "product_unit": null,
+      "reason": "Product data mentions a variety of integrated component options but does not state balanced loading on a three-phase supply.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Indoor finish that exceeds the 1500 hour salt spray testing requirement for outdoor equipment to 3000 hours",
+      "product_unit": null,
+      "reason": "Product data gives only an indoor finish exceeding 1500 hour salt spray to 3000 hours, not a phosphate coating followed by two coats of prime and stove enamel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R341",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ANSI 61 \u2013 Standard, other colors available as options",
+      "product_unit": null,
+      "reason": "Product paint is ANSI 61 standard with other colors as options; the two coats of synthetic enamel are not stated, and the finish is a different specification.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R342",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state touch-up paint quantity furnished for site application; only the standard paint color is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R345",
+      "fact_ids": [
+        28,
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Uses UL489 or UL1066 listed breakers; 200kA ratings at 480V through 12,000A",
+      "product_unit": null,
+      "reason": "Product data gives breaker listing and short-circuit ratings but does not state a 50 Hz rated frequency.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R347",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Thermal magnetic, electronic circuit breakers with standard, high kAIC or current limiting capability, 80% or 100% rated",
+      "product_unit": null,
+      "reason": "Product data gives thermal magnetic and electronic breaker types but no rated current value of 2500, 1600 or 800 A is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R350",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions a short-circuit test but does not state a 110 V DC trip/close coil auxiliary voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R354",
+      "fact_ids": [
+        18,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Variety of fully integrated component options available; Fixed-mount or draw-out breakers for both mains and feeders",
+      "product_unit": null,
+      "reason": "Product data gives only general integrated component options and breaker mounting, not a microprocessor incoming feeder protection relay with instantaneous over-current and earth fault.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R357",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Switchboard fed by cables, cable bus, bus duct, or transformer",
+      "product_unit": null,
+      "reason": "Product data gives only supply connection options for the switchboard and does not state self-cooled bus duct with no blower.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [
+        3,
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Type 1 or 3R enclosures; Silver-plated copper bus, or tin-plated aluminum bus",
+      "product_unit": null,
+      "reason": "Product data gives enclosure types and bus materials but does not state sheet steel as the bus duct enclosure material.",
+      "judgement": "unclear"
+    }
+  ]
+}

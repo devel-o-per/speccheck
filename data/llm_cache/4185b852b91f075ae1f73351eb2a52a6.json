@@ -1,0 +1,154 @@
+{
+  "matches": [
+    {
+      "req_id": "R429",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F14 only covers winding electrical safety, not a mechanical racking interlock, so no fact addresses it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R433",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts only give climatic and environmental classes; no protection CT accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R434",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts only give climatic and environmental classes; no metering CT accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R435",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give no-load current values of transformers, not current transformer burden in VA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R436",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F28 only covers recyclability; no voltage transformer type, burden or drawout design is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R438",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts only give climatic and environmental classes; no voltage transformer accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R439",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding facts describe construction and materials but none states current limiting fuses for HV winding protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R440",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates give rated secondary voltage only; no fact states low voltage fuses in ungrounded secondary leads.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R441",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates give rated secondary voltage 0.4 kV; no relay rated secondary voltage of 24 V DC is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R442",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts only give climatic and environmental classes; no digital meter accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R445",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts cover delta connection tubes and tappings; nothing states spare contacts wired to terminal blocks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R446",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates cover impedance, no-load current and optimal size/power; no control circuit wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R447",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates cover impedance and optimal size/power; no voltage circuit wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R449",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates cover delta connection tubes and HV tappings; no terminal block grade is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R450",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates cover delta connection tubes and HV tappings; no maximum wires per terminal is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

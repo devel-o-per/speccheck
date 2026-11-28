@@ -1,0 +1,310 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "copper wire insulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "FRLS PVC insulated multi-stranded conductor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 84,
+        "quote": "Copper wire shall be FRLS PVC insulated multi-stranded conductor.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "termination of multi-stranded conductors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "crimping type thimbles at both the ends",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 84,
+        "quote": "Termination of multi-stranded conductors shall be done using crimping type thimbles at both the ends.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "multifunction meter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Voltage, Current, Frequency, PF, kwh, kva parameter with RS-485 port",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 84,
+        "quote": "Multifunction meter (consisiting of Voltage, Current, Frequency, PF , kwh, kva parameter) with RS-485 port.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "multifunction meter model",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "EM 6400|Equivalent",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 84,
+        "quote": "EM 6400 or Equivalent.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "number of DG sets for synchronization",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "x 2250 KVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 84,
+        "quote": "Panel shall be suitable for 2x2250 KVA DG Set synchronization",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "main breaker type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "4000 amp 4 pole EDO ACB, 65 KA with O/C, E/F release, microprocessor control",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "4000 amp 4 pole EDO ACB , 65 KA With O/C,/E/F release, microprocessor control.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "rated current",
+      "operator": "==",
+      "value": 4000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "4000 amp 4 pole EDO ACB",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "number of poles",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "4000 amp 4 pole EDO ACB",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "short-circuit rating",
+      "operator": "==",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "65 KA With O/C,/E/F release",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "auto/manual/test selector switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Auto/ Manual/ Test selector switch",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "Auto/ Manual/ Test selector switch OVER",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "current transformers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "CTs as required",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "CTs as required",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "energy analyzer",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Energy Analyzer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "Energy Analyzer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "battery charger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Battery charger with selector switch",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "Battery charger with selector switch for",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "fuse for instruments",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuse for instruments",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "Fuse for instruments",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "indicating lamps",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Load on mains or Load on DG set",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "Indicating lamps: for Load on mains or Load on DG set",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "audio/video annunciation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "low lub oil pressure engine, full load/maximum load warning, high water temperature, over speed engine fails to start",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "Audio/ Video annunciation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "control unit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "three impulse failure to start lock out",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "Control unit with three impulse",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "impulse counter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "locking and reset facility",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "Impulse counter with locking and reset facility.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "on/off control circuit switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "with indicator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "On/ off control circuit switch with indicator.",
+        "verified": false
+      }
+    }
+  ]
+}

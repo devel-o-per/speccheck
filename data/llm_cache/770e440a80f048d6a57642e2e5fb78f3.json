@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the insulating oil standard; only a rubber material fact exists, which is unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists Bay-O-Net fuse features and an optional expulsion fuse but does not state that the fuse holder is externally removable with a hotstick.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        27,
+        34,
+        107
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "drain valve and sampling device",
+      "product_unit": null,
+      "reason": "Standard drain valve and sampling device is listed, but no fact states an oil-catching drain or drip plate on each fuseholder assembly.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "expulsion fuses, Bay-O-Net mounted with drip shield",
+      "product_unit": null,
+      "reason": "Product offers expulsion fuses with a drip shield, but no fact gives a 4-inch drip shield extension from the tank.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the fuse assembly contact plating; silver-plated contacts are not mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard sound level for 75 kVA is not stated; only BIL levels and an optional liquid level gauge appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard sound level for 112.5 kVA is not stated; only BIL levels and an optional liquid level gauge appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard sound level for 150 kVA is not stated; only BIL levels and an optional liquid level gauge appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard sound level for 500 kVA is not stated; only BIL levels and an optional liquid level gauge appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard sound level for 750 kVA is not stated; only BIL levels and an optional liquid level gauge appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard sound level for 1000 kVA is not stated; only BIL, interrupting ratings, efficiency and an optional liquid level gauge appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard sound level for 1500 kVA is not stated; only BIL, interrupting, efficiency and optional items appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard sound level for 2000 kVA is not stated; only BIL, efficiency and an optional liquid level gauge appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard sound level for 2500 kVA is not stated; only BIL, interrupting, efficiency, weight and an optional liquid level gauge appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "nameplate",
+      "product_unit": null,
+      "reason": "Product lists a nameplate as a standard feature, but the sheet does not state that it includes gallons of oil or total weight with oil.",
+      "judgement": "unclear"
+    }
+  ]
+}

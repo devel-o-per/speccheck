@@ -1,0 +1,165 @@
+{
+  "matches": [
+    {
+      "req_id": "R473",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 60 Hz frequency, but no frequency variation tolerance for continuous operation is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R474",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 60 Hz frequency only; no combined voltage and frequency variation is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R475",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper winding material only; no short-circuit withstand duration is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R476",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a dead front, loop feed, fused, non-PCB construction, but no tank welding or steel grade is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R480",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists an enclosure material only; no eye bolt on heavy removable parts is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R490",
+      "fact_ids": [
+        16,
+        17,
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals; Safe Break Bushings",
+      "product_unit": null,
+      "reason": "Product lists spade terminals and safe break bushings, but does not state terminal connectors of approved type and size for bushings.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R491",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals, but nothing about a top cover, detachable cable end box, or disconnect link.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R496",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA Type 3R Heavy Duty Ventilated",
+      "product_unit": null,
+      "reason": "Product lists NEMA Type 3R enclosure, which is not the IP rating IPW55 required; NEMA types do not equal IP ratings.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R500",
+      "fact_ids": [
+        6,
+        8,
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals and delta/Wye-N connections, but does not state terminal blocks located in a marshalling box.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R501",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals but no terminal block size of 10 mm\u00b2.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R502",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals but no spare terminal percentage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R503",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper winding material only; no minimum copper wire size for wiring is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R506",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals but no ground terminals on the marshalling box.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R507",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists CT-relevant secondary voltage, Wye-N connection, BIL and spade terminals, but no CT secondary shorting provision.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R513",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a drain valve and oil level gauge only; no excitation loss or current measurement at 90%, 100%, 110% voltage is printed.",
+      "judgement": "missing"
+    }
+  ]
+}

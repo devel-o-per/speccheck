@@ -1,0 +1,54 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "electrical connections cable type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "3 or 5 core cables, having a earth wire",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 120,
+        "quote": "All electrical connections shall be made using 3 or 5 core cables, having a earth wire.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "underground construction power cable routing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "conduit pipes",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 120,
+        "quote": "All underground cables for supplying construction power shall be routed using conduit pipes.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "oil spill containment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Spill trays",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 120,
+        "quote": "Spill trays shall be used to contain the oil spills while transferring / storing them.",
+        "verified": false
+      }
+    }
+  ]
+}

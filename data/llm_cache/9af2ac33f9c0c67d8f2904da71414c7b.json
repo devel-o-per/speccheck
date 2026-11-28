@@ -1,0 +1,438 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "three-phase",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "three-phase, 60 Hz., dead-front, oil immersed, self-cooled, 65\u00b0 C rise, pad-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rated frequency",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "three-phase, 60 Hz., dead-front, oil immersed, self-cooled, 65\u00b0 C rise",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "cooling type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "self-cooled, oil immersed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "oil immersed, self-cooled, 65\u00b0 C rise, pad-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "temperature rise",
+      "operator": "==",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "self-cooled, 65\u00b0 C rise, pad-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "mounting",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "pad-mounted, outdoor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "dead-front, oil immersed, self-cooled, 65\u00b0 C rise, pad-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "primary voltage",
+      "operator": "<=",
+      "value": 14400.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "with primary voltages of 14,400 V Delta and",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "secondary voltage",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "208Y/120 V|480Y/277 V",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 2,
+        "quote": "The secondary voltage ratings shall be 208Y/120 V and 480Y/277 V.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "standard continuous kVA rating",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "75|150|300|500|750|1000|1500|2000|2500",
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "Standard continuous kVA ratings shall be 75, 150, 300, 500, 750, 1000, 1500, 2000, and 2500.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "insulating materials temperature rating basis",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "thermally upgraded materials compatible with 65 degrees Celsius temperature rise",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "shall be made of thermally upgraded materials, which are all compatible at today\u2019s industry standard 65 degrees",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "design standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI/IEEE Standard C57.12.26",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "Transformers shall conform to the latest issue of IEEE Standard C57.12.26 except as",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "tamper resistance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI/IEEE C57.12.28",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "The transformer shall meet the requirements for tamper resistance set forth in ANSI/IEEE",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "bushing wells standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI/IEEE 386",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 2,
+        "quote": "Bushing wells shall conform to ANSI/IEEE 386.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "primary bushings",
+      "operator": "==",
+      "value": 6.0,
+      "value_max": null,
+      "value_text": "six externally clamped bushing wells",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 2,
+        "quote": "six externally clamped and externally",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "primary compartment width",
+      "operator": "<=",
+      "value": 41.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "in",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 2,
+        "quote": "Primary compartment width shall not exceed 41.5\".",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "tap range above rated voltage",
+      "operator": "<=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Taps shall be 2-2\u00bd% above and 2-2\u00bd% below rated voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "tap range below rated voltage",
+      "operator": "<=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Taps shall be 2-2\u00bd% above and 2-2\u00bd% below rated voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "low voltage spade holes for 75 to 300 kVA",
+      "operator": ">=",
+      "value": 8.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "holes",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 2,
+        "quote": "1) 75 - 300 KVA 8 holes",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "low voltage spade holes for 500 to 2500 kVA",
+      "operator": ">=",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "holes",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 2,
+        "quote": "2) 500 - 2500 KVA 12 holes",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "low voltage bushing material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "tinned copper spades",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 2,
+        "quote": "The low voltage line bushings shall be provided with tinned copper spades.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "high voltage fuse",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cooper Bay-O-Net current sensing fuse in series with partial range current limiting fuse under oil",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 6,
+        "quote": "Transformers shall be equipped with a Cooper Bay-O-Net current sensing fuse in series",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "tank coating color",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "pad-mount green (Munsell 7GY 3.29/1.5)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "shall be painted pad-mount green (Munsell 7GY 3.29/1.5).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "nameplate material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "300-series stainless steel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "Nameplate shall be 300-series stainless steel",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "number of nameplates",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 1,
+        "quote": "Two nameplates shall be provided total",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "radiator extension beyond tank",
+      "operator": "<=",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "in",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Radiators shall not extend more than 24\" in any direction beyond the transformer tank.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "tank grounding provisions",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "clamp-type tank grounding connections per ANSI/IEEE C57.12.26",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Clamp-type tank grounding connections shall be provided in accordance with",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "coil configuration",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "five legged or equivalent",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Primary and secondary coils shall be five legged or equivalent",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "tap changer operation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "de-energized operation only, externally operable with hot-stick, at least two operator actions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "must require at least two (2)",
+        "verified": false
+      }
+    }
+  ]
+}

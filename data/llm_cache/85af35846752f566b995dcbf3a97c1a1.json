@@ -1,0 +1,258 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data is a switchboard spec sheet with no insulating oil information.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data is for a switchboard and does not address neutral terminal brought out on LV side of a transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No HV bushing insulation level is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No LV bushing rating is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention transformers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention transformer rating in KVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention primary voltage of a transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention secondary voltage of a transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention transformer cooling type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention transformer control or APFC panels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not give a busduct current rating from transformers to LT panels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention DG synchronizing panels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not list compliance with IS 13118.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not list compliance with IS 12729.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not list compliance with IEC 62271-100; F0 only mentions a UL file extension.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not list compliance with IS 13947.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac, 480Vac, 600Vac",
+      "product_unit": "V",
+      "reason": "Product rated operated voltages are 240Vac, 480Vac, 600Vac; none is 415 V for a switch fuse unit.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not give a utilization category for a switch fuse unit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe double break poles or fuse link isolation for a switch fuse unit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention shrouded live parts for a switch fuse unit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention integral cable sockets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a door interlock for a switch unit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention padlocking the switch in OFF position.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac, 480Vac, 600Vac",
+      "product_unit": "V",
+      "reason": "Product rated voltages are listed as 240Vac, 480Vac, 600Vac for the system; no single-phase MCCB rating is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe MCCB cover and case material.",
+      "judgement": "missing"
+    }
+  ]
+}

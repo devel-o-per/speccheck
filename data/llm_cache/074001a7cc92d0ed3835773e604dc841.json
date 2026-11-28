@@ -1,0 +1,170 @@
+{
+  "matches": [
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Power frequency withstand ratings are listed but no frequency of 60 Hz is stated for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No-load losses in watts referenced at 20\u00b0C are not stated in the product facts; only ambient and tap changer details appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        168,
+        177
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only optional corrosion-resistant plastic test points are listed; no corrosion resistant finish meeting ANSI C57.12.28-2014 is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A weather resistant construction statement is not present; facts cover only connectors, bands and optional test points.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        139
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Gauges are mounted on the box with padlockable cover, but no statement on bolted or welded cover with access to weak link fuses and bushing replacement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the tank roof is crowned to shed water; facts cover grounding and pressure restrictions only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cabinet roof load capacity statement (500 lb distributed / 200 lb concentrated) is present in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        26,
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cabinet doors are hinged lift-off and the padlock handle operates a latching mechanism, but no statement on latching in the open position.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bolt material is described as penta-head bolt padlock handle but no stainless steel or bronze bolt material is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No overall cabinet width for 75-500 kVA is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        195
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No overall cabinet height for 75-500 kVA is stated; only the bayonet fusing height addition appears.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No overall cabinet width for 750-2500 kVA is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        229
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard compartment depth is 22.00 inches (558.8 mm), but no overall cabinet depth for 750-2500 kVA is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Grounding pad thread protection with removable plastic plugs is not stated; only threads and tank grounding facts appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        25,
+        35,
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bushings removable from outside are not explicitly stated; the terminal compartment has a removable front sill and bushing options exist.",
+      "judgement": "unclear"
+    }
+  ]
+}

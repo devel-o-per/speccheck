@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R226",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "1.25\"|1.38\"",
+      "product_unit": "in",
+      "reason": "Product lists hole spacing of 1.25 and 1.38 inches (about 32-35 mm), which is below the required 40 mm minimum spacing between fuse bases.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R232",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection options listed are MCB, MLO and through bus; no printed mention of solid links for incoming carriers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R237",
+      "fact_ids": [
+        12
+      ],
+      "product_value": 32.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "in",
+      "reason": "Minimum width is printed as 32 in (38 in with T5 400A dual mounted), which is not stated as 600 mm standard cable tray width.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R238",
+      "fact_ids": [
+        12
+      ],
+      "product_value": 32.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "in",
+      "reason": "Minimum width is printed as 32 in, which is about 813 mm and does not clearly match a 300 mm reduced cable tray width.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R239",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "1.25\"|1.38\"",
+      "product_unit": "in",
+      "reason": "Hole spacing of 1.25 and 1.38 inches is printed, but this does not state cable tray support spacing.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R240",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a minimum width of 32 in is printed; no weld throat thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R252",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "up to 68.75",
+      "product_unit": "in",
+      "reason": "Interior height is printed as up to 68.75 in, but no working height range from floor is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R255",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short circuit current rating of 200 kA is printed; no bus current density is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R261",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short circuit current rating of 200 kA is printed; breaker type and mechanism are not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short circuit current rating of 200 kA is printed; drawout construction and positions are not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R265",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short circuit current rating of 200 kA is printed; interchangeability of breakers is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R281",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short circuit current rating of 200 kA is printed; the microprocessor release functions are not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [
+        4,
+        16,
+        17
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kA",
+      "reason": "Required fuse interrupting capacity equals the short circuit current; the product's 200 kA rating is for the unit, and the fuse-related interrupting ratings listed (e.g. 240V 150 kA, 480V 65 kA) are below 200 kA for several breakers, so compliance is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short circuit current rating of 200 kA is printed; the current transformer type is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R292",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short circuit current rating of 200 kA is printed; current transformer ratio is not stated.",
+      "judgement": "missing"
+    }
+  ]
+}

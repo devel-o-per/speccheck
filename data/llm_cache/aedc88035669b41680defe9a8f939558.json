@@ -1,0 +1,154 @@
+{
+  "matches": [
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 50 Hz and 60 Hz frequencies but no frequency tolerance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short-circuit current rating is given; no HV rated current is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short-circuit current rating is given; no LV rated current is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 3-phase, 3-wire system and a short-circuit rating but no withstand time.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit current rating does not address current density in windings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a 3-phase 3-wire system; no neutral terminal on the LV side is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit current rating does not state a busduct current rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product's switch/fuse-unit data gives interrupting capacities for MCCB frames but nothing about double-break poles isolating fuse links in OFF position.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states 3 phases, 3 wires but does not mention a common handle for the three poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit current rating does not describe IDMT overload/short-circuit characteristics.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit current rating does not reference the IS 2705 CT standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit current rating does not state a CT secondary current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Minimum width of 32 in is a dimension, not a CT measurement accuracy class.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit current rating of 200 kA is not stated as a CT withstand in MVA on medium voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit current rating does not state an ammeter secondary current.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "matches": [
+    {
+      "req_id": "R401",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses cable binding radius.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R402",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a site maximum ambient temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R403",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give UL891 and voltage/frequency only; no indoor, metal-clad, floor-mounted or drawout statement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R404",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses extension capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R405",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an IP degree of protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R406",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states sheet steel thickness for doors or partitions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R407",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses cubicle line-up construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R408",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses cubicle front door or latches.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R409",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses gaskets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R410",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states compartmentalization of breakers, instrument transformers, busbars and cable compartments.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R411",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses mounting of relays, meters, switches or lamps.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R412",
+      "fact_ids": [
+        7,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tin Plated Aluminum; Silver/Tin Plated Copper",
+      "product_unit": null,
+      "reason": "Distribution bus materials are tin plated aluminum and silver/tin plated copper; main bus material is not stated as aluminium or alloy, so the requirement is unclear.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R413",
+      "fact_ids": [
+        6
+      ],
+      "product_value": 5000.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "A",
+      "reason": "Rated horizontal bus is up to 5000 A, which is a maximum and does not confirm a 1250 A main bus rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R414",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states main bus maximum temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R415",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states main bus temperature rise.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R416",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the ambient temperature basis for the bus rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R417",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses number of step-down transformers fed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R418",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac, 480Vac, 600Vac",
+      "product_unit": "Vac",
+      "reason": "Rated operated voltages are 240, 480 and 600 Vac; no 11 kV system voltage is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R419",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states bus bar current density.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R420",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses antioxide greasing of bus connections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R421",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses bimetallic connectors.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R422",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses bus insulation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R423",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses bus support, bracing or thermal expansion.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R424",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses inter-panel barriers or epoxy seal-off bushings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R425",
+      "fact_ids": [
+        13,
+        16,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the circuit breaker type; the listed breakers are T1 to T6 molded-case types, not triple pole VCB.",
+      "judgement": "deviates"
+    }
+  ]
+}

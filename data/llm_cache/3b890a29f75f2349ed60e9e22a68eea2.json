@@ -1,0 +1,156 @@
+{
+  "matches": [
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": null,
+      "reason": "Product frequency is printed as 50/60 Hz, but no frequency tolerance is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts show no-load current percentages only; no HV rated current in amps is stated for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts show no-load current percentages only; no LV rated current in amps is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No short-circuit withstand time is stated; candidates give only impedance values and a core description.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives ambient temperature options and monitoring, but no permissible top-oil temperature rise is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data describes winding construction but does not state a winding temperature rise limit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data describes winding materials and construction but gives no current density value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives no-load and on-load losses only for individual ratings; no total loss at 50% load is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives no-load and on-load losses for individual ratings; the 100% load total loss for the required rating is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency values at 75\u00b0C unity power factor are not printed in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency values at 75\u00b0C unity power factor and 75% load are not printed in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency values at 75\u00b0C unity power factor and 50% load are not printed in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency values at 75\u00b0C unity power factor and 25% load are not printed in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency values at 75\u00b0C with 0.8 power factor are not printed in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency values at 75\u00b0C with 0.8 power factor and 75% load are not printed in the candidate facts.",
+      "judgement": "missing"
+    }
+  ]
+}

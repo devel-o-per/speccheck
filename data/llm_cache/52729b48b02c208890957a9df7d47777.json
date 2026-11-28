@@ -1,0 +1,293 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a defect liability period.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 750.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "KVA",
+      "reason": "Product capacity is 750 KVA (0.75 MVA), not 2.5 MVA, and no ONAN MVA rating is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        0,
+        1,
+        13,
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad Mount Transformer, Pad-Mounted, Mineral Oil Cooled, 2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product is a pad mount transformer, three-phase, mineral oil cooled, with DOE 2016 efficiency; OCTC is not stated as a type but tap info is given separately.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is three-phase, matching 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product frequency is a fixed 60 Hz, which is within the 47.5-52.5 Hz range.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No frequency tolerance is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled; the ONAN designation is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad-Mounted",
+      "product_unit": null,
+      "reason": "Product is pad-mounted; no wheels or rails are mentioned.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 12470.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Product primary voltage is 12470 V, not 11 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V",
+      "product_unit": "V",
+      "reason": "Product secondary voltage is 480Y/277 V, not 0.433 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        4,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12470 V / 480Y/277 V",
+      "product_unit": null,
+      "reason": "Product primary voltage is 12470 V and secondary is 480Y/277 V; no max system voltage ratio is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        4,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12470 V / 480Y/277 V",
+      "product_unit": null,
+      "reason": "Product ratio is 12470 V / 480Y/277 V, not 11 kV / 0.433 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No HV rated current is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No LV rated current is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        4,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Primary and secondary windings",
+      "product_unit": null,
+      "reason": "Product is a two-winding primary/secondary transformer, but the number of windings is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled; the ONAN designation is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No MVA rating percentage for ONAN cooling is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        6,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Delta primary, Wye-N secondary",
+      "product_unit": null,
+      "reason": "Product primary is Delta and secondary is Wye-N; the phase-shift clock number is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Wye-N",
+      "product_unit": null,
+      "reason": "Product secondary is Wye-N, but earthing of the neutral is not explicitly stated as solidly earthed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No percentage impedance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "5 Taps Center @ 100%",
+      "product_unit": null,
+      "reason": "Product lists 5 taps centre at 100% but does not state the tap changer type as OCTC.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "5 Taps Center @ 100%",
+      "product_unit": null,
+      "reason": "Product lists 5 taps centred at 100%, but no tap range in percent is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No continuous overvoltage capability is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No five-minute overvoltage capability is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No two-minute overvoltage capability is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "matches": [
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists frequency 50/60 Hz, but no frequency tolerance is stated, so the requirement cannot be verified.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give no-load current percentages only; no rated HV current of 131.22 A is stated for this product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give no-load current percentages only; no rated LV current of 3335.43 A is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No candidate fact states a three-phase short-circuit withstand time; the short-circuit impedance facts do not address duration.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        83,
+        84,
+        85,
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give ambient temperature options (40/-5 C or 40/-25 C) and temperature monitoring, but no top-oil temperature rise value is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding temperature rise over ambient is not stated; facts only describe winding construction, materials and monitoring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Current density per winding is not stated; facts only describe winding construction and materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Total loss at 50% load is not stated; only no-load and on-load loss values at individual ratings are given, and the 100 kVA on-load loss is 1.57 kW.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency at 75 C, unity power factor, 100% load is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency at 75 C, unity power factor, 75% load is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency at 75 C, unity power factor, 50% load is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency at 75 C, unity power factor, 25% load is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency at 75 C, 0.8 power factor, 100% load is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency at 75 C, 0.8 power factor, 75% load is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency at 75 C, 0.8 power factor, 50% load is not stated in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

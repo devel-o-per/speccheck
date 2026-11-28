@@ -1,0 +1,278 @@
+{
+  "matches": [
+    {
+      "req_id": "R301",
+      "fact_ids": [
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Electric",
+      "product_unit": null,
+      "reason": "Product has electric starting motor, which matches the electric start requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R302",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 stroke",
+      "product_unit": null,
+      "reason": "Product engine is a 4 stroke engine, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R303",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses BS 5514 compliance; the product lists IS/IEC, BS 5000, IS 1460, ISO 8528, IS 13018, ISO 3046 and ISO 9001 only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R304",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "BS 649 is not mentioned in the product facts; the conformance list includes BS 5000 but not BS 649.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R305",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "IS 10000 is not listed; the engine conforms to ISO 3046/IS 13018 and the generator to IS/IEC 60034-1 and others.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R306",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No overload capability statement (10% for one hour after 12 hours) appears in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R307",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No site temperature range of 50-95 degrees C is stated in the product facts; only exhaust temperatures are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R308",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No altitude rating is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R309",
+      "fact_ids": [
+        83
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product standard enclosure is IP 23, not SPDP; no SPDP designation is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R310",
+      "fact_ids": [
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford brushless alternator",
+      "product_unit": null,
+      "reason": "Product alternator is a Stamford brushless alternator, matching the brushless requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R311",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No alternator duty rating (continuous duty) is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R312",
+      "fact_ids": [
+        22,
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "separately excited, self-regulated; PMG based brushless",
+      "product_unit": null,
+      "reason": "Product alternator is separately excited and self-regulated; the excitation is PMG based, which only partly matches self-excited through AVR.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R313",
+      "fact_ids": [
+        31,
+        93
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "ltrs",
+      "reason": "Product standard fuel tank is 990 liters, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R314",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs. free standing fuel tank",
+      "product_unit": null,
+      "reason": "Product fuel tank is a free standing tank, but its location relative to the enclosure is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R315",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Batteries with connecting leads and terminals",
+      "product_unit": null,
+      "reason": "Product includes batteries with connecting leads and terminals, but the number of leads (7) is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R316",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No AVM pads are mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R317",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "included",
+      "product_unit": null,
+      "reason": "First fill lube oil is included with the product.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R318",
+      "fact_ids": [
+        36,
+        39,
+        51
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AMF control panel; auto/manual synchronizing panel; isochronous kW and kvar load sharing controls",
+      "product_unit": null,
+      "reason": "Product offers an optional AMF control panel and auto/manual synchronizing panel, but not a PCC3.3 based auto sync/auto load sharing panel for 2x 2250 kVA sets as specified; only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No load side terminal box is mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No exhaust pipe material standard (MS B Class IS 3589) is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R321",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No chimney height is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R322",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No exhaust pipe insulation thickness is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R323",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No rockwool insulation density is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R324",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No exhaust pipe diameter or wall thickness of 4.85 mm is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No exhaust pipe wall thickness for an 18 inch pipe is stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

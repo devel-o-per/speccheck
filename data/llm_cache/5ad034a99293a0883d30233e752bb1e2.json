@@ -1,0 +1,256 @@
+{
+  "matches": [
+    {
+      "req_id": "R151",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses enclosure finish or powder coating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions a fuel gauge.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions a lockable fuel tank cap.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R154",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states battery location or a battery rack inside the enclosure; only batteries with leads and terminals are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R155",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions a high enclosure temperature safety device.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the enclosure construction type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a forced ventilation auto stop delay.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R158",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product lists standard enclosure IP 23, which does not match the required IP-65.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R159",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses cable or bus-trunking connection suitability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R160",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the number of interior luminaires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the luminaire switch rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes acoustic lining insulation material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes enclosure access doors.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes forced ventilation fans.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes logic panel auxiliary relays, timers, contactors, PLC or control wiring; the controller fact only names the PowerCommand genset controller.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states control wiring conductor size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The PowerCommand controller is listed but no fact states automatic start and stop on grid failure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the number of engine start attempts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states engine start failure indication on an MMI.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R170",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes automatic load sharing by active and reactive power.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes PLC master trip relay action.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R172",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes PLC withstand of high temperature, humidity or voltage fluctuations.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R173",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes lead generator selection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R174",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses earthing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R175",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses an earth bus.",
+      "judgement": "missing"
+    }
+  ]
+}

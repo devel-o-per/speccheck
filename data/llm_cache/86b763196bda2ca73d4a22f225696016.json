@@ -1,0 +1,160 @@
+{
+  "matches": [
+    {
+      "req_id": "R475",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give no short-circuit withstand duration; only general winding and standards statements appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R477",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tank cover gasket specification is not addressed; only winding and insulation material facts exist.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R480",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an eye bolt on heavy removable parts; coating and recyclability facts do not address lifting provisions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R485",
+      "fact_ids": [
+        120
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Off-load | On-load",
+      "product_unit": null,
+      "reason": "No fact states a silver-plated off-circuit tap changer mechanism; only tap changer type (off-load/on-load options) is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R486",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Insulating oil is not stated; the product uses an epoxy-resin cast design with no oil, so the requirement is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R490",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Delta connection tubes with HV terminals and HV tappings are listed, but no statement on bushing terminal connectors of approved type and size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R491",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states terminals brought out through top cover to a detachable cable end box with disconnect link; forced-air cooling and tappings are unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R492",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cable end box type (self-supporting, weather proof, air filled) is not stated; winding and insulation facts do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R495",
+      "fact_ids": [
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Top/Top | Bottom/Bottom | Side/Side",
+      "product_unit": null,
+      "reason": "Bushing type is not stated; the incoming/outgoing connection options are listed but none is marked as outdoor top-cover bushings.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R496",
+      "fact_ids": [
+        116
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20 (optional IP00)",
+      "product_unit": null,
+      "reason": "Product enclosure is listed as IP20 (optional IP00), not IPW55; the IPW55 requirement is not met.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R500",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states terminal blocks for owner cable connection in the marshalling box; only tubes, tappings and connection options are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R501",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a terminal block size; only general optimal size and power wording is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R502",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states spare terminals percentage; only delta tubes and HV tappings are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R503",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states minimum copper wire size for wiring; winding material is copper or aluminum only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R506",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states ground terminals on the marshalling box; only tubes and tappings are listed.",
+      "judgement": "missing"
+    }
+  ]
+}

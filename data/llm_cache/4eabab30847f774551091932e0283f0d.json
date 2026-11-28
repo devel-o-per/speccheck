@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R447",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give 3 phases, 3 wires and short circuit current only; no voltage circuit wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R448",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 3 phases, 3 wires only; no wire identification or marking information is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R450",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 3 phases, 3 wires only; no maximum wires per terminal is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention cubicle heater, motor heater or plug/socket circuit protection or individual MCB units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R465",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a dielectric test voltage of 2.2 kV RMS but no impulse test certificate is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R467",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a Tmax Link with no circuit breaker type of VCB stated; only a short circuit current rating is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R468",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No rated voltage of 12 kV is stated; only a short circuit current of 200 kA is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R469",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No rated current of 1250 A is stated for the circuit breaker; only short circuit current is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R470",
+      "fact_ids": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts show 3-pole Tmax T1, T2, T3 and T4 breakers, but the submitted product is a Tmax Link, so the 3-pole count is not confirmed for the product itself.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R473",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states frequency 50 Hz and 60 Hz but no frequency variation tolerance for continuous operation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R474",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states frequency 50 Hz and 60 Hz but no combined voltage and frequency variation is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R475",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives a 200 kA short circuit current but no short circuit withstand duration is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R481",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives hole spacing of 1.25 and 1.38 inches but no manholes or hand holes are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R483",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention an off-circuit tap changer or a 3-phase gang operated switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R485",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts mention silver/tin plated copper distribution bus, but nothing about off-circuit tap changer mechanism plating.",
+      "judgement": "missing"
+    }
+  ]
+}

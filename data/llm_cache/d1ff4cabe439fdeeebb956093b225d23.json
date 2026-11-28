@@ -1,0 +1,422 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "incoming AC supply for bus",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Two feeders, single-phase, 240V 1 Ph. AC bus via auto changeover scheme",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "From these two single-phase feeders a reliable 240V, 1 Ph. AC bus shall be obtained using auto changeover scheme",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "auto changeover equipment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "necessary equipment for auto changeover scheme indicated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "The necessary equipment\u201fs for this scheme should be indicated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "control DC supply rectifier",
+      "operator": "present",
+      "value": 110.0,
+      "value_max": null,
+      "value_text": "Rectifier converting 250V AC supply to 110V DC, including protective relaying",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "which will convert the 250V AC supply to 110V DC.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "isolating switch fuse unit at incoming supplies",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "2-pole, single throw for A.C. & 2-pole, double throw for D.C.",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "Isolating switch fuse units shall be provided at each switchgear for the incoming supplies, 2-pole, single throw for A.C. & 2-pole, double throw for D.C.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "isolating switch fuse unit at each cubicle",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Provided at each cubicle for AC/DC supplies",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "Isolating switch-fuse units shall be provided at each cubicle for AC/DC supplies.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "AC load distribution",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Balanced loading on three-phase supply system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "AC load shall be so distributed as to present a balance loading on three-phase supply",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "surface preparation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Sand blasted, pickled & grounded to smooth clean surface free of scale, grease & rust",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "All surfaces shall be sand blasted, pickled & grounded as required to produce a smooth,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "phosphate coating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Phosphate coating followed by 2 coats of high quality prime & stove",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "the surface shall be given a phosphate coating followed by 2 coats of high",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "finish color",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "light gray (IS shade # 631)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "The switchgear shall be finished in light gray ( IS shade # 631 ) with two coats of synthetic",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "finish paint",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "two coats of synthetic enamel paint",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "with two coats of synthetic enamel paint.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "touch-up paint",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Sufficient quantity furnished for application at site",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "Sufficient quantity of touch- up paint shall be furnished for application at site.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "special tools and tackles",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Manual charging handle and operating handle trolley for lifting outside breaker, supplied in labeled tool box",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "A set of special tools & tackle (manual charging handle & operating handle trolley for",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "spare parts list",
+      "operator": "present",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "Recommended spare parts list for three (3) years trouble free operation with itemized prices",
+      "unit": "years",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 65,
+        "quote": "list of recommended spare parts for three (3) years satisfactory",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "circuit breaker type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Microprocessor release air circuit breaker",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Type - Microprocessor release air",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "circuit breaker rated voltage",
+      "operator": "==",
+      "value": 433.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Volts",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Rated voltage - 433 Volts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "circuit breaker rated frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Rated frequency - 50 Hz",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "rated current for incomer and bus coupler",
+      "operator": "==",
+      "value": 4000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Rated current for incomer and bus coupler - 4000A ( Icu=Icf=1sec 70 kA)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "ultimate short-circuit breaking capacity for incomer and bus coupler",
+      "operator": "==",
+      "value": 70.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "4000A ( Icu=Icf=1sec 70 kA)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "rated current for outgoings",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "2500|1600|800",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "2500/1600/800A(Icu=Icf=1sec 50 kA)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "ultimate short-circuit breaking capacity for outgoings",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "2500/1600/800A(Icu=Icf=1sec 50 kA)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "number of poles",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "No. of pole - 3",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "trip/close coil auxiliary voltage",
+      "operator": "==",
+      "value": 110.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V DC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Aux. Voltage for trip/close coil - 110 V DC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "spring charging motor voltage",
+      "operator": "==",
+      "value": 240.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V AC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Motor for spring charging Voltage- 240 V AC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "protection unit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Equivalent to SR-18G with fault indication & thermal memory",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Protection unit - Equivalent to SR-18G with fault",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "interlocking arrangement",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Electrical and mechanical interlocking with bus coupler and incomer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 66,
+        "quote": "Interlocking arrangement electrically & mechanically with bus coupler & incomer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "incoming feeder protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "2 over current + E/F relay microprocessor based with instantaneous o/c & E/F protection",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 67,
+        "quote": "2 over current +E/F relay microprocessor based along with the element of instantan-",
+        "verified": false
+      }
+    }
+  ]
+}

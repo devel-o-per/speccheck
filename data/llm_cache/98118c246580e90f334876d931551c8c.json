@@ -1,0 +1,170 @@
+{
+  "matches": [
+    {
+      "req_id": "R507",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses CT secondary terminal shorting provision; candidates concern delta tubes, tappings and voltages.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R509",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Product offers a two-component coating in RAL 7016 but does not state touch-up paint is furnished.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R511",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Paint is a two-component coating, but no fact states tropical heat or rain resistance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R512",
+      "fact_ids": [
+        37,
+        38
+      ],
+      "product_value": 0.4,
+      "product_value_max": null,
+      "product_value_text": "no-load 0.4 kW, on-load 1.57 kW at 100 kVA",
+      "product_unit": "kW",
+      "reason": "Product states low loss design and gives no-load and on-load loss figures, but no guarantee under penalty is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R513",
+      "fact_ids": [
+        37,
+        38,
+        40,
+        41
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "100 kVA: no-load loss 0.4 kW, on-load loss 1.57 kW, noise 47 dB, no-load current 0.8 %",
+      "product_unit": null,
+      "reason": "Product lists loss and noise data and core/winding details, but no measurement at 90%, 100% and 110% voltage is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R514",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives insulation and short-circuit data, but no system fault level of 25 kA is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R520",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a magnetic oil level gauge or its dial and alarm contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R526",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Lifting eyes integrated into the upper core frame for simple transport",
+      "product_unit": null,
+      "reason": "Product states lifting eyes integrated into the upper core frame, but not jacking pads or handling lugs.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R530",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists delta connection tubes but no marshalling box is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R531",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention rating or terminal marking plates.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R536",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a flexible copper earthing lug for radiators and tank top cover.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R540",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no neutral bushing CT for REF protection; only no-load current values are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R541",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product mentions special national regulation designs and an aggressive-environment coating, but no special tools set is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R546",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Maintenance-free windings embedded in moisture-proof, fire-resistant, self-extinguishing insulating material that is suitable for the tropics",
+      "product_unit": null,
+      "reason": "Product lists maintenance-free windings suitable for the tropics, but no statement on brand-new materials of best quality without blemishes.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R550",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state compliance with IS 2516-1965; only impedance values are given.",
+      "judgement": "missing"
+    }
+  ]
+}

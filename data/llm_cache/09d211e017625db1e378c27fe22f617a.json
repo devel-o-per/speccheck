@@ -1,0 +1,280 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not state the battery type, so it cannot be confirmed as lead acid.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact says electrolyte is furnished separately for later use.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charger output current is not stated; only an optional battery charger is listed without a current rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only an optional battery charger is listed; its low/high rate modes are not described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only an optional battery charger is listed; its rectifier and meter details are not described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No battery charger alarm contacts are described in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [
+        25,
+        26,
+        52
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator is brushless, single bearing, revolving field with 2/3 pitch winding, but permanent magnet and direct-coupled rotor are not stated as such; the optional PMG is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The number of poles is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Alternator insulation is Class H, which matches the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [
+        0,
+        1,
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standby ratings are stated, but the statement that they are based on published curves and conform to NEMA MG 1 is not given; the only standard cited is ISO 8528.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not say whether special or maximum ratings are used; only standard standby and prime ratings are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give low waveform distortion with non-linear loads but no percentage of non-linear load capability.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Minimum efficiency is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Instantaneous voltage dip at full load is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [
+        62
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "non-paralleling applications",
+      "product_unit": null,
+      "reason": "No fact addresses suitability for parallel operation with future units; the control is for non-paralleling applications.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Standby 50/60 Hz \u2013 163 \u00baC/27 \u00baC ambient",
+      "product_unit": null,
+      "reason": "Standard temperature rise is listed as 163 \u00baC for standby, not 130 degrees C.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Insulation treatment such as epoxy impregnation is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Stator mounting to the flywheel housing is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Single bearing, flexible disc coupling",
+      "product_unit": null,
+      "reason": "A flexible disc coupling is stated, but a semiflexible driving flange is not described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct drive centrifugal fan",
+      "product_unit": null,
+      "reason": "Alternator uses a direct drive centrifugal fan, which is a blower-type cooling arrangement, but self-ventilation is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Terminal box size for conduit entrance is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Freedom from critical torsional vibration is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A generator mounted main circuit breaker is only offered as an option (4 pole), and its solid state molded case type is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 0.63,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Voltage regulation no load to full load is \u00b10.63%, which is within 2%.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Random voltage variation is \u00b10.50%, which is within 0.5%.",
+      "judgement": "complies"
+    }
+  ]
+}

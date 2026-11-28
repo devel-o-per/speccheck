@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R292",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a no-load current table with CT-related values only; no fact gives a 4000-3200/5-5 current transformer ratio.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no current transformer ratio of 2500-1600/5-5; the candidates are only tables of losses, dimensions and ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no current transformer ratio of 1600-1250/5-5; the candidates are only tables of losses, dimensions and ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no current transformer ratio of 800-400/5-5; the connection option F87 is not a CT ratio.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R296",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no current transformer ratio of 600-300/5-5; the connection option F87 is not a CT ratio.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R297",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no current transformer ratio of 400-200/5-5; the connection option F87 is not a CT ratio.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R298",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no current transformer ratio of 200-150/5-5; the connection option F87 is not a CT ratio.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists only optional other standards and climatic/environmental classes; no accuracy class for relaying (Class 5P10) is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R300",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a metering accuracy class of Class 1.0 or ISF < 5; the candidates are only climatic and rating facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R301",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mechanically reinforced designs available (on request)",
+      "product_unit": null,
+      "reason": "Product lists mechanically reinforced designs only as an option; no draw-out relay design with built-in testing facilities is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R302",
+      "fact_ids": [
+        25
+      ],
+      "product_value": 0.4,
+      "product_value_max": null,
+      "product_value_text": "0.4 3/- Yyn0",
+      "product_unit": "kV",
+      "reason": "Product rated secondary voltage is 0.4 kV, which is not a relay secondary voltage of 110 or 220 V.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R303",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no indicating instrument accuracy class of 2 %; the candidates are only climatic and rating facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R307",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state fuses or links for individual circuit isolation; the candidates describe winding construction and impedance only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R308",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the secondary wiring type; only the 0.4 kV rated secondary voltage is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R309",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a voltage circuit wire conductor size; the candidates are impedance values only.",
+      "judgement": "missing"
+    }
+  ]
+}

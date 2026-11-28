@@ -1,0 +1,102 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "shop tests per relevant standards",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cables shall be subject to shop tests in accordance with relevant standards",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 94,
+        "quote": "The cables shall be subject to shop tests in accordance relevant standards to prove the design and general qualities of the cables",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "type tests including armour DC resistance measurement",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Type tests on each type of cable, inclusive of measurement of armour D.C resistance of power cables",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 94,
+        "quote": "Type tests on each type of cable, inclusive of measurement of armour D.C resistance of power cables.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "test certificates",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Certified reports of all the tests carried out at the works shall be furnished in six (6) copies",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 94,
+        "quote": "Certified reports of all the tests carried out at the works shall be furnished in six (6) copies",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "special tools and tackles set",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "A set of special tools and tackles which are necessary or convenient for splicing, jointing and termination of different types of cables",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 94,
+        "quote": "A set of special tools and tackles which are necessary or convenient for splicing, jointing and termination of different types of cables.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "tools shipped in separate marked containers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "The tools shall be shipped in separate containers, clearly marked with the service for which they are intended",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 94,
+        "quote": "The tools shall be shipped in separate containers, clearly marked with the service for which they are intended.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "list of recommended spare parts for three years",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "The bidder shall submit a list of recommended spare parts for three (3) years satisfactory and trouble free operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 94,
+        "quote": "The bidder shall submit a list of recommended spare parts for three (3) years satisfactory",
+        "verified": false
+      }
+    }
+  ]
+}

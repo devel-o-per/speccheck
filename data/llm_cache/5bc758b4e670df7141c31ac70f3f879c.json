@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F11 only says there is an optimal combination of size and power; no nameplate dimensions are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R329",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F28 is about recyclability of metal parts; nothing about a caution notice metal plate.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates are transformer short-circuit impedance values; none addresses space heater plug socket circuit switch fuse.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F123 lists only incoming/outgoing connection positions (Top/Top, Bottom/Bottom, Side/Side); no AC bus supply feeder information.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F123 gives only connection positions (Top/Top, Bottom/Bottom, Side/Side); it does not state a 2-pole isolating switch fuse unit for AC or DC.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data shows GEAFOL Neo/CARECO transformers meeting IEC 60076-11 with loss values, but nothing about balanced loading on a three-phase system.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "F26 states a two-component coating in RAL 7016 for steel parts, but no phosphate pretreatment or two-coat prime and stove process is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R340",
+      "fact_ids": [
+        118
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "RAL7032 | RAL7035 | Other",
+      "product_unit": null,
+      "reason": "F118 lists enclosure colors RAL7032, RAL7035 or Other; light gray IS 631 is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R341",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "F26 gives a two-component coating RAL 7016; it does not confirm two coats of synthetic enamel paint.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R342",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F26 mentions a coating on steel parts, but nothing about touch-up paint quantity furnished for site use.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R343",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F1 and F27 mention custom national designs and an optional coating only; no special tools (charging handle, operating handle trolley, tool box) are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R344",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates are transformer impedance facts; no air circuit breaker type or microprocessor release is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R345",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": "Hz",
+      "reason": "F30 states 50/60 Hz frequency, which covers 50 Hz, but it refers to the transformer rather than a circuit breaker rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R346",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates are transformer impedance facts; no ultimate short-circuit breaking capacity of 70 kA is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R347",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F29 lists standard ratings up to 3150 kVA and no outgoing current ratings of 2500, 1600 or 800 A are stated.",
+      "judgement": "missing"
+    }
+  ]
+}

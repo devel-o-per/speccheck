@@ -1,0 +1,262 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a withstand time for three-phase short circuit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a noise level.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state top oil temperature rise.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": "65\u00b0C",
+      "product_unit": "\u00b0C",
+      "reason": "Product facts give temperature rise of 65 \u00b0C but do not state winding rise over a 45 C ambient; the basis differs from the spec.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Winding material is printed as Copper, but not specified as electrolytic copper.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state current density for the windings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a winding temperature indicator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state total loss at 50% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state total loss at 100% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the impedance percentage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Product facts only say 2016 DOE Compliant efficiency, with no measured efficiency at 100% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not give efficiency at 75% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not give efficiency at 50% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not give efficiency at 25% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not give efficiency at 0.8 power factor and 100% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not give efficiency at 0.8 power factor and 75% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not give efficiency at 0.8 power factor and 50% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not give efficiency at 0.8 power factor and 25% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not give maximum efficiency at unity power factor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the load at which maximum efficiency occurs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state regulation at full load unity power factor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state regulation at full load 0.8 power factor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state maximum hotspot temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product facts do not state a paint scheme; only the finish color Munsell 7.0 GY 3.29/1.5 Bell Green is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state radiator material or thickness.",
+      "judgement": "missing"
+    }
+  ]
+}

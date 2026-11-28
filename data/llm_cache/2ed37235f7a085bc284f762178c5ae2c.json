@@ -1,0 +1,157 @@
+{
+  "matches": [
+    {
+      "req_id": "R147",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists only a standard enclosure IP 23; no acoustic outer sheet thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R148",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists only a standard enclosure IP 23; no inner cover thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R151",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure is listed as standard IP 23 but its finish (powder coated) is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel tank of 990 liters is listed, but no calibrated fuel level gauge is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel tank of 990 liters is listed, but no lockable cap is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R154",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Batteries with connecting leads and terminals are listed, but no battery rack location inside the enclosure is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R155",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Exhaust temperature and digital governor are listed, but no high enclosure temperature safety device is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a standard IP 23 enclosure only; modular construction is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Optional control accessories list an AMF panel, battery charger, etc., but no forced ventilation auto stop delay is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R159",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a standard IP 23 enclosure; no statement on cable or bus-trunking connection is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator insulation and class facts exist, but no acoustic lining material is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a standard IP 23 enclosure; no information on hinged access doors is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Optional control accessories list items, but no forced ventilation fans with auto-start are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [
+        29,
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control panel PowerCommand PC 3.3 with MLD and PCCNet/Modbus interface are listed, but auxiliary relays, timers, contactors and control wiring are not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Controller and communications interface facts are listed, but no control wiring conductor size is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

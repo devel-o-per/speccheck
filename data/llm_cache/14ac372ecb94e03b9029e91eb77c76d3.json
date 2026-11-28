@@ -1,0 +1,181 @@
+{
+  "matches": [
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists three-point latching of the low-voltage door and a high-voltage door interlocked to open only after the low-voltage door, but no removable door feature is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product overall depth is 65 in, but connection compartment depth is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product overall width is 46 in, but bottom flange width is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No radiator extension dimension is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tank is welded from cover to base, but no base overhang dimension is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        2,
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists radial and loop feed arrangements and optional internal oil switch, but does not state a count of three integrated primary load break switches.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Load break switch continuous current rating is not stated; only optional fuse and oil switch items appear.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R51",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Make-and-latch and momentary rating is not stated; the internal oil switch is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Switch position marking is not stated; the internal oil switch is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        26,
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Dual high-voltage ratings and internal oil switch are only offered as options; changeover switch location is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        26,
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Pointer handle is not stated; dual high-voltage ratings and internal oil switch are only offered as options.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        26,
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Readability distance of dual voltage markings is not stated; the options are only offered as options.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        26,
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Shipping position is not stated; dual high-voltage ratings and internal oil switch are only offered as options.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Automatic pressure-relief valve is standard, but a pressure relief valve indicator is not mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Pressure-relief valve is standard, but its cap and pull ring are not mentioned.",
+      "judgement": "unclear"
+    }
+  ]
+}

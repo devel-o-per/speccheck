@@ -1,0 +1,678 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "equipment type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "padmounted transformer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "The padmounted transformer shall consist of the transformer tank, high-voltage cable termination compartment and low-voltage cable termination compartment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "construction standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.34-2009",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "shall meet the construction and security requirements of ANSI C57.12.34-2009 and ANSI C57.12.28-2014",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "construction standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.28-2014",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "shall meet the construction and security requirements of ANSI C57.12.34-2009 and ANSI C57.12.28-2014",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "enclosure feature: tamper resistant",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "tamper resistant construction",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "Thepadmountedtransformershallconsistofthetransformertank,high-voltagecableterminationcompartmentandlow-voltagecableterminationcompartment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "enclosure feature: weather resistant",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "weather resistant construction",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "tamperresistant,andweatherresistant,designedforflushmountingonarigidpad",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "transformer cover",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "bolted or welded cover with provisions for access to internal weak link fuses and replacement of bushings",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "The transformer cover shall be either bolted or welded, with provisions for access to the internal weaklink fuses and replacement of bushings.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "tank roof",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "crowned to shed water",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "The transformer tank roof shall be crowned so as to shed water.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "cabinet roof load capacity",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "support approximately 500 pounds distributed over entire top with concentrated load of 200 pounds at any point",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "The roof(s) shall be sufficiently strong to support approximately 500 pounds of weight distributed over the entire top with a concentrated load of 200 pounds applied at any point.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "removable barrier between HV and LV compartments",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable rigid metal barrier",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "shall be separated by a removable rigid metal barrier.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "door hinge type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "side-hinged, swinging open horizontally; top-hinged clam-shell doors unacceptable",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "Side-hinged to swing open horizontally. Top-hinged, clam-shell type doors are unacceptable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "door latch in open position",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "equipped for latching in the open position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "Equipped for latching in the open position.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "access door bolt",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "captive and recessed pentahead bolt per ANSI C57.12.28-2014 Figure 1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "The access doors shall be secured with a captive and recessed pentahead bolt in accordance with ANSI C57.12.28-2014, Figure 1.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "bolt material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "stainless steel|bronze",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "Bolts shall be stainless steel or bronze",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "padlocking provision",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "padlock cannot be inserted until pentahead bolt is fully engaged",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "All transformers shall include provisions for padlocking designed so the padlock cannot be inserted until the pentahead bolt is fully engaged.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "overall cabinet width for 75-500 kVA",
+      "operator": "<=",
+      "value": 5.8333,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "75-500 5'-10\" 5'-10\" 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "overall cabinet depth for 75-500 kVA",
+      "operator": "<=",
+      "value": 5.8333,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "75-500 5'-10\" 5'-10\" 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "overall cabinet height for 75-500 kVA",
+      "operator": "<=",
+      "value": 6.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "75-500 5'-10\" 5'-10\" 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "overall cabinet width for 750-2500 kVA",
+      "operator": "<=",
+      "value": 7.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "750-2500 7'-6\" 8'-10 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "overall cabinet depth for 750-2500 kVA",
+      "operator": "<=",
+      "value": 8.8333,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "750-2500 7'-6\" 8'-10 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "overall cabinet height for 750-2500 kVA",
+      "operator": "<=",
+      "value": 6.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ft",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "750-2500 7'-6\" 8'-10 6'-6\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "tank grounding pads conform to standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.34-2009, Section 8.11",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "Tank grounding pads shall conform to ANSI C57.12.34-2009, Section 8.11",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "grounding pad thread protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable plastic plugs prior to shipment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "The grounding pad threads shall be fitted with removable plastic plugs prior to transformer shipment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "grounding lug material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "compatible bronze grounding lug in each tapped hole",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "Each tapped hole shall be preinstalled with a compatible bronze grounding lug",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "finish corrosion resistance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "corrosion resistant finish meeting or exceeding ANSI C57.12.28-2014 coating system requirements",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "The transformer shall have a corrosion resistant finish that meets or exceeds the coating system requirements of ANSI C57.12.28-2014.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "top coat color",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "semi-gloss Munsell 7GY3.29/1.5, pad-mount green",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "The top coat color of paint shall be semi-gloss Munsell Number 7GY3.29/1.5, pad-mount green.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "finish lead content",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all finish components lead free",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 3,
+        "quote": "All finish components shall be lead free.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "compartment design standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.34-2009, Figure 12",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "shall be designated and dimensioned as shown in ANSI C57.12.34-2009, Figure 12.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "high-voltage connectors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "bushing wells conforming to IEEE 386 for units 2500 kVA and smaller",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "Bushing wells conforming to IEEE 386, latest revision",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "high-voltage bushing rating",
+      "operator": "==",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "designed to accommodate 8.3/14.4kV 200A load-break bushings.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "bushing removable from outside",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable from the outside for maintenance and replacement",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "Bushings shall be removable from the outside for maintenance and replacement.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "parking stand",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "parking stand for each phase position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "Each phase position shall be provided with a parking stand.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "factory installed load-break bushing inserts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "8.3/14.4kV 200A load-break bushing inserts",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "Each transformer shall be supplied with factory installed 8.3/14.4kV 200A load break bushing inserts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "bushing insert dust caps",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "dust caps prior to shipment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 4,
+        "quote": "Bushing inserts shall be covered with dust caps prior to shipment to prevent contamination or damage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "low-voltage terminal arrangement standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.34-2009, Figure 8(a)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Low-voltage terminals shall be arranged in accordance with ANSI C57.12.34-2009, Figure 8(a).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R35",
+      "parameter": "low-voltage studs for 300 kVA and smaller",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "copper studs per ANSI C57.12.34-2009, Figure 15B",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Transformers 300kVA and smaller shall be equipped with copper studs dimensioned and threaded per ANSI C57.12.34-2009, Figure 15B.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R36",
+      "parameter": "low-voltage spades for 500 kVA and larger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one-piece NEMA tinned copper spades with minimum twelve usable holes",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Transformers 500kVA and larger shall be equipped with one-piece NEMA tinned copper spades with a minimum of twelve usable holes",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R37",
+      "parameter": "spade bushing supports",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "bushing supports",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Spades shall be equipped with bushing supports.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R38",
+      "parameter": "taps for 480Y/277 V units",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": "two (2) 2.5% taps above and below rated voltage",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Transformer(s) with 480Y/277 volt low-voltage ratings shall have two (2) 2.5% taps above and below rated voltage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R39",
+      "parameter": "tap changer operation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "externally operable",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Tap changers when furnished shall be externally operable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R40",
+      "parameter": "insulating oil standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ASTM D3487 Type II (inhibited) oil",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Oil shall meet the requirements of ASTM D3487 for Type II (inhibited) oil.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R41",
+      "parameter": "PCB content in oil",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ppm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "shall contain less than (1) ppm PCB certifiable by a laboratory test",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R42",
+      "parameter": "MSDS sheet per oil formulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "MSDS sheet for each distinct formulation of insulating oil",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "supply an MSDS sheet for each distinct formulation of insulating oil supplied to the District.",
+        "verified": false
+      }
+    }
+  ]
+}

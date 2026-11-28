@@ -1,0 +1,260 @@
+{
+  "matches": [
+    {
+      "req_id": "R501",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not give any terminal block size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R502",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention spare terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R503",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not give minimum copper wire size for wiring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R504",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention grounding pads.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R505",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention grounding pad tapped holes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R506",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention ground terminals on a marshalling box.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R507",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention CT secondary terminal shorting provision.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R508",
+      "fact_ids": [
+        5,
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Paint ANSI 61 \u2013 Standard, other colors available as options",
+      "product_unit": null,
+      "reason": "Standard paint is ANSI 61 with other colors only as options; the specified two coats of battleship gray (IS 632) synthetic enamel are not stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R509",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention touch-up paint.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R510",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address internal surface paint or varnish.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R511",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention tropical heat or rain paint resistance; only a salt spray test is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R512",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention guaranteed loss figures.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R513",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention excitation loss or measurement voltage levels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R514",
+      "fact_ids": [
+        2,
+        3
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": "200 kA at 480V; 100 kA at 600V",
+      "product_unit": "kA",
+      "reason": "Product lists short-circuit ratings of 200 kA at 480V and 100 kA at 600V; no 25 kA rating is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R515",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention over-fluxing capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R516",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention oil conservators or fittings for oil-filled equipment; this is a switchboard listing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R517",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a silica gel breather.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R518",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention air release plugs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R519",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a pressure release device.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R520",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a magnetic oil level gauge.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R521",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a winding temperature indicator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R522",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention thermometer pockets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R523",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a Buchholz relay.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R524",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a filter valve.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R525",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a sampling valve.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "matches": [
+    {
+      "req_id": "R76",
+      "fact_ids": [
+        0,
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three-phase",
+      "product_unit": null,
+      "reason": "Product facts describe three-phase pad-mounted transformers only; number of phases is not stated as one_of 1, 2 or 3 explicitly, but three-phase is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 45.0,
+      "product_value_max": 10000.0,
+      "product_value_text": "45-10000 kVA",
+      "product_unit": "kVA",
+      "reason": "Product facts give a kVA rating range but do not state that the rating is nominal ONAN kVA.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state polarity (additive or subtractive) and no single-phase polarity is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts state a 65 \u00b0C or 55 \u00b0C rise with liquid-filled cooling but do not state a cooling class such as ONAN or ONAN/ONAF.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [
+        12,
+        13,
+        22
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": "Standard 30 \u00b0C 65 \u00b0C",
+      "product_unit": "degrees C",
+      "reason": "Product standard rise is 65 \u00b0C, with 55 \u00b0C and 75 \u00b0C only as options; the 55/65 dual rating is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [
+        20,
+        53
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "mineral oil or less flammable natural esther fluid (Envirotemp FR3)",
+      "product_unit": null,
+      "reason": "Product is liquid-filled with mineral oil or Envirotemp FR3 natural esther fluid as the choice, so the fluid type matches one of the listed options, but the spec names MIN_OIL, FR3, EnviroTemp or RTEMP and the sheet lists both mineral oil and FR3 as alternatives.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a no-load loss reference temperature of 20 \u00b0C; the loss tables use 75 \u00b0C and 85 \u00b0C references.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        202,
+        203,
+        227
+      ],
+      "product_value": 85.0,
+      "product_value_max": null,
+      "product_value_text": "85 C ref temp",
+      "product_unit": "degrees C",
+      "reason": "Product loss tables give load loss reference temperatures of 75 \u00b0C and 85 \u00b0C, and 85 \u00b0C appears for 65 \u00b0C rise units, but the sheet does not state 85 \u00b0C as the load loss reference for all ratings.",
+      "judgement": "unclear"
+    }
+  ]
+}

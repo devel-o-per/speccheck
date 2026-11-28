@@ -1,0 +1,582 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "low voltage neutral bushing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fully insulated bushing",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "The low voltage neutral shall be a fully insulated bushing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "removable ground straps",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one or more removable ground straps suitably sized for the short circuit rating of the transformer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "One or more removable ground straps suitably sized for the short circuit rating of the transformer shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "tap changer",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "tap changer for de-energized operation only, externally operable with a hot-stick, at least two operator actions to change taps",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "The high voltage section shall be equipped with a tap changer for de-energized operation only",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "tap range above rated voltage",
+      "operator": "<=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": "2-2\u00bd% above rated voltage",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Taps shall be 2-2\u00bd% above and 2-2\u00bd% below rated voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "tap range below rated voltage",
+      "operator": "<=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": "2-2\u00bd% below rated voltage",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Taps shall be 2-2\u00bd% above and 2-2\u00bd% below rated voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "tank grounding connections",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "clamp-type per ANSI/IEEE C57.12.26",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Clamp-type tank grounding connections shall be provided in accordance with ANSI/IEEE C57.12.26.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "tank ground connectors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "in both low voltage and high voltage sections",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Tank ground connectors shall be provided in both the low voltage and high voltage sections for tank grounding.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "grounding provisions treatment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "oxide-inhibiting compound",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "All grounding provisions shall be treated with an oxide-inhibiting compound.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "coil configuration",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "five legged or equivalent",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Primary and secondary coils shall be five legged or equivalent to minimize tank heating",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "tamper resistance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI/IEEE C57.12.28",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "The transformer shall meet the requirements for tamper resistance set forth in ANSI/IEEE C57.12.28.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "compartment depth",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "in accordance with ANSI/IEEE C57.12.26",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "The compartment depth shall be in accordance with specific dimensions as shown in ANSI/IEEE C57.12.26.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "tank coating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "meets ANSI/IEEE C57.12.28; painted pad-mount green (Munsell 7GY 3.29/1.5)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "The tank coating shall meet all requirements in ANSI/IEEE C57.12.28 and shall be painted pad-mount green (Munsell 7GY 3.29/1.5).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "enclosure integrity and finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI/IEEE C57.12.28",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Enclosure integrity and finish shall conform to ANSI/IEEE C57.12.28.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "compartment door padlock provision",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one padlock, minimum 1/2 inch hole for shackle",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "Doors shall have provision for locking with one padlock (minimum 1/2\" hole for shackle)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "compartment doors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable to facilitate cable pulling and connection",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "The compartment doors shall be removable to facilitate cable pulling and connection.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "high voltage compartment fastener",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "penta head bolt",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 3,
+        "quote": "A penta head bolt shall secure the high voltage compartment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "sill",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable to permit sliding of the transformer unit on or off the pad",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 4,
+        "quote": "The sill shall be removable to permit sliding of the transformer unit on or off the pad",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "connection compartment depth",
+      "operator": ">=",
+      "value": 18.0,
+      "value_max": null,
+      "value_text": "18 inch minimum depth",
+      "unit": "in",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 4,
+        "quote": "An 18\" minimum depth connection compartment shall be attached to the transformer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "bottom flange width",
+      "operator": "range",
+      "value": 0.75,
+      "value_max": 1.5,
+      "value_text": "3/4 to 1-1/2 inch wide flange around bottom of compartment",
+      "unit": "in",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 4,
+        "quote": "a \u00be\" to 1\u00bd\" wide flange shall be provided around the bottom of the compartment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "high and low voltage compartment separation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable barrier",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 4,
+        "quote": "The high voltage and low voltage compartments shall be separated by a suitable barrier.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "radiator extension beyond tank",
+      "operator": "<=",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": "not more than 24 inch in any direction",
+      "unit": "in",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 4,
+        "quote": "Transformer radiators are not to extend more than 24\" in any direction beyond transformer tank.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "transformer base overhang",
+      "operator": "<=",
+      "value": 0.0,
+      "value_max": null,
+      "value_text": "fit on foundation without any overhang",
+      "unit": "in",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 4,
+        "quote": "The transformer base shall fit on the foundation, DOP TDMIS 9221 or TDMIS 9222, without any overhang.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "high voltage fuse type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cooper Bay-O-Net current sensing fuse in series with partial range current limiting fuse under oil",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 6,
+        "quote": "Transformers shall be equipped with a Cooper Bay-O-Net current sensing fuse in series with a partial range current limiting fuse under oil.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "bay-o-net assembly flapper valve and drip cup",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "flapper valve and drip cup",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 6,
+        "quote": "The Bay-O-Net assembly shall be equipped with a flapper valve and drip cup to minimize oil spillage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "number of integrated primary load break switches",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "three internal oil immersed, gang operated, two position load break switches for loop feed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "Three (3) internal oil immersed, gang operated, two position load break switches (3 total)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "load break switch continuous current rating",
+      "operator": ">=",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "for loop feed operation with a continuous current rating of 200 amps shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "load break switch make-and-latch and momentary rating",
+      "operator": ">=",
+      "value": 10000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps symmetrical",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "Make-and-latch and momentary ratings shall 10,000 amps symmetrical.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "switch position marking",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "permanently marked, such as welded, embossed, engraved, or stamped",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "Switch positions shall be permanently marked for identification, such as welded, embossed, engraved, or stamped.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "dual voltage changeover switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "located in the high voltage compartment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "Dual voltage transformers shall be provided with a changeover switch located in the high voltage compartment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "dual voltage switch handle",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "pointer handle",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "The dual voltage switch shall have a pointer handle",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "dual voltage switch markings readable distance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high and low settings readable from 6 ft to 8 ft distance",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "the high and low voltage settings shall be clearly and permanently marked so that they can be easily read from a 6\u2019 to 8\u2019 distance.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "dual voltage switch shipping position",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "Transformers shall be shipped with the switch in the high position.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "filling plug",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one inch filling plug at top of front panel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "A one inch filling plug shall be located at the top of the front panel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "drain valve",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one inch drain valve with sampler and one inch plug",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "A one inch drain valve with sampler and one inch plug shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R35",
+      "parameter": "liquid level indication gauge",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "liquid level indication gauge",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "A liquid level indication gauge shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R36",
+      "parameter": "automatic pressure relief device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "automatic pressure relief device",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "An automatic pressure relief device shall be provided.",
+        "verified": false
+      }
+    }
+  ]
+}

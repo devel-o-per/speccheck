@@ -1,0 +1,22 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "acceptable manufacturer/model",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ABB|Schneider|CGL (Crompton Greaves Ltd.)|Siemens",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "1 Make ABB/Schneider /CGL (Crompton Greaves Ltd.)/ Siemens",
+        "verified": false
+      }
+    }
+  ]
+}

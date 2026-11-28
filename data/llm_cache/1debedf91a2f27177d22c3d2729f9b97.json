@@ -1,0 +1,261 @@
+{
+  "matches": [
+    {
+      "req_id": "R401",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not address cable binding radius.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R402",
+      "fact_ids": [
+        83
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "40/-5\u00baC; 40/-25\u00baC",
+      "product_unit": "\u00baC",
+      "reason": "Product altitude and ambient options are listed, but no site maximum temperature requirement of 50 C is stated for comparison; the MAX ambient options (40 C) are not the same basis.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R403",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product is a transformer; no switchgear type facts are provided.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R404",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses extension capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R405",
+      "fact_ids": [
+        62,
+        76
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20",
+      "product_unit": null,
+      "reason": "Product offers IP00 or IP20 enclosure options only, not IP 42.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R406",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses sheet steel thickness for doors and partitions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R407",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses cubicle construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R408",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses cubicle front door.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R409",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses gaskets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R410",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses compartmentalization.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R411",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses relay, meter or switch mounting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R412",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts describe no main bus material; it is a transformer, not a switchgear busbar.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R413",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a main bus current rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R414",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a main bus maximum temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R415",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a main bus temperature rise.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R416",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives an ambient temperature basis for bus rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R417",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses the number of step-down transformers fed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R418",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "6, 6.3, 6.6, 10, 10.5, 11 kV",
+      "product_unit": "kV",
+      "reason": "Product rated primary voltages are 6 to 11 kV, which include 11 kV, but the product is listed as a range with multiple options, so it is not a single system voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R419",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a busbar current density.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R420",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses bus connections or greasing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R421",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses bimetallic connectors.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R422",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses bus insulation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R423",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses bus support and bracing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R424",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses inter panel barriers in the bus bar chamber.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R425",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses the circuit breaker type; the product is a transformer.",
+      "judgement": "missing"
+    }
+  ]
+}

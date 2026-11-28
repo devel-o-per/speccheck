@@ -1,0 +1,167 @@
+{
+  "matches": [
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes engine start failure indication on an MMI; the engine and control facts do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AMF control panel; battery charger; remote/auto start panel; auto/manual synchronizing panel; audio/visual annunciation for faults",
+      "product_unit": null,
+      "reason": "The AMF control panel and annunciation are listed only as an optional item, not a PLC master trip relay action on electrical fault.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R173",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Batteries with connecting leads are listed, but nothing states lead generator selection for uniform running hours.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The engine data does not state a reference total barometric pressure of 100 kPa.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The engine data does not state a reference air temperature of 298 K.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The engine data does not state a reference relative humidity of 30 %.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R180",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "water cooled, 2 pump 2 loop coolant system",
+      "product_unit": null,
+      "reason": "Engine cooling is water cooled with a 2 pump 2 loop coolant system, but no cooling air temperature reference is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R181",
+      "fact_ids": [
+        53,
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "621 ltrs",
+      "product_unit": null,
+      "reason": "Coolant capacity of 621 ltrs and plate-type lube oil cooler are given, but no coolant temperature at cooler inlet is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The rating is given as 2250 kVA prime at 0.8 power factor, but no altitude reference is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No switchgear ambient temperature rating is stated; only exhaust temperature is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No nominal ambient temperature for site conditions is stated; only exhaust temperature is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R189",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "The product is rated as prime power 2250 kVA, but the continuous power (COP) basis is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R191",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "The product is rated as prime power 2250 kVA, but no limited-time running (500 h/year) rating is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R192",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No additional engine power for governing (10 %) is stated in the engine data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R193",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "electric starting motor",
+      "product_unit": null,
+      "reason": "Electric starting motor is listed, but no minimum starting temperature is stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

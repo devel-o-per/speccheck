@@ -1,0 +1,406 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "three-phase",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "three-phase, 60-Hz, mineral-oil-immersed, self-cooled, compartmental-type, pad-mounted distribution transformer(s)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "frequency",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "three-phase, 60-Hz, mineral-oil-immersed",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "cooling type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "self-cooled, mineral-oil-immersed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "mineral-oil-immersed, self-cooled, compartmental-type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "enclosure construction",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "compartmental-type pad-mounted",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "compartmental-type, pad-mounted distribution transformer(s)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "kVA rating maximum",
+      "operator": "<=",
+      "value": 2500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "rated 2500kVA and smaller",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "system voltage",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.47GrdY/7.2 kV",
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "suitable for use on a 12.47GroundedY/7.2kV electrical distribution system",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "bushing configuration",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "loop feed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "Transformers shall be loop feed type unless otherwise specified",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "no-load losses quoted basis",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "no-load losses quoted in watts referenced at 20\u00b0C",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "No-load losses (core losses) shall be quoted in watts, referenced at 20\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "load losses quoted basis",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "load losses quoted in watts referenced at 85\u00b0C",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "Load losses (winding losses) shall be quoted in watts, referenced at 85\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "efficiency",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "meets DOE efficiency requirements (10 CFR Part 431)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "Transformers shall meet the efficiency requirements of the U.S. Department of Energy",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.00-2010",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "ANSI C57.12.00-2010 IEEE Standard General Requirements for Liquid-Immersed Distribution, Power, and Regulating Transformers",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.28-2014",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "ANSI C57.12.28-2014 IEEE Standard for Pad-Mounted Equipment\u2014Enclosure Integrity",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.34-2009",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 1,
+        "quote": "ANSI C57.12.34-2009 IEEE Standard for Requirements for Pad-Mounted, Compartmental-Type, Self-Cooled, Three-Phase Distribution Transformers",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "number of kVA sizes",
+      "operator": "present",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": "75 kVA",
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "75 12.47GrdY/7.2 208Y/120 636318 99.03%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "DOE minimum efficiency for 75 kVA",
+      "operator": "==",
+      "value": 99.03,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "75 12.47GrdY/7.2 208Y/120 636318 99.03%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "DOE minimum efficiency for 112.5 kVA",
+      "operator": "==",
+      "value": 99.11,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "112.5 12.47GrdY/7.2 208Y/120 636516 99.11%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "DOE minimum efficiency for 150 kVA",
+      "operator": "==",
+      "value": 99.16,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "150 12.47GrdY/7.2 208Y/120 636714 99.16%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "DOE minimum efficiency for 225 kVA",
+      "operator": "==",
+      "value": 99.23,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "225 12.47GrdY/7.2 208Y/120 636912 99.23%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "DOE minimum efficiency for 300 kVA",
+      "operator": "==",
+      "value": 99.27,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "300 12.47GrdY/7.2 208Y/120 637019 99.27%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "DOE minimum efficiency for 500 kVA",
+      "operator": "==",
+      "value": 99.35,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "500 12.47GrdY/7.2 208Y/120 637217 99.35%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "DOE minimum efficiency for 750 kVA",
+      "operator": "==",
+      "value": 99.4,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "750 12.47GrdY/7.2 208Y/120 637415 99.40%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "DOE minimum efficiency for 1000 kVA",
+      "operator": "==",
+      "value": 99.43,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "1000 12.47GrdY/7.2 208Y/120 637605 99.43%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "DOE minimum efficiency for 1500 kVA",
+      "operator": "==",
+      "value": 99.48,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "1500 12.47GrdY/7.2 480Y/277 637811 99.48%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "DOE minimum efficiency for 2000 kVA",
+      "operator": "==",
+      "value": 99.51,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "2000 12.47GrdY/7.2 480Y/277 638017 99.51%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "DOE minimum efficiency for 2500 kVA",
+      "operator": "==",
+      "value": 99.53,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 2,
+        "quote": "2500 12.47GrdY/7.2 480Y/277 638215 99.53%",
+        "verified": false
+      }
+    }
+  ]
+}

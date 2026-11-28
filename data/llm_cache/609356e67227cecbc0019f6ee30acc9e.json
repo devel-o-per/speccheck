@@ -1,0 +1,160 @@
+{
+  "matches": [
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists fuel system and fuel tank options, but no fact states the fuel type is No. 2 Diesel.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data sheet and start-cycle facts do not state the number of generators; no fact addresses generator count.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        47,
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12hrs. dual wall fuel tank; 24hrs. dual wall fuel tank",
+      "product_unit": null,
+      "reason": "A double wall day tank is only offered as an option (12hrs or 24hrs dual wall fuel tank), not as standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel tank options are listed by run hours, but no fact states a 100 gallon tank capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give fuel level sensing and ISO 7637-2 level 2 surge testing, but no fact states a level 2 sound attenuation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give genset lifting and enclosure dimensions, but no fact states the enclosure is weatherproof for outdoor use.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses portable output cabling or Type DLO cable conductors.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Emissions, ISO 8528 and EMC compliance are listed, but nothing addresses NFPA 101.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure dimensions and lifting features are listed, but no fact states NEMA 250 enclosure standard compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        31,
+        81
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "phases",
+      "reason": "Product is listed with a 3-phase-related fact (phase rotation A, B, C), voltage list and three-phase sensing, so the three-phase configuration is stated.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states 12 and 24V battery operation, six soft switches and open transition AMF, but no fact states operation at rated RPM with all accessories.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine block is cast iron with 4 cylinders, but no fact states removable full wet-type cylinder liners.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists harmonic distortion, low waveform distortion alternator features and AMF/exerciser functions, but no fact addresses operating at idle or light loads for extended periods.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product uses direct injection with a 3-way fuel valve, but no fact states one injection pump and valve per cylinder.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists PowerStart control and governor-related settings, but no fact states a governor speed control accuracy value.",
+      "judgement": "missing"
+    }
+  ]
+}

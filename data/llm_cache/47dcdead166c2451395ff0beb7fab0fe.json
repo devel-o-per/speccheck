@@ -1,0 +1,263 @@
+{
+  "matches": [
+    {
+      "req_id": "R351",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts cover transformers only; no spring charging motor voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R352",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Protection unit relays are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R353",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Interlocking arrangement is not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R354",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Incoming feeder relay protection is not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R355",
+      "fact_ids": [
+        116,
+        117
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20 (optional IP00); Painted steel / Stainless steel / Aluminum alloy",
+      "product_unit": null,
+      "reason": "Product enclosure is stated as IP20 with painted steel material options, not a weather proof, dust-tight sheet steel bus duct enclosure; the transformer enclosure is a different item.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R356",
+      "fact_ids": [
+        116,
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20 (optional IP00)",
+      "product_unit": null,
+      "reason": "Product enclosure is rated IP20, which does not match the required IP 55.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R357",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus duct cooling is not addressed; the product lists transformer cooling methods AN, AN/AF, AFWF only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus duct enclosure material is not addressed; the transformer enclosure material options are painted steel, stainless steel, or aluminum alloy.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R359",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus configuration (phase segregation) is not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R360",
+      "fact_ids": [
+        13,
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Suitable for the tropics",
+      "product_unit": null,
+      "reason": "Tropical finish for fungus growth is not stated; the product mentions insulation suitable for the tropics only.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R361",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Screened ventilation openings and filtered drains are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R362",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Circumferential gaskets are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R363",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Expansion joints are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R364",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rain water protection is not addressed; the product facts do not state an outdoor enclosure design.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R365",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Inspection openings are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R366",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Seal-off bushings are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R367",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silica-gel breathers are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R368",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Filtered drains are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R369",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus conductor material is not addressed; the product winding material options are copper or aluminum for transformer windings, not a bus conductor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R370",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus support insulators are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus bolted connections are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Flexible connections are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R373",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Contact surface plating is not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection hardware is not addressed by the transformer product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R375",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Disconnect links are not addressed by the transformer product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

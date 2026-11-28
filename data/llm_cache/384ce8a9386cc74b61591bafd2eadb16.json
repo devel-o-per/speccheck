@@ -1,0 +1,170 @@
+{
+  "matches": [
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists only a generic 2016 DOE compliance efficiency entry with no maximum efficiency percentage at unity power factor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists only a generic 2016 DOE compliance efficiency entry with no load value for maximum efficiency at unity power factor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product states a 65 \u00b0C temperature rise, but does not state a maximum hotspot temperature.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives enclosure and winding materials but no radiator material or thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists primary and secondary spade terminations but does not state a neutral terminal brought out on the LV side.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a three-phase unit and no single-phase MCCB rated voltage of 240 V is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists winding and enclosure materials but no MCCB cover and case material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is listed as three-phase, but no common handle for simultaneous tripping is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists winding and enclosure materials but no MCCB contact material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Drian Valve and Oil Level Gauge",
+      "product_unit": null,
+      "reason": "Product lists a drain valve and oil level gauge as accessories, but not undervoltage or shunt trips; the trips are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R87",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 750.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "KVA",
+      "reason": "Product states a 750 KVA capacity, but no MCCB rupturing capacity is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [
+        7,
+        8,
+        9,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V Wye-N",
+      "product_unit": null,
+      "reason": "Product gives a 480Y/277 V Wye-N secondary and 30 kV BIL, but no CT secondary current of 5 A.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a 220 \u00b0C insulation class, but no CT measurement accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R92",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists insulation class 220 \u00b0C and IP24 rating, but no protection CT class SP 10.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a drain valve and oil level gauge, but no CT withstand fault level of 31 MVA on medium voltage.",
+      "judgement": "missing"
+    }
+  ]
+}

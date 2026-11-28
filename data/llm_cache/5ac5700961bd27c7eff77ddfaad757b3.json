@@ -1,0 +1,174 @@
+{
+  "matches": [
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts mention a standard integral radiator and an operator interface, but none states a low water level cutoff switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Seamless, stainless steel, flexible, exhaust adapter",
+      "product_unit": null,
+      "reason": "Product lists a seamless stainless steel flexible exhaust adapter, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        114
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "inputs",
+      "reason": "Product allows a maximum of three alarm inputs, but the requirement is about auxiliary contacts of 3 and the fact is about alarm inputs, so it only partly answers.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [
+        52
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12hrs. dual wall fuel tank",
+      "product_unit": null,
+      "reason": "Product fact offers a 12hr dual wall fuel tank only as an option; no fact states standard steel construction, baffles, or containment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        74,
+        120
+      ],
+      "product_value": 30.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "percent",
+      "reason": "Product has a fuel level input and a low fuel level warning at 30 percent, but no fact states a critical low level shutoff with remote alarm contacts.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts describe maintenance alarms and alarm inputs but no leak detection alarm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R51",
+      "fact_ids": [
+        9
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "AH",
+      "reason": "Product lists a 65 AH battery and battery isolator but does not state the battery type as lead acid.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        50
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battery charger",
+      "product_unit": null,
+      "reason": "Product mentions a battery charger option but no automatic float and equalize mode switching.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        50
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battery charger",
+      "product_unit": null,
+      "reason": "Product mentions an optional battery charger but no rectifier, meter, fuse, or 115 VAC input details.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [
+        51
+      ],
+      "product_value": 4.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "pole",
+      "reason": "Product offers a 4 pole circuit breaker only as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states non-linear load capability as a percentage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states voltage regulation and waveform details but no instantaneous voltage dip at full load value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        26,
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Product lists class H insulation and 2/3 pitch windings, but does not state 100 percent epoxy impregnation and overcoat.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2/3 pitch winding",
+      "product_unit": null,
+      "reason": "Product states a 2/3 pitch winding stator but not direct connection to the flywheel housing.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states EMC and vibration resistance of the control but nothing about torsional vibration.",
+      "judgement": "missing"
+    }
+  ]
+}

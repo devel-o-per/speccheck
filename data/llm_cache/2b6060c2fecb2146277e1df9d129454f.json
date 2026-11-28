@@ -1,0 +1,169 @@
+{
+  "matches": [
+    {
+      "req_id": "R222",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator efficiency at full load and 0.8 pf is not stated; the candidate facts only describe alternator type, bearings and insulation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product uses a Stamford alternator with VPI epoxy insulation, but no temperature rise class is printed; the class H rise is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R229",
+      "fact_ids": [
+        51,
+        52
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel consumption figures are given at 75% and 100% load, but no specific fuel consumption in Ltrs/bhp-hr is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R231",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No free services information is printed; the fuel tank fact does not address service visits.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R233",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is stated to be tested to UL, CSA and CE, but nothing is said about Indian Electricity Rules compliance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R234",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is stated to be tested to UL, CSA and CE, but nothing is said about the Indian Electricity Act.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R235",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is stated to be tested to UL, CSA and CE, but nothing is said about Fire Insurance Regulations.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R236",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is stated to be tested to UL, CSA and CE, but nothing is said about the Indian Factory Act.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R237",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is stated to be tested to UL, CSA and CE, but nothing is said about State Statutory Requirements.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R239",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is stated to be tested to UL, CSA and CE, but IS 10987:1992 is not mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R240",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The fuel tank capacity is printed, but no material thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R241",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No maximum fuel storage temperature is printed; the candidate facts cover operating fuel consumption and exhaust temperature only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R242",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No design pressure when full of water is printed in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R245",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Turbocharger and exhaust manifold details are given, but no dip connection is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R249",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A dry paper element air cleaner with restriction indicator is listed, but no continuous level gauge on the tank is printed.",
+      "judgement": "missing"
+    }
+  ]
+}

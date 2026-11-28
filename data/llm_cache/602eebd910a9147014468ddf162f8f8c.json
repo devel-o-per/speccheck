@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 50Hz output frequency, but no frequency variation at constant load figure is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "fed through engine driven fuel pump",
+      "product_unit": null,
+      "reason": "Product states a fuel supply fed through an engine driven fuel pump, which answers the fuel supply requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "replaceable element of fuel filter",
+      "product_unit": null,
+      "reason": "Product mentions a replaceable element fuel filter in the text, which answers the fuel filter requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers a 990 ltr free standing fuel tank, but no daily service tank is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a free standing fuel tank, but no non-return valves in supply and return lines are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Lubricating oil system capacity is listed, but no priming pump for the lubricating oil circuit is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Batteries with connecting leads and terminals",
+      "product_unit": null,
+      "reason": "Product includes batteries with connecting leads and terminals, but the 12V or 24V DC voltage is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a PowerCommand PC 3.3 control panel, but no cranking timer is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charger is only offered as an option in the AMF control panel, and battery starting capability in winter is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charger is only offered as an option within the AMF control panel, and its rated voltage is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 4 turbos and exhaust temperature, but no exhaust piping standard is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product mentions stainless steel exhaust flexible connections but no exhaust piping lagging is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives exhaust temperature and turbo details, but no exhaust back pressure value is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product exhaust temperature of 460 C is not the ambient temperature, which is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives exhaust temperature only; no temperature rise or class H statement is present.",
+      "judgement": "missing"
+    }
+  ]
+}

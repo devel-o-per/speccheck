@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R171",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Epoxy-resin/quartz powder mixture",
+      "product_unit": null,
+      "reason": "Product facts show an epoxy-resin/quartz powder insulation, but the spec asks for bus bar insulation by tape or fibre glass, so this only partly matches and is ambiguous.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts only mention delta connection tubes and connection layout options; no fact states the bus bar connection bolt material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Low-voltage winding made of aluminum/copper strip; turns are permanently bonded with insulating sheet (Prepreg)",
+      "product_unit": null,
+      "reason": "Facts describe aluminum/copper strip low-voltage windings and no-load current, but not solid copper strips with PVC or fibre glass insulation for interconnections.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state that cubicles are fully drawout without disconnecting wires and cables; the candidate facts only give impedance values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes self-aligning and self-isolating power and control contacts; the candidates cover cooling options, sizing and ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts describe winding materials and construction but do not state that current transformers are mounted on solid bus bars with supports.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give epoxy-resin insulation for the transformer, but none states PVC insulated copper control wiring for relays and meters.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states control wire size; the candidates describe windings, size combinations and dimensions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states that circuit breaker cable terminations are brought out to terminal sockets at the rear; the candidates only give impedance values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R190",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Facts mention a two component coating RAL 7016 on request, but not the full surface pretreatment and oxide primer process for sheet steel.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R196",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives no-load current percentages, but leakage current per square metre of rubber mat is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact only states certification to standard 60076-11; no fuse link rupturing capacity in MVA or kA is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the cubicle sheet steel thickness; the coating and enclosure material options do not give a thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R211",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes an angle iron pedestal covered with sheet metal on four sides.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R212",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Lifting eyes integrated into the upper core frame for simple transport",
+      "product_unit": null,
+      "reason": "The product lists lifting eyes integrated into the upper core frame but does not state the number of lifting hooks or eyes.",
+      "judgement": "unclear"
+    }
+  ]
+}

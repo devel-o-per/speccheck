@@ -1,0 +1,278 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "enclosure degree of protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP4x minimum",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Switchgear enclosure shall conform to the degree of protection IP4x minimum",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "sheet metal thickness",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "minimum thickness of sheet metal used shall be 2 mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "doors and covers gasketed",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All doors & covers shall be gasketed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "All doors & covers shall be gasketed.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "each breaker housed in separate cubicle with individual front access door",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Each breaker shall be housed in a separate cubicle, complete with an individual front access door",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Each breaker shall be housed in a separate cubicle, complete with an individual front access door",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "vertical section removable back cover",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "each vertical section shall have a removable back cover",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "each vertical section shall have a removable back cover",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "working height range from floor",
+      "operator": "range",
+      "value": 750.0,
+      "value_max": 1800.0,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Working height shall be limited between 750 mm to 1800 mm from the floor level.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "bus material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high conductivity aluminium alloy, as per IS : 5082",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "The main buses & connections shall be of high conductivity aluminium alloy, as per IS : 5082",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "maximum bus temperature",
+      "operator": "<=",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degree C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "maximum temperature limited to 85 degree C ( i.e., 35 degree C rise over 50 degree C ambient)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "maximum bus current density",
+      "operator": "<=",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A/ sq.mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Bus bars shall be designed for a maximum current density of 0.8A/ sq.mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "bus insulating sleeves",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Insulating sleeves for bus bars & surrounds for joints",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Insulating sleeves for bus bars & surrounds for joints shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "bus insulator type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "flame-retardant, track resistant type with high creep age surface",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Bus insulator shall be flame-retardant, track resistant type with high creep age surface.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "bus color coding",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bus-bars shall be sleeved in colour coded manner",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Bus-bars shall be sleeved in colour coded manner for easy identification",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "bolted disconnecting links from incoming and outgoing feeders",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bolted disconnected links shall be provided from all incoming & outgoing feeders for isolation of neutral, if necessary",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Bolted disconnected links shall be provided from all incoming & outgoing feeders",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "circuit breaker poles",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Circuit breaker shall be three poles, single throw, air breaker type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "circuit breaker type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "air breaker, single throw, stored energy, trip free mechanism",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "Circuit breaker shall be three poles, single throw, air breaker type with",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "circuit breaker shunt trip",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "shunt trip",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 59,
+        "quote": "stored energy, trip free mechanism & shunt trip.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "grounding standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS : 3043 \u2013 1987 \u2013 Code of practice for earthing",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 57,
+        "quote": "Grounding work shall conform to the requirements of the following latest standard",
+        "verified": false
+      }
+    }
+  ]
+}

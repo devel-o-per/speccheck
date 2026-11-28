@@ -1,0 +1,159 @@
+{
+  "matches": [
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts give no power factor meter type; only transformer rating and loss data are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R119",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts do not mention a power factor meter scale or calibration.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts do not state any phase angle accuracy for a power factor meter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding material options (copper/aluminum) are listed, but no relay contact material is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts show no-load current values only, not the over current relay type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts show no-load current values only, not an over current relay current setting range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts show no relay secondary current rating; the 0.4 kV figure is a voltage rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts show no-load current values only, not an earth fault relay current setting range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": "Hz",
+      "reason": "The product lists 50/60 Hz frequency, which covers 50 Hz but is not a single fixed capacitor frequency.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No capacitor voltage overload rating is stated; only converter operation variants are offered on request.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [
+        62,
+        77
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20",
+      "product_unit": null,
+      "reason": "The product is a transformer with IP20 enclosure, but no statement that the capacitor is hermetically sealed in steel containers is given; enclosure rating and options are listed instead.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists HV winding partial discharge freedom, but no capacitor discharge device is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts give no-load and on-load losses in kW, not a capacitor loss factor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts do not state a power frequency test voltage for a capacitor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts give insulation levels only, not an insulation resistance value in meg ohms.",
+      "judgement": "missing"
+    }
+  ]
+}

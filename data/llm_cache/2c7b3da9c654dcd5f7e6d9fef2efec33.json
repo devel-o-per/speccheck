@@ -1,0 +1,65 @@
+{
+  "matches": [
+    {
+      "req_id": "R65",
+      "fact_ids": [
+        20,
+        44,
+        45,
+        46,
+        47
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists standard primary voltage/BIL ratings, but NEMA TP-1 minimum efficiency levels are not stated; only a design-efficiency option is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists standard primary voltage/BIL ratings (2400, 4160, 12470, 34500GrdY/19920 V) but no 75 kVA 14400 V primary or 208Y/120 V secondary standard rating is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists standard primary voltage/BIL ratings but no 75 kVA 7200 x 14400 V primary with 208Y/120 V secondary rating is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2400 V; 4160 V; 12470 V; 34500GrdY/19920 V",
+      "product_unit": "V",
+      "reason": "Product standard primary ratings listed are 2400, 4160, 12470 and 34500GrdY/19920 V; the required 7200 x 14400 V primary is not among them.",
+      "judgement": "deviates"
+    }
+  ]
+}

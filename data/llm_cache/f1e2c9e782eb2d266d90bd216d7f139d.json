@@ -1,0 +1,774 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "fuse type",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "HRC",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Fuses shall be HRC, preferably link type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "fuse minimum interrupting capacity",
+      "operator": ">=",
+      "value": null,
+      "value_max": null,
+      "value_text": "equal to the short circuit current",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "minimum interrupting capacity equal to the short circuit current",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "fuse base and fittings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fuses furnished complete with fuse base & fittings",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Fuses shall be furnished complete with fuse base & fittings",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "blown fuse visible indication",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Visible indicated indication shall be provided on blowing of the fuse",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Visible indicated indication shall be provided on blowing of the fuse",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "current transformer type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cast-resin type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Current transformer shall be cast- resin type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "current transformer ratio for incomers and bus coupler",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "4000-3200/5-5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "4000-3200/5-5",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "current transformer ratio for outgoing 2500-1600/5-5",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "2500-1600/5-5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "2500-1600/5-5",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "current transformer ratio for outgoing 1600-1250/5-5",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "1600-1250/5-5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "1600-1250/5-5",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "current transformer ratio for outgoing 800-400/5-5",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "800-400/5-5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "800-400/5-5",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "current transformer ratio for outgoing 600-300/5-5",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "600-300/5-5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "600-300/5-5",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "current transformer ratio for outgoing 400-200/5-5",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "400-200/ 5-5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "400-200/ 5-5",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "current transformer ratio for outgoing 200-150/5-5",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "200-150/5-5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "200-150/5-5",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "accuracy class for other relaying (protection)",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class 5P10",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Class 5P10 for other relaying (protection).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "accuracy class for metering",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class 1.0, ISF < 5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Class 1.0, ISF < 5 for metering.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "relay design",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "draw out design with built in testing facilities",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Relays shall be of draw out design with built in testing facilities.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "relay secondary current rating",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": "5 Amp",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "rated for operation on 5 Amp secondary current",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "relay secondary voltage rating",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "110|220",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "110 / 220 V secondary voltage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "digital watt-hour meter test block",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "test block to facilitate testing of meter without disturbing C.T. or V.T. secondary connections",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "they may have test block to facilitate testing of meter",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "indicating instrument accuracy class",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": "2%",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "accuracy class of 2%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "indicating instrument type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "switch board type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 62,
+        "quote": "Indicating instruments shall be switch board type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "each breaker voltmeter, ammeter and kWh meter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Each breaker shall be with volt meter, amp meter with selector switches & KWH meters",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Each breaker shall be with volt meter, amp meter with selector switches & KWH meters",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "factory wiring",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fully wired at the factory",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "The switchgear shall be fully wired at the factory",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "fuses and links for individual circuit isolation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuses & links shall be provided to permit individual circuit isolation from bus wires",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Fuses & links shall be provided to permit individual circuit isolation from bus wires",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "secondary wiring type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "FRLS PVC flexible, 650V grade, PVC insulated switchboard wires with solid copper conductors",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Wiring shall be done with FRLS PVC flexible, 650V grade, PVC insulated switchboard wires with solid copper conductors",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "voltage circuit wire conductor size",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sq.mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "solid copper conductors of 2.5 sq.mm for voltage circuits",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "wire identification",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "numbered ferrules and permanent markers at both ends",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Each wire shall be identified, at both ends, with permanent markers bearing wire numbers",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "wire termination type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "crimping type connectors with insulating sleeves",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Wire terminations shall be made with crimping type connectors with insulating sleeves.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "terminal block voltage grade",
+      "operator": "==",
+      "value": 660.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Terminal blocks shall be 660V grade box clamp type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "terminal block type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "box clamp type with marking strips",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Terminal blocks shall be 660V grade box clamp type with marking strips",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "CT secondary terminal shorting provision",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Terminals for C.T. secondary leads shall have provision for shorting",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Terminals for C.T. secondary leads shall have provision for shorting",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "spare terminals",
+      "operator": ">=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": "20% active terminals",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "equal in number to 20%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "cable entry",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "bottom",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 63,
+        "quote": "Switchgear shall be designed for cable entry from the bottom.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "cable termination accessories",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable gland plates, cable supports, crimp type tinned copper/aluminum lugs, brass compression gland with tapered washer (power cable only) & terminal block",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "All provision & accessories shall be furnished for termination & connection of cables",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "gland plate thickness",
+      "operator": ">=",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "Gland plate shall be minimum 4 mm thick.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R35",
+      "parameter": "bus duct connection position",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "top",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "Bus duct connections shall be generally from the top.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R36",
+      "parameter": "bus duct connection matching flange and accessories",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All provision such as matching flange & other accessories shall be furnished for connection to bus duct",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "All provision such as matching flange & other accessories shall be furnished",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R37",
+      "parameter": "connecting bus work continuous rating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "same continuous rating as associated switchgear bus",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "All connecting bus work shall have the same continuous rating as associated switchgear",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R38",
+      "parameter": "connecting bus work short circuit bracing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fully braced for the listed short circuit current",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "shall be fully braced for the listed short circuit current",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R39",
+      "parameter": "ground bus rating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "rated to carry maximum fault current",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "A ground bus, rated to carry maximum fault current",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R40",
+      "parameter": "ground bus bolt drilling",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "two bolt drilling with GI bolts & nuts at each to receive 50 x 6mm GI flat",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "The ground bus shall be provided with two bolt drilling with GI bolts & nuts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R41",
+      "parameter": "nameplate material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "lamicoid|approved equal",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "The material shall be lamicoid or approved equal, 3mm thick with white letter",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R42",
+      "parameter": "nameplate thickness",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "lamicoid or approved equal, 3mm thick with white letter",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R43",
+      "parameter": "nameplate size for panels",
+      "operator": ">=",
+      "value": null,
+      "value_max": null,
+      "value_text": "40 x 150mm",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "Nameplate size shall be minimum 20 x 75 mm for instrument device & 40 x 150mm for panels.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R44",
+      "parameter": "nameplate size for instrument devices",
+      "operator": ">=",
+      "value": null,
+      "value_max": null,
+      "value_text": "20 x 75 mm",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "Nameplate size shall be minimum 20 x 75 mm for instrument device",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R45",
+      "parameter": "caution notice metal plate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Caution notice suitable metal plate shall be affixed at the back of each vertical panel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "Caution notice suitable metal plate shall be affixed at the back of each vertical panel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R46",
+      "parameter": "space heater",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "thermostat controlled space heater in each vertical section",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "Each vertical section shall be provided with thermostat controlled space heater",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R47",
+      "parameter": "plug socket",
+      "operator": "present",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": "5A, 3 pin plug socket in each vertical section",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "5A, 3 pin plug socket.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R48",
+      "parameter": "space heater plug socket circuit switch fuse",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "individual switch fuse units",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 64,
+        "quote": "Cubical heater, plug-socket circuit shall have individual switch fuse units.",
+        "verified": false
+      }
+    }
+  ]
+}

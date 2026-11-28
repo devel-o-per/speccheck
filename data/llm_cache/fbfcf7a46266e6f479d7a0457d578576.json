@@ -1,0 +1,174 @@
+{
+  "matches": [
+    {
+      "req_id": "R416",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": "65\u00b0C",
+      "product_unit": "\u00b0C",
+      "reason": "Product lists temperature rise of 65 \u00b0C, but no ambient temperature basis of 50 \u00b0C is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R420",
+      "fact_ids": [
+        6,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Delta / Wye-N",
+      "product_unit": null,
+      "reason": "Product gives primary Delta and secondary Wye-N connections, but nothing about antioxide greased bus connections.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R422",
+      "fact_ids": [
+        15
+      ],
+      "product_value": 220.0,
+      "product_value_max": null,
+      "product_value_text": "220 \u00b0C",
+      "product_unit": "\u00b0C",
+      "reason": "Product lists 220 \u00b0C insulation rating, but does not state bus is fully insulated for working voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R430",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a NEMA Type 3R enclosure material, but nothing about two heavy duty oil tight trip and close push buttons.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R433",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists IP24 ingress protection, but no CT accuracy class of 5P10 is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R439",
+      "fact_ids": [
+        14,
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Product lists copper winding material, but nothing about current limiting fuses on the voltage transformer high voltage winding.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R440",
+      "fact_ids": [
+        7,
+        8,
+        9,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V Wye-N",
+      "product_unit": null,
+      "reason": "Product gives 480Y/277 V Wye-N secondary voltage and spade secondary terminations, but does not state low voltage fuses in ungrounded secondary leads.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R441",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 480.0,
+      "product_value_max": 277.0,
+      "product_value_text": "480Y/277 V Wye-N",
+      "product_unit": "V",
+      "reason": "Product secondary voltage is 480Y/277 V, not the required 24 V DC relay voltage.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R445",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals for primary and secondary, but nothing about wiring all spare contacts to terminal blocks.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R449",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals, but no terminal block voltage grade of 660 V is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R450",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminations, but does not state the maximum number of wires per terminal.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R451",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminations, but does not state spare terminal percentage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R453",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product construction is dead front, loop feed, fused and non-PCB, which does not describe XLPE armoured aluminium power cable.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R454",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product construction is dead front, loop feed, fused and non-PCB, which does not describe PVC armoured copper control cable.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists IP24 ingress protection, but nothing about individual MCB units for heater and socket circuits.",
+      "judgement": "missing"
+    }
+  ]
+}

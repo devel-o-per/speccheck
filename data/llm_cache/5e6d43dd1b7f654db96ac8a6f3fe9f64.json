@@ -1,0 +1,134 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "other",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "power rating basis",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "kilowatts at rated frequency and power factor 0.8 lagging",
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "Power ratings of generating sets shall be expressed in kilowatts at rated frequency and a power factor (cos \u00d8) of 0.8 lagging unless otherwise stated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "power factor",
+      "operator": "==",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "power factor (cos \u00d8) of 0.8 lagging unless otherwise stated",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "continuous power rating basis",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Continuous Power (COP) capable of delivering continuously for an unlimited number of hours per year between stated maintenance intervals",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 62,
+        "quote": "Continuous power is that which a generating set is capable of delivering continuously for an unlimited number of hours per year",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "prime power rating basis",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Prime Power (PRP) maximum power available during a variable power sequence, unlimited hours per year",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "Prime power is the maximum power available during a variable power sequence",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "limited-time running power rating basis",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "up to 500 h per year, of which a maximum of 300 h is continuous running",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 62,
+        "quote": "delivering for up to 500 h per year of which a maximum of 300",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "additional engine power for governing",
+      "operator": "present",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": "additional engine power for governing purpose, usually 10% of rated power, not used for supply of electrical consumers",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "This additional engine power is usually 10% of the rated power of the generating set and shall not be used for the supply of electrical consumers.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "starting temperature",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "minimum temperature at which the generating set will start, as stated by RIC engine manufacturer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 63,
+        "quote": "The RIC engine manufacturer shall state the minimum temperatures at which the generating",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "fuel and lubricating oil consumption statement",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "consumption of fuel and lubricating oil stated by manufacturer; lower calorific value of fuel stated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 63,
+        "quote": "The manufacturer shall state the consumption of fuel and lubricating oil",
+        "verified": false
+      }
+    }
+  ]
+}

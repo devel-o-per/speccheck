@@ -1,0 +1,160 @@
+{
+  "matches": [
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states an insulating materials rating; the tank material fact does not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mild steel (green color)",
+      "product_unit": null,
+      "reason": "Tank is mild steel, not 300-series stainless steel; bushings use stainless steel studs but nameplate material is not stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Externally clamped with stainless steel studs and plated hardware",
+      "product_unit": null,
+      "reason": "Fastener material on the nameplate is not stated; bushings use stainless steel studs and plated hardware, which does not confirm the nameplate fasteners.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives primary voltage and BIL but does not state the number of primary bushings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives primary voltage and BIL but no compartment width.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bushings are externally clamped with stainless steel studs; ANSI/IEEE 386 bushing well standard is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bushing well inserts are not mentioned; the Bay-O-Net fuse feature does not state inserts or Cooper LBI 215.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Low voltage bushing material (tinned copper spades) is not stated; only tank and bushing hardware are described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Secondary voltage up to 600 V is stated, but no insulated support or 12 hole spades is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bushings are described but a fully insulated low voltage neutral bushing is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tap range above rated voltage is not stated; only kVA and primary voltage ranges are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tank ground connector locations are not stated; only tank material and optional finish are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Gray or Tan color, hybrid (stainless pedestal and sill), undercoating, full 304L stainless",
+      "product_unit": null,
+      "reason": "Sill is only mentioned as part of an optional hybrid stainless finish; removability for sliding is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Radiator extension beyond tank is not stated; only tank material and optional finish are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Primary voltage and BIL are given, but the number of integrated primary load break switches is not stated.",
+      "judgement": "missing"
+    }
+  ]
+}

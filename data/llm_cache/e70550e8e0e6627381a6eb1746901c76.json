@@ -1,0 +1,258 @@
+{
+  "matches": [
+    {
+      "req_id": "R251",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses high/low level sensors for a fuel tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R252",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions lifting lugs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R253",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states anti-corrosive painting or treatment.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R254",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions a spill tray.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R255",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Sturdy base rail",
+      "product_unit": null,
+      "reason": "Product lists only a sturdy base rail, which does not confirm the required metal support structure, wear plates and stiffeners.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R256",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives fuel piping diameter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R257",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives flange rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R258",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives fittings type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R259",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses electrical engineer personnel qualifications.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R260",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions tools and tackles supplied with the equipment.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R261",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives copper wire insulation type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R262",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives conductor termination type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a PowerCommand PC 3.3 control panel and a MLD, but no multifunction meter with RS-485 port.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R264",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a multifunction meter model.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R265",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives one genset only; no fact states synchronization with two 2250 kVA sets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R266",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes a main breaker; the genset data does not include an ACB.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R267",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a rated current of 4000 A for a main breaker.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R268",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives number of poles for a main breaker.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R269",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact gives a 65 kA short-circuit rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R270",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions fuses for instruments.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R271",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions indicating lamps for load on mains or load on DG set.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R272",
+      "fact_ids": [
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Audio/Visual annunciation for faults",
+      "product_unit": null,
+      "reason": "Product lists audio/visual annunciation for faults only as an optional item, not as the specified audio/video annunciation set.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R273",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions a three impulse failure-to-start lockout control unit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R274",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions an impulse counter with locking and reset.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R275",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions an on/off control circuit switch with indicator.",
+      "judgement": "missing"
+    }
+  ]
+}

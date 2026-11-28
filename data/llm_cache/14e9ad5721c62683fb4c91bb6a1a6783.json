@@ -1,0 +1,165 @@
+{
+  "matches": [
+    {
+      "req_id": "R301",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a generic statement that a variety of fully integrated component options is available; no draw-out design with built-in testing is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R302",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a generic statement about integrated component options; no relay secondary voltage rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R305",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover breaker mounting and construction but none states that each breaker has a voltmeter, ammeter and kWh meter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R307",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover breaker types and UL listing but none states fuses or links for individual circuit isolation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R309",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a voltage circuit wire conductor size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R316",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Switchboard fed by cables, cable bus, bus duct, or transformer",
+      "product_unit": null,
+      "reason": "Product is fed by cables, cable bus, bus duct, or transformer, but the entry position (bottom) is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R317",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts mention bus material and supply by cables, but none lists removable gland plates, cable supports, lugs, glands or terminal blocks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [
+        7,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Custom sheet metal and bus flexibility for busway and transformer connections",
+      "product_unit": null,
+      "reason": "Facts mention bus flexibility for busway connections but do not state the connection position (top).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [
+        7,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Custom sheet metal and bus flexibility for busway and transformer connections",
+      "product_unit": null,
+      "reason": "Facts mention bus flexibility for busway connections, but matching flange and accessories are not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R322",
+      "fact_ids": [
+        14,
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tested to short circuit rating of 3 cycles (.05sec.) or to immediate trip of tested OCPD and braced to UL configuration standards",
+      "product_unit": null,
+      "reason": "Short-circuit test and 200kA UL ratings are stated, but bracing of connecting bus work to the listed current is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R323",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the ground bus fault current rating or its full-length extent.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus material is stated (silver-plated copper or tin-plated aluminum) but nameplate material is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover device mounting arrangements but no nameplate size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover device mounting arrangements but no nameplate size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R329",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover bus flexibility but none mentions a caution notice metal plate at the back of panels.",
+      "judgement": "missing"
+    }
+  ]
+}

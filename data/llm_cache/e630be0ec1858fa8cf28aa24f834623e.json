@@ -1,0 +1,454 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "fittings and accessories",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Oil conservator with filler cap, drain plug and plain oil level gauge",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Oil conservator with filler cap, drain plug and plain oil level gauge.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "fittings and accessories",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Silica gel breather with connecting pipe and oil vent",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Silica gel breather with connecting pipe and oil vent.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "fittings and accessories",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Air release plugs",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Air release plugs.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "pressure release device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Explosion vent, double diaphragm type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Pressure release device. Explosion vent, should be of double diaphragm type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "magnetic oil level gauge",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "150mm dial with low level alarm contacts",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "150mm dial magnetic oil level gauge with low level alarm contacts.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "oil temperature indicator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "150mm dial with maximum reading pointer and electrically separate contacts for trip and alarm",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "150mm dial oil temperature indicator with maximum reading pointer and electrically",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "winding temperature indicator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "150mm dial with maximum reading pointer and electrically separate sets of contacts for trip and alarm",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "150mm dial winding temperature indicator with maximum reading pointer and electrically",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "thermometer pockets",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Thermometer pockets",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Thermometer pockets.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "buchholz relay",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Double float type with gas release cock, shut-off valve on either side and separate sets of contacts for trip and alarm",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Double float Bucholz relay with gas release cock, shut-off valve on either side and separate",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "filter valve",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Threaded adopter (top and bottom)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Filter valve with threaded adopter (top and bottom).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "drain valve",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Threaded adopter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Drain valve with threaded adopter.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "sampling valve",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Sampling valve",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Sampling valve.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "jacking pads, handling and lifting lugs",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Jacking pads, handling and lifting lugs",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Jacking pads, handling and lifting lugs.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "cover lifting eyes",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cover lifting eyes",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Cover lifting eyes.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "bi-directional rollers and skid",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Complete with clamping device with nuts and bolts for clamping the transformer on inverted channel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Bi-directional rollers and skid complete with clamping device with nuts and bolts for",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "hand hole",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Of sufficient size for access to interior of the tank",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Hand hole of sufficient size for access to interior of the tank.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "grounding pads",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Two grounding pads each with two tapped holes, M-10 GI bolts and washer for transformer tank cover and radiator tank",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Two grounding pads each complete with two (2) nos tapped holes, M-10 GI bolts and washer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "marshalling box",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Weather proof, for housing control equipment and terminal connections",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Weather proof marshalling box for housing control equipment and terminal connections.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "rating and terminal marking plates",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Rating and terminal marking plates",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Rating and terminal marking plates.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "HT bushing and LT side cable end box",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "HT bushing and LT side cable end box",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "H.T bushing and L.T side cable end box.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "cooling system",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ONAN cooling system complete with isolator valves and all necessary accessories",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "ONAN cooling system complete with isolator valves and all necessary accessories.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "ONAF cooling provision",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Complete with fans, control cabinet and all necessary accessories",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Provision for ONAF cooling complete with fans, control cabinet and all necessary",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "LV neutral bushing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Separately brought out for earthing of transformer neutral",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "L.V neutral bushing separately brought out for earthing of transformer neutral.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "earthing copper flexible with lug",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Copper flexible with lug duly installed for earthing of radiators and top cover of tank",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Copper flexible with lug duly installed for affecting earthing of equipment component like",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "tap changer",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Externally electrical operated lockable ON circuit tap changer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "Externally electrical operated lockable ON circuit tap changer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "extra transformer oil",
+      "operator": "==",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": "10% extra transformer oil as per clause 2.05.01",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "10% extra transformer oil as per clause 2.05.01",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "indication, alarm and trip contacts rating",
+      "operator": "==",
+      "value": 0.5,
+      "value_max": null,
+      "value_text": "0.5A at 110V DC",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "All indication, alarm, trip contacts provided shall be rated for 0.5A at 110V DC.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "neutral bushing current transformer for REF protection",
+      "operator": "==",
+      "value": 5000.0,
+      "value_max": null,
+      "value_text": "5000 / 5A, 1 No",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 92,
+        "quote": "5000 / 5A Current transformer -- 1 No",
+        "verified": false
+      }
+    }
+  ]
+}

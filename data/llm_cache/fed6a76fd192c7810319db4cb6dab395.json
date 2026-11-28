@@ -1,0 +1,726 @@
+{
+  "equipment_type": "switchboard",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "MCCB handle interlock",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Handle interlock to prevent unnecessary manipulations of the breaker",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Handle interlock to prevent unnecessary manipulations of the breaker.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "MCCB door interlock",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Door interlock to prevent door being opened when the breaker is in ON position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Door interlock to prevent door being opened when the breaker is in ON position",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "MCCB deinterlocking device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Deinterlocking device to open the door even if the breaker is in ON position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Deinterlocking device to open the door even if the breaker is in ON position.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "MCCB rupturing capacity",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "As specified in drawings/schedule of quantities",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "MCCBs shall have rupturing capacity as specified in drawings/schedule of quantities.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "current transformer standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 2705 (part -I, II and III)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "C/Ts shall confirm to IS 2705 (part -I, II and III) in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "medium voltage CT rating",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "All C/Ts used for medium voltage application shall be rated for 1 kV.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "CT secondary current",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Rated secondary current shall be 5A unless otherwise stated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "minimum measurement class of accuracy for CT",
+      "operator": ">=",
+      "value": null,
+      "value_max": null,
+      "value_text": "class 0.5 to 1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Minimum acceptable class for measurement shall be class 0.5 to 1",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "protection CT class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "SP 10",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "for protection class SP 10.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "CT withstand fault level on medium voltage",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Capable of withstanding magnetic and thermal stresses due to short circuit faults of 31 MVA on medium voltage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "C/Ts shall be capable of withstanding magnetic and thermal stresses due to short circuit faults of 31 MVA on medium voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "CT primary terminals",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Terminals paired permanently for easy identification of poles",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Terminals of C/Ts shall be paired permanently for easy identification of poles.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "CT earthing terminals",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Earthing terminals for earthing chassis, frame work and fixed part of metal casing",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "C/Ts shall be provided with earthing terminals for earthing chassis, frame work and fixed part of metal casing (if any).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "CT rating plate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Name and make, serial number, transformation ratio, rated burden, rated voltage, accuracy class",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Each C/T shall be provided with rating plate indicating:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "CT wiring conductor",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Copper conductor PVC insulated wires",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Wiring for CT shall be with copper conductor PVC insulated wires",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "PT standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 3156 (Part-I,II and III)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "PTs shall confirm to IS 3156 (Part-I,II and III) in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "direct reading instrument standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 1248",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Direct reading electrical instruments shall conform to IS 1248",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "voltmeter accuracy",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Accuracy of direct reading shall be 1.0 of voltmeter and 1.5 for ammeters.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "ammeter accuracy",
+      "operator": "==",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "1.0 of voltmeter and 1.5 for ammeters.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "other instrument accuracy",
+      "operator": "==",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Other instruments shall have accuracy of 1.5.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "meter operating temperature range",
+      "operator": "range",
+      "value": -10.0,
+      "value_max": 50.0,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 47,
+        "quote": "Meters shall be suitable for continuous operation between -10o C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "meter mounting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Flush mounting",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Meters shall be flush mounting and shall be enclosed in dust tight housing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "meter housing",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "steel|phenolic mould",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "The housing shall be of steel or phenolic mould.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "meter glass fogging prevention",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Design ensures prevention of fogging of instrument glass",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Design and manufacture of meters shall ensure prevention of fogging of instrument glass.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "pointer colour",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "black",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Pointer shall be black in colour",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "zero position adjustment device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Operable from outside",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Zero position adjustment device operable from outside.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "selector switches for ammeters and voltmeters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Suitable selector switches for three phase system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Suitable selector switches shall be provided for ammeters and volt meters used in three phase system.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "ammeter type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "moving iron",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Ammeters shall be of moving iron type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "ammeter bearings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Jewel bearings mounted on a spring",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Jewel bearings shall be mounted on a spring to prevent damage to pivot due to vibrations and shocks.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "ammeter calibration standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 1248",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Ammeters shall be manufacture and calibrated as per IS 1248",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "ammeter secondary current suitability",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Ammeters shall normally be suitable for 5 A secondary of current transformers.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "ammeter overload capability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Capable of carrying substantial overloads during fault conditions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Ammeters shall be capable of carrying substantial over loads during fault conditions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "voltmeter type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "moving iron",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Voltmeters shall be moving iron type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "three phase voltmeter range",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 500.0,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "range of 3 phase 415 volt voltmeters shall be 0-500.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "voltmeter protection fuse",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Protection fuse",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Volt meters shall be provided with protection fuse.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R35",
+      "parameter": "wattmeter type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "3 phase electro dynamic",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Wattmeter shall be of 3 phase electro dynamic type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R36",
+      "parameter": "wattmeter maximum demand indicator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Maximum demand indicator if required",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "shall be provided with a maximum demand indicator if required.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R37",
+      "parameter": "power factor meter type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "3 phase electro dynamic",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "3 phase power factor meters shall be of electro dynamic type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R38",
+      "parameter": "power factor meter scale",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Calibrated for 50% lag - 100% - 50% readings",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Scale shall be calibrated for 50% lag - 100% - 50% readings.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R39",
+      "parameter": "power factor meter phase angle accuracy",
+      "operator": "<=",
+      "value": 40.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Phase angle accuracy shall be +40.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R40",
+      "parameter": "trivector meter type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Two element, integrating type, KWH, KVA, KVARH meters",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Trivector meters shall be two element, integrating type, KWH, KVA, KVARH meters.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R41",
+      "parameter": "energy meter standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 170",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Meters shall confirm to IEC 170 in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R42",
+      "parameter": "energy meter integrating registers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Energy, KVA, and KVARH meters provided with integrating registers",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Energy meters, KVA, and KVARH meters shall be provided with integrating registers.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R43",
+      "parameter": "relay flag indicators",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Flag type indicators to indicate cause of tripping",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Protection relays shall be provided with flag type indicators to indicate cause of tripping.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R44",
+      "parameter": "relay contacts material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "silver alloy|platinum alloy",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Relay contacts shall be of silver or platinum alloy",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R45",
+      "parameter": "relay type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Draw out type with dust tight draw out case",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 48,
+        "quote": "Relays shall be of draw out type to facilitate testing and maintenance. Draw out case shall be dust tight.",
+        "verified": false
+      }
+    }
+  ]
+}

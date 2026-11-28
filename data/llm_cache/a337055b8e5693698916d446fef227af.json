@@ -1,0 +1,181 @@
+{
+  "matches": [
+    {
+      "req_id": "R420",
+      "fact_ids": [
+        6,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Primary Delta; Secondary Wye-N",
+      "product_unit": null,
+      "reason": "Product lists Delta primary and Wye-N secondary connections, but no antioxide greased bus finish is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R422",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "220 \u00b0C",
+      "product_unit": "\u00b0C",
+      "reason": "Product states insulation class 220 \u00b0C, but does not say the bus is fully insulated for working voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R430",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product enclosure is NEMA Type 3R; no trip and close push button details are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R433",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives IP24 rating and 220 \u00b0C insulation, but no protection CT accuracy class of 5P10 is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R434",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No metering CT accuracy class is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R438",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No voltage transformer accuracy class is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R439",
+      "fact_ids": [
+        14,
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper; IP24 Rated",
+      "product_unit": null,
+      "reason": "Product has copper winding material and IP24 rating, but does not state current limiting fuses for the VT high voltage winding.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R440",
+      "fact_ids": [
+        7,
+        8,
+        9,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V Wye-N; 30 kV BIL; Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists 480Y/277 V Wye-N secondary with spade terminals, but does not state fuses in ungrounded secondary leads.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R441",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product secondary voltage is 480Y/277 V; no relay rated secondary voltage of 24 V DC is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R442",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No digital meter accuracy class is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R445",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals (primary and secondary)",
+      "product_unit": null,
+      "reason": "Product lists spade terminals for primary and secondary, but does not state that spare contacts are wired to terminal blocks.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R449",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals, but no terminal block voltage grade of 660 V is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R450",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals, but no maximum wires per terminal is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R451",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals, but no spare terminal percentage is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R453",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+      "product_unit": null,
+      "reason": "Product lists Dead Front, Loop Feed, Fused & Non-PCB construction, but does not state XLPE insulation, armour, PVC sheath or aluminium conductor.",
+      "judgement": "unclear"
+    }
+  ]
+}

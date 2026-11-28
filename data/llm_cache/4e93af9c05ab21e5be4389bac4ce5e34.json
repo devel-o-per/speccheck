@@ -1,0 +1,273 @@
+{
+  "matches": [
+    {
+      "req_id": "R276",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires CRCA sheet for the enclosure; the product data does not mention sheet material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R277",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires 2 mm sheet thickness; the product data does not state enclosure sheet thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R278",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires 1.6 mm door and cover thickness; the product data does not state it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R279",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires Alu.TPN bus-bars; the product data does not address bus-bar material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R280",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires RAL 7035 paint; the product data does not state paint shade.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R281",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires paint thickness of at least 50 micron; the product data does not state it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R282",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires IEC 60439-1 & 60439-2 temperature rise compliance; the product lists other standards (IS/IEC 60034-1, BS 5000, etc.) but not this one.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R283",
+      "fact_ids": [
+        71
+      ],
+      "product_value": 16546.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kg",
+      "reason": "Genset wet weight is 16546 kg, which exceeds the 1500 kg maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R284",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Spec requires IP 52; the product standard enclosure is IP 23, which is a different rating.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R285",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires ABB PR121 incomer release; the product data does not mention incomer protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R286",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires 4000/5A metering CT ratio; the product data does not address CT ratio.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R287",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires metering CT accuracy class 1; the product data does not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires 10 kA control MCB breaking capacity; the product data does not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R289",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires 24 V DC, 16 A cranking relay; the product data does not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R290",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires electronic 24 V DC hooter; the product data does not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires stayput emergency stop push button; the product data does not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R292",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires a 4W annunciator with 24 V DC hooter contact; the product lists only an optional audio/visual annunciation for faults within an optional AMF/battery charger panel, which is only offered as an option and does not give the required details.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires on-delay timer range 0-10 min; the product data does not address timers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "415V",
+      "product_unit": null,
+      "reason": "Spec requires 415 V AC voltage monitoring relay; the product lists 415V as output voltage, which does not describe a monitoring relay rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "RPM",
+      "reason": "Spec requires 1500 RPM rated speed; the engine is rated at 1500 RPM.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R296",
+      "fact_ids": [
+        36
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "power factor",
+      "reason": "Spec requires 0.8 lagging power factor; the product is rated at 0.8 (lag).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R297",
+      "fact_ids": [
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50Hz",
+      "product_unit": null,
+      "reason": "Spec requires 50 Hz; the product output is 415V/3.3/6.6/11KV at 50Hz.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R298",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3 phase",
+      "product_unit": null,
+      "reason": "Spec requires 3 phases; the product is 3 phase.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires load factor 0.85; the product data does not state a load factor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R300",
+      "fact_ids": [
+        5,
+        53
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spec requires radiator-cooled diesel engine; the product engine is water cooled with a 2 pump 2 loop coolant system and a radiator is referenced in fuel and weight data, so cooling method is partly addressed.",
+      "judgement": "unclear"
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "C2250 D5S",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "standby power rating 50 Hz",
+      "value": 2250.0,
+      "value_max": null,
+      "value_text": "2250",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Standby Power Rating kVA 2250 2500",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "output voltage and frequency",
+      "value": null,
+      "value_max": null,
+      "value_text": "415V/ *3.3/ *6.6/ 11KV - 50Hz",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Output Voltage and Frequency 415V/ *3.3/ *6.6/ 11KV - 50Hz",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "power factor",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": "0.8 (lag)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Power Factor 0.8 (lag) 0.8 (lag)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "number of phases",
+      "value": null,
+      "value_max": null,
+      "value_text": "3 phase",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "No. of phases 3 phase 3 phase",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine make",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cummins",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Make Cummins Cummins",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine model",
+      "value": null,
+      "value_max": null,
+      "value_text": "QSK 60 G4",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Model QSK 60 G4 QSK 60 G8",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "number of cylinders",
+      "value": 16.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "No. of cylinders 16 16",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "aspiration",
+      "value": null,
+      "value_max": null,
+      "value_text": "Turbocharged - LTA Aftercooled",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Aspiration Turbocharged - LTA Aftercooled",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bore x stroke",
+      "value": null,
+      "value_max": null,
+      "value_text": "159 mm x 190 mm",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Bore x Stroke 159 mm x 190 mm 159 mm x 190 mm",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "displacement",
+      "value": 60.2,
+      "value_max": null,
+      "value_text": "60.2 ltrs",
+      "unit": "ltrs",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Displacement 60.2 ltrs 60.2 ltrs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "output standby",
+      "value": null,
+      "value_max": null,
+      "value_text": "2567 bhp (1950 kWm)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Output - Standby 2567 bhp (1950 kWm) 2875 bhp (2145 kWm)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel consumption @ 75% load with Rad/HE",
+      "value": null,
+      "value_max": null,
+      "value_text": "327/316 ltr/hr",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Fuel consumption @ 75% load with Rad/HE 327/316 ltr/hr 368/358 ltr/hr",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel consumption @ 100% load with Rad/HE",
+      "value": null,
+      "value_max": null,
+      "value_text": "436/426 ltr/hr",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Fuel consumption @ 100% load with Rad/HE 436/426 ltr/hr 496/485 ltr/hr",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "total wet weight (engine + radiator)",
+      "value": 9904.0,
+      "value_max": null,
+      "value_text": "9904 kg",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Total wet weight ( engine + radiator) 9904 kg 9904 kg",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine length x width x height",
+      "value": null,
+      "value_max": null,
+      "value_text": "2780 x 1591 x 1960 mm",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Length x Width x Height (engine) 2780 x 1591 x 1960 mm 2780 x 1591 x 1960 mm",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "compression ratio",
+      "value": null,
+      "value_max": null,
+      "value_text": "14.5:1",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Compression Ratio 14.5:1 14.5:1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "piston speed",
+      "value": 9.5,
+      "value_max": null,
+      "value_text": "9.5 m/s",
+      "unit": "m/s",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Piston Speed 9.5 m/s 9.5 m/s",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "governor / class",
+      "value": null,
+      "value_max": null,
+      "value_text": "Electronic / A1",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Governor / Class Electronic / A1 Electronic / A1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "lubricating oil system capacity",
+      "value": null,
+      "value_max": null,
+      "value_text": "280/398 ltrs",
+      "unit": "ltrs",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Lubricating oil sytem capacity 280/398 ltrs 261/398 ltrs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "coolant capacity (engine + radiator)",
+      "value": 621.0,
+      "value_max": null,
+      "value_text": "621 ltrs",
+      "unit": "ltrs",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Coolant capacity (engine + radiator) 621 ltrs 621 ltrs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "combustion air intake @ 100% load (+/- 5%)",
+      "value": 144.0,
+      "value_max": null,
+      "value_text": "144 m3/min",
+      "unit": "m3/min",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Combustion air intake @ 100% load (+/- 5%) 144 m3/min 156 m3/min",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exhaust temperature",
+      "value": 460.0,
+      "value_max": null,
+      "value_text": "460oC",
+      "unit": "oC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "460oC 485oC",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator make",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stamford-LT",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Make Stamford-LT Stamford-HT Stamford-LT Stamford-HT",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator frame size / model no.",
+      "value": null,
+      "value_max": null,
+      "value_text": "S7L1D-H4",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Frame size / Model No. S7L1D-H4 HVSI804R S7L1D-H4 HVSI804R",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 0.5%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Voltage Regulation \u00b1 0.5% \u00b1 0.5% \u00b1 0.5% \u00b1 0.5%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator insulation class",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Insulation Class H Class F Class H Class F",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard enclosure",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP 23",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Standard Enclosure IP 23 IP 23 IP 23 IP 23",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "winding pitch",
+      "value": null,
+      "value_max": null,
+      "value_text": "2 / 3 Pitch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Winding Pitch 2 / 3 Pitch 2 / 3 Pitch 2 / 3 Pitch 2 / 3 Pitch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "stator winding form",
+      "value": null,
+      "value_max": null,
+      "value_text": "Double layer lap, form wound",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Stator Winding Double layer lap, form wound",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "rotor balance",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dynamically balanced with grade 2.5",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Rotor Dynamically balanced with grade 2.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "wave form distortion (no load)",
+      "value": null,
+      "value_max": null,
+      "value_text": "No load < 1.8 %, non distorting balanced linear load < 5 %",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Wave form distortion No load < 1.8 %, non distorting balanced linear load < 5 %",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "total harmonic factor",
+      "value": null,
+      "value_max": null,
+      "value_text": "Better than 2%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Total Harmonic Factor Better than 2%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "conformance standards",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS/IEC 60034-1 | BS 5000 | IS 1460 | ISO 8528 | IS 13018 | ISO 3046 | ISO 9001",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "nIS/IEC 60034-1 n BS 5000 n IS 1460 n ISO 8528",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel type basis",
+      "value": null,
+      "value_max": null,
+      "value_text": "diesel having specific gravity of 0.85 and conforming to IS:1460",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Fuel consumption data is based on diesel having",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel consumption tolerance",
+      "value": null,
+      "value_max": null,
+      "value_text": "+5%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Fuel consumption tolerance is +5%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby power definition",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power to varying electrical load for the duration of power interruption of a reliable utility source, for maximum of 500 hours per year.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 3,
+        "quote": "Applicable for supplying power to varying electrical",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard fuel tank capacity",
+      "value": 990.0,
+      "value_max": null,
+      "value_text": "990",
+      "unit": "ltrs",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 4,
+        "quote": "2250 kVA 5950 2594 3304 17547",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "genset length",
+      "value": 5950.0,
+      "value_max": null,
+      "value_text": "5950",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 4,
+        "quote": "C2250D5S 2250 kVA 5950 2594 3304 17547 990",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "genset width",
+      "value": 2594.0,
+      "value_max": null,
+      "value_text": "2594",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 4,
+        "quote": "C2250D5S 2250 kVA 5950 2594 3304 17547 990",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "genset height",
+      "value": 3304.0,
+      "value_max": null,
+      "value_text": "3304",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 4,
+        "quote": "C2250D5S 2250 kVA 5950 2594 3304 17547 990",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "genset weight",
+      "value": 17547.0,
+      "value_max": null,
+      "value_text": "17547",
+      "unit": "kgs",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5s_50hz.pdf",
+        "page": 4,
+        "quote": "C2250D5S 2250 kVA 5950 2594 3304 17547 990",
+        "verified": false
+      }
+    }
+  ]
+}

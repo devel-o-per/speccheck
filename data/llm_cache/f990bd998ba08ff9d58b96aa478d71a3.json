@@ -1,0 +1,436 @@
+{
+  "manufacturer": "IEM",
+  "model_number": null,
+  "equipment_type": "switchboard",
+  "facts": [
+    {
+      "parameter": "voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "Up to 600VAC, Up to 250VDC maximum",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Voltage - Up to 600VAC, Up to 250VDC maximum",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ampacity",
+      "value": null,
+      "value_max": null,
+      "value_text": "400A to 12,000A maximum bus rating",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Ampacity - 400A to 12,000A maximum bus rating",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "switchboard rating",
+      "value": null,
+      "value_max": null,
+      "value_text": "Through 12,000A, 200kA up to 480V, 100kA up to 600V",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Switchboard ratings through 12,000A, 200kA up to 480V, 100kA up to 600V",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Type 1 or 3R enclosures",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Type 1 or 3R enclosures",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "paint",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI 61 \u2013 Standard, other colors available as options",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Paint ANSI 61 \u2013 Standard, other colors available as options",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "accessibility",
+      "value": null,
+      "value_max": null,
+      "value_text": "Front, rear, and side accessibility",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Front, rear, and side accessibility",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "device mounting",
+      "value": null,
+      "value_max": null,
+      "value_text": "Devices can be individually (vertically) or group (panel horizontally) mounted",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Devices can be individually (vertically) or group (panel horizontally) mounted",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bus flexibility",
+      "value": null,
+      "value_max": null,
+      "value_text": "Custom sheet metal and bus flexibility for busway and transformer connections",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Custom sheet metal and bus flexibility for busway and transformer connections",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "seismic testing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Seismic Tested to Worst Case Response Spectrum",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Seismic Tested to Worst Case Response Spectrum",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "indoor and outdoor applications",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indoor and Outdoor Applications",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Indoor and Outdoor Applications",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bus material",
+      "value": null,
+      "value_max": null,
+      "value_text": "Silver-plated copper bus, or tin-plated aluminum bus",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Silver-plated copper bus, or tin-plated aluminum bus, or",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional bus plating",
+      "value": null,
+      "value_max": null,
+      "value_text": "tin plated or bare copper",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "optional tin plated or bare copper",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fully rated bus density copper",
+      "value": null,
+      "value_max": null,
+      "value_text": "1000A per sq in. fully rated copper bus systems",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "1000A per sq in. fully rated copper bus systems",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fully rated bus density aluminum",
+      "value": null,
+      "value_max": null,
+      "value_text": "750A per sq in. fully rated aluminum bus systems",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "750A per sq in. fully rated aluminum bus systems",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "short circuit rating test",
+      "value": null,
+      "value_max": null,
+      "value_text": "Tested to short circuit rating of 3 cycles (.05sec.) or to immediate trip of tested OCPD and braced to UL configuration standards",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Tested to short circuit rating of 3 cycles (.05sec.) or",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL or cUL Listed; Meets ANSI, IEEE, and NEMA Standards",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 1,
+        "quote": "Based on UL or cUL Listed; Meets ANSI, IEEE, and NEMA Standards",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "rigid frame construction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Rigid frame construction isolating bus and breaker assemblies from enclosure",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "Rigid frame construction isolating bus and breaker assemblies from enclosure",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "metering compartments",
+      "value": null,
+      "value_max": null,
+      "value_text": "Metering compartments built to applicable Utility standards",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "Metering compartments built to applicable Utility standards",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fully integrated component options",
+      "value": null,
+      "value_max": null,
+      "value_text": "Automatic transfer switches, SPD, distribution transformers, and PLC or relay based transfer schemes, Automation, Metering and Monitoring",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "Variety of fully integrated component options available",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "supply connection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Switchboard fed by cables, cable bus, bus duct, or transformer",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "Switchboard fed by cables, cable bus, bus duct, or transformer",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "breaker mounting",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fixed-mount or draw-out breakers for both mains and feeders",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "Fixed-mount or draw-out breakers for both mains and feeders",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fusible switch mounting",
+      "value": null,
+      "value_max": null,
+      "value_text": "Group mounted, fix-mounted fusible switch mains and feeders or combination of fixed mounted breakers and fusible switches",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "Group mounted, fix-mounted fusible switch mains and feeders",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "circuit breaker types",
+      "value": null,
+      "value_max": null,
+      "value_text": "Thermal magnetic, electronic circuit breakers with standard, high kAIC or current limiting capability, 80% or 100% rated",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "Thermal magnetic, electronic circuit breakers with",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "listed options",
+      "value": null,
+      "value_max": null,
+      "value_text": "All commercially available UL Listed options on circuit breakers and fusible switches",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "All commercially available UL Listed options on circuit breakers and fusible switches",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "powder coating finish",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indoor finish that exceeds the 1500 hour salt spray testing requirement for outdoor equipment to 3000 hours",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "finish that exceeds the 1500 hour salt spray testing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bus rating basis",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fully rated bus is based on density ratings, not UL heat rise tests, resulting in greater efficiency and lower operating temperatures",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "Fully rated bus is based on density ratings, not",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standards",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL891, CSA, NEMA PB-2, NEMA 1 and NEMA 3R enclosures",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "IEM Switchboards meet or exceed applicable industry standards, including UL891, CSA, NEMA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "seismic standards",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEEE344 and ICC-ES-AC156",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "requirements as outlined by IEEE344 and ICC-ES-AC156",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "breaker listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Uses UL489 or UL1066 listed breakers",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "Uses UL489 or UL1066 listed breakers.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "UL 200kA rating at 480V",
+      "value": null,
+      "value_max": null,
+      "value_text": "200kA ratings at 480V through 12,000A with suitably rated components (Group mounted circuit breakers or fusible switches are 200kA rating at 240v or 100kA rating at 480v)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "UL 200kA ratings at 480V through 12,000A",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "UL 100kA rating at 600V",
+      "value": null,
+      "value_max": null,
+      "value_text": "100kA at 600V from 2000A to 12,000A ratings with suitably rated components",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "UL 100kA at 600V from 2000A to 12,000A",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "UL 100kA rating for commercial multi-metering",
+      "value": null,
+      "value_max": null,
+      "value_text": "100kA ratings for commercial multi-metering with suitably rated MCCB",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "UL 100kA ratings for commercial multi-",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "seismic tested",
+      "value": null,
+      "value_max": null,
+      "value_text": "Seismic tested",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_switchboard_iem_ul891.pdf",
+        "page": 2,
+        "quote": "Seismic tested",
+        "verified": false
+      }
+    }
+  ]
+}

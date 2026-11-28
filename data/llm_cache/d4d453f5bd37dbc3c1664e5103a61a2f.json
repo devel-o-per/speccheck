@@ -1,0 +1,136 @@
+{
+  "matches": [
+    {
+      "req_id": "R513",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention excitation loss or voltage levels for current measurement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R529",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only give hole spacing for mounting holes, not a hand hole sized for tank interior access.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R535",
+      "fact_ids": [
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3 phases, 3 wires",
+      "product_unit": null,
+      "reason": "Product lists 3 phases, 3 wires, which does not confirm a separately brought out neutral bushing for earthing.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R536",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts mention bus bar plating but nothing about a copper flexible earthing lug for radiators and tank top cover.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R540",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a neutral bushing current transformer or its 5000 A rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R548",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give hole spacing only, not cable tag spacing on straight runs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R550",
+      "fact_ids": [
+        4,
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "200 kA",
+      "product_unit": "kA",
+      "reason": "Product lists 200 kA short-circuit rating and breaker support, but no statement of IS 2516-1965 compliance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R554",
+      "fact_ids": [
+        7,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tin Plated Aluminum up to 1600A; Silver/Tin Plated Copper up to 2000A",
+      "product_unit": null,
+      "reason": "Bus ratings are listed, but no statement of IS 2675-1966 compliance for distribution fuse boards.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R555",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only an optional OEM UL 891 program is listed, which does not address the IS 2147-1962 enclosure protection; it is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R557",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only mention an optional UL 891 program, nothing on ISI mark precedence for materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R558",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only mention an optional UL 891 program, nothing on BIS certification marks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R560",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Connection options are listed, but cable core count and earth wire are not stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

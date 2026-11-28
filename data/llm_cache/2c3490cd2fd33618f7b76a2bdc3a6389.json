@@ -1,0 +1,264 @@
+{
+  "matches": [
+    {
+      "req_id": "R76",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not state the voltage regulator type, so no SCR match is shown.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not state kVA load sharing unbalance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not mention automatic short circuit protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 0.63,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Voltage regulation no load to full load is stated as \u00b10.63%, which is within the 5% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not state voltage regulator mounting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not state a sound attenuating enclosure type or NEMA 3R rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [
+        89
+      ],
+      "product_value": 3600.0,
+      "product_value_max": null,
+      "product_value_text": "0-3600 sec",
+      "product_unit": "sec",
+      "reason": "Engine cooldown time delay is stated as 0-3600 sec, which is 0-60 minutes, not the required 0-15 minutes range.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not mention an AC voltmeter or phase selector switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R84",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not mention an AC ammeter or phase selector switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R85",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not mention a frequency meter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R86",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not mention a run time meter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R87",
+      "fact_ids": [
+        77
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "generator set immediately shuts down on emergency stop signal",
+      "product_unit": null,
+      "reason": "The control states the generator set immediately shuts down on an emergency stop signal.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not mention a governor control rheostat.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not mention a voltage level adjustment rheostat.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [
+        69
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Configurable for the number of starting cycles (1 to 7)",
+      "product_unit": null,
+      "reason": "Start attempts are configurable from 1 to 7 cycles, which indicates cycle cranking control.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not mention a run-off-auto engine start-stop control switch; only remote start and soft switches are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R92",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not list shutdown indicator lights for these specific conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not list alarm indicator lights for these conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not list prealarm indicator lights.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not mention a common dry contact or audible alarm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not mention interposing relays.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R97",
+      "fact_ids": [
+        74
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Modbus interface for interconnecting to customer PLC/BMS",
+      "product_unit": null,
+      "reason": "The product facts mention a Modbus interface for PLC/BMS, but not a web-based remote monitoring interface.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not state a remote annunciator circuit voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts do not describe remote annunciator signal lamps or buzzer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts give enclosure dimensions and weights but not the enclosure type (sheet steel, non-walk-in, etc.).",
+      "judgement": "missing"
+    }
+  ]
+}

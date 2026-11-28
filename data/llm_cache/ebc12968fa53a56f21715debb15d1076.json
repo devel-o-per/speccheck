@@ -1,0 +1,170 @@
+{
+  "matches": [
+    {
+      "req_id": "R348",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give only transformer impedance or connection layout, not an ultimate short-circuit breaking capacity of 50 kA for outgoings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R350",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The only candidate is a winding construction description; no trip/close coil auxiliary voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R354",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Incoming and outgoing connection layout is listed, but no protection relay information is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R357",
+      "fact_ids": [
+        10,
+        119
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers forced-air cooling only as an option (up to approx. 40% power increase), and the standard cooling method list is unselected, so self-cooled operation is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure is IP20 and dimensions are given, but no sheet steel enclosure material is stated for the bus duct.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R367",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Installation options (indoor/outdoor) are listed as unselected; no silica-gel breather is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R369",
+      "fact_ids": [
+        31,
+        91
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding materials are copper or aluminum; the listed enclosure materials are not conductor materials, and high conductivity aluminium alloy is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Delta connection tubes with HV terminals are listed, but bolted connections throughout the run are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection tubes are mentioned, but flexible connections between bus sections are not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No connection hardware material or corrosion resistance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R381",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only 'optimal combination between size and power' is stated; no 300 mm minimum clearance is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R382",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cast resin is mentioned only in a recyclability statement; the insulator type is not stated as fine glazed porcelain or cast resin.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a clean design and optional mechanically reinforced designs are mentioned; cantilever loading for the insulator mounting plate is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R385",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only winding materials are listed; no bi-metallic connectors are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R388",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Structure is made of individual components, but supply of all supporting structures for hanging or supporting the bus duct is not stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

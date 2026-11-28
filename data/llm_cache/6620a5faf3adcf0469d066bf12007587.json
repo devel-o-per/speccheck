@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R390",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give only winding and enclosure material options; no hardware material or finish is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R393",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No nameplate material or lettering is described in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R396",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016, on request",
+      "product_unit": null,
+      "reason": "Touch-up paint is offered only on request, and no touch-up quantity is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R406",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no sheet steel thickness for doors or partitions; enclosure material is only a checkbox list.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R412",
+      "fact_ids": [
+        31,
+        91,
+        74
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper or Aluminum",
+      "product_unit": null,
+      "reason": "Main bus material is not stated; winding material options include aluminum but the bus itself is not addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R413",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No main bus current rating is stated; no-load current facts do not address bus current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R414",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No main bus maximum temperature is stated; only ambient and monitoring facts are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R415",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No main bus temperature rise is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R416",
+      "fact_ids": [
+        125
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "40/-5\u00baC | 40/-25\u00baC",
+      "product_unit": "\u00baC",
+      "reason": "Ambient basis for bus rating of 50 degrees C is not stated; product lists ambient temperatures of 40/-5\u00baC or 40/-25\u00baC.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R419",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar current density is stated; no-load current facts do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R420",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Delta connection tubes with HV terminals",
+      "product_unit": null,
+      "reason": "Delta connection tubes with HV terminals are listed, but no antioxide grease finish is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R422",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Insulation made of an epoxy-resin/ quartz powder mixture",
+      "product_unit": null,
+      "reason": "Insulation is epoxy-resin/quartz powder mixture, fully insulated per printed facts, but working voltage level is not explicitly matched.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R423",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only short-circuit impedance values are given; no bus support or bracing design statement is present.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R425",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Circuit breaker type is not stated in the product facts; only transformer short-circuit impedance values appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R428",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Variants available for converter operation",
+      "product_unit": null,
+      "reason": "Converter operation variants are available on request, but no open-close-open operation after power failure is stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R83",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists only drain valve and oil level gauge as accessories; no undervoltage or shunt trip is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R87",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product capacity is 750 KVA, but no MCCB rupturing capacity is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product secondary voltage is 480Y/277 V Wye-N; the 5 A secondary current is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R92",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states IP24 ingress protection only; no CT protection class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a drain valve and oil level gauge; no withstand fault level in MVA is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals for primary and secondary, but nothing about pole identification or permanent pairing.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals only; no earthing terminal is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product temperature rise is 65 \u00b0C, not an operating temperature range of -10 to 50 \u00b0C.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad-Mounted",
+      "product_unit": null,
+      "reason": "Product mounting type is pad-mounted, not flush mounting.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R108",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is a three-phase unit, which suits a three-phase selector switch requirement, though selector switches are not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product secondary voltage is 480Y/277 V Wye-N; the 5 A ammeter secondary current is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R114",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is three-phase, but no voltmeter range is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R115",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists IP24 ingress protection only; no voltmeter protection fuse is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a three-phase unit; no power factor meter phase angle accuracy is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product relay contacts material is not stated; winding is copper and enclosure is NEMA 3R, neither is a contact material.",
+      "judgement": "missing"
+    }
+  ]
+}

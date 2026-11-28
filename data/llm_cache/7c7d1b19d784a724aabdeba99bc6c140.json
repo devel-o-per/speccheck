@@ -1,0 +1,260 @@
+{
+  "matches": [
+    {
+      "req_id": "R451",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives spare terminal provision or percentage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R452",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states bottom cable entry design.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R453",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states power cable construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R454",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states control cable construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R455",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states nameplate fixing method.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R456",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states nameplate size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R457",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states motor space heater feeder wiring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states individual MCB units for cubicle heater, motor heater or socket protection; only connection options MCB are listed generally.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R459",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB",
+      "product_unit": null,
+      "reason": "Connection options list MCB, but no fact confirms 2-pole single throw AC and 2-pole double throw DC incoming isolating MCB.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R460",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB",
+      "product_unit": null,
+      "reason": "Connection options list MCB, but no fact confirms isolating MCB units at each cubicle for AC/DC supplies.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R461",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac, 480Vac, 600Vac",
+      "product_unit": null,
+      "reason": "Rated operated voltages are 240Vac, 480Vac, 600Vac; 240 V is listed among them, but the AC bus voltage itself is not stated as a single value.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R462",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a DC control supply voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R463",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states finish color or paint.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R464",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states earthing equipment.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R465",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an impulse test certificate; only UL891 certification and dielectric test voltage are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R466",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states special tools and tackles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R467",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a circuit breaker type of VCB; product is a Tmax Link with MCCB/MCB-type breakers only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R468",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a 12 kV circuit breaker rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R469",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a 1250 A circuit breaker rating; only bus ratings and T-series breaker frame ratings are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R470",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states number of circuit breaker poles as 3 for a VCB; T-series breakers are listed as 3-pole but this is not the requested VCB.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R471",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states trip/close coil auxiliary voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R472",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states voltage variation for continuous operation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R473",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states frequency variation for continuous operation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R474",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states combined voltage and frequency variation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R475",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states short circuit withstand duration.",
+      "judgement": "missing"
+    }
+  ]
+}

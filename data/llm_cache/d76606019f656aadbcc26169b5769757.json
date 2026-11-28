@@ -1,0 +1,154 @@
+{
+  "matches": [
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product has no engine start-attempts value; the candidate facts only describe engine cylinders, cycle, speed and electronics.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only optional audio/visual fault annunciation and an optional service tool are listed; no fact states a PLC triggering the master trip relay.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no reference total barometric pressure for RIC engine rated power.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no reference air temperature for RIC engine rated power.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no reference relative humidity for RIC engine rated power.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R180",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no reference cooling air temperature for the alternator rated power.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R181",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no reference coolant temperature at cooler inlet; it only lists a coolant inhibitor and plate-type lube oil cooler.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no reference altitude for alternator rated power.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no reference ambient temperature for switchgear ratings; exhaust temperature and engine protection facts do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no nominal ambient temperature for site conditions when unknown.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R189",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data states the standby rating (2250 kVA) and a 0.8 power factor, but does not state a continuous power (COP) rating basis.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R190",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives a standby rating and standby definition but no prime power (PRP) rating basis.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R192",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no additional engine power for governing; the 10 % is not printed for this product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R193",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data has an electric starting motor and battery monitoring but no minimum starting temperature statement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R195",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no minimum running hours together with power delivered without replenishment; the standby definition only mentions a 500 hour maximum per year.",
+      "judgement": "missing"
+    }
+  ]
+}

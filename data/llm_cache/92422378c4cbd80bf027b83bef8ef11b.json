@@ -1,0 +1,267 @@
+{
+  "matches": [
+    {
+      "req_id": "R226",
+      "fact_ids": [
+        30,
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "FET based full wave rectified voltage regulation with PWM output; Integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Product lists a PowerCommand PC 3.3 voltage regulator with FET-based PWM output, and an integrated digital voltage regulator.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R227",
+      "fact_ids": [
+        64
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 0.5%",
+      "product_unit": null,
+      "reason": "Product states voltage regulation of \u00b10.5%.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R228",
+      "fact_ids": [
+        20,
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Re-greasable deep groove Single bearing; Double Bearing (optional)",
+      "product_unit": null,
+      "reason": "Product alternator is a single bearing type, with double bearing offered only as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R229",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives fuel consumption in ltr/hr at 75% and 100% load, not a specific fuel consumption in ltrs/bhp-hr.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R230",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a permissible overload rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R231",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions 2 years / 5000 hrs warranty but no supplier free services.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R232",
+      "fact_ids": [
+        73
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528, IS 13018, ISO 3046, ISO 9001",
+      "product_unit": null,
+      "reason": "Product data does not mention Bureau of Indian Standards compliance; it lists IS standards only in conformance list, not BIS compliance statement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R233",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention Indian Electricity Rules compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R234",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention Indian Electricity Act compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R235",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention Fire Insurance Regulations compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R236",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention Indian Factory Act compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R237",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention State Statutory Requirement compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R238",
+      "fact_ids": [
+        25,
+        76
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": "990 liters",
+      "product_unit": "liters",
+      "reason": "Product fuel tank is 990 liters, matching the 990 L requirement, but it is a standard external fuel tank rather than a stated day tank.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R239",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not cite design code IS: 10987:1992 for the fuel tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R240",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state fuel tank material thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R241",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state maximum fuel storage temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R242",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state design pressure when full of water.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R243",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state minimum corrosion allowance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R244",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a filling point or drain off point.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R245",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a dip connection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R246",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a vent pipe.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R247",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention an overflow pipe.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R248",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a drain pipe.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R249",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a continuous level gauge with dial indicator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R250",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a manhole diameter.",
+      "judgement": "missing"
+    }
+  ]
+}

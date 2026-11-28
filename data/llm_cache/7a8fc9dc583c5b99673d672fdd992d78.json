@@ -1,0 +1,37 @@
+{
+  "matches": [
+    {
+      "req_id": "R558",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses BIS certification marks; the candidate facts cover winding and enclosure material only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R560",
+      "fact_ids": [
+        6,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Primary Delta; Secondary Wye-N",
+      "product_unit": null,
+      "reason": "Product lists Delta primary and Wye-N secondary connections, but nothing states the cable type (3 or 5 core with earth wire), so it is only partly addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R561",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product construction is Dead Front, Loop Feed, Fused & Non-PCB, which says nothing about cable routing in conduit pipes.",
+      "judgement": "missing"
+    }
+  ]
+}

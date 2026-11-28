@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R404",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data only mentions an optional OEM UL 891 switchboard program, not an extension capability at either end.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R405",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only an optional OEM UL 891 program is listed; no IP 42 enclosure degree of protection is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R406",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a minimum width of 32 in is printed; no sheet steel thickness for doors or partitions is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R411",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only an optional mounting strap kit offering is listed; no flush mounting of relays, meters, switches or lamps is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R419",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short circuit current rating is given; no bus bar current density is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R420",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Connection options are listed, but nothing states the bus connections are antioxide greased.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R423",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Breaker plus straps plus breaker support",
+      "product_unit": null,
+      "reason": "A breaker support with straps is listed, but nothing states the bus is designed for short circuit stress and thermal expansion.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R435",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short circuit current rating is given; no current transformer burden is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R444",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a breaker support is listed; no per-breaker metering is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R446",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only the system phase configuration and short circuit rating are given; no control circuit wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R447",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only the system phase configuration and short circuit rating are given; no voltage circuit wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R448",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only the system phase configuration is given; no wire identification at both ends is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R450",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only the system phase configuration is given; no maximum wires per terminal is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a short circuit current rating is given; no individual MCB protection for heaters or sockets is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R459",
+      "fact_ids": [
+        19,
+        20,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists T4 250A 240V at 200 kA, T4 250A 600V at 100 kA and T6 600A 600V at 42 kA interrupting capacities, but none is stated as an incoming supply isolating MCB with 2-pole AC/DC configuration.",
+      "judgement": "unclear"
+    }
+  ]
+}

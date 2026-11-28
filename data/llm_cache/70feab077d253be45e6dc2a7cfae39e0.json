@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F25 only names Safe Break Bushings and does not state a 200 A rating, so the rating is not confirmed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "removable from the outside for maintenance and replacement",
+      "product_unit": null,
+      "reason": "F25 states the bushings are removable from the outside for maintenance and replacement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "dust caps prior to shipment",
+      "product_unit": null,
+      "reason": "F25 states the bushings come with dust caps prior to shipment.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [
+        16,
+        17,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals; Safe Break Bushings",
+      "product_unit": null,
+      "reason": "F16 and F17 list spade terminals for primary and secondary termination, and F25 lists bushing supports as part of the Safe Break Bushings.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F18 is an accessories heading for a drain valve and oil level gauge and gives no sound level value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F18 is an accessories heading for a drain valve and oil level gauge and gives no sound level value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F18 is an accessories heading for a drain valve and oil level gauge and gives no sound level value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F18 is an accessories heading for a drain valve and oil level gauge and gives no sound level value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F18 is an accessories heading for a drain valve and oil level gauge and gives no sound level value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F18 is an accessories heading for a drain valve and oil level gauge and gives no sound level value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F18 is an accessories heading for a drain valve and oil level gauge and gives no sound level value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F18 is an accessories heading for a drain valve and oil level gauge and gives no sound level value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F18 is an accessories heading for a drain valve and oil level gauge and gives no sound level value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F11 gives a 65 \u00b0C temperature rise but does not state a no-load loss reference temperature of 20 \u00b0C.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F11 gives a 65 \u00b0C temperature rise, which is not the 85 \u00b0C load loss reference temperature.",
+      "judgement": "missing"
+    }
+  ]
+}

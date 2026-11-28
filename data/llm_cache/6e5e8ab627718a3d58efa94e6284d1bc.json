@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R224",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states insulating phase barriers; the candidate F11 only covers short-circuit test duration.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R225",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Silver-plated copper bus, or tin-plated aluminum bus",
+      "product_unit": null,
+      "reason": "Product bus material is silver-plated copper or tin-plated aluminum, which only partly addresses copper fuse base contacts with bolting and lug terminations.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R228",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the fuse carrier material as phenolic; F7 covers bus material only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R232",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states that carriers can be fitted with solid links; paint options are unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R234",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product paint is ANSI 61 standard; no fact states hot dip galvanized steel member finish.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R236",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product paint is ANSI 61 standard; no fact states hot dip galvanized cable tray supports.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R250",
+      "fact_ids": [
+        14,
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Rigid frame construction isolating bus and breaker assemblies from enclosure ratings",
+      "product_unit": null,
+      "reason": "Product has rigid frame construction isolating bus and breaker assemblies and uses UL489/UL1066 breakers, but does not state separate cubicles with individual front doors.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R254",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives voltage and bus ampacity but no maximum bus temperature rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R255",
+      "fact_ids": [
+        9,
+        10
+      ],
+      "product_value": 1000.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "A per sq in (copper)",
+      "reason": "Product gives copper bus density of 1000 A per sq in, equal to about 1.55 A/sq.mm, which exceeds the 0.8 A/sq.mm limit; aluminum is 750 A per sq in.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R258",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product paint is ANSI 61 standard with other colors as options; no fact states colour-coded bus sleeving.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R260",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the number of breaker poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R261",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state breaker type (air, single throw, stored energy, trip free); facts only mention 3-cycle test and UL listing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe drawout construction or SERVICE, TEST and DISCONNECTED positions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R265",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state that identical-rating breakers are physically and electrically interchangeable.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R266",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a motor wound spring charged mechanism.",
+      "judgement": "missing"
+    }
+  ]
+}

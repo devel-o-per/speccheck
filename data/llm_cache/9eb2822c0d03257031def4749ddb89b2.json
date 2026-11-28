@@ -1,0 +1,96 @@
+{
+  "matches": [
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product exhaust data shows only stainless steel flexible connections and exhaust temperature; no exhaust pipe wall thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R326",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state silencer-to-atmosphere exhaust pipe insulation thickness; the candidate facts cover turbos, alternator insulation, silencer noise and temperature only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silencer fact only says it is optimized to reduce noise; no mineral wool cladding thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silencer fact only says it is optimized to reduce noise; no mineral wool cladding density is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R329",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 4.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "turbos",
+      "reason": "Product data shows 4 turbo stainless steel exhaust flexible connections, not a count of 2 SS flexible bellows.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R330",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data shows stainless steel flexible connections for 4 turbos but no bellows size; the 18 inch size is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silencer fact only says it is optimized to reduce noise; no aluminum cladding sheet gauge is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R334",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard enclosure is IP 23, but no bus trunking enclosure material or sheet thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R340",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel consumption and air intake figures are given at 75% and 100% load, but no 12-hour load trial duration is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

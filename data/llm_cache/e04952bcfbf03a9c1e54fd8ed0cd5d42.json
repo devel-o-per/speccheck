@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R106",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states labels on internal components; the only candidate (warranty) is unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states panel painting or powder coating; candidates describe the control panel and its options only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R110",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers an optional bargraph for the PC3.3 panel, but no fact states current transformers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine data (series, cylinders, speed, governor, cooling) is listed but no fact states engine shutdown devices for faults.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts show 3 phases and 16 cylinders, but no fact states the number of starting attempts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Starting motor is electric, but no fact gives an ON-OFF setting range for starting timers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Electric starting motor is listed, but no fact states a three-attempt starting facility.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine data is listed but no fact states high coolant temperature shutdown protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists oil, coolant, exhaust temperature and fuel tank values, but no fact states designed overload capacity at max ambient temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator details are listed, but no fact states short-circuit protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R124",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Optional bargraph shows kW, power factor, frequency, current and voltage only; no backup protection functions are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator details are listed, but no fact states over-voltage protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R126",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "An optional bargraph displays kW, power factor, frequency, current and voltage, which partly matches visual monitoring, but no energy analyzer unit or KWH monitoring is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states that the master engine control switch is lockable in OFF position.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The optional AMF/auto-manual panel is listed, but no fact states the OFF|AUTO|MANUAL|TEST selector positions.",
+      "judgement": "unclear"
+    }
+  ]
+}

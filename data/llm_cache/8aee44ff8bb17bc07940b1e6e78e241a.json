@@ -1,0 +1,272 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention the tank roof shape or water shedding.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cabinet roof load capacity is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No removable barrier between HV and LV compartments is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Door hinge type is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Door latching in open position is not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bolt material is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Padlocking provision with pentahead bolt is not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        21
+      ],
+      "product_value": 74.0,
+      "product_value_max": null,
+      "product_value_text": "74.00\"W",
+      "product_unit": "inch",
+      "reason": "Product dimensions are 74.00 inches wide, which is 6.1667 ft, exceeding the 5.8333 ft limit for 75-500 kVA units.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        21
+      ],
+      "product_value": 72.0,
+      "product_value_max": null,
+      "product_value_text": "72.00\"H",
+      "product_unit": "inch",
+      "reason": "Product height is 72.00 inches, which is 6.0 ft, within the 6.5 ft limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [
+        21
+      ],
+      "product_value": 74.0,
+      "product_value_max": null,
+      "product_value_text": "74.00\"W",
+      "product_unit": "inch",
+      "reason": "Product width is 74.00 inches, which is 6.1667 ft, within the 7.5 ft limit for 750-2500 kVA units.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        21
+      ],
+      "product_value": 48.0,
+      "product_value_max": null,
+      "product_value_text": "48.00\"D",
+      "product_unit": "inch",
+      "reason": "Product depth is 48.00 inches, which is 4.0 ft, within the 8.8333 ft limit for 750-2500 kVA units.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Grounding pad thread protection with plastic plugs is not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Grounding lug material is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product finish is Munsell 7.0 GY 3.29/1.5 Bell Green, which matches the specified color, but the coat type (semi-gloss) is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Lead-free finish components are not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Safe Break Bushings",
+      "product_unit": null,
+      "reason": "Bushing wells conforming to IEEE 386 are not mentioned; only Safe Break Bushings are listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "High-voltage bushing current rating is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Removability of bushings from the outside is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Parking stand is not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Dust caps for bushing inserts are not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product is 750 kVA with spade terminals listed, but the one-piece tinned copper spade with twelve holes is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bushing supports for spades are not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "5 Taps Center @ 100%",
+      "product_unit": null,
+      "reason": "Product 480Y/277 V secondary has 5 taps center at 100%, but the tap step percentage is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tap changer operation is not described beyond the tap count in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Insulating oil standard is not stated; only Mineral Oil Cooled is listed.",
+      "judgement": "unclear"
+    }
+  ]
+}

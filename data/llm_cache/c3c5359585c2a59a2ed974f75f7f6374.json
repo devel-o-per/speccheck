@@ -1,0 +1,268 @@
+{
+  "matches": [
+    {
+      "req_id": "R351",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a spring charging motor voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R352",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No protection unit such as SR-18G is described in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R353",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not mention electrical or mechanical interlocking with bus coupler and incomer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R354",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No incoming feeder relay protection (over current / earth fault microprocessor relay) is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R355",
+      "fact_ids": [
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Type 1 or 3R enclosures",
+      "product_unit": null,
+      "reason": "Product offers Type 1 or 3R enclosures, which are not described as weather proof, dust-tight sheet steel.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R356",
+      "fact_ids": [
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Type 1 or 3R enclosures",
+      "product_unit": null,
+      "reason": "No IP rating is stated; only NEMA enclosure types are given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R357",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not address bus duct cooling method.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not state the bus duct enclosure material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R359",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not state whether the bus is phase segregated or non-phase segregated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R360",
+      "fact_ids": [
+        4,
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ANSI 61 \u2013 Standard",
+      "product_unit": null,
+      "reason": "Product facts mention paint ANSI 61 and a powder coating indoor finish with salt spray exceedance, but not a tropical finish against fungus.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R361",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not mention screened ventilation openings or filtered drains for ventilation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R362",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not mention neoprene circumferential gaskets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R363",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not mention expansion joints or bellows.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R364",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not address rain water accumulation prevention on enclosure top.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R365",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not mention inspection openings or gaskets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R366",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not mention seal-off bushings for building wall penetrations.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R367",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not mention silica-gel breathers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R368",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not mention filtered drains at low points.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R369",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Silver-plated copper bus, or tin-plated aluminum bus",
+      "product_unit": null,
+      "reason": "Product offers silver-plated copper or tin-plated aluminum bus; no high conductivity aluminium alloy stated as bus conductor.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R370",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not state bus support insulator material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not state bolted bus connections throughout the run.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Custom sheet metal and bus flexibility for busway and transformer connections",
+      "product_unit": null,
+      "reason": "Facts do not mention flexible connections between bus sections and at equipment terminations; only bus flexibility for busway and transformer connections is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R373",
+      "fact_ids": [
+        10,
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Silver-plated copper bus, or tin-plated aluminum bus",
+      "product_unit": null,
+      "reason": "Product offers silver-plated copper bus as standard, with tin plated or bare copper as options, so silver plating is only partly matched.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not describe connection hardware material or corrosion resistance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R375",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not mention removable bolted disconnect links.",
+      "judgement": "missing"
+    }
+  ]
+}

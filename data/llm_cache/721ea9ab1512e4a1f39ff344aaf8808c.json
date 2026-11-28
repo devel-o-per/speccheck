@@ -1,0 +1,550 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "circuit breaker type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "draw out type with SERVICE, TEST & ISOLATED positions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Circuit breakers shall be draw out type, having SERVICE, TEST & ISOLATED position",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "positive position indication",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "positive indication for each position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "with positive indication for each position along with in built relay",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "interchangeability of identical rating breakers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "physically & electrically interchangeable",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Circuit breaker of identical rating shall be physically & electrically interchangeable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "breaker operating mechanism",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "motor wound spring charged mechanism",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Circuit breaker shall be motor wound spring charged mechanism",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "spring charging motor voltage",
+      "operator": "==",
+      "value": 240.0,
+      "value_max": null,
+      "value_text": "240 V AC",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "motor voltage should be 240 V AC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "mechanical safety interlocking",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "prevent racking in or out when breaker is closed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Mechanical safety interlocking shall be provided to prevent the circuit",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "automatic safety shutters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fully cover female primary disconnects when withdrawn",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Automatic safety shutters shall be provided to fully cover the female primary",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "emergency manual trip",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "emergency manual trip",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Each breaker shall be provided with an emergency manual trip,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "mechanical ON-OFF indicator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "mechanical ON-OFF indicator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "mechanical ON-OFF indicator, an operation counter & mechanism charge/ discharge",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "operation counter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "operation counter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "an operation counter & mechanism charge/ discharge indicator.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "mechanism charge/discharge indicator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "mechanism charge/discharge indicator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "mechanism charge/ discharge indicator.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "position/cell switch contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "4 NO + 4 NC contacts for interlocking, spare for automation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Position/ cell switch with 4 NO. + 4 NC contacts.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "auxiliary switch contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "6 NO + NC contacts on stationary portion, operated by sliding lever in SERVICE position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Auxiliary switch, with 6 NO+ NC contact, mounted on the stationary portion",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "limit/auxiliary switch type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "convertible type (NO to NC and vice versa)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Limit / auxiliary switches shall be convertible type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "MCCB standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 13947 : 1993",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "shall conform to IS 13947 : 1993 in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "MCCB supply voltage and frequency",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "single phase 240 V|3 phase 415 V AC 50 Hz",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "MCCBs shall be suitable either for single phase 240 Volts or 3 Phase 415 Volts AC 50",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "MCCB cover and case material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high strength heat resisting and flame retardant thermosetting insulating material",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "MCCB cover and case shall be made of high strength heat resisting and flame retardant",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "MCCB operating handle",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "quick make/break, trip-free type with ON, OFF and TRIPPED indicators",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Operating handle shall be quick make/break, trip",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "MCCB common handle for three phases",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "common handle for simultaneous operation and tripping of all three phases",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Three phase MCCBs shall have a common handle for simultaneous operation and",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "arc extinguishing device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "arc extinguishing device for each contact",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Suitable arc extinguishing device shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "MCCB tripping unit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "microprocessor based electronic type on each pole with common trip bar",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Tripping unit shall be of microprocessor based electronic type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "MCCB electronic trip characteristic",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IDMT characteristics for sustained overloads and short circuits",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 60,
+        "quote": "Electronic tripping device shall have IDMT characteristics for sustained over loads",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "MCCB accessories",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "shunt trip, alarm switch, auxiliary switch (if specified in drawings/schedule)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "MCCBs shall be provided with following accessories, if specified in drawings/schedule",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "MCCB interlocking devices",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "handle interlock, door interlock, defeat interlock",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "MCCBs shall be provided with following interlocking devices for interlocking the",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "MCCB rupturing capacity",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "as specified in drawings/schedule of quantities",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "MCCBs shall have rupturing capacity as specified in drawings/schedule of quantities.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "MCCB poles",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "triple pole air break",
+      "unit": "poles",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "MCCB shall be triple pole air break.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "MCCB operating mechanism",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "quick-make, quick-break mechanism with external rotary handle, position indicator, padlock provision in ON and OFF",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "quick - make, quick - break mechanism operated by a suitable",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "MCCB release",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "microprocessor based electronic release with overcurrent, earth fault & short circuit protection",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "microprocessor base electronic release with over current, earth fault &",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "control and indication: local-remote selector",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "local-remote selector switch",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "A local- remote selector switch shall be provided for this purpose.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "test-neutral-service selector switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "stay put type with test/service pistol grip handle and key interlock",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "One (1) Test- neutral - service selector switch stay put type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "trip and close push buttons",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": "heavy duty, oil tight push buttons for TRIP & CLOSE",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "Two (2) heavy duty, oil tight push buttons for TRIP & CLOSE.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "indicating lights",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "LED indicating lights: green, red, amber, white, phase indication",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "Three (7) LED indicating lights on front of",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "indicator lamp type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "low watt, LED type lamp with front-replaceable lens",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "Lamps shall be low watt, LED type lamp & lens shall be replaceable from the front.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "auxiliary status contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "1 NO and 1 NC for remote/local position status monitoring",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 61,
+        "quote": "O & 1 NC should be provided for status monitoring of the remote / local position.",
+        "verified": false
+      }
+    }
+  ]
+}

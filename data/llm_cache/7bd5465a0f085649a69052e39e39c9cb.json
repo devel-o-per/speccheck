@@ -1,0 +1,22 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "main LT panels / MCC panel standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 61439 part-1 and II",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 106,
+        "quote": "Main LT Panels/ MCC Panel (Main LT panel / MCC Panel board should be IEC",
+        "verified": false
+      }
+    }
+  ]
+}

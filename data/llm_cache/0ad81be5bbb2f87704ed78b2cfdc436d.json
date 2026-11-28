@@ -1,0 +1,279 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase",
+      "product_unit": null,
+      "reason": "Product is a three-phase pad-mounted transformer, matching 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No frequency rating is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "oil-filled",
+      "product_unit": null,
+      "reason": "Product is oil-filled, which matches self-cooled oil immersed; the self-cooled designation is not explicitly printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        2
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product states 65\u00b0C rise, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad-Mounted",
+      "product_unit": null,
+      "reason": "Product is a pad-mounted distribution transformer; outdoor installation is not explicitly printed but pad-mount implies it only partly.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 35.0,
+      "product_value_max": 35.0,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Primary voltage range goes up to 35 kV, which exceeds the 14400 V maximum required.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "up to 600 volts",
+      "product_unit": null,
+      "reason": "Product states secondary voltages up to 600 volts, but does not list 208Y/120 V or 480Y/277 V specifically.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 30.0,
+      "product_value_max": 3000.0,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Product ratings are 30 through 3000 kVA, which covers all listed sizes, though standard continuous ratings are not itemized.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No insulation material temperature rating basis is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEEE and RUS standards; IEEE C57.12.34",
+      "product_unit": null,
+      "reason": "Product cites compliance with IEEE and RUS standards and IEEE C57.12.34, not specifically ANSI/IEEE C57.12.26.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No tank grounding connection provisions are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bushing well standard reference is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Number of primary bushings is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Primary compartment width is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tap range is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Low voltage spade hole count is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Low voltage spade hole count is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stud only, integral spade, variety of connectors, supported LV bushings",
+      "product_unit": null,
+      "reason": "Low voltage bushings are listed as stud-type and optional integral spade, with no tinned copper spade material stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        12,
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Bay-O-Net with drip shield (dry well or internal)",
+      "product_unit": null,
+      "reason": "Product lists a Bay-O-Net dry well or internal fuse as standard, and weak link/valve Bay-O-Net/CL fuse as options, but not a Cooper current-sensing fuse in series with a partial range current limiting fuse.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mild steel (green color)",
+      "product_unit": null,
+      "reason": "Product standard tank is mild steel green, but the Munsell color 7GY 3.29/1.5 is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate material is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Number of nameplates is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Radiator extension is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Five-legged",
+      "product_unit": null,
+      "reason": "Standard core/coil is five-legged, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tap changer operation is not stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

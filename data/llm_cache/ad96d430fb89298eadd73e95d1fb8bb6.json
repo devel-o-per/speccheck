@@ -1,0 +1,280 @@
+{
+  "manufacturer": "ERMCO",
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "transformer type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Three-phase pad-mounted distribution transformer",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 1,
+        "quote": "Three-Phase Pad-Mounted Distribution Transformer",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standards compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEEE and RUS standards",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "designed and manufactured in compliance with all applicable IEEE and RUS standards",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cooling",
+      "value": null,
+      "value_max": null,
+      "value_text": "oil-filled",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "All transformers are oil-filled, 65\u00b0C rise",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "temperature rise",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "All transformers are oil-filled, 65\u00b0C rise",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "usual service conditions standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEEE C57.12.34",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "designed for usual service conditions per IEEE C57.12.34",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "kVA rating range",
+      "value": 30.0,
+      "value_max": 3000.0,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "Ratings available are 30 through 3000 kVA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "primary voltage range",
+      "value": 2.4,
+      "value_max": 35.0,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "primary voltages 2.4 through 35 kV (150 kV BIL)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "BIL rating",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "primary voltages 2.4 through 35 kV (150 kV BIL)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "secondary voltage",
+      "value": 600.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 3,
+        "quote": "secondary voltages up to 600 volts",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tank material",
+      "value": null,
+      "value_max": null,
+      "value_text": "Mild steel (green color)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Tank Mild steel (green color)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional tank finish",
+      "value": null,
+      "value_max": null,
+      "value_text": "Gray or Tan color, hybrid (stainless pedestal and sill), undercoating, full 304L stainless",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Gray or Tan color, hybrid (stainless",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "paint finish standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "160 in-lb impact, 2000 hour salt spray, 1000 hours QUV and 20 cycle SCAB",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "160 in-lb impact, 2000 hour salt spray, 1000 hours QUV and 20 cycle SCAB",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bushings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Externally clamped with stainless steel studs and plated hardware",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 4,
+        "quote": "Externally clamped with stainless steel studs and plated hardware.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "H.V. fuse standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bay-O-Net with drip shield (dry well or internal)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Bay-O-Net with drip shield (dry well or internal)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional H.V. fuse",
+      "value": null,
+      "value_max": null,
+      "value_text": "Weak link, valve Bay-O-Net, CL fuse",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Weak link, valve Bay-O-Net, CL fuse",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional L.V. breaker",
+      "value": null,
+      "value_max": null,
+      "value_text": "Magnetic & thermal trip, emergency overload, available in certain kVA sizes only",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Magnetic & thermal trip,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional arrester",
+      "value": null,
+      "value_max": null,
+      "value_text": "Internal under oil HV arresters, LV surge arrester",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Internal under oil HV arresters,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fittings standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "1\u201d drain with sampler and fill plug",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "1\u201d drain with sampler and fill plug",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "core/coil standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Five-legged",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Core/Coil Five-legged Triplex",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional core/coil",
+      "value": null,
+      "value_max": null,
+      "value_text": "Triplex",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 5,
+        "quote": "Core/Coil Five-legged Triplex",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "warranty",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "year",
+      "citation": {
+        "doc_id": "ds_transformer_ermco_padmount.pdf",
+        "page": 6,
+        "quote": "All ERMCO pad-mounts carry a full 2-year warranty.",
+        "verified": false
+      }
+    }
+  ]
+}

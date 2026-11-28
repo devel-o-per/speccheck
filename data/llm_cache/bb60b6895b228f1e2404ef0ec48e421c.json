@@ -1,0 +1,165 @@
+{
+  "matches": [
+    {
+      "req_id": "R146",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give insulation levels, impedance and noise but no short-circuit withstand rating in MVA or kA, so it is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R147",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEC 60076-11",
+      "product_unit": null,
+      "reason": "Only a standard compliance fact (IEC 60076-11) is printed; no Indian Standards or Indian Electricity Rules are mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts describe core and winding construction but not an enclosure, cubicle pattern, dead front, or floor mounting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure material options are listed without any sheet steel thickness value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure material options are listed without any door or cover thickness value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection positions are only offered as options with no blank space dimension above the floor stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R158",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Core type fact does not describe hinged lockable doors or interlocking.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [
+        87
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Incoming and outgoing connection options are listed but cable compartment separation is not stated, and this is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [
+        21,
+        51
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding material options include copper and aluminum, which are in the accepted list, but this is offered as an option and bus bar material is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No-load current facts do not describe bus bar cross sections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar current density value for copper is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar current density value for aluminium is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "epoxy-resin/quartz powder mixture",
+      "product_unit": null,
+      "reason": "Epoxy-resin/quartz powder insulation is stated but not insulation tape or fiber glass for bus bars.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus bar connection bolts material is not stated; only connection positions are listed as options.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "aluminum/copper strip",
+      "product_unit": null,
+      "reason": "Low-voltage winding made of aluminum/copper strip is stated, but no interconnection insulation or full-current copper strip is described.",
+      "judgement": "unclear"
+    }
+  ]
+}

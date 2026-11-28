@@ -1,0 +1,165 @@
+{
+  "matches": [
+    {
+      "req_id": "R276",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product lists only a frequency of 50/60 Hz and a 0.4 kV rating; no MCCB supply voltage of 240 V or 415 V is stated, so it cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R281",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts are transformer impedance data and do not mention an MCCB microprocessor release or its protection functions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts are transformer impedance data and do not state a fuse minimum interrupting capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [
+        20,
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data describes delta connection tubes and recyclability, and gives no-load current values, but does not state a cast resin current transformer with terminal blocks.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R292",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives no-load current values only and does not state a current transformer ratio of 4000-3200/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists standard rated powers and dimensions but no current transformer ratio of 2500-1600/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists standard rated powers and dimensions but no current transformer ratio of 1600-1250/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product shows incoming and outgoing connection options but no current transformer ratio of 800-400/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R296",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product shows incoming and outgoing connection options but no current transformer ratio of 600-300/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R297",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product shows incoming and outgoing connection options but no current transformer ratio of 400-200/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R298",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product shows incoming and outgoing connection options but no current transformer ratio of 200-150/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives standards, climatic and environmental classes but no protection accuracy class 5P10 is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R300",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives climatic and environmental classes but no metering accuracy class 1.0 with ISF < 5 is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R301",
+      "fact_ids": [
+        6,
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product states an innovative clean design and optional mechanically reinforced designs, but does not mention a draw-out design with built-in testing facilities.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R302",
+      "fact_ids": [
+        35,
+        77
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "0.4 kV",
+      "product_unit": "kV",
+      "reason": "The product gives rated secondary voltage of 0.4 kV, which is not 110 or 220 V.",
+      "judgement": "deviates"
+    }
+  ]
+}

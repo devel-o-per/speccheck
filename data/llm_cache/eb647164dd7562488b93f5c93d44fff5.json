@@ -1,0 +1,198 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "primary voltage",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "7200 x 14400",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "E x 2E 7200 x 14400 208Y/120 1000",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "secondary voltage for ID 61533 and 61534",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "208Y/120",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "61533 | E x 2E | 7200 x 14400 | 208Y/120 | 1000",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "size for ID 61533",
+      "operator": "==",
+      "value": 1000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "61533 | E x 2E | 7200 x 14400 | 208Y/120 | 1000",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "size for ID 61534",
+      "operator": "==",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "61534 | E x 2E | 7200 x 14400 | 208Y/120 | 1500",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "size for ID 61535",
+      "operator": "==",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "61535 | E x 2E | 7200 x 14400 | 480Y/277 | 150",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "size for ID 61537",
+      "operator": "==",
+      "value": 300.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "61537 | E x 2E | 7200 x 14400 | 480Y/277 | 300",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "size for ID 61538",
+      "operator": "==",
+      "value": 500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "61538 | E x 2E | 7200 x 14400 | 480Y/277 | 500",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "size for ID 61539",
+      "operator": "==",
+      "value": 750.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "61539 | E x 2E | 7200 x 14400 | 480Y/277 | 750",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "size for ID 61540",
+      "operator": "==",
+      "value": 1000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "61540 | E x 2E | 7200 x 14400 | 480Y/277 | 1000",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "size for ID 61541",
+      "operator": "==",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "61541 | E x 2E | 7200 x 14400 | 480Y/277 | 1500",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "size for ID 77466",
+      "operator": "==",
+      "value": 2000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "77466 | E x 2E | 7200 x 14400 | 480Y/277 | 2000",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "size for ID 77467",
+      "operator": "==",
+      "value": 2500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 10,
+        "quote": "77467 | E x 2E | 7200 x 14400 | 480Y/277 | 2500",
+        "verified": false
+      }
+    }
+  ]
+}

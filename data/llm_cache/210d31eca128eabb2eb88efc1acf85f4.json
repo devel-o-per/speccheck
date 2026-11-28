@@ -1,0 +1,527 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "<UNKNOWN>",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "rating class",
+      "value": null,
+      "value_max": null,
+      "value_text": "2000-2250 kVA Prime",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "2000-2250 kVA Prime",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cummins QSK60 series diesel engine with strong regrindable electronic injection, water cooled, 16 cylinder, 4 cycle",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "16 cylinder, 4",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine rated speed",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": "1500 RPM",
+      "unit": "RPM",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "rated at 1500 RPM",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "conforming to ISO 3046 / IS 13018",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "conforming to ISO 3046 /IS 13018",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel system",
+      "value": null,
+      "value_max": null,
+      "value_text": "full authority electronic fuel system, 2 pump 2 loop coolant system",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "full authority electronic fuel system, 2 pump 2",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel injectors",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cummins HPI injectors",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Cummins HPI injectors",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "turbocharger",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cummins turbocharger, pulse tuned exhaust manifold, stainless steel exhaust flexible connections (4 Turbos)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Cummins turbocharger, pulse tuned exhaust manifold,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cooling",
+      "value": null,
+      "value_max": null,
+      "value_text": "Radiator or heat exchanger, coolant inhibitor",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Radiator or heat exchanger, coolant inhibitor",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "lube oil cooler",
+      "value": null,
+      "value_max": null,
+      "value_text": "Plate type lube oil cooler",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Plate type lube oil cooler",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "aftercooler",
+      "value": null,
+      "value_max": null,
+      "value_text": "Outboard aftercoolers",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Outboard aftercoolers",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "filters",
+      "value": null,
+      "value_max": null,
+      "value_text": "Full flow paper element filters - fuel, lube oil and by-pass",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Full flow paper element filters - fuel, lube oil and by-",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "air cleaner",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dry type replaceable paper element air cleaner with restriction indicator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Dry type replaceable paper element air cleaner with",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "flywheel housing and flywheel",
+      "value": null,
+      "value_max": null,
+      "value_text": "to suit single bearing alternator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Flywheel housing & flywheel to suit single bearing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "starting motor",
+      "value": null,
+      "value_max": null,
+      "value_text": "Electric",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Starting motor \u2013 Electric",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charging alternator",
+      "value": null,
+      "value_max": null,
+      "value_text": "included",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Battery charging alternator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "controller",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cummins PowerCommand microprocessor based genset controller",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Cummins PowerCommand\u00ae microprocessor based",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "first fill",
+      "value": null,
+      "value_max": null,
+      "value_text": "lube oil",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "First fill lube oil",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stamford brushless alternator, separately excited, self-regulated, salient pole revolving field",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Stamford brushless alternator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator bearing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Single / double bearing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Single / double bearing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator insulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "VPI epoxy impregnated insulation technology",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "VPI epoxy impregnated insulation technology",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator bearing type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Re-greasable deep groove Single bearing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Re-greasable deep groove Single bearing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "excitation",
+      "value": null,
+      "value_max": null,
+      "value_text": "PMG based brushless",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Excitation - PMG based brushless",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "space heaters",
+      "value": null,
+      "value_max": null,
+      "value_text": "RTD/BTD - (without scanner)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Space heaters, RTD/BTD - (without scanner).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "silencer",
+      "value": null,
+      "value_max": null,
+      "value_text": "Silencer suitably optimized to reduce noise",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Silencer suitably optimized to reduce noise",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "base",
+      "value": null,
+      "value_max": null,
+      "value_text": "Sturdy base rail",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Sturdy base rail",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel tank",
+      "value": 990.0,
+      "value_max": null,
+      "value_text": "990 ltrs. free standing fuel tank",
+      "unit": "liters",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "990 ltrs. free standing fuel tank",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "batteries",
+      "value": null,
+      "value_max": null,
+      "value_text": "Batteries with connecting leads and terminals",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "Batteries with connecting leads and terminals",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "2 years / 5000 hrs warranty",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "2 years / 5000 hrs warranty",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "critical components warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "5 years or 5000 hours (including above 2 years) warranty coverage on 5 critical components (5C) of the engine \u2013 Cylinder Head, Camshaft, Crankshaft, Cylinder Block, Connecting Rod",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 1,
+        "quote": "5 years or 5000 hours (including above 2 years) warranty coverage on 5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "controller",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand PC 3.3 with MLD",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "Control panel:PowerCommand\u00ae PC 3.3 with MLD",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "FET based full wave rectified voltage regulation with PWM output, three phase sensing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "FET based full wave rectified voltage regulation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "communications interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "PCCNet and Modbus interface",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "Control comes standard with PCCNet and Modbus interface.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "regulation compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "Prototype tested: UL, CSA and CE compliant",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "Prototype tested: UL, CSA and CE compliant.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital governing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Integrated digital electronic isochronous governor, temperature dynamic governing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "Integrated digital electronic isochronous governor",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Integrated digital electronic voltage regulator, 3-phase 4-wire line-to-line sensing, configurable torque matching",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "Integrated digital electronic voltage regulator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional heat exchanger cooling",
+      "value": null,
+      "value_max": null,
+      "value_text": "Heat exchanger, No cool, 398 lts. oil pan",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "Engine: Heat exchanger, No cool, 398 lts. oil pan",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional alternator double bearing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Double Bearing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "Alternator: Double Bearing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional control panel bargraph",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bargraph for PC3.3 Panel with kW, Power factor, Frequency, Current, Voltage",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "Bargraph For PC3.3 Panel with kW, Power factor,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional remote HMI",
+      "value": null,
+      "value_max": null,
+      "value_text": "Remote HMI",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "Remote HMI",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional control accessories",
+      "value": null,
+      "value_max": null,
+      "value_text": "AMF control panel, Battery charger, Remote/Auto start panel, Auto/Manual synchronizing panel, Audio/Visual annunciation for faults",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c2250d5p_50hz.pdf",
+        "page": 2,
+        "quote": "AMF control panel, Battery charger, Remote/Auto start panel, Auto/",
+        "verified": false
+      }
+    }
+  ]
+}

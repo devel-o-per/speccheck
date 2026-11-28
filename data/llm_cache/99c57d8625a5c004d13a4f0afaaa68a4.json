@@ -1,0 +1,310 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "voltage variation for continuous operation",
+      "operator": "<=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 85,
+        "quote": "Voltage variation \u2026\u2026\u2026\u2026.. \u00b1 10%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "frequency variation for continuous operation",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 85,
+        "quote": "Frequency \u2026\u2026\u2026\u2026.. \u00b1 5%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "combined voltage and frequency variation (absolute sum)",
+      "operator": "<=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 85,
+        "quote": "(Absolute sum) \u2026\u2026\u2026\u2026. 10%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "short circuit withstand duration on one winding with full voltage on other",
+      "operator": ">=",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sec",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 85,
+        "quote": "minimum period of three (3) sec.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "tank construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all welded construction, low carbon steel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 85,
+        "quote": "Tanks shall be of all welded construction and fabricated from good commercial grade low carbon steel",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "tank removable covers gaskets",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "weather proof, hot oil resistant, resilient gaskets",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 85,
+        "quote": "All removable covers shall be provided with weather proof, hot oil resistant, resilient gaskets.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "bi-directional rollers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one set of bi-directional rollers",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 85,
+        "quote": "Each transformer tank shall be provided with one set of bi-directional rollers",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "jacking pads, lifting eyes and pulling lugs",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "jacking pads, lifting eyes, pulling lugs",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 85,
+        "quote": "Jacking pads, lifting eyes and pulling lugs shall be provided to facilitate movement of the transformer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "eye bolt on heavy removable parts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "eye bolt",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 85,
+        "quote": "All heavy removal parts shall be provided with eye bolt for ease of handling.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "manholes / hand holes",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "manholes / hand holes for access to leads, windings, bottom terminals of bushing and taps",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "Manholes / hand holes of sufficient size shall be provided for access to leads, windings,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "winding conductor material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "electrolytic copper",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "The coil shall be manufactured from electrolytic copper conductor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "off-circuit tap changer type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "3-phase gang operated switch",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "The OFF-circuit tap changing will be effected by a 3-phase gang operated switch.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "operating handle padlock",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "padlock at any tap position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "The operating handle can be padlocked at any tap position.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "off-circuit tap changer mechanism plating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "silver plated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "The mechanism shall be silver plated",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "insulating oil type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "mineral insulating oil, inhibited to prevent sludging",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "The transformer shall be filled with mineral insulating oil suitable inhibited to prevent sludging.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "first filling of oil excess",
+      "operator": ">=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "First filling of oil along with 10% excess shall be furnished for the transformer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "oil preservation system",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "conservator tank with silica gel breather and oil seal",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "Oil preservation shall be by mean of conservator tank complete with silica gel breather & oil seal",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "bushing type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "solid porcelain oil communicating type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "Bushing shall be solid porcelain oil communicating type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "bushing terminal connectors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "terminal connectors of approved type and size",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "Bushing shall be provided with terminal connectors of approved type and size.",
+        "verified": false
+      }
+    }
+  ]
+}

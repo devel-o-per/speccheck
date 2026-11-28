@@ -1,0 +1,170 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts show 16 cylinders and 3 phase output, but no fact states a number of DG sets, so the count of 1 is not confirmed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts show 16 cylinders and 3 phase output, but no fact states a number of DG sets, so the count of 2 is not confirmed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        10,
+        78
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins turbocharger, pulse tuned exhaust manifold, stainless steel exhaust flexible connections (4 Turbos)",
+      "product_unit": null,
+      "reason": "Product lists a turbocharger with pulse tuned exhaust manifold and stainless steel exhaust flexible connections, and an exhaust temperature of 460 oC, but no fact states exhaust piping up to a height per CPCB norms.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        43,
+        44,
+        54
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "integral AmpSentry protection, battery monitoring, testing and smart starting control system",
+      "product_unit": null,
+      "reason": "Product includes integral AmpSentry alternator protection and battery monitoring and smart starting control, but no fact states that all components function under all conditions of operation.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        54
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Over current and short circuit shutdown",
+      "product_unit": null,
+      "reason": "Product lists over current and short circuit shutdown, but no overload capability percentage of 10 % is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives lube oil, coolant and fuel tank capacities, but no fact states capacity after de-ration per IS/BIS.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists load sharing, transfer, protection and fuel data, but no fact states an average load factor over 24 hours of 85 %.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives lube oil, coolant and fuel tank capacities, but no fact states a CPCB compliance certificate furnished with the bid.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        31
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs. free standing fuel tank",
+      "product_unit": "ltrs",
+      "reason": "Product lists a 990 litre free standing fuel tank, but no fact states a daily fuel service tank fabricated from M.S. sheet with inlet, outlet, air vent, drain plug and level gauge.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a free standing fuel tank and a full flow fuel filter, but no fact states M.S. fuel piping with valves, unions, and floor mounting pedestals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Air Starter",
+      "product_unit": null,
+      "reason": "Product offers an air starter only as an option and no starter voltage is stated, so 12 V or 24 V cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product fact lists engine protection shutdowns but no fact states a gear driven oil pump.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        28,
+        33
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Space heaters, RTD/BTD - (without scanner); Lube oil / Coolant heater with thermostatic switch (optional)",
+      "product_unit": null,
+      "reason": "Product offers space heaters as standard, and lube oil/coolant heater with thermostatic switch only as an option, but no crank case heater is explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a PowerCommand PC 3.3 control panel and fuel system filters, but no fact explicitly states a fuel control solenoid.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists rated speed 1500 RPM and fuel filters, but no fact states a fuel pump with engine speed adjustment.",
+      "judgement": "missing"
+    }
+  ]
+}

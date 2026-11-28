@@ -1,0 +1,166 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "battery starting capability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "capable of starting the DG set within 20-30 sec., even in winter condition with an ambient temperature down to 0\u00b0C",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "The system shall be capable of starting the DG set within 20-30 sec., even in winter condition with an ambient temperature down to 0\u00b0C.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "battery charger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "transformer, rectifier, charge rate selector switch, indicating ammeter & voltmeter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "complete with, transformer, rectifier, charge rate selector switch, indicating ammeter & voltmeter etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "battery charger rated voltage",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "12V|24V",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "suitable to charge required numbers of batteries at 12V/ 24 volts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "battery connection leads",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable copper leads with lugs between battery charger and batteries",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "Connections between the battery charger & batteries shall be provided with suitable copper leads with lugs etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "exhaust pipe material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "M.S. pipes for exhaust",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "only M.S. pipes for the exhaust shall be used",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "exhaust piping standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS (M.S. pipes for exhaust lines conforming to relevant IS)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "All M.S. Pipes for exhaust lines shall be conforming to relevant IS.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "exhaust piping lagging",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "50 mm thick Loosely bound resin (LBR) mattress/ mineral wool/ Rockwool, density not less than 120 kg/m3 with aluminium cladding (0.6 mm thick)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "50 mm thick Loosely bound resin (LBR) mattress/ mineral wool/ Rockwool, density not less than 120 kg/m3 and aluminium cladding (0.6 mm thick)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "exhaust flexible connection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "flexible shall have its free length when installed; 2 flexible bellows may be used for bigger engines",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "Exhaust flexible shall have it\u2019s free length when it is installed.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "exhaust back pressure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "exhaust system should create minimum back pressure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "Exhaust system should create minimum back pressure.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "common bed plate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engine and alternator mounted on a common bed plate together with all auxiliaries",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 37,
+        "quote": "both units shall be mounted on a common bed plate together with all auxiliaries",
+        "verified": false
+      }
+    }
+  ]
+}

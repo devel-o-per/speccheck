@@ -1,0 +1,163 @@
+{
+  "matches": [
+    {
+      "req_id": "R194",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a minimum width of 32 in, which is not a rubber matting width; no fact covers matting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R196",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact F4 gives short-circuit current of 200 kA, which is not a rubber mat leakage current; no fact covers leakage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R198",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only F0 mentions an optional UL 891 switchboard program; no IP 54 enclosure rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Breaker interrupting capacities 10 kA to 200 kA depending on model and voltage; no fuse link rating stated",
+      "product_unit": "kA",
+      "reason": "Interrupting capacities are listed per breaker in kA (for example 10 kA to 200 kA), but no fuse link rupturing capacity is stated; 35 MVA equals about 35 kA only at a given voltage, so the fact set is partial.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R214",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists interior height only; no anti-condensation paint finish is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists connection options and hole spacing, but no minimum spacing from cable connection to gland plate bottom.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R221",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact F4 gives short-circuit current, not bus bar current density; no fact covers it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R223",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F23 says breaker support with straps, but does not name the bus bar support material; Hylam, Permali or Formica is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F3 and F4 give phase and short-circuit data only; insulating phase barriers are not mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R226",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Hole spacing of 1.25 in and 1.38 in is not a fuse base spacing of 40 mm; no fact gives fuse base spacing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R232",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F9 lists connection options MCB, MLO, THROUGH BUS but does not say carriers accept solid links in place of fuses.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R235",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F23 mentions breaker straps and support but does not state a cantilever cable tray support type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R236",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F23 mentions breaker support but does not state hot dip galvanized finish.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R237",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F12 gives minimum width 32 in (about 813 mm), not a standard cable tray width of 600 mm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R238",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F12 gives minimum width 32 in (about 813 mm), not a reduced cable tray width of 300 mm.",
+      "judgement": "missing"
+    }
+  ]
+}

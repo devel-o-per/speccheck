@@ -1,0 +1,278 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states load break switch make-and-latch or momentary ratings in amps symmetrical.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses permanent marking of switch position.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the location of a dual voltage changeover switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a pointer handle for a dual voltage switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states readable distance for dual voltage switch markings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a shipping position for a dual voltage switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [
+        12
+      ],
+      "product_value": 1.0,
+      "product_value_max": null,
+      "product_value_text": "One-inch NPT pipe cap filling provision",
+      "product_unit": "inch",
+      "reason": "Product has a one-inch NPT pipe cap filling provision, but the requirement asks for a filling plug at the top of the front panel; location is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [
+        14
+      ],
+      "product_value": 1.0,
+      "product_value_max": null,
+      "product_value_text": "One-inch drain valve and sampler",
+      "product_unit": "inch",
+      "reason": "Product has a one-inch drain valve and sampler, but the plug is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a liquid level indication gauge.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Automatic pressure-relief valve (35 SCFM)",
+      "product_unit": null,
+      "reason": "Product includes an automatic pressure-relief valve (35 SCFM), which answers the automatic pressure relief device requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Automatic pressure-relief valve (35 SCFM)",
+      "product_unit": null,
+      "reason": "Product includes an automatic pressure-relief valve (35 SCFM).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a pressure relief valve indicator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a pressure relief valve cap or pull ring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Broad selection of design efficiencies to meet specific customer applications and the new DOE efficiency requirements",
+      "product_unit": null,
+      "reason": "Product offers a broad selection of efficiencies for new DOE requirements only as an option, so compliance is not confirmed as standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states NEMA TP-1-1996 efficiency levels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states load losses corrected to 85 degrees C.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        43
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "75 kVA standard rating; no 14400 V primary or 208Y/120 V secondary stated",
+      "product_unit": null,
+      "reason": "Standard kVA ratings include 75 kVA, and a 2400/4160/12470/34500 primary voltage list is given, but no fact gives a 14400 V primary or 208Y/120 V secondary for 75 kVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        43
+      ],
+      "product_value": 150.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "150 kVA is a standard kVA rating, but no fact gives a 14400 V primary or 480Y/277 V secondary.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [
+        43
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "75 kVA standard rating; no 7200 x 14400 V primary stated",
+      "product_unit": null,
+      "reason": "No fact gives a 7200 x 14400 V primary or 208Y/120 V secondary for 75 kVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a 7200 x 14400 V primary voltage; listed primaries are 2400, 4160, 12470 and 34500GrdY/19920 V.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a secondary voltage of 208Y/120 V; the submitted model is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [
+        43
+      ],
+      "product_value": 1000.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "1000 kVA is a standard kVA rating listed in the product data.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [
+        43
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "1500 kVA is a standard kVA rating listed in the product data.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [
+        43
+      ],
+      "product_value": 150.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "150 kVA is a standard kVA rating listed in the product data.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [
+        43
+      ],
+      "product_value": 300.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "300 kVA is a standard kVA rating listed in the product data.",
+      "judgement": "complies"
+    }
+  ]
+}

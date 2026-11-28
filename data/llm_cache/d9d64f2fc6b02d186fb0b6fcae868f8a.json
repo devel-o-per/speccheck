@@ -1,0 +1,358 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "minimum clearance between disconnected bus sections",
+      "operator": "present",
+      "value": 300.0,
+      "value_max": null,
+      "value_text": "minimum clearance of 300mm (12\u201d) with link removed",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "A minimum clearance of 300mm (12\u201d) shall be provided between the disconnected bus sections with the link removed.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "bus support insulator type",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "fine glazed porcelain|cast resin",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "Bus support insulators shall be interchangeable, high creep, high strength, wet process, fine glazed porcelain. Alternatively good quality cast resin insulators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "insulator mounting plate design",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "designed for cantilever loading to withstand the short circuit",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "The insulator mounting plate shall be designed for cantilever loading to withstand the short circuit.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "space heater",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "space heater provided near each insulator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "Space heater shall be provided preferably located near to each insulator to avoid moisture condensation within bus-duct.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "flanges, gaskets, fittings, hardware and supports for termination",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "furnished",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "All matching flanges seal off bushings, gaskets, fittings, hardware and supports required for termination of the bus duct at the switchgears, transformers shall be furnished.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "flexible connections for conductor and enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "furnished",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "Flexible connections both for conductor and enclosure shall be furnished.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "misalignment allowance at equipment terminations",
+      "operator": ">=",
+      "value": 25.0,
+      "value_max": null,
+      "value_text": "up to 25mm (1\u201d) in all directions",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "At all equipment termination to provide for misalignment upto 25mm (1\u201d) in all directions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "bi-metallic connectors where conductor materials differ",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable bi-metallic connectors furnished",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "then suitable bi-metallic connectors shall be furnished.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "ground bus",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "separately run 50x6mm GI flat clamped along enclosure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "A separately run 50x6mm GI flat suitably clamped along the enclosure shall be used as the ground bus.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "ground pad type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "bolted type to accommodate 50x6mm galvanized steel flats, with tapped holes, bolts and washers",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "Ground pad shall be bolted type to accommodate 50x6mm galvanized steel flats.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "supporting structures",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all supporting structures for hanging/supporting bus duct furnished",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "All supporting structures required for hanging and/or supporting the complete bus duct shall be furnished.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "support tolerance",
+      "operator": "<=",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": "plus/minus 12mm (1/2\u201d) horizontal and vertical",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "Supports shall be designed to provide tolerance of plus/minus 12mm (1/2\u201d) in the horizontal and vertical directions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "steel member finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "hot dip galvanized after fabrication",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "All steel members shall be hot dip galvanized after fabrication.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "hardware material and finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high strength steel with weather resistant finish",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "All hardware shall be of high strength steel with weather resistant finish.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "space heater wiring conductor",
+      "operator": ">=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": "insulated stranded copper conductor not less than 2.5 sqmm",
+      "unit": "sqmm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "All wiring for space heaters shall be done with insulated stranded copper conductor of not less than 2.5 sqmm cross section.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "terminal block type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "box-clamp type Elemex 10 sq.mm with marking strips or approved equal",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "Terminal blocks shall be box-clamp type Elemex 10 sq.mm with marking strips or approved equal.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "spare terminals",
+      "operator": ">=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": "at least 20% spare terminals in terminal block",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "At least 20% spare terminals shall be furnished in the terminal block.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "name plate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable name plate furnished with each piece of equipment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "Suitable name plate shall be furnished with each piece of equipment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "name plate material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "plastic/lamicoid, 3mm thick, white letters on black background",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "Materials for name plate shall be plastic/lamicoid, 3mm thick, using white letters on black background.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "exterior surface finish shade",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "battle ship gray shade 632 as per IS-5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "The shade of exterior surface finish will be battle ship gray shade 632 as per IS-5.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "paint system",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "undercoat of high quality primer followed by two coats of synthetic enamel paints",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "all equipment shall be finished with an undercoat of high quality primer followed by two coats of synthetic enamel paints.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "touch-up paints and preservatives",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sufficient quantities furnished for site touch-up",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "Sufficient quantities of all paints and preservatives required for touching up at sites shall be furnished.",
+        "verified": false
+      }
+    }
+  ]
+}

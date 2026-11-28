@@ -1,0 +1,271 @@
+{
+  "matches": [
+    {
+      "req_id": "R276",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data covers the engine-generator set only; no sheet material for an enclosure is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R277",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet thickness is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R278",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No door or cover thickness is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R279",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus-bar material is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R280",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No paint shade is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R281",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No paint thickness is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R282",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists conformance standards ISO 3046, IS 13018, ISO 8528 and IS/IEC 60034-1, but none is IEC 60439-1 or -2 temperature rise compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R283",
+      "fact_ids": [
+        97
+      ],
+      "product_value": 17547.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kgs",
+      "reason": "Genset weight is 17547 kgs, which exceeds the 1500 kg maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R284",
+      "fact_ids": [
+        83
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product standard enclosure is IP 23, not IP 52.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R285",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No dg incomer protection release (ABB PR121) is stated; only the genset controller and AmpSentry protection are described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R286",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No metering CT ratio is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R287",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No metering CT accuracy class is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control MCB breaking capacity is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R289",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cranking relay rating is stated; only a electric starting motor is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R290",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No hooter type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No emergency stop push button type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R292",
+      "fact_ids": [
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Audio/Visual annunciation for faults",
+      "product_unit": null,
+      "reason": "No annunciator with T/A/R push button and hooter contact is stated; only audio/visual fault annunciation is offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No on delay timer range is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No voltage monitoring relay rating is stated; the product gives 415V output voltage only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "RPM",
+      "reason": "Engine rated speed is 1500 RPM, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R296",
+      "fact_ids": [
+        59
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": "0.8 (lag)",
+      "product_unit": null,
+      "reason": "Power factor is 0.8 (lag), matching 0.8 lagging.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R297",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "415V/ *3.3/ *6.6/ 11KV - 50Hz",
+      "product_unit": null,
+      "reason": "Output frequency is 50 Hz, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R298",
+      "fact_ids": [
+        60
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "phase",
+      "reason": "Product is 3 phase, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No load factor of 0.85 is stated; the product gives only a fuel consumption tolerance and 75%/100% load fuel figures.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R300",
+      "fact_ids": [
+        5,
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "water cooled",
+      "product_unit": null,
+      "reason": "Product engine is water cooled with a radiator or heat exchanger, not radiator cooled as an air-cooled type; it deviates from the requirement wording.",
+      "judgement": "deviates"
+    }
+  ]
+}

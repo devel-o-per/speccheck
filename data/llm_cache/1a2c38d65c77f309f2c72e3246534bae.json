@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery capacity is not stated; the listed fuel, oil and coolant capacities and the battery charging alternator do not give an AH rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins PowerCommand PC 3.3 with MLD",
+      "product_unit": null,
+      "reason": "Control panel is Cummins PowerCommand PC 3.3 with MLD, but the spec asks for an LT panel brand, which is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R133",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not mention multi-core copper cable for engine control interconnection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [
+        22,
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PowerCommand PC 3.3 with MLD; PCCNet and Modbus",
+      "product_unit": null,
+      "reason": "The control panel and communications interface are stated, but no control cable size is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Wiring shielding type is not stated; only the PMG excitation and optional remote HMI and AMF panel are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "External wiring length is not stated; only genset and engine dimensions are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Foundation depth is not stated; only genset dimensions and control panel are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure noise level is not stated; only silencer design and IP 23 enclosure are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R139",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Built-in anti vibration mountings for the enclosure are not mentioned; only IP 23 enclosure is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "heat exchanger (optional)",
+      "product_unit": null,
+      "reason": "Ventilation fans are not mentioned; the heat exchanger is only an optional item and no fan is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Exhaust piping lagging is not stated; the exhaust temperature and turbocharger are given but not lagging.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure temperature rise is not stated; only exhaust temperature and IP 23 enclosure are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure temperature rise is not stated; only exhaust temperature and IP 23 enclosure are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Drain and fill provision is not stated; coolant capacity is given but no drain/fill provision.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R145",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A fuel tank is 990 litres free standing, but no tank cleaning provision is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

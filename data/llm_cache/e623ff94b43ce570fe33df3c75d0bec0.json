@@ -1,0 +1,287 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase",
+      "product_unit": null,
+      "reason": "Product is a three-phase pad-mounted transformer, so it complies with 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the rated frequency.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "oil-filled",
+      "product_unit": null,
+      "reason": "Product is stated to be oil-filled, which matches oil immersed, but self-cooled is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product states 65\u00b0C rise, matching the 65 degrees C requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad-Mounted",
+      "product_unit": null,
+      "reason": "Product is a pad-mounted transformer with a cabinet, but outdoor and dead-front are not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        6
+      ],
+      "product_value": 35.0,
+      "product_value_max": 35.0,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Product primary voltage goes up to 35 kV, which exceeds the 14400 V maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "up to 600 volts",
+      "product_unit": null,
+      "reason": "Product states secondary voltages up to 600 volts, but does not specifically list 208Y/120 V or 480Y/277 V.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state an insulating materials rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        19,
+        43
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mild steel (green color); paint exceeds all IEEE requirements",
+      "product_unit": null,
+      "reason": "Product states mild steel green tank default and paint exceeding IEEE requirements, but does not cite C57.12.28 or the Munsell color.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product nameplate content facts list only a kVA decal and optional markings, with no PCB statement, oil volume, or DIV ID.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        41,
+        42
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Laser etched aluminum",
+      "product_unit": null,
+      "reason": "Product default nameplate is laser etched aluminum; 300-series stainless is only an option.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate fastener material is not stated in product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        41
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Laser etched aluminum",
+      "product_unit": null,
+      "reason": "Product nameplate is laser etched, which matches the etched option.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the number of nameplates.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "30-3000 kVA",
+      "product_unit": null,
+      "reason": "Product kVA range is 30-3000 kVA, which covers the listed ratings but standard ratings are not specified.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the rating basis as continuous.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2.4 through 35 kV",
+      "product_unit": null,
+      "reason": "Product primary voltage range 2.4 through 35 kV does not state the 14400 V delta or 7200 x 14400 V ratings.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        6
+      ],
+      "product_value": 150.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV BIL",
+      "reason": "Product states 150 kV BIL, which does not match the 95 kV requirement.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the number of primary bushings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a loop-feed design.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        17,
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Externally clamped with stainless steel studs; optional removable stud wells",
+      "product_unit": null,
+      "reason": "Product has externally clamped bushings, but the six-bushing V configuration with removable wells is not stated; bushing wells are only an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the primary compartment width.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the bushing well standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Removable stud wells, wells & inserts (option)",
+      "product_unit": null,
+      "reason": "Product data does not state bushing well inserts by Cooper LBI 215 or equal; wells and inserts are only an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stud only, integral spade, variety of connectors (option)",
+      "product_unit": null,
+      "reason": "Product default LV bushing is stud and NEMA spade; tinned copper spades are not stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

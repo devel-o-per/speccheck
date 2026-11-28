@@ -1,0 +1,374 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "space heaters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "thermostat controlled space heaters in each cubicle",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "Each cubicle shall be provided with thermostat controlled space heaters",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "plug socket",
+      "operator": "present",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": "5A, 3 pin plug socket in each cubicle",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "Each cubicle shall be provided with thermostat controlled space heaters & 5A, 3 pin plug",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "motor space heater feeder wiring",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "motor feeder cubicle wired for motor space heater through breaker auxiliary NC contact and/or contactor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "motor feeder cubicle shall be wired-up for feeding the motor space heater",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "cubicle heater, motor heater and plug/socket circuit protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "individual MCB units",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "Cubicle heater, motor heater, plug/socket circuits shall have individual MCB units.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "incoming supply isolating MCB",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "2-pole, single throw MCB for A.C. and 2-pole, double throw MCB for D.C. at each switchgear",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "Isolating MCB units shall be provided at each switchgear for the incoming supplies, 2-pole, single throw for A.C. & 2-pole, double throw for D.C.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "cubicle isolating MCB",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "isolating MCB units at each cubicle for A.C./D.C. supplies",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "Isolating MCB units shall be provided at each cubicle for A.C./D.C.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "ac bus voltage",
+      "operator": "==",
+      "value": 240.0,
+      "value_max": null,
+      "value_text": "240V, 1 ph AC bus",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "a reliable 240V, 1 ph AC bus shall be obtained",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "dc control supply voltage",
+      "operator": "==",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": "24 V DC",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "convert the 240V AC supply to 24 V DC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "ac load distribution",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "balanced loading on three-phase supply system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "A.C. load shall be so distributed as to present a balance loading on three-phase supply",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "finish color",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "light gray (IS shade # 631) with two coats of synthetic enamel paint",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 82,
+        "quote": "The switchgear shall be finished in light gray (IS shade # 631) with two coats of",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "touch-up paint",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sufficient quantity furnished for site application",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "Sufficient quantity of touch-up paint shall be furnished for application at site.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "earthing equipment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "earthing equipment for bus or outgoing cable furnished with switchgear",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 81,
+        "quote": "Earthing equipment suitable for earthing the bus or outgoing cable shall be furnished",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "impulse test certificate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "type test certificate for impulse test",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 82,
+        "quote": "a.) Impulse test",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "temperature rise test certificate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "type test certificate for temperature rise test",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 82,
+        "quote": "b.) Temperature rise test",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "short circuit test certificate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "type test certificate for short circuit test",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 82,
+        "quote": "c.) Short circuit test.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "special tools and tackles",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "set of special tools and tackles supplied",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 82,
+        "quote": "A set of special tools and tackles which are necessary or convenient for erection,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "circuit breaker type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "VCB",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 83,
+        "quote": "Type : VCB",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "circuit breaker rated voltage",
+      "operator": "==",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 83,
+        "quote": "Rated Voltage : 12 kV",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "circuit breaker rated frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 83,
+        "quote": "Rated Frequecy : 50 Hz",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "circuit breaker rated current",
+      "operator": "==",
+      "value": 1250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 83,
+        "quote": "Rated Current : 1250 Amp",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "circuit breaker number of poles",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 83,
+        "quote": "No. of pole : 3",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "trip/close coil auxiliary voltage",
+      "operator": "==",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V DC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 83,
+        "quote": "Aux. Voltage for trip/ close coil : 24 V DC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "spring charging motor voltage",
+      "operator": "==",
+      "value": 240.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V AC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 83,
+        "quote": "Voltage for spring charging motor : 240 V AC",
+        "verified": false
+      }
+    }
+  ]
+}

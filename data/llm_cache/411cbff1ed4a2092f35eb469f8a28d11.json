@@ -1,0 +1,160 @@
+{
+  "matches": [
+    {
+      "req_id": "R78",
+      "fact_ids": [
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50Hz",
+      "product_unit": null,
+      "reason": "Product lists output frequency of 50Hz only; no frequency variation tolerance stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        43
+      ],
+      "product_value": 1950.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kWm",
+      "reason": "Product gives standby output rating of 2567 bhp (1950 kWm) but does not state performance at actual site conditions.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives fuel consumption and air intake figures but no voltage dip under step or transient load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives fuel consumption and air intake figures but no alternator efficiency at full load 0.8 P.F.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists batteries with connecting leads and terminals but does not state the number of earth terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists batteries with connecting leads and terminals but gives no earth terminal hole size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R97",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers space heaters and lube oil/coolant heater but does not state a terminal box supply voltage of 230 V.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists control panel as PowerCommand PC 3.3 with MLD but gives no sheet steel thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product gives standard enclosure IP 23 for the genset but no synchronizing panel IP-42 rating.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists control panel PowerCommand PC 3.3 but gives no synchronizing panel sheet steel thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states 3 phase number of phases, but pilot lamp count is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists governor, voltage regulator and power factor but no composite digital meter showing voltage, current, power factor, frequency and energy.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives no control wiring conductor size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists PowerCommand PC 3.3 control panel and optional AMF panel but does not describe panel painting process.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R109",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives power factor 0.8 (lag) only; no energy analyzer unit with meters is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

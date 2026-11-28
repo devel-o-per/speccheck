@@ -1,0 +1,285 @@
+{
+  "matches": [
+    {
+      "req_id": "R201",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state alternator efficiency at full load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R202",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rotor insulation class is not stated; only the stator/alternator insulation class H is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R203",
+      "fact_ids": [
+        83
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Alternator enclosure is stated as IP 23, which answers the enclosure detail.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R204",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Noise level at one metre with acoustic enclosure is not stated; only a generic silencer optimization is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only fuel consumption in ltr/hr at 75% and 100% load is given, not specific fuel oil consumption in gm/BHP/hr.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R206",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "RPM",
+      "reason": "Engine rated speed is 1500 RPM.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R207",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 16.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "cylinders",
+      "reason": "Engine has 16 cylinders.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R208",
+      "fact_ids": [
+        64
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Turbocharged - LTA Aftercooled",
+      "product_unit": null,
+      "reason": "Engine is turbocharged with LTA aftercooling.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R209",
+      "fact_ids": [
+        17,
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Electric; Air Starter (optional)",
+      "product_unit": null,
+      "reason": "Starting motor is electric; an air starter is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R210",
+      "fact_ids": [
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AMF control panel",
+      "product_unit": null,
+      "reason": "The AMF control panel is offered only as an option, and no floor or wall mounting type is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R211",
+      "fact_ids": [
+        61
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins",
+      "product_unit": null,
+      "reason": "Engine make is Cummins, which is in the accepted list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R212",
+      "fact_ids": [
+        79
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford-LT",
+      "product_unit": null,
+      "reason": "Alternator make is Stamford (Stamford-LT), which is in the accepted list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R213",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No low fuel sensor make is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R214",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a voltage regulation standard such as IS 13364.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R215",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state an overload capability standard such as IS 4722.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R216",
+      "fact_ids": [
+        83
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product data gives enclosure IP 23 but does not cite the IS 4691 degree of protection standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R217",
+      "fact_ids": [
+        89
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1",
+      "product_unit": null,
+      "reason": "Product data does not cite the IEC 34-1 rating standard; it only lists IS/IEC 60034-1 conformance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Sound level at 1.0 m is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R219",
+      "fact_ids": [
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AMF control panel (optional)",
+      "product_unit": null,
+      "reason": "Product data does not state whether an AMF panel is per agreement; an AMF control panel is only an optional item.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R220",
+      "fact_ids": [
+        7,
+        89
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 /IS 13018; IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528, IS 13018, ISO 3046, ISO 9001",
+      "product_unit": null,
+      "reason": "Product conforms to ISO 3046 and IS 13018, and ISO 8528 and BS 5000 are also listed in conformance standards.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R221",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Single step block load capability is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R222",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator efficiency at full load and 0.8 power factor is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R223",
+      "fact_ids": [
+        82
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Alternator insulation class is Class H.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives Class H insulation but does not state a temperature rise.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R225",
+      "fact_ids": [
+        22,
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "separately excited, self-regulated; PMG based brushless",
+      "product_unit": null,
+      "reason": "Alternator is separately excited, self-regulated, with PMG based brushless excitation.",
+      "judgement": "complies"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R372",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts show only primary and secondary connection types (Delta, Wye-N), not flexible connections between bus sections or at terminations.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts show only connection configuration (Delta, Wye-N), nothing about connection hardware being non-magnetic or corrosion resistant.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact shows only the mounting type (Pad-Mounted); nothing on insulator mounting plate design for cantilever loading.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R384",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts show spade terminals for primary and secondary, but no misalignment allowance in mm is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R385",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give copper winding and enclosure material only; no mention of bi-metallic connectors being furnished.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R390",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give copper winding, enclosure material and a Bell Green finish; no statement on high strength steel hardware.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R393",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give copper winding, enclosure material and finish; nothing on nameplate material or thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R402",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Temperature rise of 65 \u00b0C is stated, but this is not a site maximum ambient temperature; the site condition is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R406",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Construction fact lists Dead Front, Loop Feed, Fused & Non-PCB with no front door or partition sheet steel thickness stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R407",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard construction feature 'Dead Front, Loop Feed, Fused & Non-PCB' indicates dead-front construction, but does not explicitly state continuous free-standing vertical cubicle line-up.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R408",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Construction fact mentions dead front but does not state a front hinged door with latches.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R411",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact shows only pad-mounted mounting type; nothing on relays, meters, switches or lamps being flush mounted on a door.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R412",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding material is copper and enclosure is NEMA 3R; the main bus material is not stated as aluminium.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R414",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Temperature rise of 65 \u00b0C is stated, but the main bus maximum temperature is not given; a rise is not an absolute temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R415",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Fact states a temperature rise of 65 \u00b0C, which exceeds the 35 \u00b0C maximum required for the main bus.",
+      "judgement": "deviates"
+    }
+  ]
+}

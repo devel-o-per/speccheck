@@ -1,0 +1,38 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "guarantee period",
+      "operator": "==",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 33,
+        "quote": "for a period of 12 months from the date of taking over the installation by the AIIMS Rishikesh",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "defect repair or replacement during guarantee",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "repaired or replaced free of cost",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 33,
+        "quote": "shall be forthwith repaired or replaced free of cost",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2000-2250 kVA Prime",
+      "product_unit": null,
+      "reason": "Product data is a single 2250 kVA genset; the spec asks for one DG set, and the product sheet states one unit's rating only, so it is not explicitly a count of one but the model C2250 is a single unit.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        40
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Product prime power rating is 2250 kVA, matching the 2250 kVA requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product sheet does not state a count of two DG sets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2000-2250 kVA Prime",
+      "product_unit": null,
+      "reason": "Product is rated for Prime power, matching the prime rating basis.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        4,
+        8,
+        7,
+        11,
+        26,
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists fuel system, lubrication (oil cooler, filters), cooling, air cleaner and exhaust, battery and charger items, and controller, but not all listed systems; partial coverage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        41
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "415V/ *3.3/ *6.6/ 11KV - 50Hz",
+      "product_unit": "V",
+      "reason": "Alternator output is 415V at 50Hz per the output voltage line.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        41
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Output frequency is printed as 50 Hz.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        21,
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PMG based brushless",
+      "product_unit": null,
+      "reason": "Product has a PMG-based brushless excitation and a digital voltage regulator, matching exciter and AVR presence.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        73
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528, IS 13018, ISO 3046, ISO 9001",
+      "product_unit": null,
+      "reason": "Product lists IS 13018, IS 1460 and IS/IEC 60034-1 conformance, but not explicit compliance with the latest Indian Standards.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product sheet does not describe an exhaust system with piping to a height per CPCB norms.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        43
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "phase",
+      "reason": "Product is 3 phase.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        41
+      ],
+      "product_value": 415.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Output voltage is 415V.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        41
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Output frequency is 50 Hz.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product sheet makes no statement about component design for operation under all conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product sheet does not state manufacturing location or quality track record.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product sheet gives no overload capability figure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2 years / 5000 hrs warranty",
+      "product_unit": null,
+      "reason": "Product warranty is 2 years / 5000 hours, not 12 months.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product sheet does not state defect repair or replacement terms.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product sheet does not state capacity after de-ration.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Silencer suitably optimized to reduce noise",
+      "product_unit": null,
+      "reason": "Product sheet only mentions a silencer; no acoustic enclosure is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "16 cylinder, 4 cycle",
+      "product_unit": null,
+      "reason": "Engine is a 4 cycle engine, matching 4 stroke.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "water cooled",
+      "product_unit": null,
+      "reason": "Engine is water cooled.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        2
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "RPM",
+      "reason": "Engine rated speed is 1500 RPM.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2000-2250 kVA Prime",
+      "product_unit": null,
+      "reason": "Product is rated for Prime power, matching the prime basis.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        42
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "lag",
+      "reason": "Product power factor is 0.8 lag.",
+      "judgement": "complies"
+    }
+  ]
+}

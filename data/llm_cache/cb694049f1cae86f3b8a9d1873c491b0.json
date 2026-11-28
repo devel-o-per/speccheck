@@ -1,0 +1,282 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "reason": "Standby rating is 60 kW, which matches the 60 kW requirement; prime is 54 kW.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the fuel type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the number of generators.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe a permanent trailer assembly; only a weather protective enclosure and sub-base options are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "dual wall sub-base fuel tanks",
+      "product_unit": null,
+      "reason": "Only an optional dual wall sub-base fuel tank is listed, offered as an option, so it needs review.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a fuel tank capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        50,
+        84
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Level 2 sound-attenuated enclosure is offered only as an option (Sound Level 2 enclosure dimensions and weight are listed).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        51,
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers a weather protective enclosure option, but it is an option and suitability for outdoor installation is only indirectly addressed by the ambient range.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state portable output cabling type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention NFPA 101 compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention cam-lock connectors or disconnect means in portable cabling.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        90,
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is certified to U.S. EPA SI Stationary Emission Regulation 40 CFR Part 60, but Subpart IIII is not stated and the product lists EPA Tier 3 for emissions.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention NEMA 250 enclosure standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        88
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "UL 2200 listing is available only as an option (Stationary Engine Generator Assemblies).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "-40\u00b0C to +70\u00b0C",
+      "product_unit": null,
+      "reason": "Product operates from -40\u00b0C to +70\u00b0C, which covers 0-100\u00b0F (about -18\u00b0C to 38\u00b0C), though the operating range is stated in Celsius.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "13,000 feet (5,000 meters)",
+      "product_unit": null,
+      "reason": "Product is rated for altitudes up to 13,000 feet (5,000 meters), which covers 35 feet elevation.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins Power Generation C60D6C",
+      "product_unit": null,
+      "reason": "Submitted manufacturer Cummins Power Generation with model C60D6C is in the acceptable list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        0,
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "standby",
+      "product_unit": null,
+      "reason": "Standby rating is provided (60 kW standby, 75 kVA standby).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "120/208",
+      "product_unit": null,
+      "reason": "Available voltages include 120/208, but the 208/120V value is not confirmed as a three-phase configuration; the facts list voltages without phase detail.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not explicitly state the number of phases.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not explicitly state the number of wires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product rating is for 60 Hz, which matches the frequency requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4-cycle",
+      "product_unit": null,
+      "reason": "Product is a 4-cycle engine, matching the 4-cycle requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the base rating operation at rated RPM with all accessories.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention rigid steel skid supports.",
+      "judgement": "missing"
+    }
+  ]
+}

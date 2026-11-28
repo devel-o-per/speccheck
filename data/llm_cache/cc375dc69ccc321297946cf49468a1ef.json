@@ -1,0 +1,246 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "integrated primary switch type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "internal oil immersed, gang operated, two position load break switches",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "Three (3) internal oil immersed, gang operated, two position load break switches (3 total)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "number of primary load break switches",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "Three (3) internal oil immersed, gang operated, two position load break switches (3 total)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "primary switch continuous current rating",
+      "operator": "==",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "continuous current rating of 200 amps shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "primary switch make-and-latch and momentary rating",
+      "operator": "==",
+      "value": 10000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps symmetrical",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "Make-and-latch and momentary ratings shall 10,000 amps symmetrical.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "dual voltage switch location",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "high voltage compartment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "changeover switch located in the high voltage compartment",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "automatic pressure relief device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "automatic pressure relief device shall be provided",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 7,
+        "quote": "An automatic pressure relief device shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "automatic pressure relief valve standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI/IEEE C57.12.20",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "An automatic pressure relief valve shall be provided per ANSI/IEEE C57.12.20",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "pressure relief valve indicator color",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "orange|red",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "Indicator shall include an orange or red indicator that becomes visible only after the valve has vented.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "efficiency standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "DOE Energy Conservation Standards, 72 Fed. Reg. 58,191 (2007)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "The efficiency requirements as directed by the Department of Energy (DOE)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "minimum efficiency levels",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA TP-1-1996 tables 4-1 and 4-2",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "The minimum efficiency levels contained in tables 4-1 and 4-2 of National Electrical",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "routine tests standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI/IEEE C57.12.00",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "Each transformer shall receive all standard routine tests required by ANSI/IEEE C57.12.00",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "no-load losses corrected to temperature",
+      "operator": "==",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "no load (at rated voltage and corrected to 20\u00b0 C).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "load losses corrected to temperature",
+      "operator": "==",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "load (corrected to 85\u00b0 C)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "standard transformer size for 75 kVA primary 14400 secondary 208Y/120 (ID 20792)",
+      "operator": "==",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20792 E 14400 208Y/120 75",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "standard transformer size for 2500 kVA primary 14400 secondary 480Y/277 (ID 20724)",
+      "operator": "==",
+      "value": 2500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20724 E 14400 480Y/277 2500",
+        "verified": false
+      }
+    }
+  ]
+}

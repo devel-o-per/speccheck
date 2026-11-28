@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        46,
+        17,
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battery charger (optional); 65 AH battery; 37 Amp charging alternator",
+      "product_unit": null,
+      "reason": "Control provides low and high battery voltage, weak battery and charger failure alarms, but the candidate facts only show battery size, charging alternator, and an optional battery charger, not a charger malfunction alarm contact.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [
+        45
+      ],
+      "product_value": 4.0,
+      "product_value_max": null,
+      "product_value_text": "Circuit breaker (4 Pole) - optional",
+      "product_unit": "poles",
+      "reason": "A 4-pole circuit breaker is offered only as an option, so the 4-pole configuration is not standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address special or maximum ratings; the only related fact is the control's limit of three alarm inputs, which does not answer the requirement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Instantaneous voltage dip at full load is not stated; the facts give voltage regulation and THD, not transient voltage dip.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        28,
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H insulation",
+      "product_unit": null,
+      "reason": "Product has Class H insulation, but the printed data does not mention epoxy impregnation and overcoat of the stator and rotor windings.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Single bearing, flexible disc coupling",
+      "product_unit": null,
+      "reason": "Stator is a single bearing with flexible disc coupling; the printed data does not state direct connection of the stator to the flywheel housing.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Torsional vibration freedom is not addressed in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "kVA load sharing unbalance is not stated; voltage regulation and THD facts do not answer it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [
+        37,
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Fault clearing short-circuits capability; Circuit breaker (4 Pole) optional",
+      "product_unit": null,
+      "reason": "Alternator has fault clearing short-circuit capability and the control has a battle short input, and a 4-pole circuit breaker is an option; this partly supports automatic short-circuit protection.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure dimensions are given but the sound attenuating enclosure type (Level 2, NEMA 3R) is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "An AC voltmeter and phase selector switch is not explicitly stated; the facts cover phase rotation and voltages only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R84",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "An AC ammeter and phase selector switch is not explicitly stated; the facts cover phase rotation, voltages, and current imbalance warning only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R85",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Frequency meter is not explicitly stated; the facts cover frequency regulation and configurable frequency, not a frequency meter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R86",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Run time meter is not stated; the facts cover exerciser clock, fault history, and time delays only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Governor control rheostat is not mentioned; the facts cover the PowerStart electronic control, which does not state a rheostat.",
+      "judgement": "missing"
+    }
+  ]
+}

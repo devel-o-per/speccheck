@@ -1,0 +1,164 @@
+{
+  "matches": [
+    {
+      "req_id": "R94",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Primary spade terminals are listed, but nothing states the terminals are paired permanently for pole identification.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spade terminals are listed for primary and secondary, but no fact states earthing terminals for chassis or frame.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is 65 \u00b0C; no operating temperature range of -10 to 50 \u00b0C is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad-Mounted",
+      "product_unit": null,
+      "reason": "Product is listed as Pad-Mounted, not flush mounted as required.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R108",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is Three-Phase Units, which fits a three-phase system, but no selector switch is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Secondary is 480Y/277 V Wye-N with 30 kV BIL; no ammeter secondary current of 5 A is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R114",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product voltmeter range is not stated; only that it is a three-phase unit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R115",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product rating is IP24, but no voltmeter protection fuse is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is Three-Phase Units, but no power factor meter phase angle accuracy is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Relay contact material is not stated; copper winding and NEMA 3R enclosure facts do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Secondary is 480Y/277 V Wye-N, but no relay secondary current rating of 5 A is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product frequency is 60 Hz, which does not match the required 50 Hz.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA Type 3R Heavy Duty Ventilated",
+      "product_unit": null,
+      "reason": "Enclosure is NEMA Type 3R Heavy Duty Ventilated sheet steel-type enclosure, but hermetic sealing in corrosion-proof steel containers is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product frequency is 60 Hz; no power frequency test voltage of 2500 V AC is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Insulation class is 220 \u00b0C; no insulation resistance value is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

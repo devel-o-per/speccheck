@@ -1,0 +1,160 @@
+{
+  "matches": [
+    {
+      "req_id": "R506",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals as standard for both primary and secondary termination, but nothing about ground terminals on the marshalling box.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R507",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists secondary voltage, connection and BIL, but nothing states CT secondary terminals provided for shorting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R513",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product accessories list only a drain valve and oil level gauge; no excitation loss or measurement voltage levels are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R514",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product fault level is not stated; the accessories fact does not address system fault level.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R517",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list includes a drain valve and oil level gauge, but no silica gel breather, connecting pipe or oil vent is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R518",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list does not mention air release plugs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R521",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives a 65 \u00b0C temperature rise and copper windings, but no winding temperature indicator details (dial size, pointer, contacts) are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R524",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list does not mention a filter valve or threaded adapter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R525",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list includes a drain valve and oil level gauge, but no sampling valve is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R531",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals for primary and secondary termination, but does not state rating or terminal marking plates.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R532",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Safe Break Bushings",
+      "product_unit": null,
+      "reason": "Product lists Safe Break Bushings, but the LT side cable end box is not mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R534",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is listed as mineral oil cooled, but no ONAF fans, control cabinet or cooling accessories are stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R535",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Safe Break Bushings",
+      "product_unit": null,
+      "reason": "Product lists Safe Break Bushings, but does not state a separately brought out LV neutral bushing for earthing.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R536",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper as winding material only; no copper flexible earthing lug for radiators and tank top cover is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R540",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists IP24 and Safe Break Bushings, but no neutral bushing CT rated 5000 A for REF protection is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

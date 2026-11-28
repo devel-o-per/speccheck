@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R326",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data has no silencer exhaust pipe insulation thickness; not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data has no silencer cladding mineral wool thickness; only a general silencer note exists.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data has no mineral wool density for silencer cladding.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R329",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state number of stainless steel flexible bellows; only stainless steel exhaust flexible connections are mentioned without a count.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R330",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state flexible bellows size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention support structure coating or paint.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state aluminum cladding sheet gauge.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R333",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention bus trunking.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R334",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention bus trunking enclosure material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Standard enclosure is IP 23, not IP55 as required.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R336",
+      "fact_ids": [
+        65,
+        66
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H (LV) / Class F (HV)",
+      "product_unit": null,
+      "reason": "Low voltage alternator insulation is Class H and high voltage is Class F; the required Class-F is only partly matched.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention housing earth for bus trunking.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R338",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention external earthing conductor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state busbar current rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R340",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state load trial duration.",
+      "judgement": "missing"
+    }
+  ]
+}

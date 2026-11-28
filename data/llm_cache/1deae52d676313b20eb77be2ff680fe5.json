@@ -1,0 +1,157 @@
+{
+  "matches": [
+    {
+      "req_id": "R278",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a device mounting fact is listed; it does not address handle or door interlocks, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R280",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a bus rating basis fact is listed; nothing about the quick-make/quick-break operating mechanism, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R281",
+      "fact_ids": [
+        14,
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Thermal magnetic, electronic circuit breakers with standard, high kAIC or current limiting capability, 80% or 100% rated",
+      "product_unit": null,
+      "reason": "Facts only state short-circuit test conditions and breaker types (electronic breakers mentioned), not a microprocessor release with overcurrent, earth fault and short circuit protection; partial, so unclear.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R283",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not state the number of trip and close push buttons, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give breaker short-circuit test and types but no fuse minimum interrupting capacity, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts list breaker types only; no current transformer type is stated, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R292",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer ratio for incomers and bus coupler is stated in the facts, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer ratio for 2500-1600/5-5 outgoing is stated in the facts, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer ratio for 1600-1250/5-5 outgoing is stated in the facts, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer ratio for 800-400/5-5 outgoing is stated in the facts, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R296",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer ratio for 600-300/5-5 outgoing is stated in the facts, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R297",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer ratio for 400-200/5-5 outgoing is stated in the facts, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R298",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformer ratio for 200-150/5-5 outgoing is stated in the facts, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give paint and enclosure color info only; no accuracy class for protection relaying is stated, so it is missing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R300",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts mention metering compartments built to Utility standards and optional integrated components but no metering accuracy class, so it is missing.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "matches": [
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control wiring conductor size is not stated in any product fact; candidate control facts describe features only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Panel painting process (primer and powder coating) is not stated in any candidate fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R110",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Current transformers are not mentioned; the only candidate is over-current shutdown protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Line voltage monitor trip range of 80-95% is not stated; the candidates describe voltage regulation and MLD features only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Number of starting attempts is not stated; the candidates describe starting motor type, control functions, phases and cylinders only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "ON-OFF setting period for starting timers is not stated in any candidate fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R119",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Retransfer timer setting range is not stated; the MLD feature list does not give a timer range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [
+        17,
+        44
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts state an electric starting motor and a 'smart starting control system' with battery monitoring, but do not explicitly state a three-attempt starting facility.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Designed overload capacity at maximum ambient temperature is not stated; candidates cover protection, fluid capacities and exhaust temperature only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R126",
+      "fact_ids": [
+        44,
+        52,
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has an energy analyzer/monitoring function via the PowerCommand control and MLD, but no fact states the specific energy analyzer unit with voltage, current, frequency, kWh and power factor monitoring; only power factor 0.8 is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Lockable OFF position for master engine control switch is not stated; candidates describe engine specs only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Operator selector positions are not listed; only an optional heater and optional air starter and synchronizing panel are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [
+        39
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "PLC compatibility is not stated; the synchronizing panel is only listed as an option without PLC details.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery capacity of 360 AH is not stated; facts mention a battery charging alternator and battery monitoring only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "LT panel brand is not stated; the candidate control panel facts name only Cummins PowerCommand products, and no brand is listed as a reputed brand.",
+      "judgement": "missing"
+    }
+  ]
+}

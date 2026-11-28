@@ -1,0 +1,454 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "automatic pressure relief valve",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "An automatic pressure relief valve shall be provided per ANSI/IEEE C57.12.20, Section 7.2.5.1",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "pressure relief valve indicator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "Indicator shall include an orange or red indicator that becomes visible only after the valve has vented.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "pressure relief valve cap and pull ring",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "Cap and pull ring shall cover the valve that separates from the assembly during venting",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "efficiency compliance with DOE distribution transformer energy conservation standards",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "The efficiency requirements as directed by the Department of Energy (DOE)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "minimum efficiency levels per NEMA TP-1-1996 tables 4-1 and 4-2",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "The minimum efficiency levels contained in tables 4-1 and 4-2 of National Electrical Manufacturers Association (NEMA) standard TP-1-1996.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "routine tests per ANSI/IEEE C57.12.00",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "Each transformer shall receive all standard routine tests required by ANSI/IEEE C57.12.00",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "insulation resistance test on primary and secondary windings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "Insulation resistance test on both primary and secondary windings.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "load losses corrected to 85 degrees C",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 8,
+        "quote": "Losses: load (corrected to 85\u00b0 C) and no load (at rated voltage and corrected to 20\u00b0 C).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "standard transformer 75 kVA primary 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20792 E 14400 208Y/120 75",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "standard transformer 150 kVA primary 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20799 E 14400 208Y/120 150",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "standard transformer 300 kVA primary 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20808 E 14400 208Y/120 300",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "standard transformer 500 kVA primary 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20815 E 14400 208Y/120 500",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "standard transformer 750 kVA primary 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20821 E 14400 208Y/120 750",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "standard transformer 1000 kVA primary 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20824 E 14400 208Y/120 1000",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "standard transformer 1500 kVA primary 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "77464 E 14400 208Y/120 1500",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "standard transformer 150 kVA primary 14400 V secondary 480Y/277 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20800 E 14400 480Y/277 150",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "standard transformer 300 kVA primary 14400 V secondary 480Y/277 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20809 E 14400 480Y/277 300",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "standard transformer 500 kVA primary 14400 V secondary 480Y/277 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20816 E 14400 480Y/277 500",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "standard transformer 750 kVA primary 14400 V secondary 480Y/277 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20822 E 14400 480Y/277 750",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "standard transformer 1000 kVA primary 14400 V secondary 480Y/277 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20825 E 14400 480Y/277 1000",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "standard transformer 1500 kVA primary 14400 V secondary 480Y/277 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20826 E 14400 480Y/277 1500",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "standard transformer 2000 kVA primary 14400 V secondary 480Y/277 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20829 E 14400 480Y/277 2000",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "standard transformer 2500 kVA primary 14400 V secondary 480Y/277 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "20724 E 14400 480Y/277 2500",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "standard transformer 75 kVA primary 7200 x 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "77465 E x 2E 7200 x 14400 208Y/120 75",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "standard transformer 150 kVA primary 7200 x 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "61529 E x 2E 7200 x 14400 208Y/120 150",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "standard transformer 300 kVA primary 7200 x 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "61530 E x 2E 7200 x 14400 208Y/120 300",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "standard transformer 500 kVA primary 7200 x 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "61531 E x 2E 7200 x 14400 208Y/120 500",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "standard transformer 750 kVA primary 7200 x 14400 V secondary 208Y/120 V",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_columbus.pdf",
+        "page": 9,
+        "quote": "61532 E x 2E 7200 x 14400 208Y/120 750",
+        "verified": false
+      }
+    }
+  ]
+}

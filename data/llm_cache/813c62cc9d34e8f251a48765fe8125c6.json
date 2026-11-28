@@ -1,0 +1,438 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "enclosure type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "weather proof, dust-tight, sheet steel enclosure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "Phase shall be enclosed in weather proof, dust-tight, enclosure of sheet steel fabricated type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "degree of protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP 55",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "conforming to degree of protection of IP 55",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "bus duct cooling",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "self-cooled, no blower or forced ventilation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "The bus ducts shall be self-cooled and shall not be equipped with blower or any other type of forced ventilation.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "bus duct enclosure material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "sheet steel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "Bus duct enclosure shall be of sheet steel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "bus configuration",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "non-phase segregated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "The LT bus duct shall be non-phase segregated enclosure type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "tropical finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "tropical finish to prevent fungus growth",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "Bus duct associated equipment and wiring shall be provided with tropical finish to prevent fungus growth.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "ventilation openings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "screened ventilation openings and filtered drains",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "All ventilation openings shall be screened and drains shall be filtered to prevent entrance of dust and insects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "circumferential gaskets",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "neoprene rubber gaskets for dust tight joints",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "Circumferential neoprene rubber gaskets shall be provided for dust tight joints with",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "expansion joints",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "extended bellows or equivalent means; flexible joints at equipment terminations and straight run intervals",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "The bus enclosure shall have extended bellows or equivalent means to allow for temperature changes and vibrations.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "rain water protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "outdoor enclosures designed to prevent rain water accumulation on top sheet",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "All outdoor bus enclosures shall be so designed & constructed as to prevent accumulation of rain water on top sheet.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "inspection openings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sealed with neoprene gaskets",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "All inspection openings shall have reliable sealing arrangement with neoprene gaskets.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "seal-off bushings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "seal-off bushings with wall frame and support plates where bus duct penetrates building wall",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "Seal-off bushings complete with wall frame and support plates shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "silica-gel breather",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "on both indoor and outdoor portions of the bus duct",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "Silica-gel breather shall be provided on both indoor and outdoor portions of the bus duct.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "filtered drains",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "at lowest points and locations where condensate can accumulate",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "Filtered drains for drainage of condensate shall be provided at the lowest points",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "shipping length",
+      "operator": "<=",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "m",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "Shipping length of the bus duct shall be not more than three (3) meters in length.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "bus conductor material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "high conductivity aluminium alloy",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "The bus conductor shall be of high conductivity, aluminium allow, supported on wet process porcelain insulators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "bus support insulators",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "wet process porcelain",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "supported on wet process porcelain insulators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "bus connections",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "bolted connections throughout the run",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "The bus conductor shall be designed for bolted connections throughout the run.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "flexible connections",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "between bus sections and at all equipment terminations",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "Flexible connections shall also be provide at all equipment terminations.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "contact surface plating",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "silver plated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "All contact surfaces shall be silver plated to ensure an efficient and trouble-free connection.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "connection hardware",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "non-magnetic, high corrosion resistance",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "All connection hardware shall be non-magnetic and shall have high corrosion resistance.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "disconnect link",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable bolted disconnect link in bus where shown on drawing",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "Removable bolted discount link shall be provided in the bus where shown on the drawing",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "relay type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "microprocessor based",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "3 O/C relay microprocessor based",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "inverse time O/C relay version",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sec",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "All inverse time O/C relay shall be 3 sec. Version.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "definite time O/C relay time range",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 6.0,
+      "value_text": null,
+      "unit": "Sec",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "All definite time O/C relay shall have adjustable time range of 0-6 Sec.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "auxiliary relays",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "contact multiplier relay, anti-pumping relay, trip supervision relay, lockout relay, test terminal block",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "each breaker shall be provided with auxi. Contact multiplier relay, anti-pumping relay, trip supervision relay, lockout relay test terminal block.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "lockout relay reset",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "hand reset",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 68,
+        "quote": "These relay shall be hand reset.",
+        "verified": false
+      }
+    }
+  ]
+}

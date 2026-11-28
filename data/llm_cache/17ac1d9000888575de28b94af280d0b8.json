@@ -1,0 +1,159 @@
+{
+  "matches": [
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists engine features but no engine shutdown devices for faults or abnormalities are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a digital voltage regulator but no supply voltage trip setting range for a line voltage monitor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 3-phase and 16 cylinders but no number of starting attempts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists the engine as water cooled but does not state a high coolant temperature shutdown.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states a 'Designed over load capacity at max. ambient temp.' heading but gives no value; candidate capacity facts do not state the overload capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists the Stamford brushless alternator but no short circuit protection is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists the Stamford brushless alternator but no over voltage protection is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R126",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a power factor of 0.8 (lag) but no energy analyzer or monitoring device is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "audio/visual annunciation for faults",
+      "product_unit": null,
+      "reason": "Product lists an optional AMF control panel with audio/visual annunciation for faults, which is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a lube oil/coolant heater option but no lockable OFF position for the master engine control switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists an AMF control panel with remote/auto start panel as an option, but does not state the OFF, AUTO, MANUAL, TEST selector positions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists an optional AMF control panel with synchronizing panel, but no PLC compatibility or I/O terminal points are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives no battery capacity in AH; the listed fuel, oil and coolant capacities are unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [
+        28,
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PowerCommand PC 3.3 with MLD",
+      "product_unit": null,
+      "reason": "Product lists a PowerCommand PC 3.3 control panel with MLD, but the brand reputation is not stated; the AMF panel is only an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R133",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists engine and optional AMF panel details but does not state multi-core copper cables for engine control interconnection.",
+      "judgement": "missing"
+    }
+  ]
+}

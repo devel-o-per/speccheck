@@ -1,0 +1,342 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "alternator type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Self excited, screen protected, self-regulated, brush less alternator, horizontal foot mounted, double bearing construction",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Self excited, screen protected, self-regulated, brush less alternator, Horizontal foot mounted in Double",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rated power factor",
+      "operator": "==",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "lag",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Rated PF. : 0.8 (lag)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "rated voltage",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "volts",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Rated voltage : 415 volts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "rated frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Rated frequency : 50 Hz",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "number of phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "No. of Phases : 3",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "SPDP",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Enclosure : SPDP",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "degree of protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP-23",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Degree of protection : IP-23",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "ventilation",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Self ventilated air cooled",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Ventilation : Self ventilated air cooled Ambient",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "ambient temperature",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Temperature : 50\u00b0 C Maximum Insulation Class: H",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "H",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Insulation Class: H",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "temperature rise",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Within class H limits at rated load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Temperature Rise : Within class H limits at rated load Voltage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "voltage regulation",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Voltage Regulation : +/- 1%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "voltage variation",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Voltage variation : +/- 5%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "overload capacity",
+      "operator": "==",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Overload duration/capacity : 10% for one hour in every 12 hours of continuous",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "frequency variation",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Frequency variation : As defined by the Engine Governor (+/- 1% )",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "excitation",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Separately excited",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Excitation : Separately excited",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "type of AVR",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Electronic",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Type of AVR : Electronic",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "bearing type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Anti-friction bearings with Grease lubrication",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Anti-friction bearings with Grease lubrication",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "alternator standard",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 4722|IEC:34",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Standard : IS 4722 & IEC:34 as amended upto date.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "output rating at actual site conditions",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Alternator should be able to deliver output rating at actual site conditions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "Alternator should be able to deliver output rating at actual site conditions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "resistance temperature device and bearing temperature device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "RTD and BTD with space heaters",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 39,
+        "quote": "The alternator shall be fitted with suitable Nos. Resistance Temperature Device (RTD) & Bearing Temperature",
+        "verified": false
+      }
+    }
+  ]
+}

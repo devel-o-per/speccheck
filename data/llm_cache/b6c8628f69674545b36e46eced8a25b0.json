@@ -1,0 +1,294 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "lubrication oil filters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "replaceable elements",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Lubrication oil filters with replaceable elements",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "lubrication oil cooler",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Lubrication oil cooler",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Lubrication oil cooler",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "crank case heater",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "as per manufacturer recommendations",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Crank case heater as per manufacturer recommendations",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "fuel control solenoid",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuel control solenoid",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Fuel control solenoid",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "fuel pump",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuel pump with engine speed adjustment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Fuel pump with engine speed adjustment",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "engine control panel",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fitted with digital display",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Engine Control Panel: fitted and having digital display for following:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "moving parts guarding",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all moving parts mechanically guarded so a human finger cannot touch any moving part",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "All moving parts of the engine shall be mechanically guarded in such a manner that a human finger cannot",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "radiator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Radiator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Radiator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "governor class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Electronic governor of class A1 for capacity above 200 KVA",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Electronic governor of class A1 for capacity above 200 KVA, as per ISO 3046/ BS 5514",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "governor",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "self-contained unit capable of monitoring speed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Governor shall be a self-contained unit",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "frequency variation at constant load including no load",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": "band of 1% of rated frequency",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "frequency variation at constant load including no load shall remain within a band of 1% of rated frequency",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "fuel supply",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fed through engine driven fuel pump",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "It shall be fed through engine driven fuel pump.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "fuel filter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "replaceable element of fuel filter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "A replaceable element of fuel filter shall be suitably located to permit easy servicing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "daily service tank",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "complete with necessary supports, gauges, connecting pipe work",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "The daily service tank shall be complete with necessary supports, gauges, connecting pipe work etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "non return valves",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "in fuel supply and return line of top mounted tanks",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "In case of Top Mounted tanks, non return valves are must in fuel supply and return line of specified value.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "priming pump for lubricating oil circuit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "necessary priming pump installed to keep bearings primed, normally automatically operative on AC/DC supply",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Necessary priming pump for the lub. oil circuit as per recommendation of manufacturer shall be installed",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "starting batteries",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "12V|24V DC",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "heavy duty batteries 12V/ 24V DC (as per manufacturer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "cranking timer",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "timer in control panel to protect starter motor from excessively long cranking runs",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "A timer in the control panel to protect the starter motor from excessively long cranking runs shall be",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "matches": [
+    {
+      "req_id": "R376",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts describe transformer data only; no relay type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R377",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No inverse time overcurrent relay information in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R378",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No definite time overcurrent relay time range is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R379",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No auxiliary relays are described in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R380",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No lockout relay reset information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R381",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Minimum clearance between bus sections is not addressed by the transformer facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R382",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus support insulator type is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Insulator mounting plate design is not addressed by the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R384",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Misalignment allowance at terminations is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R385",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bi-metallic connectors are not mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R386",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Ground bus is not addressed by the transformer facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R387",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Ground pad type is not addressed by the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R388",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Supporting structures for bus duct are not addressed by the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R389",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Support tolerance is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R390",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Hardware material and finish are not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R391",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Space heater wiring is not addressed by the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R392",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate provision is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R393",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate material is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R394",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Exterior surface finish shade: product only states paint color RAL 7016, not battleship gray shade 632 as per IS-5.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R395",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Paint system details (primer and two synthetic enamel coats) are not stated; product only lists two component coating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R396",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Touch-up paints and preservatives for site are not mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R397",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cable tags are not addressed by the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R398",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cable tag spacing is not addressed by the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R399",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cable lugs are not addressed by the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R400",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Separate cables per service type are not addressed by the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

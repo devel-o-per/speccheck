@@ -1,0 +1,1073 @@
+{
+  "manufacturer": "Cummins Power Generation",
+  "model_number": "C60D6C",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "control system",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand 2.3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Control system PowerCommand 2.3",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control",
+      "value": null,
+      "value_max": null,
+      "value_text": "An integrated generator set control system providing voltage regulation, engine protection and operator interface.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "An integrated generator set control system providing voltage regulation, engine protection and operator interface.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery monitoring and testing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Provides battery monitoring and testing features and smart-starting control system.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Provides battery monitoring and testing features and smart-starting control system.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "service tool",
+      "value": null,
+      "value_max": null,
+      "value_text": "InPower PC-based service tool available for detailed diagnostics",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "InPower\u2122 \u2013 PC-based service tool available for detailed diagnostics.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "network interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "PCCNet RS485 - Network interface (standard) to devices such as remote annunciator for NFPA 110 applications",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "PCCNet RS485 - Network interface (standard) to devices such as remote annunciator for NFPA 110 applications.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control boards",
+      "value": null,
+      "value_max": null,
+      "value_text": "Potted for environmental protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Control boards - Potted for environmental protection.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ambient operation temperature range",
+      "value": null,
+      "value_max": null,
+      "value_text": "-40\u00b0C to +70\u00b0C",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Suitable for operation in ambienet temperatures from -40\u00b0C to +70\u00b0C and altitudes to 13,000 feet (5,000 meters).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum altitude",
+      "value": null,
+      "value_max": null,
+      "value_text": "13,000 feet (5,000 meters)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "altitudes to 13,000 feet (5,000 meters)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AmpSentry protective relay",
+      "value": null,
+      "value_max": null,
+      "value_text": "AmpSentry protective relay",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "AmpSentry protective relay",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ac protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Over current warning and shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Over current warning and shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ac protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Over and under voltage shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Over and under voltage shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ac protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Over and under frequency shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Over and under frequency shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ac protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Over excitation (loss of sensing) fault",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Over excitation (loss of sensing) fault",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ac protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Field overload",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Field overload",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ac protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Overload warning",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Overload warning",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ac protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Reverse kW shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Reverse kW shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ac protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Reverse VAR shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Reverse VAR shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ac protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Short circuit protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Short circuit protection",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Overspeed shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Overspeed shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low oil pressure warning and shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Low oil pressure warning and shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "High coolant temperature warning and shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "High coolant temperature warning and shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low coolant level warning or shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Low coolant level warning or shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low coolant temperature warning",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Low coolant temperature warning",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "High, low and weak battery voltage warning",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "High, low and weak battery voltage warning",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fail to start (overcrank) shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Fail to start (overcrank) shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fail to crank shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Fail to crank shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Redundant start disconnect",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Redundant start disconnect",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cranking lockout",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Cranking lockout",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Sensor failure indication",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Sensor failure indication",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low fuel level warning or shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Low fuel level warning or shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Emergency stop",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Emergency stop",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuel-in-rupture-basin warning or shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Fuel-in-rupture-basin warning or shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "manual off switch",
+      "value": null,
+      "value_max": null,
+      "value_text": "Manual off switch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Manual off switch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "operator display",
+      "value": null,
+      "value_max": null,
+      "value_text": "320 x 240 Pixels graphic LED backlight LCD with push button access for viewing engine and alternator data and providing setup, controls, and adjustments (English, Spanish, or French)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "320 x 240 Pixels graphic LED backlight LCD with push button access",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "operator panel LED lamps",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indicating genset running, not in auto, common warning, common shutdown, manual run mode and remote start",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "LED lamps indicating genset running, not in auto, common warning, common shutdown, manual run mode and remote start",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "operator panel ambient temperature range",
+      "value": null,
+      "value_max": null,
+      "value_text": "-20\u00b0C to +70\u00b0C",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Suitable for operation in ambient temperatures from -20\u00b0C to +70\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator data",
+      "value": null,
+      "value_max": null,
+      "value_text": "Line-to-line and Line-to-neutral AC volts; 3-phase AC current; frequency; kVa, kW, power factor",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Line-to-line and Line-to-neutral AC volts",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine data",
+      "value": null,
+      "value_max": null,
+      "value_text": "DC voltage; lube oil pressure; coolant temperature",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Lube oil pressure",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "other data",
+      "value": null,
+      "value_max": null,
+      "value_text": "Generator set model data",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Generator set model data",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "other data",
+      "value": null,
+      "value_max": null,
+      "value_text": "Start attempts, starts, running hours",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Start attempts, starts, running hours",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "other data",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fault history",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Fault history",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "communication interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "RS485 Modbus interface",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "RS485 Modbus\u00ae interface",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "data logging and fault simulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Data logging and fault simulation (requires InPower service tool)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Data logging and fault simulation (requires InPower\u2122 service tool)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Integrated digital electronic voltage regulator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Integrated digital electronic voltage regulator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "3-phase line-to-line sensing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "3-phase line-to-line sensing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Configurable torque matching",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Configurable torque matching",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fault current regulation under single or three phase fault conditions",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Fault current regulation under single or three phase fault conditions",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "time delay start and cooldown",
+      "value": null,
+      "value_max": null,
+      "value_text": "Time delay start and cooldown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Time delay start and cooldown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cycle cranking",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cycle cranking",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Cycle cranking",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "PCCNet interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "PCCNet interface",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "PCCNet interface",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable inputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "(2) Configurable inputs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "(2) Configurable inputs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable outputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "(2) Configurable outputs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "(2) Configurable outputs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "remote emergency stop",
+      "value": null,
+      "value_max": null,
+      "value_text": "Remote emergency stop",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Remote emergency stop",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "automatic transfer switch control",
+      "value": null,
+      "value_max": null,
+      "value_text": "Automatic transfer switch (ATS) control",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Automatic transfer switch (ATS) control",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "generator set exercise",
+      "value": null,
+      "value_max": null,
+      "value_text": "Generator set exercise, field adjustable",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Generator set exercise, field adjustable",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional auxiliary output relays",
+      "value": null,
+      "value_max": null,
+      "value_text": "Auxiliary output relays (2)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Auxiliary output relays (2)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional remote annunciator",
+      "value": null,
+      "value_max": null,
+      "value_text": "Remote annunciator with (3) configurable inputs and (4) configurable outputs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Remote annunciator with (3) configurable inputs and",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional PMG alternator excitation",
+      "value": null,
+      "value_max": null,
+      "value_text": "PMG alternator excitation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "PMG alternator excitation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional PowerCommand 500/550 remote monitoring and alarm notification",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand 500/550 for remote monitoring and alarm notification (accessory)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "PowerCommand 500/550 for remote monitoring and alarm notification (accessory)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional auxiliary configurable signal inputs and relay outputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "Auxiliary, configurable signal inputs (8) and configurable relay outputs (8)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Auxiliary, configurable signal inputs (8) and",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional AC output analog meters (bargraph)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Color-coded graphical display of 3-phase AC voltage, 3-phase current, frequency, kVa",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "AC output analog meters (bargraph)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional remote operator panel",
+      "value": null,
+      "value_max": null,
+      "value_text": "Remote operator panel",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Remote operator panel",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emergency standby power definition",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power to varying electrical load for the duration of power interruption of a reliable utility source. Emergency Standby Power (ESP) is in accordance with ISO 8528.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "Emergency Standby Power (ESP) is in accordance with ISO 8528.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime power definition",
+      "value": null,
+      "value_max": null,
+      "value_text": "Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "Ten percent overload capability is available in accordance with ISO 3046",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C open set dimensions dim A",
+      "value": 2482.0,
+      "value_max": null,
+      "value_text": "2482 mm (98 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 965 (38) 1321 (52) 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C open set dimensions dim B",
+      "value": 965.0,
+      "value_max": null,
+      "value_text": "965 mm (38 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 965 (38) 1321 (52) 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C open set dimensions dim C",
+      "value": 1321.0,
+      "value_max": null,
+      "value_text": "1321 mm (52 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 965 (38) 1321 (52) 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C open set wet weight",
+      "value": 1006.0,
+      "value_max": null,
+      "value_text": "1006 kg (2217 lbs)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 965 (38) 1321 (52) 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C weather protective enclosure dim B",
+      "value": 1016.0,
+      "value_max": null,
+      "value_text": "1016 mm (40 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 1016 (40) 1473 (58) 1087 (2396)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C weather protective enclosure dim C",
+      "value": 1473.0,
+      "value_max": null,
+      "value_text": "1473 mm (58 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 1016 (40) 1473 (58) 1087 (2396)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C weather protective enclosure wet weight",
+      "value": 1087.0,
+      "value_max": null,
+      "value_text": "1087 kg (2396 lbs)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 1016 (40) 1473 (58) 1087 (2396)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C sound attenuated enclosure level 1 dim A",
+      "value": 3016.0,
+      "value_max": null,
+      "value_text": "3016 mm (119 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 3016 (119) 1016 (40) 1473 (58) 1137 (2507)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C sound attenuated enclosure level 1 wet weight",
+      "value": 1137.0,
+      "value_max": null,
+      "value_text": "1137 kg (2507 lbs)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 3016 (119) 1016 (40) 1473 (58) 1137 (2507)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C sound attenuated enclosure level 2 dim A",
+      "value": 3456.0,
+      "value_max": null,
+      "value_text": "3456 mm (136 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 3456 (136) 1016 (40) 1473 (58) 1144 (2522)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "C60D6C sound attenuated enclosure level 2 wet weight",
+      "value": 1144.0,
+      "value_max": null,
+      "value_text": "1144 kg (2522 lbs)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 3456 (136) 1016 (40) 1473 (58) 1144 (2522)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standards compliance availability",
+      "value": null,
+      "value_max": null,
+      "value_text": "Codes or standards compliance may not be available with all model configurations \u2013 consult factory for availability.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "Codes or standards compliance may not be available with all model configurations \u2013 consult factory for availability.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Prototype Test Support (PTS) program",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cummins Power Generation products bearing the PTS symbol meet the prototype test requirements of NFPA 110 for Level 1 systems.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "meet the prototype test requirements of NFPA 110 for Level 1 systems.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "international building code certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "The generator set is certified to International Building Code (IBC) 2012.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "The generator set is certified to International Building Code (IBC) 2012.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "design and manufacturing quality",
+      "value": null,
+      "value_max": null,
+      "value_text": "Designed in facilities certified to ISO 9001 and manufactured in facilities certified to ISO 9001 or ISO 9002.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "This generator set is designed in facilities certified to ISO 9001 and manufactured in facilities certified to ISO 9001 or ISO 9002.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional UL 2200 listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Listed to UL 2200, Stationary Engine Generator Assemblies",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "The generator set is available Listed to UL 2200, Stationary Engine Generator Assemblies.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "CSA certification (low voltage models)",
+      "value": null,
+      "value_max": null,
+      "value_text": "CSA certified to product class 4215-01",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "All low voltage models are CSA certified to product class 4215-01.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine emissions certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Certified to U.S. EPA SI Stationary Emission Regulation 40 CFR, Part 60",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "Engine certified to U.S. EPA SI Stationary Emission Regulation 40 CFR, Part 60.",
+        "verified": false
+      }
+    }
+  ]
+}

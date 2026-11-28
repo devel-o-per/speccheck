@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate material is not stated; the candidates give winding and enclosure material only, not nameplate material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is a three-phase unit, which supports balanced loading on a three-phase supply, though balancing itself is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R341",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product finish is Munsell 7.0 GY 3.29/1.5 Bell Green; the coat count and synthetic enamel type are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R345",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product rated frequency is 60 Hz, which deviates from the required 50 Hz.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R346",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives capacity as 750 KVA only; no short-circuit breaking capacity in kA is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R348",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives capacity as 750 KVA only; no short-circuit breaking capacity in kA is stated for outgoings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R352",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has IP24 ingress rating only; no protection unit equivalent to SR-18G is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R354",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has IP24 ingress rating only; no incoming feeder relay protection is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R357",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled, which conflicts with the required self-cooled, no-blower design of air-type bus duct.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA Type 3R Heavy Duty Ventilated",
+      "product_unit": null,
+      "reason": "Product enclosure is NEMA Type 3R Heavy Duty Ventilated; sheet steel is not stated as the material.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R364",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has IP24 rating only; design to prevent rain water accumulation on top sheet is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R366",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Safe Break Bushings",
+      "product_unit": null,
+      "reason": "Product lists Safe Break Bushings, but wall frame and support plates are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R369",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Product conductor material is copper, not the required high conductivity aluminium alloy.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists delta primary and wye-N secondary connections, but bolted connections throughout the run are not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists delta primary and wye-N secondary connections, but flexible connections between bus sections and terminations are not stated.",
+      "judgement": "missing"
+    }
+  ]
+}

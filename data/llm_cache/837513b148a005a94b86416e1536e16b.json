@@ -1,0 +1,172 @@
+{
+  "matches": [
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product frequency is 60 Hz, but the requirement is a frequency tolerance, which no fact states.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding material is copper, but the number of windings is not stated in any fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Cooling is mineral oil cooled, but no MVA rating at ONAN cooling as a percentage is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is three-phase, but no short-circuit withstand time is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list a drain valve and oil level gauge, but no noise level or NEMA TR-1 reference is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is 65 \u00b0C, which does not meet the maximum of 40 degrees C for top oil rise.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding material is copper, but no current density value in A/mm2 is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Temperature rise and winding material are stated, but no winding temperature indicator is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Efficiency is stated only as 2016 DOE compliant, with no percentage at 75 deg C unity power factor and 75% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Efficiency is stated only as 2016 DOE compliant, with no percentage at 75 deg C unity power factor and 50% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Efficiency is stated only as 2016 DOE compliant, with no percentage at 75 deg C unity power factor and 25% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Efficiency is stated only as 2016 DOE compliant, with no percentage at 75 deg C 0.8 power factor and 100% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Efficiency is stated only as 2016 DOE compliant, with no percentage at 75 deg C 0.8 power factor and 75% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Efficiency is stated only as 2016 DOE compliant, with no percentage at 75 deg C 0.8 power factor and 50% load.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2016 DOE Compliant",
+      "product_unit": null,
+      "reason": "Efficiency is stated only as 2016 DOE compliant, with no percentage at 75 deg C 0.8 power factor and 25% load.",
+      "judgement": "unclear"
+    }
+  ]
+}

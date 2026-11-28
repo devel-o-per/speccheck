@@ -1,0 +1,618 @@
+{
+  "manufacturer": "Siemens",
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "rated voltage HV",
+      "value": null,
+      "value_max": null,
+      "value_text": "33kV/34.5kV/35kV",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "Selection of ordering data for Standard 33kV/34.5kV/35kV",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "frequency",
+      "value": null,
+      "value_max": null,
+      "value_text": "50/60 Hz",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "50/60 Hz or 70/170 35~38.5 0.4 3/- Yyn0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "insulation level HV (AC/LI)",
+      "value": null,
+      "value_max": null,
+      "value_text": "70/170",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "50/60 Hz or 70/170 35~38.5 0.4 3/- Yyn0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tapping of HV",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 5% | \u00b1 2x2.5%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "\u00b1 5% \u00b1 2x2.5%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "rated secondary voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "0.4",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "35~38.5 0.4 3/- Yyn0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "insulation level LV (AC/LI)",
+      "value": null,
+      "value_max": null,
+      "value_text": "3/-",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "35~38.5 0.4 3/- Yyn0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "vector group",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dyn11 | Yyn0 | Dyn5",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "Dyn11 Yyn0 Dyn5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "winding material",
+      "value": null,
+      "value_max": null,
+      "value_text": "Copper | Aluminum",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "Copper Aluminum",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "200 kVA no-load loss",
+      "value": 0.88,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "0.88 3.33 6 56",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "250 kVA no-load loss",
+      "value": 0.99,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "0.99 3.8 56 1.2",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "315 kVA no-load loss",
+      "value": 1.18,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "1.18 4.51 57 1.2",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "400 kVA no-load loss",
+      "value": 1.38,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "1.38 5.42 57 1.1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "500 kVA no-load loss",
+      "value": 1.62,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "1.62 6.65 6 58 1.1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "630 kVA no-load loss",
+      "value": 1.87,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "630 Copper Dyn11 1.87 7.65 58 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "800 kVA no-load loss",
+      "value": 2.16,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "800 50/60 Hz or 70/170 35~38.5 0.4 3/- Yyn0 2.16 9.11 60 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "1000 kVA no-load loss",
+      "value": 2.43,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "1000 Aluminum Dyn5 2.43 10.45 60 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "1250 kVA no-load loss",
+      "value": 2.84,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "1250 2.84 12.73 61 0.9",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "1600 kVA no-load loss",
+      "value": 3.15,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "1600 3.15 15.45 61 0.9",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "2000 kVA no-load loss",
+      "value": 3.83,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "2000 3.83 18.24 62 0.9",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "2500 kVA no-load loss",
+      "value": 4.46,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "2500 4.46 21.85 62 0.9",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "3150 kVA no-load loss",
+      "value": 5.62,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "3150 5.62 25.53 64 0.7",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "200 kVA on-load loss 120\u00baC",
+      "value": 3.33,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "200 0.88 3.33 56 1.2",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "3150 kVA on-load loss 120\u00baC",
+      "value": 25.53,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "3150 5.62 25.53 64 0.7",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "200 kVA short circuit impedance",
+      "value": 6.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "500 6.65 6 58 1.1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "3150 kVA short circuit impedance",
+      "value": 0.7,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "3150 5.62 25.53 64 0.7",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "200 kVA noise level (Lpa-1)",
+      "value": 56.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "dB",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "0.88 3.33 6 56 1.2",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "3150 kVA noise level (Lpa-1)",
+      "value": 64.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "dB",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "5.62 25.53 64 0.7",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "200 kVA no-load current",
+      "value": 1.2,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "200 0.88 3.33 56 1.2",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "3150 kVA no-load current",
+      "value": 0.7,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "3150 5.62 25.53 64 0.7",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "200 kVA weight copper",
+      "value": 2380.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "200 670\u00d7660 2380 1830\u00d71025\u00d71405 2500\u00d71800\u00d71800",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "3150 kVA weight copper",
+      "value": 8990.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "3150 1070\u00d71070 8990 2410\u00d71320\u00d72195 3100\u00d72000\u00d72500",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "200 kVA weight aluminum",
+      "value": 1920.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "200 670\u00d7660 1920 1840\u00d71065\u00d71365 2600\u00d71800\u00d71800",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "3150 kVA weight aluminum",
+      "value": 8810.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "3150 1070\u00d71070 8810 2620\u00d71345\u00d72395 3300\u00d72000\u00d72800",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "200 kVA outline dimension copper (L\u00d7W\u00d7H)",
+      "value": null,
+      "value_max": null,
+      "value_text": "1830\u00d71025\u00d71405",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "200 670\u00d7660 2380 1830\u00d71025\u00d71405 2500\u00d71800\u00d71800",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "200 kVA enclosure dimension IP20 copper (L\u00d7W\u00d7H)",
+      "value": null,
+      "value_max": null,
+      "value_text": "2500\u00d71800\u00d71800",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 8,
+        "quote": "200 670\u00d7660 2380 1830\u00d71025\u00d71405 2500\u00d71800\u00d71800",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure IP rating",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP20 (optional IP00)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "IP of enclosure \u2610 IP00 \u2610 IP20 \u2610 Other",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure material",
+      "value": null,
+      "value_max": null,
+      "value_text": "Painted steel | Stainless steel | Aluminum alloy",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "Material of enclosure \u2610 Painted steel \u2610 Stainless steel \u2610 Aluminum alloy",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure color",
+      "value": null,
+      "value_max": null,
+      "value_text": "RAL7032 | RAL7035 | Other",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "Color of enclosure \u2610 RAL7032 \u2610 RAL7035 \u2610 Other",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cooling method",
+      "value": null,
+      "value_max": null,
+      "value_text": "AN | AN/AF | AFWF",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "Cooling method \u2610 AN \u2610 AN/AF \u2610 AFWF",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tap changer",
+      "value": null,
+      "value_max": null,
+      "value_text": "Off-load | On-load",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "Tap changer \u2610 Off-load \u2610 On-load",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "installation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indoor | outdoor",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "Installation \u2610 Indoor \u2610 outdoor",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "altitude",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u22641000 m",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "Altitude \u2610 \u22641000 m \u2610 Other",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "incoming and outgoing connection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Top/Top | Bottom/Bottom | Side/Side",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "Incoming and outgoing connection \u2610 Top/Top \u2610 Bottom/Bottom \u2610 Side/Side",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional bus bar",
+      "value": null,
+      "value_max": null,
+      "value_text": "No | Yes",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "Bus bar \u2610 No \u2610 Yes",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "max/min ambient temperature",
+      "value": null,
+      "value_max": null,
+      "value_text": "40/-5\u00baC | 40/-25\u00baC",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "MAX./MIN. ambient temperature \u2610 40/-5\u00baC \u2610 40/-25\u00baC \u2610 Other",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "annual average temperature",
+      "value": null,
+      "value_max": null,
+      "value_text": "20\u00baC",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "Annual average temperature \u2610 20\u00baC \u2610 Other",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "monthly average of hottest month temperature",
+      "value": null,
+      "value_max": null,
+      "value_text": "30\u00baC",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 11,
+        "quote": "Monthly average, of the hottest month \u2610 30\u00baC \u2610 Other",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "exhaust pipe material standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "MS B Class IS 3589",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "MS B class IS 3589 of suitable diameter as per DG Set manufacturers requirements",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "chimney height",
+      "operator": "==",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "meteres",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "Chimey height 30 meteres as per Local pollution",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "exhaust pipe insulation thickness",
+      "operator": "==",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "The pipe will be insulated with 75mm thick rockwool slabs",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "rockwool insulation density",
+      "operator": "==",
+      "value": 96.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg/Cu. Meter",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "75mm thick rockwool slabs (96 kg/ Cu. Meter density)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "exhaust pipe conformance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS:3589",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "exhaust pipes conforming to IS:3589 with welding",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "sound/exhaust pipe diameter for 12 inch exhaust pipe wall thickness",
+      "operator": "==",
+      "value": 4.85,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "12\" dia. (300 mm NB), MS, 4.85 mm thick plate,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "exhaust pipe wall thickness for 18 inch exhaust pipe",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "18\" dia. (450 mm NB), MS, 5.0 mm thick plate ,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "silencer-to-atmosphere exhaust pipe insulation thickness",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "Supply of 50 mm thick glass wool/ mineral wool,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "silencer cladding mineral wool thickness",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "residential silencers with Mineral wool 50mm Thick,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "silencer cladding mineral wool density",
+      "operator": "==",
+      "value": 64.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg/cu. Mtr.",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "density 64kg/cu. Mtr., wire mesh and 24 gauge",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "number of SS flexible bellows",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "Supply and installation of SS Flexible Bellows, 18\"",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "flexible bellows size",
+      "operator": "==",
+      "value": 18.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "inch",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "SS Flexible Bellows, 18\" dia. (450 mm NB)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "support structure coating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "two coats of red-oxide primer and two coats of enamel paint",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "duly coated with two coats of red-oxide primer and two coats of enamel paint",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "aluminum cladding sheet gauge for silencer cladding",
+      "operator": "==",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "gauge",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 89,
+        "quote": "wire mesh and 24 gauge",
+        "verified": false
+      }
+    }
+  ]
+}

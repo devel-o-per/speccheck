@@ -1,0 +1,198 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "short-circuit test standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI/IEEE C57.12.00-2010 and C57.12.90-2010",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 9,
+        "quote": "Short-circuittestsshallbeinaccordancewithANSI/IEEEC57.12.00-2010andC57.12.90-2010.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "guarantee period after energization",
+      "operator": "<=",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 9,
+        "quote": "within12monthsafterbeingenergized",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "transport for transformers 300 kVA and smaller",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "shipped in an enclosed van",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 9,
+        "quote": "300kVAandsmallertransformersshallbeshippedinanenclosedvan.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "transport for transformers 500 kVA and larger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "shipped on flatbed or soft-sided carriers",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 9,
+        "quote": "Transformers500kVAandupshall beshippedonflatbedorsoft-sidedcarriers.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "overhead lifting accessibility for transformers 2,000 kVA and larger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "accessible for overhead lifting",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 9,
+        "quote": "2,000kVAandlargertransformersmustbeaccessibleforoverheadlifting.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "shipping pallets",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "individual nonreturnable wooden pallets suitable for forklift handling",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 9,
+        "quote": "Transformersshallbeshippedsecuredtoindividualnonreturnablewoodenpalletssuitableforhandlingwithaforklift.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "bidder certified design test copies per ANSI C57.12.00-2010 Table 18",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one certified copy of all design tests",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "OnecertifiedcopyofalldesigntestsascalledforinANSIC57.12.00-2010,Table18.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "number of phases",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "1|2|3",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "NumberofPhases Int(1) 1 1,2or3",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "kVA rating basis",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "nominal ONAN kVA",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "NominalONANkVAto1decimalpoint.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "primary voltage",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "12470GrdY/7200 (see ANSI C57.12.00-2006)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "PrimaryVoltage Char(47) 12470GrdY/7200 SeeANSIC57.12.00-2006.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "secondary voltage",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "240/120 (see ANSI C57.12.00-2006)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "SecondaryVoltage Char(28) 240/120 SeeANSIC57.12.00-2006.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "polarity",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "A (additive)|S (subtractive)|Null (3-phase)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 10,
+        "quote": "A(Additive),S(Subtractive),Null(3\u00d8).",
+        "verified": false
+      }
+    }
+  ]
+}

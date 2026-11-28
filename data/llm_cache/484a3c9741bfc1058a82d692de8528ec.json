@@ -1,0 +1,69 @@
+{
+  "matches": [
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        28,
+        29,
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "H.V. Fuse Bay-O-Net with Weak link, valve Bay-O-Net, CL fuse drip shield (dry well or internal)",
+      "product_unit": null,
+      "reason": "Default H.V. fuse includes a valve Bay-O-Net weak link, and optional fittings list various valves, but no pressure relief valve indicator is explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [
+        28,
+        29,
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "H.V. Fuse Bay-O-Net with Weak link, valve Bay-O-Net, CL fuse drip shield (dry well or internal)",
+      "product_unit": null,
+      "reason": "Product data mentions a valve Bay-O-Net and various valves, but does not state a pressure relief valve cap or pull ring.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [
+        0,
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Pad-Mounted Distribution Transformer",
+      "product_unit": null,
+      "reason": "Product data states the unit is a three-phase pad-mounted transformer built to IEEE and RUS standards, but does not state DOE efficiency compliance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEEE minimum",
+      "product_unit": null,
+      "reason": "Front panel is listed as IEEE minimum, but no NEMA TP-1-1996 efficiency levels are stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Removable stud wells, wells & inserts, integral load break bushings",
+      "product_unit": null,
+      "reason": "Only removable stud wells and load break bushings are listed as an option; no statement about load losses corrected to 85 degrees C.",
+      "judgement": "unclear"
+    }
+  ]
+}

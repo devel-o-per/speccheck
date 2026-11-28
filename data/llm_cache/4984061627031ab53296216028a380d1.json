@@ -1,0 +1,167 @@
+{
+  "matches": [
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts mention tank features but do not state any tank ground connectors; the only LV bushing and tank color text does not address grounding.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cabinet door facts mention a removable door with an easy lift handle, but nothing about a padlock provision or shackle hole size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts on dual voltage taps do not state any connection compartment depth.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tank facts do not state any radiator extension beyond the tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Pedestal base fact is a base style only and does not state any overhang dimension of the transformer base.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Primary voltage range and H.V. bushing options do not state the number of integrated primary load break switches.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The H.V. bushing option lists load break bushings but gives no continuous current rating; the value is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The H.V. bushing option lists load break bushings but gives no make-and-latch or momentary rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        37,
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a kVA decal is a default marking; the permanent switch position marking is not stated, and the optional decals are only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        8,
+        9,
+        39
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Dual voltage is available, and the taps/dual voltage cap wrench handle is standard, but the changeover switch location in the high voltage compartment is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        39,
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Dual voltage is available with a cap wrench handle as default; a lever or hook stick handle is only offered as an option, and a pointer handle is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Dual voltage is available, but no fact states high and low settings readable from 6 to 8 ft; only decal options are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Dual voltage is available, but no fact states the shipping position; the high position is not printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cabinet side facts describe hinged access only and do not state an automatic pressure relief device.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        29,
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard H.V. fuse is Bay-O-Net with drip shield; the valve Bay-O-Net is only listed as an optional fuse and as optional fittings, so presence is only offered as an option.",
+      "judgement": "unclear"
+    }
+  ]
+}

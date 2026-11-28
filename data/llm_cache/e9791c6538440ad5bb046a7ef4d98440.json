@@ -1,0 +1,292 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data is for a single genset (C2250 D5S); the requirement for one DG set is not explicitly stated, so this is only indirectly addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        33
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Standby rating is 2250 kVA, matching the required 2250 kVA.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a quantity of two DG sets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "standby",
+      "product_unit": null,
+      "reason": "Product is rated standby, not prime, so it does not match the prime engine rating basis.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        8,
+        20,
+        21,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists fuel tank, batteries, air cleaner, silencer and controller, but no full set of listed systems is stated; partial coverage only.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 415.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Output voltage is 415V at 50Hz, matching the 415 V alternator voltage.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Output frequency is 50 Hz, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        11,
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "separately excited, self-regulated; integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Alternator is separately excited and self-regulated, with an integrated digital voltage regulator; exciter partly described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        22,
+        65,
+        66
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 / IS 13018; IS/IEC 60034-1; IS 1460",
+      "product_unit": null,
+      "reason": "Product conforms to IS 13018 and IS/IEC 60034-1 and IS 1460 standards, which are Indian Standards.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product mentions a silencer only; no exhaust system piping to CPCB height is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        36
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "3 phase",
+      "product_unit": null,
+      "reason": "Output is 3 phase, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 415.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Output voltage is 415V, matching 415 volts.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Output frequency is 50Hz, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No statement on component design for satisfactory function under all operating conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No statement on manufacturing factory reputation or track record is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No overload capability percentage is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No guarantee period is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No defect repair or replacement warranty terms are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No statement on capacity after de-ration is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention an acoustic enclosure; only a silencer optimized to reduce noise is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 stroke",
+      "product_unit": null,
+      "reason": "Engine is 4 stroke, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "water cooled",
+      "product_unit": null,
+      "reason": "Engine is water cooled, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "RPM",
+      "reason": "Engine is rated at 1500 RPM, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "standby",
+      "product_unit": null,
+      "reason": "Product is rated standby, not prime, so it does not match the prime rating basis.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "0.8 (lag)",
+      "product_unit": null,
+      "reason": "Power factor is 0.8 lag, matching the requirement.",
+      "judgement": "complies"
+    }
+  ]
+}

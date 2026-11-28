@@ -1,0 +1,358 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "fuse holder type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "bayonet style fuse holder assemblies equipped with a valve to minimize oil spillage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "provided with a bayonet style fuseholder assemblies equipped with a valve to minimize oil spillage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "fuse holder removal",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "externally removable with a hotstick",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "Fuseholders shall be externally removable with a hotstick.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "oil-catching drain or drip plate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "oil-catching drain or drip plate on each fuseholder assembly",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "Each fuseholder assembly shall be provided with an oil-catching drain or drip plate.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "drip shield extension from tank",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": "approximately four inches",
+      "unit": "inches",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "The drip shield shall extend out from the transformer tank approximately four inches.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "fuse holder compatibility",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fully compatible with Cooper Bay-O-Net fuses",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "Fuseholder shall be fully compatible with Cooper Bay-O-Net fuses.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "fuse assembly contacts for 1000 kVA and larger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "silver plated contacts",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "Fuse assemblies for 1000 kVA and larger transformers shall have silver plated contacts.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "load sensing fusing for 750 kVA and smaller",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cooper Bay-O-Net dual sensing fuses in series with isolation links per table",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "Transformers 750 kVA and smaller shall be provided with Cooper Bay-O-Net dual sensing fuses in series with isolation links",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "load sensing fusing for 1000 kVA and larger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cooper High Ampere Overload Bay-O-Net fuses in series with Cooper ELSP current-limiting backup fuses per table",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "Transformers 1,000 kVA and larger shall be provided with Cooper High Ampere Overload Bay-O-Net fuses in series with Cooper ELSP current-limiting backup fuses",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "sound level for 75 kVA",
+      "operator": "<=",
+      "value": 48.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "0-50 48",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "sound level for 112.5 kVA",
+      "operator": "<=",
+      "value": 51.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "51-100 51",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "sound level for 150 kVA",
+      "operator": "<=",
+      "value": 55.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "101-300 55",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "sound level for 500 kVA",
+      "operator": "<=",
+      "value": 56.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "301-500 56",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "sound level for 750 kVA",
+      "operator": "<=",
+      "value": 57.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "750 57",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "sound level for 1000 kVA",
+      "operator": "<=",
+      "value": 58.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "1000 58",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "sound level for 1500 kVA",
+      "operator": "<=",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "1500 60",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "sound level for 2000 kVA",
+      "operator": "<=",
+      "value": 61.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "2000 61",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "sound level for 2500 kVA",
+      "operator": "<=",
+      "value": 62.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "2500 62",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "sound level measurement standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.90-2010",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "measured in accordance with ANSI C57.12.90-2010",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "nameplate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "corrosion-resistant nameplate conforming to ANSI C57.12.00-2010",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "A corrosion-resistant nameplate shall be provided which conforms to ANSI C57.12.00-2010.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "nameplate content",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "gallons of oil and total transformer weight with oil",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "the nameplate shall show gallons of oil and total transformer weight with oil.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "nameplate PCB statement",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Contains less than 1 ppm PCB at the time of manufacture",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "Contains less than 1 ppm PCB at the time of manufacture",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "nameplate barcode",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "barcoded in accordance with ANSI C57.12.35-2013",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "Nameplates shall be barcoded in accordance with ANSI C57.12.35-2013.",
+        "verified": false
+      }
+    }
+  ]
+}

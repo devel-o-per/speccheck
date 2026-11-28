@@ -1,0 +1,53 @@
+{
+  "matches": [
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Weak link, valve Bay-O-Net, CL fuse",
+      "product_unit": null,
+      "reason": "The product lists a 'Weak link, valve Bay-O-Net, CL fuse' only as an optional H.V. fuse, so the automatic pressure relief valve is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Weak link, valve Bay-O-Net, CL fuse",
+      "product_unit": null,
+      "reason": "The pressure relief valve indicator is not separately stated; the only related text is the optional 'valve Bay-O-Net' item under the H.V. fuse option, which is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Weak link, valve Bay-O-Net, CL fuse",
+      "product_unit": null,
+      "reason": "The cap and pull ring are not mentioned; the only related text is the optional 'valve Bay-O-Net' item under the H.V. fuse option, which is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [
+        0,
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Pad-Mounted Distribution Transformer; designed and manufactured in compliance with all applicable IEEE and RUS standards",
+      "product_unit": null,
+      "reason": "The product is a three-phase pad-mounted distribution transformer designed to IEEE and RUS standards, but no DOE efficiency compliance is stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "matches": [
+    {
+      "req_id": "R561",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts describe transformer winding construction and cooling options, not underground cable routing in conduit pipes; no fact addresses cable routing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R563",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a cooling method option list (AN, AN/AF, AFWF) is given; nothing about chase cutting methods, so the requirement is not addressed.",
+      "judgement": "missing"
+    }
+  ]
+}

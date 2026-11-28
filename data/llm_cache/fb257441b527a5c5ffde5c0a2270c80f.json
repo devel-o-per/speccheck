@@ -1,0 +1,181 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        36,
+        39
+      ],
+      "product_value": 16.0,
+      "product_value_max": null,
+      "product_value_text": "No. of phases 3 phase; No. of cylinders 16",
+      "product_unit": "cylinders",
+      "reason": "Product data gives 16 cylinders and 3 phases, but no number of DG sets is stated, so the count of 1 cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        36,
+        39
+      ],
+      "product_value": 16.0,
+      "product_value_max": null,
+      "product_value_text": "No. of phases 3 phase; No. of cylinders 16",
+      "product_unit": "cylinders",
+      "reason": "Product data gives 16 cylinders and 3 phases, but no number of DG sets is stated, so the count of 2 cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        8,
+        51,
+        52
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs free standing fuel tank; lubricating oil system 280/398 ltrs; coolant capacity 621 ltrs",
+      "product_unit": "ltrs",
+      "reason": "Fuel tank, lube oil and coolant capacities are listed, but no statement on capacity after de-ration per IS/BIS is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Standard Enclosure IP 23",
+      "product_unit": null,
+      "reason": "Standard enclosure is listed as IP 23, but the product data does not state an acoustic enclosure per CPCB norms.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        35,
+        44,
+        45,
+        53
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Power factor 0.8 (lag); fuel consumption 327/316 ltr/hr at 75% load; 436/426 ltr/hr at 100% load; combustion air 144 m3/min at 100% load",
+      "product_unit": null,
+      "reason": "Fuel consumption and combustion air figures at 75% and 100% load are given, but no 24-hour average load factor of 85% is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tank, lube oil and coolant capacities are given, but no manufacturer capacity certificate is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        62
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Rotor Dynamically balanced with grade 2.5",
+      "product_unit": null,
+      "reason": "Product data states the rotor is dynamically balanced with grade 2.5, which meets the flywheel balance requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        8,
+        9
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs free standing fuel tank",
+      "product_unit": "ltrs",
+      "reason": "A 990 litre free standing fuel tank is listed, but no daily service tank construction details (M.S. sheet, vents, drain, level gauge) are stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        8,
+        9
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs free standing fuel tank",
+      "product_unit": "ltrs",
+      "reason": "Fuel tank is free standing with 990 litre capacity, but the piping specification (M.S. piping, valves, flexible hose, pedestals) is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Twin fuel filters are not mentioned in the product data; only the fuel tank and fuel consumption figures are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Air Starter (optional)",
+      "product_unit": null,
+      "reason": "Only an optional air starter is listed; no starter voltage of 12 V or 24 V is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Air cleaner uses a replaceable paper element, but no lubricating oil filter information is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A PowerCommand PC 3.3 control panel with PCCNet and Modbus is listed, but no fuel control solenoid is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine speed of 1500 RPM is stated, but no fuel pump with speed adjustment is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Total wet weight and coolant capacity are given, but no sealing between radiator and canopy is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

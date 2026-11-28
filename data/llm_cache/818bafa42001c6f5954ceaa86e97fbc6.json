@@ -1,0 +1,72 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "fire point of less-flammable liquids",
+      "value": 300.0,
+      "value_max": null,
+      "value_text": "minimum fire point of 300 \u00b0C",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 5,
+        "quote": "minimum fire point of 300 \u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "recognized NRTL listings for less-flammable liquid-filled transformers",
+      "value": null,
+      "value_max": null,
+      "value_text": "Underwriters Laboratories (UL) | FM Global (FM)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 5,
+        "quote": "Two Nationally Recognized Testing Laboratories (NRTL); Underwriters Laboratories (UL) and FM Global (FM) currently",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "seismic qualification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Refer to Tab 1 for information on seismic qualification for this and other Eaton products.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 5,
+        "quote": "Refer to Tab 1 for information on seismic qualification for this and other Eaton products.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "outdoor installation in non-combustible building with no combustible materials stored",
+      "value": null,
+      "value_max": null,
+      "value_text": "If complies with either of the following listing requirements, may be installed adjacent to the building: Underwriters Laboratories | FM approvals",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 5,
+        "quote": "If complies with either of the following listing requirements, may be installed adjacent to the building.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "outdoor installation in combustible building or with combustible materials stored",
+      "value": null,
+      "value_max": null,
+      "value_text": "In accordance with NEC Article 450.27, oil-insulated transformers installed outdoors, i.e., space separation, fire barriers or water spray systems.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 5,
+        "quote": "In accordance with NEC Article 450.27, oil-insulated transformers installed outdoors",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "matches": [
+    {
+      "req_id": "R261",
+      "fact_ids": [
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "VPI epoxy impregnated insulation technology",
+      "product_unit": null,
+      "reason": "Alternator uses VPI epoxy impregnated insulation, but no copper wire insulation spec is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Multifunction meter with voltage, current, frequency, PF, kWh, kVA and RS-485 is not stated; only a bargraph option for the PC3.3 panel is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R266",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product control panel is PowerCommand PC 3.3, but no main breaker (4000 A EDO ACB) is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R267",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a bargraph option for the PC3.3 panel is listed; no rated current of 4000 A is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R268",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator is a brushless alternator and the product has 3 phases and 16 cylinders, but the number of poles is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R273",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control panel is PowerCommand PC 3.3 but failure-to-start lockout behaviour is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R275",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control panel is PowerCommand PC 3.3 but no on/off control switch with indicator is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R282",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "prototype tested: UL, CSA and CE compliant",
+      "product_unit": null,
+      "reason": "Product is stated as UL, CSA and CE compliant; no IEC 60439 temperature rise standard is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R286",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only compression ratio and exhaust temperature are given; no metering CT ratio is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R287",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Governor class A1 and alternator insulation class F are listed; no metering CT accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only lubricating oil, coolant and fuel tank capacities are stated; no control MCB breaking capacity is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Load factor is not stated; fuel consumption at 75% and 100% load and power factor 0.8 are given but do not state a load factor of 0.85.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R302",
+      "fact_ids": [
+        1,
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine is a Cummins QSK60 diesel, but the stated cycle (4 stroke) is not printed explicitly.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R303",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 / IS 13018",
+      "product_unit": null,
+      "reason": "Engine conforms to ISO 3046 / IS 13018; no BS 5514 standard is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R304",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 / IS 13018",
+      "product_unit": null,
+      "reason": "Engine conforms to ISO 3046 / IS 13018; no BS 649 standard is stated.",
+      "judgement": "deviates"
+    }
+  ]
+}

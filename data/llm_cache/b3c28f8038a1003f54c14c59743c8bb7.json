@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R342",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Paint is standard ANSI 61 with other colors only as options; no touch-up paint quantity is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R345",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a rated frequency of 50 Hz.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R348",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state an ultimate short-circuit breaking capacity of 50 kA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers silver-plated copper or tin-plated aluminum bus, not sheet steel bus enclosure material as specified.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Seismic testing fact does not address bolted bus connections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Seismic testing fact does not address flexible connections between bus sections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Seismic testing fact does not address connection hardware material or corrosion resistance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit test duration does not address insulator mounting plate design for cantilever loading.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R385",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus material options do not state furnishing of bi-metallic connectors.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R390",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Paint is ANSI 61 standard finish, but no hardware material or weather-resistant hardware finish is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R393",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No nameplate material information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R395",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard paint is ANSI 61, but the primer and two-coat synthetic enamel system is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R396",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard paint is ANSI 61, but no touch-up paint quantity for site is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R402",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product voltage and ampacity ratings do not state a maximum site ambient temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R407",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rigid frame construction isolating bus and breaker assemblies from enclosure does not explicitly state a continuous dead-front line-up of free-standing vertical cubicles.",
+      "judgement": "unclear"
+    }
+  ]
+}

@@ -223,3 +223,89 @@ def test_text_read_deviation_counts_when_ai_agrees_on_same_quantity():
     assert out.verdict == "deviates" and out.gate.passed, out
     out = _decide(r, m(judgement="unclear"), [f], pages("iitk"), pages("cws"))
     assert out.verdict == "needs_review"                     # AI unsure -> a person confirms
+
+
+# --- Sat Nov 28 night: H01/H02 (now dev P11/P12) ------------------------------------------
+from speccheck.s1_compliance import _second_look, _MatchPlan  # noqa: E402
+from speccheck.schemas import SubmittalExtraction  # noqa: E402
+
+COL = D / "specs/spec_transformer_us_columbus.pdf"
+ERMCO = D / "submittals/ds_transformer_ermco_padmount.pdf"
+need_h = pytest.mark.skipif(not (COL.exists() and ERMCO.exists()), reason="P11/P12 PDFs missing")
+RANGE_Q = "Ratings available are 30 through 3000 kVA with primary voltages 2.4 through 35 kV (150 kV BIL) and"
+
+
+@need_h
+def test_offered_range_below_limit_is_not_a_deviation():
+    """P12-03: spec '14,400 V Delta and below' (<=), ERMCO 'primary voltages 2.4 through 35 kV' -> complies."""
+    sp, ep = read_pdf(COL), read_pdf(ERMCO)
+    r = Requirement(req_id="R6", parameter="primary voltage", operator="<=", value=14400, unit="V",
+                    citation={"doc_id": COL.name, "page": 1, "quote": "with primary voltages of 14,400 V Delta and below"})
+    f = ProductFact(parameter="primary voltage range", value=2.4, value_max=35, unit="kV",
+                    citation={"doc_id": ERMCO.name, "page": 3, "quote": RANGE_Q})
+    out = _decide(r, m(product_value=35, product_unit="kV", judgement="deviates"), [f], sp, ep)
+    assert out.verdict != "deviates", out           # the old false alarm
+    out = _decide(r, m(product_value=2.4, product_value_max=35, product_unit="kV"), [f], sp, ep)
+    assert out.verdict == "complies" and out.gate.passed, out
+
+
+@need_h
+def test_list_of_ratings_inside_offered_range():
+    """P12-05: 'kVA ratings 75 ... 2500' vs '30 through 3000 kVA' -> complies (confirm on order)."""
+    sp, ep = read_pdf(COL), read_pdf(ERMCO)
+    q = "Standard continuous kVA ratings shall be 75, 150, 300, 500, 750, 1000, 1500, 2000, and 2500."
+    r = Requirement(req_id="R15", parameter="standard continuous kVA ratings", operator="one_of",
+                    value_text="75|150|300|500|750|1000|1500|2000|2500", unit="kVA",
+                    citation={"doc_id": COL.name, "page": 1, "quote": q})
+    f = ProductFact(parameter="kVA rating range", value=30, value_max=3000, unit="kVA",
+                    citation={"doc_id": ERMCO.name, "page": 3, "quote": "Ratings available are 30 through 3000 kVA"})
+    out = _decide(r, m(judgement="unclear"), [f], sp, ep)
+    assert out.verdict == "complies" and out.gate.passed, out
+
+
+def test_optional_evidence_needs_the_requirements_name():
+    """P11-12: 'nameplate material: stainless' must not match 'optional stainless steel TANK construction'."""
+    plate = req("snopud", 5, TAPS, "nameplate material", "==", text="300-series stainless steel")
+    tank = ProductFact(parameter="optional stainless steel tank and cabinet construction", value_text="stainless steel",
+                       citation={"doc_id": "x", "page": 1, "quote": "Stainless steel tank and cabinet construction."})
+    assert _optional_evidence(plate, [tank]) is None
+
+
+class SecondLookLLM:
+    def __init__(self):
+        self.prompts = []
+
+    def extract(self, prompt, schema):
+        self.prompts.append(prompt)
+        return _MatchPlan(matches=[_Match(req_id="R20", fact_ids=[1], reason="Radial & loop feed arrangements.",
+                                          judgement="complies")])
+
+
+def test_second_look_asks_only_about_missing_with_candidates():
+    loop = Requirement(req_id="R20", parameter="loop feed design", operator="present", value_text="loop-feed",
+                       citation={"doc_id": "s", "page": 2, "quote": "Transformers shall all be of a loop feed design."})
+    eff = Requirement(req_id="R64", parameter="NEMA TP-1 efficiency", operator="present",
+                      citation={"doc_id": "s", "page": 8, "quote": "q"})
+    facts = [ProductFact(parameter="frequency", value=60, unit="Hz", citation={"doc_id": "d", "page": 1, "quote": "60 Hz operation."}),
+             ProductFact(parameter="feed arrangement", value_text="radial & loop feed",
+                         citation={"doc_id": "d", "page": 1, "quote": "Radial & loop feed arrangements."})]
+    spec = SpecExtraction(equipment_type="transformer", spec_style="US", requirements=[loop, eff])
+    sub = SubmittalExtraction(manufacturer="Prolec GE", equipment_type="transformer", facts=facts)
+    first = {"R20": _Match(req_id="R20", fact_ids=[], reason="none", judgement="missing"),
+             "R64": _Match(req_id="R64", fact_ids=[], reason="none", judgement="missing")}
+    llm = SecondLookLLM()
+    out = _second_look(llm, spec, sub, first)
+    assert out["R20"].judgement == "complies" and out["R20"].fact_ids == [1]
+    assert out["R64"].judgement == "missing"                     # no candidate facts -> not asked
+    assert "loop feed design" in llm.prompts[0] and "NEMA TP-1" not in llm.prompts[0]
+
+
+
+def test_capability_fact_found_among_all_facts():
+    """P12-03 kind: the offered-range fact must count even when the AI linked only another fact."""
+    from speccheck.s1_compliance import _capability_fact
+    rng = ProductFact(parameter="primary voltage range", value=2.4, value_max=35, unit="kV",
+                      citation={"doc_id": "d", "page": 3, "quote": RANGE_Q})
+    other = ProductFact(parameter="BIL", value=150, unit="kV", citation={"doc_id": "d", "page": 3, "quote": "150 kV BIL"})
+    assert _capability_fact([other, rng], "voltage_v") is rng
+    assert _capability_fact([other], "voltage_v") is None

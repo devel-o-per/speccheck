@@ -1,0 +1,722 @@
+{
+  "manufacturer": "Eaton",
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "product series",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cooper Power series VFI transformer",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Eaton\u2019s Cooper Power series VFI transformer combines a conventional distribution transformer",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "breaker type",
+      "value": null,
+      "value_max": null,
+      "value_text": "three-phase VFI breaker with independent single-phase initiation, mechanically gang-tripped",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "The three-phase VFI breaker has independent single-phase initiation, but is three-phase mechanically gang-tripped.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tri-phase control trip settings",
+      "value": null,
+      "value_max": null,
+      "value_text": "over 100 minimum trip settings and an assortment of time-current curves",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "The tri-phase control offers over 100 minimum trip settings and an assortment of time-current curves.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard trip",
+      "value": null,
+      "value_max": null,
+      "value_text": "instantaneous trip",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "With standard instantaneous trip, optional ground trip and minimum response characteristics",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional ground trip",
+      "value": null,
+      "value_max": null,
+      "value_text": "ground trip",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "With standard instantaneous trip, optional ground trip and minimum response characteristics",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional SCADA accessory",
+      "value": null,
+      "value_max": null,
+      "value_text": "minimum trip multiplier, inrush restraint, ground trip block during inrush restraint, and local phase and ground trip targets and remote trip capabilities",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "The optional SCADA accessory can provide minimum trip multiplier, inrush restraint, ground trip block during inrush restraint",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional relay",
+      "value": null,
+      "value_max": null,
+      "value_text": "may be installed in lieu of the tri-phase control",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "An optional relay may be installed in lieu of the tri-phase control",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional visible break",
+      "value": null,
+      "value_max": null,
+      "value_text": "sealed visible break window and switch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "A sealed visible break window and Switch is an option that can be installed to provide visible break.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI maximum design voltage 15 kV class",
+      "value": 15.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Maximum design voltage, kV 15.5 15.5 27.0 38.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI maximum design voltage 25 kV class",
+      "value": 27.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Maximum design voltage, kV 15.5 15.5 27.0 38.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI maximum design voltage 35 kV class",
+      "value": 38.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Maximum design voltage, kV 15.5 15.5 27.0 38.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI BIL 15 kV class",
+      "value": 95.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "BIL, kV 95 95 125 150",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI BIL 25 kV class",
+      "value": 125.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "BIL, kV 95 95 125 150",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI BIL 35 kV class",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "BIL, kV 95 95 125 150",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI 1-minute withstand voltage (60 Hz) 15 kV class",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "1-minute withstand voltage (60 Hz), kV 35 35 60 70",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI 1-minute withstand voltage (60 Hz) 25 kV class",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "1-minute withstand voltage (60 Hz), kV 35 35 60 70",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI 1-minute withstand voltage (60 Hz) 35 kV class",
+      "value": 70.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "1-minute withstand voltage (60 Hz), kV 35 35 60 70",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI momentary current 10 cycles (sym.) 15 kV class",
+      "value": 12.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Momentary current, 10 cycles (sym.), kA 12.5 16.0 12.5 12.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI momentary current 10 cycles (sym.) 15 kV class alternate rating",
+      "value": 16.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Momentary current, 10 cycles (sym.), kA 12.5 16.0 12.5 12.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI momentary current 10 cycles (sym.) 25 kV class",
+      "value": 12.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Momentary current, 10 cycles (sym.), kA 12.5 16.0 12.5 12.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI momentary current 10 cycles (sym.) 35 kV class",
+      "value": 12.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Momentary current, 10 cycles (sym.), kA 12.5 16.0 12.5 12.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI continuous current (max.) all classes",
+      "value": 600.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Continuous current, (max.), A 600 600 600 600",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI interrupting current (sym./asym.) 15 kV class",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.5/20.0",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Interrupting current 12.5/20.0 16/25.8 12.5/20.0 12.5/20.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI interrupting current (sym./asym.) 15 kV class alternate rating",
+      "value": null,
+      "value_max": null,
+      "value_text": "16/25.8",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Interrupting current 12.5/20.0 16/25.8 12.5/20.0 12.5/20.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI interrupting current (sym./asym.) 25 kV class",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.5/20.0",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Interrupting current 12.5/20.0 16/25.8 12.5/20.0 12.5/20.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI interrupting current (sym./asym.) 35 kV class",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.5/20.0",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Interrupting current 12.5/20.0 16/25.8 12.5/20.0 12.5/20.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI making current (sym.) 15 kV class",
+      "value": 12.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Making current (sym.), kA 12.5 16.0 12.5 12.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI making current (sym.) 15 kV class alternate rating",
+      "value": 16.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Making current (sym.), kA 12.5 16.0 12.5 12.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI making current (sym.) 25 kV class",
+      "value": 12.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Making current (sym.), kA 12.5 16.0 12.5 12.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI making current (sym.) 35 kV class",
+      "value": 12.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Making current (sym.), kA 12.5 16.0 12.5 12.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI cable charging interrupting current 15 kV class",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Cable charging interrupting 10.0 10.0 25.0 40.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI cable charging interrupting current 25 kV class",
+      "value": 25.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Cable charging interrupting 10.0 10.0 25.0 40.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "VFI cable charging interrupting current 35 kV class",
+      "value": 40.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Cable charging interrupting 10.0 10.0 25.0 40.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load-break switch continuous current (max.) all classes",
+      "value": 600.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Load-break Continuous current, (max.), A 600 600 600 600",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load-break switch load switching all classes",
+      "value": 600.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Load switching, A 600 600 600 600",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load-break switch fault making (sym./asym.) 15 kV class",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.5/20.0",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Fault making (sym./asym.), kA 12.5/20.0 16/25.8 12.5/20.0 12.5/20.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load-break switch fault making (sym./asym.) 15 kV class alternate rating",
+      "value": null,
+      "value_max": null,
+      "value_text": "16/25.8",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 9,
+        "quote": "Fault making (sym./asym.), kA 12.5/20.0 16/25.8 12.5/20.0 12.5/20.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "two-position switch phase to phase rated voltage options",
+      "value": null,
+      "value_max": null,
+      "value_text": "15.5 | 27.6 | 8 | 46",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Phase to phase kV 15.5 27.6 8 46",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "two-position switch phase to ground rated voltage options",
+      "value": null,
+      "value_max": null,
+      "value_text": "8.9 | 15.6 | 21.9 | 26.5",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Phase to ground kV 8.9 15.6 21.9 26.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "two-position switch impulse withstand voltage (1.2/50 \u00b5s)",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Impulse withstand voltage (1.2/50 \u00b5s) kV 200 200 200 200",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "two-position switch power frequency withstand (1 minute)",
+      "value": 70.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Power frequency withstand (1 minute) kV 70 70 70 70",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "two-position switch continuous current",
+      "value": null,
+      "value_max": null,
+      "value_text": "550 | 400 | 300 | 65",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Continuous current A 550 400 300 65",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "two-position switch switching current",
+      "value": null,
+      "value_max": null,
+      "value_text": "550 | 400 | 300 | 65",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Switching current A 550 400 300 65",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "two-position switch fault withstand current (momentary) 10 cycle sym.",
+      "value": null,
+      "value_max": null,
+      "value_text": "12 | 12 | 12 | 12",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Fault withstand current (momentary)\u201410 cycle sym. kA 12 12 12 12",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "two-position switch fault withstand current 1 second sym. rms",
+      "value": null,
+      "value_max": null,
+      "value_text": "8 | 8 | 8 | 8",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "1 second sym. rms kA 8 8 8 8",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "two-position switch fault close and latch 15 cycle sym.",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Fault close and latch\u201415 cycle sym. kA 12 \u2014 \u2014 \u2014",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three- and four-position switch phase to phase rated voltage options",
+      "value": null,
+      "value_max": null,
+      "value_text": "15.5 | 27.8 | 38",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Phase to phase kV 15.5 27.8 38",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three- and four-position switch phase to ground rated voltage options",
+      "value": null,
+      "value_max": null,
+      "value_text": "9 | 17.2 | 21.9",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Phase to ground kV 9 17.2 21.9",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three- and four-position switch impulse withstand voltage (1.2/50 \u00b5s)",
+      "value": null,
+      "value_max": null,
+      "value_text": "95 | 125 | 150",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Impulse withstand voltage (1.2/50 \u00b5s) kV 95 125 150",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three- and four-position switch power frequency withstand (1 minute)",
+      "value": null,
+      "value_max": null,
+      "value_text": "35 | 60 | 70",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Power frequency withstand (1 minute) kV 35 60 70",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three- and four-position switch continuous current",
+      "value": null,
+      "value_max": null,
+      "value_text": "630 | 300 | 200",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Continuous current A 630 300 200",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three- and four-position switch switching current",
+      "value": null,
+      "value_max": null,
+      "value_text": "630 | 300 | 200",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Switching current A 630 300 200",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three- and four-position switch fault withstand current (momentary) 10 cycle sym.",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.5 | 12.5 | 12.5",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Fault withstand current (momentary)\u201410 cycle sym. kA 12.5 12.5 12.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three- and four-position switch fault withstand current 1 second sym. rms",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.5 | 12.5 | 12.5",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "1 second sym. rms kA 12.5 12.5 12.5",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three- and four-position switch fault close and latch 10 cycle sym.",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.5 | 12.5 | 12.5",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 10,
+        "quote": "Fault close and latch\u201410 cycle sym. kA 12.5 12.5 12.5",
+        "verified": false
+      }
+    }
+  ]
+}

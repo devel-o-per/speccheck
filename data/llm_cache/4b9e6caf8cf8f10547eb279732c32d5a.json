@@ -1,0 +1,54 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "chase cutting method",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "power operated machines only; no manual hammer & chisel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 121,
+        "quote": "shall be done with power operated machines only. No chase shall be allowed to be cut manually",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "inspection and witness of acceptance and routine tests at manufacturer's works",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Institute reserves the right to inspect at manufacturer's works",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 121,
+        "quote": "the Institute reserves the right to inspect the same at the manufacturer\u201fs works",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "drawings submission",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "G.A and schematic drawings of MV switchgear with make and ratings",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 121,
+        "quote": "G.A and schematic drawings of MV switchgear/distribution /conduit layout/wiring",
+        "verified": false
+      }
+    }
+  ]
+}

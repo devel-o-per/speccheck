@@ -1,0 +1,406 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "terminals brought out through top cover to detachable cable end box with disconnect link",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Terminals for cable connection shall be brought out through top cover to a detachable cable end box with disconnect link.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "cable end box type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "self supporting, weather proof, air filled type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Cable end box shall be self supporting, weather proof, air filled type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "cable end box removable gland plate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Cable end box shall be furnished complete with removable gland plate, double compression brass glands and necessary hardware.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "double compression brass glands",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "double compression brass glands and necessary hardware.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "11 kV side termination bushings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "top cover mounted outdoor type bushings",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Termination for 11 kV side connections shall be brought through top cover mounted outdoor type bushings.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "marshalling box enclosure",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IPW55",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "A sheet steel, weather proof, IPW55 marshalling box shall be provided for the transformer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "marshalling box material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sheet steel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "A sheet steel, weather proof, IPW55 marshalling box shall be provided for the transformer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "marshalling box cubicle lamp with door switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "The marshalling box shall be provided with cubicle lamp with door switch, space heater with thermostat and removable cable gland plate.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "marshalling box space heater with thermostat",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "space heater with thermostat and removable cable gland plate.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "marshalling box removable cable gland plate",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "space heater with thermostat and removable cable gland plate.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "terminal blocks for owner cable connection located in marshalling box",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "All terminal blocks for owner\u201fs cable connection shall be located in this box.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "terminal block size",
+      "operator": "==",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm\u00b2",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Terminal blocks shall be ELMEX 10mm\u00b2 or approved equal.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "spare terminals",
+      "operator": ">=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "10% spare terminals shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "minimum copper wire size for wiring",
+      "operator": ">=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm\u00b2",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "minimum wire size shall be 2.5mm\u00b2 copper",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "grounding pads",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Two grounding pads, located on the opposite sides of the tank, shall be provided for connection to station ground mat.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "grounding pad tapped holes",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Grounding pad shall have clean buffed surface with two tapped holes, M10 GI bolts and spring washers",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "ground terminals on marshalling box",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Ground terminals shall be also provided on marshalling box to ensure its effective earthing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "neutral bushing current transformer",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cast resin type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "The current transformer shall be cast resin type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "CT secondary terminals provision for shorting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "The terminals for C.T secondary leads shall have provision for shorting.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "CT secondary leads polarity marking",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "as per IS",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "The secondary leads of C.T shall have polarity marking as per IS.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "external paint finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "two coats of battle ship gray (IS shade # 632) synthetic enamel paint",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "The transformer shall be finished with two coats of battle ship gray (IS shade # 632) synthetic enamel paint.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "touch up paint furnished",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "Sufficient quantity of touch up paint shall be furnished for application after installation at site.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "internal surfaces paint",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "heat resistant insulating varnish",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "The internal surfaces in contact with insulating oil shall be painted with heat resistant insulating varnish",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "paint resistance to tropical heat, rain",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "The paints shall be carefully selected to withstand tropical heat, rain etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "guaranteed loss figures",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "guaranteed under penalty",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "The loss figures quoted shall be guaranteed under penalty.",
+        "verified": false
+      }
+    }
+  ]
+}

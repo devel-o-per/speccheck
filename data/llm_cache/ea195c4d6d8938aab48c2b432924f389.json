@@ -1,0 +1,175 @@
+{
+  "matches": [
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        15,
+        46,
+        85
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Low fuel level warning or shutdown",
+      "product_unit": null,
+      "reason": "Day tank connections are not addressed; only optional fuel tank types and a low fuel level warning appear, with no fill, vent, drain or fuel line details.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives low coolant level and low fuel level warnings but no low level warning alarm setpoint of 50 %.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give battery capacity and alternator output but do not state the battery type as lead acid.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts describe battery capacity, charging alternator and monitoring but do not state automatic switching between float and equalize modes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts do not describe battery charger rectifiers, meters, fuses or 115 VAC input; only a battery charger option is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        79
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "High, low and weak battery voltage warning",
+      "product_unit": null,
+      "reason": "Only a warning for high/low/weak battery voltage is listed, which partly covers the battery charger alarm contacts; charger failure is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [
+        0,
+        1,
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "60 kW / 75 kVA standby",
+      "product_unit": null,
+      "reason": "Standby ratings of 60 kW and 75 kVA at 60 Hz are given, and standby temperature rise of 120 \u00b0C; NEMA MG 1 and published curves basis is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        63
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "13,000 feet (5,000 meters)",
+      "product_unit": null,
+      "reason": "Product is rated to altitudes of 13,000 feet (5,000 meters); no statement on special or maximum ratings, so it is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no instantaneous voltage dip at full load value; only voltage regulation and harmonic distortion are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists 2x12 volt parallel starting and ambient operating ranges but does not address parallel operation with future units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H per NEMA MG1-1.65",
+      "product_unit": null,
+      "reason": "Class H insulation is stated, but 100 percent epoxy impregnation and overcoat is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R76",
+      "fact_ids": [
+        99
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Product uses an integrated digital electronic voltage regulator; it does not state SCR type.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives voltage regulation and harmonics but no kVA load sharing unbalance value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [
+        99
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Product uses an integrated digital voltage regulator, but mounting and volts-per-hertz type are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        92,
+        116
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Line-to-line and Line-to-neutral AC volts",
+      "product_unit": null,
+      "reason": "Product data lists line-to-line and line-to-neutral AC volts and optional bargraph AC meters, which partly address the AC voltmeter; no phase selector switch is stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

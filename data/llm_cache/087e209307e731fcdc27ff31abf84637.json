@@ -1,0 +1,269 @@
+{
+  "matches": [
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention an earthing conductor or copper earthing strip.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a reference barometric pressure for RIC engine rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a reference air temperature for RIC engine rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a reference relative humidity for RIC engine rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R180",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a reference cooling air temperature for alternator rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R181",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a reference coolant temperature at cooler inlet.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a reference altitude for alternator rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a reference ambient temperature for switchgear ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R184",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a reference relative humidity for switchgear ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a nominal ambient temperature for unknown site conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a nominal relative humidity for unknown site conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R187",
+      "fact_ids": [
+        36,
+        34
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "power factor",
+      "reason": "Product rating is stated in kVA with prime rating; no statement that the power rating basis is kilowatts at 0.8 PF lagging.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R188",
+      "fact_ids": [
+        36
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "power factor",
+      "reason": "Product power factor is stated as 0.8 lagging, which matches the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R189",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is rated prime only; no continuous power (COP) rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R190",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2000-2250 kVA Prime",
+      "product_unit": null,
+      "reason": "Product is rated Prime power; the facts state the prime rating but not the PRP definition.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R191",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a limited-time running power rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R192",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state additional engine power for governing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R193",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a starting temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R194",
+      "fact_ids": [
+        45,
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "331/321 ltr/hr (75% load); 441/430 ltr/hr (100% load)",
+      "product_unit": null,
+      "reason": "Fuel consumption at 75% and 100% load is stated, but no lubricating oil consumption or lower calorific value is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R195",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give fuel tank capacity but no running hours without replenishment.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R196",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not reference CPWD General Specifications for DG Set Works.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R197",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not reference CPWD General Specifications for Electrical Works Part-IV.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R198",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention CPCB emission norms; only UL, CSA and CE compliance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Product prime rating is stated as 2250 kVA.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R200",
+      "fact_ids": [
+        34,
+        36
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Product facts state 2250 kVA prime rating but no kW output at 0.8 PF is printed.",
+      "judgement": "unclear"
+    }
+  ]
+}

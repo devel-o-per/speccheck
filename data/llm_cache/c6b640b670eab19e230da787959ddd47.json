@@ -1,0 +1,406 @@
+{
+  "equipment_type": "switchboard",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "number of DG sets",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "SWITCHBOARD: AUTO SYNC, AUTO LOAD SHARING PANEL SUITABLE FOR 2X2250KVA DG SETS",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "sheet material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "CRCA Sheet, Load Bearing Member",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "CRCA Sheet, Load Bearing Member",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "sheet thickness",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Sheet Material & thickness 2.0mm, Doors & Cover 1.6mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "door and cover thickness",
+      "operator": "==",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Doors & Cover 1.6mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "horizontal and vertical bus-bar material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Alu.TPN",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Horizontal & Vertical Bus -Bar Alu.TPN",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "paint shade",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "RAL 7035",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Paint shade 7 Thickness RAL 7035 (50 micron (Min)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "paint thickness",
+      "operator": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "micron",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "RAL 7035 (50 micron (Min)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "partial type test standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 60439",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Partially type tested IEC 60439",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "weight",
+      "operator": "<=",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Kg",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Weight in KG (Approx.) 1500Kg.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "installation type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indoor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Cosntruction of Panel Type Indoor IP 52",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "enclosure protection rating",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP 52",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Cosntruction of Panel Type Indoor IP 52",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "dg incomer breaker rating",
+      "operator": "==",
+      "value": 4000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "4000A 65KA FP EDO ACB with O/L,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "dg incomer breaker short-circuit rating",
+      "operator": "==",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "4000A 65KA FP EDO ACB with O/L,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "dg incomer protection release",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "ABB- PR121",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Protection Release ABB- PR121 Reputed 1 No",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "metering CT ratio",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "4000/5A",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "4000/5A Metering CT 15V A,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "metering CT accuracy class",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Accuracy CL-1.0 Saviour/Matrix/Reputed 3 No",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "control MCB breaking capacity",
+      "operator": "==",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Control MCB 10 KA C Type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "cranking relay rating",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "24 V DC, 16A",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Cranking Relay, 2C/ O, 24 V DC, 16A",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "hooter type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Electronic Type, 24V DC",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Hooter, 96Sq.mm., Electronic Type, 24V DC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "battery charger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Automatic Battery chrage Trickle boost Single Phase IP 230 V AC, 18A OP 24 V DC with DC Ammeter , DC Voltmeter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 87,
+        "quote": "Automatic Battery chrage Trickle",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "emergency stop push button type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stayput Type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Emergency Stop Push Button (Stayput Type)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "annunciator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "4W Annunciator with T/A /R Push Button with Hooter contact, 24V DC",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 87,
+        "quote": "4W Annunciator with T/A /R Push Button with Hooter contact, 24V DC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "on delay timer range",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 10.0,
+      "value_text": null,
+      "unit": "Min",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 87,
+        "quote": "On Delay Timer, 0-10 Min. 24 V DC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "bus coupler breaker rating",
+      "operator": "==",
+      "value": 4000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 87,
+        "quote": "4000A 65KA FP EDO ACB with O/L,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "voltage monitoring relay rating",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V AC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 87,
+        "quote": "Voltage Monitoring Relay, 415 V AC Omron 1 No",
+        "verified": false
+      }
+    }
+  ]
+}

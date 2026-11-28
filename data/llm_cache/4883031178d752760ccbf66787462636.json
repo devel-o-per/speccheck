@@ -1,0 +1,422 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 13118",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 45,
+        "quote": "11 kV switch gear and control gear Indian standards include IS 13118,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 12729",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 45,
+        "quote": "IS 12729 IEC 62271-100, as amended up to date",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 62271-100",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 45,
+        "quote": "IS 12729 IEC 62271-100, as amended up to date",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 13947 : 1993 Part I - General; Part 2 - Circuit Breakers; Part 3 - Switch Fuse Units; Part 4 - Contactors and Motor Starters; Part 5 - Control Circuit Devices",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 45,
+        "quote": "Low voltage Switchgear and Control gear specifications IS 13947 : 1993",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 8623 : 1993",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 45,
+        "quote": "Low voltage Switchgear and Controlgear assemblies IS 8623 : 1993",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "switch fuse unit standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 13947 : 1993",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Switch fuse units, incorporated in switchboards wherever required shall conform in all",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "switch fuse unit rated voltage",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": "415 Volts 3 Phase 50 HZ AC supply",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "suitable for 415 Volts 3 Phase 50 HZ AC supply",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "switch fuse unit utilization category",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "AC-23 A",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "shall be suitable for AC - 23 A duty.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "switch fuse unit poles",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "double break per phase to isolate fuse links when switch is in OFF position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Units shall have double break per phase in order to isolate fuse links when the switch is",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "switch fuse unit live parts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "shrouded to prevent accidental contact",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "All live parts inside the switch fuse units shall be shrouded to prevent any accidental contact.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "integral cable sockets for units above 100 A",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "integral cable sockets",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "All units above 100 A shall be provided with integral cable sockets.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "switch unit door interlock",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "interlock preventing panel door opening unless switch is in OFF position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "the door of the switchboard panel shall not open unless the switch is in OFF position.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "padlocking provision",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "padlocking the switch in OFF position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Provision for padlocking the switch in OFF position shall also be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "switch fuse unit routine and type tests",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "routine and type tests as per IS 13947: 1993 conducted at works with test certificates furnished",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Routine and type tests as per IS 13947: 1993 shall be conducted at works and test certificates",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "MCCB standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 13947 : 1993",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "shall conform to IS 13947 : 1993 in all respects.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "MCCB rated voltage single phase",
+      "operator": "==",
+      "value": 240.0,
+      "value_max": null,
+      "value_text": "single phase 240 Volts",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "MCCBs shall be suitable either for single phase 240 Volts or 3 Phase 415 Volts AC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "MCCB rated voltage three phase",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": "3 Phase 415 Volts AC 50 HZ",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "MCCBs shall be suitable either for single phase 240 Volts or 3 Phase 415 Volts AC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "MCCB cover and case material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high strength heat resisting and flame retardant thermosetting insulating material",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "MCCB cover and case shall be made of high strength heat resisting and flame retard-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "MCCB operating handle",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "quick make/break, trip-free type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Operating handle shall be quick make/break,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "MCCB handle indicators",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ON, OFF and TRIPPED indicators",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Operating handle shall have suitable ON, OFF and TRIPPED",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "three phase MCCB common handle",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "common handle for simultaneous operation and tripping of all three phases",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Three phase MCCBs shall have a common handle for simultaneous",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "arc extinguishing device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "arc extinguishing device for each contact",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Suitable arc extinguishing device",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "MCCB tripping unit type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "thermal/magnetic tripping unit on each pole with common trip bar",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Tripping unit shall be of thermal/magnetic type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "MCCB overload and short circuit characteristic",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IDMT characteristics for sustained overloads and short circuits",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Thermal/magnetic tripping device shall have IDMT characteristics for sustained over loads and short circuits.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "contact material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "arc resistant sintered alloy",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "Contact trips shall be made of suitable arc resistant sintered alloy.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "MCCB accessories",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "under voltage trip|shunt trip (if specified in drawings/schedule of quantities)",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 46,
+        "quote": "MCCBs shall be provided with following accessories, if specified in draw-",
+        "verified": false
+      }
+    }
+  ]
+}

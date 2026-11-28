@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R195",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts show no running hours statement on power delivered without replenishment; only space heaters and warranty hours appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R196",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists UL, CSA and CE prototype testing, but no reference to CPWD General Specifications for DG Set Works.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R197",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists a PowerCommand PC 3.3 control panel and options, but no reference to CPWD General Specifications for Electrical Works Part-IV.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R201",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts give no alternator efficiency value at full load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R202",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class F",
+      "product_unit": null,
+      "reason": "The product lists insulation class F for the alternator, but nothing states the rotor insulation class specifically.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R204",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives IP 23 enclosure and a silencer, but no noise level at one metre with acoustic enclosure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts describe the engine but give no specific fuel oil consumption value in gm/BHP/hr.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R214",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists no statement of voltage regulation to IS 13364 Part II; only the alternator type and UL, CSA and CE testing appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R215",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists alternator make and model but no statement of overload capability to IS 4722.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R216",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "The product lists IP 23 standard enclosure for the set, but no alternator degree of protection statement to IS 4691/85.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives IP 23 enclosure but no sound level at 1.0 m, so the 75 dB limit cannot be verified.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R221",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives no single step block load percentage of prime rating, only fuel consumption, air intake and waveform data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R222",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts give no alternator efficiency value at full load and 0.8 power factor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [
+        56,
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford-HT; Class F",
+      "product_unit": null,
+      "reason": "The product lists the alternator as Stamford-HT and insulation class F, but gives no temperature rise statement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R229",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives fuel consumption at 75% and 100% load and a 990 litre tank, but no specific fuel consumption in litres per bhp-hr.",
+      "judgement": "missing"
+    }
+  ]
+}

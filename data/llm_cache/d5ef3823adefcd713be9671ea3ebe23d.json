@@ -1,0 +1,172 @@
+{
+  "matches": [
+    {
+      "req_id": "R454",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F26 is a construction feature list (Dead Front, Loop Feed, Fused) and does not mention control cable construction, armour, sheathing or conductor size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F24 gives only an IP24 ingress rating and says nothing about heater or socket MCB protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R473",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product frequency is 60 Hz, but no frequency variation tolerance for continuous operation is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R474",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product frequency is 60 Hz, but no combined voltage and frequency variation is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R475",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F14 states only that the winding material is copper; no short-circuit withstand duration is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R476",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F26 is a feature list (Dead Front, Loop Feed, Fused & Non-PCB) and does not describe tank welding or steel grade.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R480",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F19 gives the enclosure material as NEMA Type 3R, but says nothing about an eye bolt on removable parts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R490",
+      "fact_ids": [
+        16,
+        17,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals; Safe Break Bushings",
+      "product_unit": null,
+      "reason": "Safe Break Bushings (F25) are stated, but the fact does not say terminal connectors are of approved type and size; spade terminals (F16, F17) only partly relate.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R491",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Spade terminals are listed for primary and secondary, but nothing states brought out through the top cover to a detachable cable end box with disconnect link.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R495",
+      "fact_ids": [
+        16,
+        17,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals; Safe Break Bushings",
+      "product_unit": null,
+      "reason": "Safe Break Bushings (F25) are listed, but the fact does not say they are top cover mounted outdoor type for 11 kV side.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R496",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA Type 3R Heavy Duty Ventilated",
+      "product_unit": null,
+      "reason": "Product enclosure is NEMA Type 3R Heavy Duty Ventilated, which is not stated as IPW55 and is not an IP rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R500",
+      "fact_ids": [
+        6,
+        8,
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Delta; Wye-N; Spade Terminals",
+      "product_unit": null,
+      "reason": "Spade terminals are listed for primary and secondary connections, but no marshalling box terminal blocks for owner cable connection are stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R501",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spade terminals are listed, but no terminal block size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R502",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spade terminals are listed, but no spare terminal percentage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R503",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F14 states copper winding material, but no minimum copper wire size for wiring is given.",
+      "judgement": "missing"
+    }
+  ]
+}

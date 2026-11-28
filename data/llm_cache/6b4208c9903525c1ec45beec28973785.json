@@ -1,0 +1,38 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "number of DG sets",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 6,
+        "quote": "supply, installation, testing, commissioning and handing over of 2 x 2250 KVA DG Sets",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rated capacity per DG set",
+      "operator": "==",
+      "value": 2250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 6,
+        "quote": "handing over of 2 x 2250 KVA DG Sets at AIIMS Rishikesh",
+        "verified": false
+      }
+    }
+  ]
+}

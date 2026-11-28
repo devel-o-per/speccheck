@@ -1,0 +1,277 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "reason": "Spec asks for 60 kW; product standby rating is 60 kW, prime rating is 55 kW, so the 60 kW standby rating matches.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the fuel type as No. 2 Diesel; only fuel system details are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data is for a single genset; no fact states the number of generators explicitly.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses permanent trailer assembly; only chassis lifting and drag bars are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        52
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a day tank; only an optional 12hrs dual wall fuel tank is listed, which is an option, not a sub-base day tank.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        52
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers optional fuel tanks of 12hrs and 24hrs run time, with no capacity in gallons stated; cannot confirm 100 gallon.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a sound attenuation level.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe an enclosure as weatherproof; only a set-mounted radiator and control panel protections are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses portable output cabling or DLO conductors.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact references NFPA 101.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses cam-lock connectors; only optional quick connectors are listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is listed as EPA Tier 3, but the spec requires USEPA NSPS 40 CFR Part 60 Subpart IIII; the product facts do not state that citation.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact cites NEMA 250 enclosure standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact cites UL 2200 listing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        16
+      ],
+      "product_value": 131.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00baF",
+      "reason": "Product standard cooling is rated for 131 \u00baF (55 \u00baC) ambient; no minimum ambient temperature is stated, so the 0-100 \u00b0F range is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a site elevation capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The submitted manufacturer is Cummins with model C60D6R; the approved list contains Cummins C60D6C, not C60D6R, so it does not match.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        0,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "standby",
+      "product_unit": null,
+      "reason": "Product standby rating is 60 kW (75 kVA) and is the standby rating, so the rating basis is standby.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "208/120",
+      "product_unit": "V",
+      "reason": "Product lists 60 Hz single-phase voltages including 208/120, which matches the spec's 208/120V.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "1-phase",
+      "product_unit": null,
+      "reason": "Product voltage list is not stated as three-phase; phase count is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of wires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        61
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "60 Hz",
+      "product_unit": null,
+      "reason": "Product rating is for 60 Hz operation, matching the spec's 60 Hz.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 4.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "cycle",
+      "reason": "Engine is a 4 cycle engine, matching the spec.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the base rating is at rated RPM with all operating accessories.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses rigid steel skid supports; only chassis lifting is listed.",
+      "judgement": "missing"
+    }
+  ]
+}

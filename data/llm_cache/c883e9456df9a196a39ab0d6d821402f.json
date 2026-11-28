@@ -1,0 +1,150 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "transformer tank leak test",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "tank with coolers tested for leaks at normal head of oil + 35 KN/m2 for 12 hours",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 89,
+        "quote": "Transformer tank with coolers shall be tested for leaks with normal head of oil + 35 KN/m\u00b2",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "tank vacuum test",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "tank designed for full vacuum tested at internal pressure of 3.33 KN/m2 for one hour",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 89,
+        "quote": "The tank designed for full vacuum shall be tested at an internal pressure of 3.33 KN/m\u00b2",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "core pressure test",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "each core pressure tested for one minute 2 KV AC between all bolts, side plates, structural steel works and the core",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 89,
+        "quote": "each core shall be pressure tested for one minute 2 KV AC between all",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "excitation loss and current measurement voltage levels",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "measured at 90%, 100% and 110% of rated voltage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 89,
+        "quote": "Excitation loss and current measurements shall be made at 90%, 100% and 110% of the",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "type test certificate or type test",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "impulse withstand test and temperature rise test type test certificates furnished, or equipment type tested free of charge",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 89,
+        "quote": "Type test certificate of the following on any transformer, shall be furnished,. Otherwise the",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "spare parts list",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "list of recommended spare parts for three (3) years trouble free operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 90,
+        "quote": "The bidder shall submit a list of recommended spare parts for three (3) years satisfactory",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "system fault level",
+      "operator": "==",
+      "value": 25.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 91,
+        "quote": "System fault level : 25 kA",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "over fluxing capability",
+      "operator": "<=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 91,
+        "quote": "Core shall be suitable for over fluxing up to 10%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "ONAN rating",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 91,
+        "quote": "ONAN rating will however indicate the price of transformer of 2.5 MVA",
+        "verified": false
+      }
+    }
+  ]
+}

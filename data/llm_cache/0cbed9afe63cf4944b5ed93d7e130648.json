@@ -1,0 +1,358 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "alternator type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "brushless",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "The alternator shall be brushless type and shall be separately excited, self- regulated having static",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "voltage regulation tolerance",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "maintain output terminal voltage constant within the regulation limits i.e. +/- 1%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "automatic voltage regulator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "AVR unit provided as per manufacturer standard practice",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "Automatic voltage regulator unit shall be provided as per standard practice of manufacturer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "emergency trip",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "emergency trip provided",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "An emergency trip shall",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "voltage dip for step or transient load",
+      "operator": "<=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "Voltage dip shall not exceed 20% of the rated voltage for any step load or transient load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "efficiency at full load 0.8 P.F.",
+      "operator": ">=",
+      "value": 93.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "Efficiency at full load 0.8 P.F. not less than 93.5%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "total distortion factor",
+      "operator": "<=",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "Total distortion factor Less than 3 %",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "10% overload capability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one hour in every 12 hrs of continuous use",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "10% overload One hour in every 12 hrs of continuous use.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "50% overload capability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "15 seconds",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "50% overload 15 seconds.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "earth terminals",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "2 Nos. earth terminals on opposite side",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "earth terminal minimum hole size",
+      "operator": ">=",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "minimum size 12 mm dia. hole shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "space heaters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "provided to maintain winding temperature automatically",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "Alternators shall be provided with suitable space heaters",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "space heater terminal box supply voltage",
+      "operator": "==",
+      "value": 230.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "terminal box suitable for 230 V AC supply",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 4722/ BS 2613 : 1970 (performance of rotating electrical machine)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "IS 4722/ BS 2613 : 1970. The performance of rotating electrical machine.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 4889/ BS 269 (method of declaring efficiency of electrical machine)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 40,
+        "quote": "IS 4889/ BS 269 rules for method of declaring efficiency of electrical machine.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "enclosure degree of protection (control panel)",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP-53",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 41,
+        "quote": "with IP-53 degree of protection & front operated",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "control panel sheet steel thickness",
+      "operator": ">=",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 41,
+        "quote": "The control panel shall be fabricated out of 1.6 mm sheet steel",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "synchronizing panel enclosure degree of protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP-42 conforming to IS 2147",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 41,
+        "quote": "The degree of protection required will be IP-42 conforming to IS 2147.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "synchronizing panel sheet steel thickness",
+      "operator": ">=",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 41,
+        "quote": "fabricated out of 1.6 mm thick sheet steel",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "battery charger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "battery charger with voltage regulator, voltmeter and ammeter in control panel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 41,
+        "quote": "Battery charger complete with voltage regulator, Voltmeter and Ammeter",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "pilot lamps for three phase DG sets",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 41,
+        "quote": "Pilot lamps 3 numbers in case of three phase DG sets.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "composite digital meter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "voltage, current, power factor, frequency, energy meter display",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 41,
+        "quote": "Composite meter for digital display of",
+        "verified": false
+      }
+    }
+  ]
+}

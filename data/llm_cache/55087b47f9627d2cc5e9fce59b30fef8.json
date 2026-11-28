@@ -1,0 +1,102 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "cable tags",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Aluminum tags with number engraved / punched on the tag",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "Aluminum tags shall be used with the number engraved / punched on the tag.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "cable tags at bends and interval on straight run",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cable tags at all bends and at interval of 30 M on straight run of cable",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "The cable tags shall also be provided at all bends and at interval of 30 M on straight run",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "solderless crimping type cable lugs",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Solderless crimping type cable lugs at termination of all wires & cables if not already furnished with the equipment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "Tender shall furnish & install suitable solder less crimping type cable lugs at the termination of all wires & cables",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "separate cables per service type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Separate cables for each type of service/function (Power designated P; Control, protection, interlock, meeting, indication & annunciation designated C)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "Separate cables for each type of following services/ functions as applicable shall be used & laid along the run for each feeders.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "cable binding radius",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Binding radius of each cable not less than the one recommended by the cable manufacturer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 73,
+        "quote": "actually binding radius of each cable is not less than the one recommended by the cable manufacturer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "performance tests",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Performance tests initially at no load condition and finally with different loading conditions after trial operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 74,
+        "quote": "put on performance tests initially at no load condition & finally with different",
+        "verified": false
+      }
+    }
+  ]
+}

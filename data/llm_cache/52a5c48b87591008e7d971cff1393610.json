@@ -1,0 +1,326 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "bus trunking protection for exposed/outdoor installation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP-65 or above",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "For exposed/ outdoor bus trunking protection requirement should be IP-65 or above",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "LT panel brand",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one of the reputed brands",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "LT panel is part of tender of the DG Set , LT Panel specified, should be one of the reputed brands.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "multi-core copper cable for engine control interconnection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "multi-core copper cables",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "Multi-core copper cables should be used for inter connecting the engine controls with the switchgear and other equipments.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "AMF control cable size",
+      "operator": "==",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": "multicore flexible stranded copper cable",
+      "unit": "sq.mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "For AMF application, multicore 1.5 sq.mm flexible stranded copper cable for control cabling should be used.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "external wiring shielding (remote voltage/excitation monitoring, droop CT)",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "screened sheathed type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "External wirings, when provided for remote voltage / excitation monitoring/ droop CT etc. shall be screened sheathed type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "maximum length of external wiring",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "meters",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "Maximum length of such wiring shall not exceed 5 meters.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "foundation depth above genset room floor (PCC)",
+      "operator": "==",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 45,
+        "quote": "A PCC foundation (1:2:4, M-20 grade) of approximate depth 150 mm above the finished Genset Room Floor level is required",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "acoustic enclosure overall noise level at 1 m",
+      "operator": "<=",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "dB (A)",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "to limit overall noise level to 75 dB (A) at a distance of 1 mtr.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "acoustic enclosure type test",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "type tested at the climatic conditions specified in para 2.1.4 through one of the authorized laboratory",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "acoustic enclosure should be type tested at the climatic conditions specified in para 2.1.4 through one of the authorized laboratory.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "acoustic enclosure built-in anti vibration mountings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "built in Anti Vibration Mountings (AVMs)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Acoustic enclosures are supplied with built in Anti Vibration Mountings (AVMs).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "radiator to canopy sealing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "durable sealing between radiator and canopy",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "durable sealing between radiator and canopy is must.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "ventilation fans for heat-exchanger/cooling tower cooled gensets",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ventilation fans",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Ventilation fans are must for the Gensets cooled by heat-exchanger/cooling tower system.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "exhaust piping inside enclosure lagging",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "lagged (except bellow)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Exhaust piping inside the enclosure must be lagged (except bellow).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "temperature rise inside enclosure for ambient above 50 C",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Temperature rise inside the enclosure should not be more than 5\u00b0C for maximum ambient above 50\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "temperature rise inside enclosure for ambient below 50 C",
+      "operator": "<=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "it should be below 10\u00b0C for ambient below 50\u00b0C.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "oil and coolant drain and fill provision",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "provision for oil, coolant drain and fill",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "There should be provision for oil, coolant drain and fill.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "fuel tank cleaning provision",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "provision for cleaning",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "Fuel tank should have provision for cleaning.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "total air requirement at full load site conditions",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "enclosure designed to meet total air requirement for DG set at full load at site conditions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "The enclosure should be designed to meet the total air requirement for the D.G. Set at full load at site conditions",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "acoustic enclosure outer sheet thickness (CRCA)",
+      "operator": ">=",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": "CRCA sheet",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "fabricated out the CRCA sheet of thickness not less than 1.6 mm on the outside cover",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "acoustic enclosure inner cover thickness (perforated powder coated CRCA)",
+      "operator": ">=",
+      "value": 0.6,
+      "value_max": null,
+      "value_text": "perforated powder coated CRCA sheet",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 46,
+        "quote": "inside cover having not less than 0.6 mm thick perforated powder coated CRCA sheet.",
+        "verified": false
+      }
+    }
+  ]
+}

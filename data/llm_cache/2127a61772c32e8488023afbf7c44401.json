@@ -1,0 +1,662 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "governor speed control accuracy",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "accurate speed control within 1% of rated speed",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "oil filter type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "replaceable resin-impregnated cellulose type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "replaceable resin-impregnated cellulose type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "spring-loaded by-pass valve",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "spring-loaded by-pass valve on filter system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Equip filter system with spring-loaded by-pass valve.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "oil cooler",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Water-cooled, engine-mounted",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Oil cooler: Water-cooled, engine-mounted.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "fuel pump",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Built-in gear-type, engine-driven fuel transfer pump",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Built-in gear-type, engine-driven fuel transfer pump.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "air cleaner type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Engine-mounted, dry type air cleaners",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Engine-mounted, dry type air cleaners of sufficient capacity.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "starter motors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "positive-engagement feature",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Starter motors with positive-engagement feature.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "radiator site glass",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Site glass at top of unit",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Site glass at top of unit.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "radiator low water level cutoff switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low water level cutoff switch",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Low water level cutoff switch.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "fan guards",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Provide fan guards",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Provide fan guards.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "silencer type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Suitable type critical silencing",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Suitable type critical silencing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "exhaust adapter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Seamless, stainless steel, flexible, exhaust adapter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Seamless, stainless steel, flexible, exhaust adapter for exhaust outlet to silencer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "engine-mounted instruments",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Oil pressure gauge; Water temperature gauge; Run time meter; Battery voltage meter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Battery voltage meter.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "auxiliary contacts",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "NO auxiliary contacts",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Three NO auxiliary contacts for interface with louvers, fans or other miscellaneous equipment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "day tank type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Double wall sub-base day tank mounted underneath engine generator unit",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Double wall sub-base day tank mounted underneath engine generator unit.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "day tank construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Steel construction, top and bottom baffles, steel channel side supports, weatherproof secondary containment, rust preventive interior coating, rust proofed and finish painted exterior",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Steel construction, top and bottom baffles, steel channel side supports, weatherproof secondary containment",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "day tank connections",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuel level gauge, fuel lines to generator, fill, vent, drain and pressure relief",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Fuel level gauge, fuel lines to generator, fill, vent, drain and pressure relief.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "manual overfill protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Manual overfill protection",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Manual overfill protection.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "low level warning alarm setpoint",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": "Set to alarm at 50% of capacity",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Set to alarm at 50% of capacity.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "low level warning with remote alarm contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low level warning with contacts for remote alarm",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Low level warning with contacts for remote alarm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "critical low level shutoff",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Critical low level shutoff with contacts for remote alarm",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Critical low level shutoff with contacts for remote alarm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "leak detection alarm",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Leak detection alarm with contacts for remote alarm",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Leak detection alarm with contacts for remote alarm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "battery type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Lead acid type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Lead acid type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "electrolyte",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Furnish electrolyte separately for use when installation is complete and unit is ready for testing",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Furnish electrolyte separately for use when installation is complete and unit is ready for testing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "battery charger output current",
+      "operator": ">=",
+      "value": 0.05,
+      "value_max": null,
+      "value_text": "1/20th of ampere hour capacity of battery",
+      "unit": "ampere hour capacity of battery",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Output current rating of at least 1/20th of ampere hour capacity of battery",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "battery charger modes",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Automatic switching between low rate (float) mode and high rate (equalize) mode",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "capable of automatically switching between low rate (float) mode and high rate (equalize) mode.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "battery charger rectifiers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Solid state rectifiers, DC voltmeter and ammeter, fuse input and output, and 115 VAC input",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Solid state rectifiers, DC voltmeter and ammeter, fuse input and output, and 115 VAC input.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "battery charger malfunction alarm contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low and high battery voltage, weak battery and charger failure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Malfunction alarm contacts (minimum): low and high battery voltage, weak battery and charger failure.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "generator type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Brushless, 4-pole drip-proof revolving field type with permanent magnet, 2/3 pitch stator, direct-coupled rotor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Brushless, 4-pole drip-proof revolving field type with permanent magnet, 2/3 pitch stator, direct-coupled rotor, Class H insulation.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "number of poles",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Brushless, 4-pole drip-proof revolving field type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "direct-coupled rotor, Class H insulation.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "rating basis",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "standby",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Minimum continuous standby ratings:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "standby ratings basis",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Substantiated by manufacturer's standard published curves and conform to NEMA MG 1 specification",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Substantiated by manufacturer's standard published curves and conform to NEMA MG",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "special or maximum ratings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Special ratings or maximum ratings are not acceptable",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Special ratings or maximum ratings are not acceptable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R35",
+      "parameter": "non-linear load capability",
+      "operator": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": "Rated to serve up to 50% non-linear load without exceeding rated temperature rise",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Rated to serve up to 50% non-linear load without exceeding rated temperature rise.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R36",
+      "parameter": "minimum efficiency",
+      "operator": ">=",
+      "value": 92.0,
+      "value_max": null,
+      "value_text": "at 50 to 110% of nominal standby rating",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Minimum efficiency: 92% at 50 to 110% of nominal standby rating",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R37",
+      "parameter": "instantaneous voltage dip at full load",
+      "operator": "<=",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "less than 30% instantaneous voltage dip at full load and rated power factor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R38",
+      "parameter": "parallel operation with future units",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Suitable for simultaneous operation with other future units connected in parallel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "suitable for simultaneous operation with other future units connected in parallel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R39",
+      "parameter": "stator and rotor temperature rise",
+      "operator": "==",
+      "value": 130.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "130 degrees C temperature rise with minimum Class H insulated",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R40",
+      "parameter": "stator and rotor insulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "100 percent epoxy impregnation and overcoat of resilient insulating material",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "100 percent epoxy impregnation and overcoat of resilient insulating material",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R41",
+      "parameter": "stator mounting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Directly connect stator to engine flywheel housing",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Directly connect stator to engine flywheel housing.",
+        "verified": false
+      }
+    }
+  ]
+}

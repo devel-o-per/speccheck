@@ -1,0 +1,264 @@
+{
+  "matches": [
+    {
+      "req_id": "R451",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses spare terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R452",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses cable entry from the bottom.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R453",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses power cable construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R454",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses control cable construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R455",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses nameplate fixing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R456",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses nameplate size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R457",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses motor space heater feeder wiring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses cubicle heater or plug/socket circuit protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R459",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses incoming supply isolating MCB.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R460",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses cubicle isolating MCB.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R461",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Up to 600VAC, Up to 250VDC maximum",
+      "product_unit": "V",
+      "reason": "Product voltage facts give up to 600VAC and 250VDC maximum, not a 240 V AC bus voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R462",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Up to 250VDC maximum",
+      "product_unit": "V",
+      "reason": "Product voltage facts give up to 250VDC maximum, not a stated 24 V DC control supply.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R463",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ANSI 61",
+      "product_unit": null,
+      "reason": "Product paint is ANSI 61 standard; light gray IS 631 and two coats of synthetic enamel are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R464",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses earthing equipment.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R465",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses an impulse test certificate.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R466",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses special tools and tackles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R467",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Uses UL489 or UL1066 listed breakers.",
+      "product_unit": null,
+      "reason": "No product fact addresses circuit breaker type VCB; the product uses UL489 or UL1066 listed breakers.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R468",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a 12 kV circuit breaker rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R469",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a 1250 A circuit breaker rating; only bus ampacity is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R470",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the number of circuit breaker poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R471",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the trip/close coil auxiliary voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R472",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses voltage variation for continuous operation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R473",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses frequency variation for continuous operation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R474",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses combined voltage and frequency variation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R475",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "cycles",
+      "reason": "Product fact F11 gives a 3-cycle short circuit rating duration, which is not stated in seconds for a winding test.",
+      "judgement": "unclear"
+    }
+  ]
+}

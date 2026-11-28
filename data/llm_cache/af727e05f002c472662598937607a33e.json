@@ -1,0 +1,286 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of phases of the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": "60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product is rated 60 Hz operation, matching the 60 Hz requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        40,
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ratings up to 5,000 kVA (ONAN)",
+      "product_unit": null,
+      "reason": "No fact states the cooling type (self-cooled, oil immersed) explicitly; only ONAN rating and mineral oil options are given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": "65(cid:176)C average winding rise",
+      "product_unit": "\u00b0C",
+      "reason": "Standard average winding rise is 65 \u00b0C, matching the 65 degrees C requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dead and live front type of HV terminals",
+      "product_unit": null,
+      "reason": "Dead-front HV terminals are offered, but the product data does not state pad-mounted or outdoor mounting.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2400 V, 4160 V, 12470 V, 34500GrdY/19920 V",
+      "product_unit": null,
+      "reason": "Standard primary ratings include 14400 V? No: listed primaries are 2400 V, 4160 V, 12470 V and 34500 V; the 14400 V limit is not confirmed, so the maximum is unclear.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state secondary voltage ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": "65(cid:176)C average winding rise",
+      "product_unit": "\u00b0C",
+      "reason": "Average winding rise is 65 \u00b0C, but no fact states the insulating materials rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        18,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Painted olive-green color (Munsell 7GY 3.29/1.5)",
+      "product_unit": null,
+      "reason": "Product is painted olive-green (Munsell 7GY 3.29/1.5) and designed to ANSI standards, but ANSI/IEEE C57.12.28 is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Permanent nameplate",
+      "product_unit": null,
+      "reason": "Product has a permanent nameplate, but the required PCB statement, oil volume, and DIV ID are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the nameplate material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the nameplate fastener material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states how the nameplate lettering is made.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of nameplates.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        43
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "45 | 75 | 112.5 | 150 | 225 | 300 | 500 | 750 | 1000 | 1500 | 2000 | 2500 kVA",
+      "product_unit": null,
+      "reason": "Standard kVA ratings include 75, 150, 300, 500, 750, 1000, 1500, 2000 and 2500 kVA, all within the allowed list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ratings up to 5,000 kVA (ONAN)",
+      "product_unit": null,
+      "reason": "Ratings are printed as ONAN, but no fact states the rating basis as continuous.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard primary ratings list 12470 V and 34500 V, but no 14400 V delta or 7200 x 14400 V rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        46
+      ],
+      "product_value": 95.0,
+      "product_value_max": null,
+      "product_value_text": "12470 V, BIL 95 kV",
+      "product_unit": "kV",
+      "reason": "Standard 12470 V primary has BIL 95 kV, matching the 95 kV requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of primary bushings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        2,
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Radial & loop feed arrangements",
+      "product_unit": null,
+      "reason": "Loop feed arrangement is offered, and an internal oil switch is available for radial or loop feed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes the primary bushing arrangement or V configuration.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        49
+      ],
+      "product_value": 46.0,
+      "product_value_max": null,
+      "product_value_text": "46 in",
+      "product_unit": "in",
+      "reason": "No fact states the primary compartment width; only 75 kVA overall width of 46 in is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the bushing well standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the bushing well inserts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the low voltage bushing material.",
+      "judgement": "missing"
+    }
+  ]
+}

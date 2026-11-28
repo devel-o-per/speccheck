@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R196",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data only states prototype tested to UL, CSA and CE compliance, not CPWD General Specifications for DG Set Works.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R197",
+      "fact_ids": [
+        36,
+        37,
+        38,
+        39,
+        42
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a PowerCommand PC 3.3 control panel and optional AMF, battery charger, and synchronizing panels, but nothing states CPWD Electrical Works Part-IV compliance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R201",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no alternator efficiency value at full load; only alternator type and construction facts are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R202",
+      "fact_ids": [
+        25,
+        82
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states the alternator uses VPI epoxy insulation and Class H insulation, but the rotor insulation class is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R204",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no noise level at one metre; only a silencer description and an IP 23 enclosure are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no specific fuel oil consumption in gm/BHP/hr; only engine specification and fuel consumption in ltr/hr are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R214",
+      "fact_ids": [
+        21,
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a Stamford brushless alternator with self-regulation, but does not state compliance with IS 13364 Part II.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R215",
+      "fact_ids": [
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a Stamford brushless alternator, but does not state compliance with IS 4722 overload capability.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no sound level at 1.0 m; only an overspeed shutdown and IP 23 enclosure are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R221",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no single step block load capability as a percent of prime; only load sharing and fuel consumption facts are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R222",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no alternator efficiency at full load and 0.8 power factor; only alternator type and construction facts are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states Class H insulation elsewhere, but gives no alternator temperature rise value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R229",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives fuel consumption in ltr/hr at 75% and 100% load but no specific fuel consumption in Ltrs/bhp-hr.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R230",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no permissible overload rating (10% for 1 hr in 12 hrs); only AC protection shutdown settings are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R231",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a number of free supplier services; only an optional InPower service tool is listed.",
+      "judgement": "missing"
+    }
+  ]
+}

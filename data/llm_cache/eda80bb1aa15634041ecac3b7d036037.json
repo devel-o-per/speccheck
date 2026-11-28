@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a fuel system with 3 way valve, but no spring-loaded by-pass valve on the filter system is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives engine design only; no oil cooler is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists direct injection and spin-on fuel filters, but no engine-driven fuel transfer pump is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product mentions a standard integral set-mounted radiator system but no radiator site glass.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a radiator low water level cutoff switch; only fuel and ambient radiator facts are present.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists the engine design, bore, stroke, displacement, block and cooldown/start delays, but no oil pressure gauge, water temperature gauge, run time meter or battery voltage meter is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        104
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "three alarm inputs (contact closed to ground)",
+      "product_unit": "alarm inputs",
+      "reason": "Product states the control accepts a maximum of three alarm inputs, which matches the count of 3.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe day tank construction; fuel tank facts are only optional offerings without construction details.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a low fuel level warning threshold and three alarm inputs, but no low level warning with remote alarm contacts is explicitly stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a critical low level shutoff with remote alarm contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a leak detection alarm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product battery facts give 65 AH capacity and 12/24V operation but do not state the battery type (lead acid).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battery charger",
+      "product_unit": null,
+      "reason": "Product gives a 37 Amp battery charging alternator and 65 AH battery, but no battery charger output current rating; the battery charger is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers a battery charger only as an option and does not state automatic float/equalize mode switching.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers a battery charger only as an option and does not describe its rectifiers, meters, fuse or 115 VAC input.",
+      "judgement": "unclear"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "matches": [
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers load transfer in open transition AMF mode, but no fact states a kVA load sharing unbalance value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists single point lifting from enclosure but no sound attenuating enclosure type (Level 2, NEMA 3R) is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        29,
+        70
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists phase rotation A/B/C and digital AC metering, which relate to an AC voltmeter and phase selector, but no voltmeter or phase selector switch is explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R84",
+      "fact_ids": [
+        29,
+        70
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists digital AC metering and phase rotation, but no ammeter or phase selector switch is explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a PowerStart electronic control with soft switches but no governor control rheostat is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [
+        114
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a control accepting up to three configurable alarm inputs, but no common dry contact and audible alarm is explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [
+        71
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states solid state output to operate an external relay for engine starting, but no interposing relay with 24 VDC to 120 VAC rating is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product control operates on 8-16 VDC, but no remote annunciator circuit voltage of 24 VDC is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [
+        63,
+        64
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has seven status LED lamps and an emergency stop, but no red/green signal lamps, buzzer, or silencing switch for a remote annunciator is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product enclosure is only described as having single point lifting; no sheet steel, non-walk-in, or servicing panel construction is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists drag bars, lifting and frequency settings but no count of side servicing panel locking points.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a sealed membrane control panel and single point lifting, but no key lockable enclosure doors are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists single point lifting from enclosure but no pitched roof with silencing exhaust muffler is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product prime rating is 55-68 kW (kVA) at 60 Hz, but no statement on 100 percent one-step load pickup is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a 131 \u00baF (55 \u00baC) ambient radiator and integral radiator system but no 50-50 ethylene glycol antifreeze solution is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

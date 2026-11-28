@@ -1,0 +1,24 @@
+{
+  "matches": [
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts list only a 'Nameplate' feature heading and do not state any PCB content on the nameplate.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cooling class (ONAN, ONAN/ONAF, KNAN/KNAF or LNAN/LNAF) is stated in the product facts; the candidates only give voltage and BIL ratings.",
+      "judgement": "missing"
+    }
+  ]
+}

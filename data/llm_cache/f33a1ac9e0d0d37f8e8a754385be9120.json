@@ -1,0 +1,319 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "lifting hooks",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": "Four lifting hooks",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "a Four lifting hooks",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "terminal compartment",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bolted-on terminal compartment with removable front sill",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "b Bolted-on terminal compartment with removable front sill",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cabinet doors",
+      "value": null,
+      "value_max": null,
+      "value_text": "Hinged, lift-off cabinet doors",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "c Hinged, lift-off cabinet doors",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "door padlock handle",
+      "value": null,
+      "value_max": null,
+      "value_text": "Interlocked penta-head bolt padlock handle operates a cam assembly that is part of the three-point door latching mechanism",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "d Interlocked penta-head bolt padlock handle operates a cam assembly",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tank ground pads",
+      "value": null,
+      "value_max": null,
+      "value_text": "1 in HV, 1 in LV",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "e Tank ground pads (1 in HV, 1 in LV)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage compartment barrier",
+      "value": null,
+      "value_max": null,
+      "value_text": "Steel high/low voltage compartment barrier",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "f Steel high/low voltage compartment barrier",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "nameplate",
+      "value": null,
+      "value_max": null,
+      "value_text": "Nameplate",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "g Nameplate",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fill plug and pressure relief",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fill plug and self-actuating pressure relief device",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "h Fill plug and self-actuating",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tap changer",
+      "value": null,
+      "value_max": null,
+      "value_text": "Externally operated no load tap changer",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "i Externally operated no load",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "drain valve",
+      "value": null,
+      "value_max": null,
+      "value_text": "Drain valve and sampling device",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "j Drain valve and sampling device",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional removable neutral ground strap",
+      "value": null,
+      "value_max": null,
+      "value_text": "Removable neutral ground strap",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "k Removable neutral ground strap",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional deadfront high voltage bushing wells",
+      "value": null,
+      "value_max": null,
+      "value_text": "For deadfront construction, externally clamped high voltage epoxy bushing wells for 200 A load-break, or 600 A non-load-break inserts",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "l For deadfront construction, exter-",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional livefront high voltage porcelain bushings",
+      "value": null,
+      "value_max": null,
+      "value_text": "For livefront construction, externally clamped high voltage porcelain bushings double eye-bolt or spade for cable (75\u2013225 kVA) or a single eyebolt or spade for cable (300\u20131500 kVA). Spade bushings are also offered",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "m For livefront construction, exter-",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional parking stands",
+      "value": null,
+      "value_max": null,
+      "value_text": "Parking stands",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "n Parking stands",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional secondary termination",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA spade terminals with supports",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "o NEMA spade terminals with supports",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional load-break switch",
+      "value": null,
+      "value_max": null,
+      "value_text": "Load-break switch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "p Load-break switch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional expulsion fuses",
+      "value": null,
+      "value_max": null,
+      "value_text": "Expulsion fuses, Bay-O-Net mounted with drip shield",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "q Expulsion fuses, Bay-O-Net",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional liquid level gauge",
+      "value": null,
+      "value_max": null,
+      "value_text": "Liquid level gauge",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "r Liquid level gauge",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional dual primary voltage switch",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dual primary voltage switch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "s Dual primary voltage switch 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dual voltage ratio limit",
+      "value": null,
+      "value_max": null,
+      "value_text": "Higher voltage may not exceed lower voltage by more than 3.3:1 ratio. No taps on lower voltage.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "Higher voltage may not exceed lower voltage by more than 3.3:1 ratio.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "deadfront dimensions standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Deadfront construction dimensions are covered in IEEE C57.12.34",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 3,
+        "quote": "Deadfront construction dimensions are covered in IEEE C57.12.34.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "mineral oil fire point",
+      "value": null,
+      "value_max": null,
+      "value_text": "160 \u00b0C",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 4,
+        "quote": "Fire point \u00b0C 160 330 360",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Envirotemp FR3 fire point",
+      "value": null,
+      "value_max": null,
+      "value_text": "360 \u00b0C",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 4,
+        "quote": "\u25a0High fire point\u2014360 \u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Envirotemp FR3 biodegradability",
+      "value": null,
+      "value_max": null,
+      "value_text": ">99%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 4,
+        "quote": "Biodegradability <30% 0% >99%",
+        "verified": false
+      }
+    }
+  ]
+}

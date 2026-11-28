@@ -1,0 +1,598 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "maximum bus bar current density",
+      "operator": "<=",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A/sqmm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Bus bars shall be designed for a maximum current density of 0.8A/sqmm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "bus connections",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "antioxide greased",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "All bus connection shall be antioxide greased.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "bimetallic connectors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "furnished for connections between similar metals",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Bimetallic connectors shall be furnished for connections between similar metals.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "bus insulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fully insulated for working voltage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Bus-bars and connections shall be fully insulated for working voltage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "insulating sleeves for bus-bars and cast-resin shrouds for joints",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "provided",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Insulating sleeves for bus-bars and cast-resin shrouds for joints shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "bus insulator type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "flame-retardant, track resistant type with high creepage surface",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Bus insulator shall be flame-retardant, track resistant type with high creepage surface.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "bus support and bracing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "designed to withstand maximum short circuit stress and allow thermal expansion",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "All buses and connections shall be supported and braced to withstand stress due to maximum short circuit",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "bus bar colour coding",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sleeved in colour coded manner, sequence R-Y-B",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Bus-bars shall be sleeved in colour coded manner for easy identification",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "inter panel barrier in bus bar chamber",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "epoxy cast seal-off bushing",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "The bus-bar chamber shall be provided with inter panel barrier with epoxy cast seal-off",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "circuit breaker type",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "triple pole VCB",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Circuit breaker shall be triple pole VCB Type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "circuit breaker construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "drawout type with SERVICE, TEST and DISCONNECTED positions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Circuit breaker shall be drawout type, having SERVICE, TEST AND DISCONNECTED",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "circuit breakers of identical rating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "physically and electrically interchangeable",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Circuit breakers of identical rating shall be physically and electrically interchangeable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "trip mechanism",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "motor wound spring charged with anti-pumping feature",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Circuit breaker shall have motor wound spring charged trip mechanism with anti-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "shunt trip",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "shunt trip",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "anti-pumping feature and shunt trip.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "manual spring charging facility",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "manual charging handle and operating handle",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "facility for manual charging of spring shall be provided alongwith manual charging handle & operating handle.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "automatic spring charging after closing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "spring charging automatic after each breaker closing for motor wound mechanism",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "spring charging shall take place automatically after each",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "open-close-open operation after power failure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one open-closed-open operation possible after failure of motor power supply",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "One open-closed-open operation of the circuit breaker shall be",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "mechanical safety interlock",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "prevents racking in or out when breaker closed; prevents racking in unless control plug fully engaged",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Mechanical safety interlock shall be provided to prevent:-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "automatic safety shutters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cover female primary disconnects when breaker withdrawn",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Automatic safety shutters shall be provided to fully cover the female primary disconnects",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "emergency manual trip",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "emergency manual trip",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Each breaker shall be provided with an emergency manual trip, mechanical ON/OFF,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "mechanical ON/OFF indication",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "mechanical ON/OFF indication",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "emergency manual trip, mechanical ON/OFF,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "operation counter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "operation counter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "an operation counter and mechanism charge/discharge indicator.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "mechanism charge/discharge indicator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "mechanism charge/discharge indicator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "mechanism charge/discharge indicator.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "auxiliary switch contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "6 NO + 6 NC contacts on drawout portion",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Auxiliary switch, with 6 NO +6 NC contacts, mounted on the drawout portion of the switchgear.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "position/cell switch contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "4 NO + 4 NC contacts, one each for TEST and SERVICE position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Position/cell switch with 4 NO + 4 NC contacts one each for TEST and SERVICE",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "test-normal-service selector switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one stay put type with pistol grip handle and key interlock",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "One (1) TEST-NORMAL-SERVICE selector switch stay put type with pistol grip handle and",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "trip and close push buttons",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "two heavy duty oil tight push buttons",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Two (2) heavy duty oil tight, push buttons for trip & close.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "indicating lights",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "green, red, amber and white indicating lights on front of compartments",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Three (7) indicating lights on front of compartments:-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "indicating lamps type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "LED type; lamp and lens replaceable from the front",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Lamps shall be LED type; lamp and lens shall be replaceable from the front.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "current transformer type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cast resin type with secondary connections brought to terminal blocks",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Current transformers shall be cast resin type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "protection CT accuracy class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "5P10",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Class 5P10 for other relaying (protection).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "metering CT accuracy class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "1.0",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Class 1.0 and ISF< 5 for metering.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "current transformer burden",
+      "operator": "==",
+      "value": 15.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "VA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "The burden of CT shall be of 15 VA.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "voltage transformer type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cast-resin, 50VA burden, drawout type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Voltage transformer shall be of cast- resin 50VA burden, drawout type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R35",
+      "parameter": "voltage transformer burden",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "VA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Voltage transformer shall be of cast- resin 50VA burden",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R36",
+      "parameter": "voltage transformer accuracy class",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "shall have an accuracy class of 1.0",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R37",
+      "parameter": "voltage transformer high voltage winding protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "current limiting fuses",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "High voltage windings of voltage transformer shall be protected to current limiting fuses.",
+        "verified": false
+      }
+    }
+  ]
+}

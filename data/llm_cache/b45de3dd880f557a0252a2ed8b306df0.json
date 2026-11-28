@@ -1,0 +1,166 @@
+{
+  "matches": [
+    {
+      "req_id": "R369",
+      "fact_ids": [
+        21,
+        51
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper | Aluminum",
+      "product_unit": null,
+      "reason": "Product winding material options are copper or aluminum; no high-conductivity aluminium alloy bus is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [
+        87
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Top/Top | Bottom/Bottom | Side/Side",
+      "product_unit": null,
+      "reason": "Incoming and outgoing connection options are listed only as selectable options, not a bolted-connection statement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only incoming/outgoing connection orientation options are given; flexible connections are not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only incoming/outgoing connection orientation options are given; connection hardware material is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R378",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives rated power ranges, not a definite time overcurrent relay time range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R382",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product recyclability statement does not state the bus support insulator type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Mechanically reinforced designs are only offered on request; cantilever-loading design of the insulator mounting plate is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R385",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding materials are listed but no bi-metallic connectors are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R390",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding and enclosure material options are listed but no hardware material or finish is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R393",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding and enclosure material options are listed but no nameplate material is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R396",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Two-component RAL 7016 coating is available on request; touch-up paint quantities are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R406",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure material options are listed but no sheet steel thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R407",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding construction facts do not describe a continuous dead-front cubicle line-up.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R412",
+      "fact_ids": [
+        21,
+        51
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding material is copper or aluminum; the stated options do not confirm an aluminium or aluminium alloy main bus.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R413",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product no-load current values are not a main bus current rating; no 1250 A rating is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "over voltage operating capability continuous",
+      "operator": "<=",
+      "value": 110.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "Over Voltage operating capability 110 % of rated voltage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "over voltage operating capability for five minutes",
+      "operator": "<=",
+      "value": 125.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "125% for at-least five Minutes",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "over voltage operating capability for two minutes",
+      "operator": "<=",
+      "value": 140.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "140% for at-least two minutes",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "withstand time for three phase short circuit",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Seconds",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "Withstand time for three phase 3 Seconds",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "noise level",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "As per NEMA Publication No. TR-1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "As per NEMA Publication No. TR-1.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "permissible temperature rise of top oil over ambient of 45 C",
+      "operator": "<=",
+      "value": 40.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "Top oil temp. measured by 40 C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "permissible temperature rise of winding over ambient of 45 C",
+      "operator": "<=",
+      "value": 45.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "Winding temp. measured by 45 C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "material of HV and LV conductor",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Electrolytic Copper",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "Electrolytic Copper",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "maximum current density for HV and LV winding at rated current",
+      "operator": "<=",
+      "value": 2.4,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A/mm2",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "2.4 A/mm2",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "temperature indicator for winding",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "a) Winding One Number",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "temperature indicator for oil",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "b) Oil One number",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "total loss at 50% load (max)",
+      "operator": "<=",
+      "value": 5.9,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "Total loss @50% load kW (Max) 5.9",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "total loss at 100% load (max)",
+      "operator": "<=",
+      "value": 17.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "Total loss @100 load kW (Max) 17.5",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "impedance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "6.25 or as per IS 2026 applicable",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "Impedance in % (IS Tol.) 6.25 or as per IS 2026 applicable",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "efficiency at 75 deg C unity power factor at 100% load",
+      "operator": ">=",
+      "value": 99.3,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "At 100% load 9 9.30",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "efficiency at 75 deg C unity power factor at 75% load",
+      "operator": ">=",
+      "value": 99.43,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "At 75% load 99.43",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "efficiency at 75 deg C unity power factor at 50% load",
+      "operator": ">=",
+      "value": 99.53,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "At 50% load 99.53",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "efficiency at 75 deg C unity power factor at 25% load",
+      "operator": ">=",
+      "value": 99.52,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "At 25% load 99.52",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "efficiency at 75 deg C 0.8 power factor at 100% load",
+      "operator": ">=",
+      "value": 99.13,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "A )At 100% load 99.13",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "efficiency at 75 deg C 0.8 power factor at 75% load",
+      "operator": ">=",
+      "value": 99.29,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "b )At 75% load 99.29",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "efficiency at 75 deg C 0.8 power factor at 50% load",
+      "operator": ">=",
+      "value": 99.41,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "c) At 50% load 99.41",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "efficiency at 75 deg C 0.8 power factor at 25% load",
+      "operator": ">=",
+      "value": 99.4,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 36,
+        "quote": "d) At 25% load 99.40",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "maximum efficiency at unity power factor",
+      "operator": ">=",
+      "value": 99.55,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 36,
+        "quote": "Maximum efficiency at unity P.F 99.55",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "load at which maximum efficiency occurs at unity power factor",
+      "operator": "==",
+      "value": 36.26,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 36,
+        "quote": "unity P.F. occurs 36.26",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "regulation at full load unity power factor",
+      "operator": "<=",
+      "value": 0.81,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 36,
+        "quote": "a) Unity P.F 0.81",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "regulation at full load 0.8 power factor",
+      "operator": "<=",
+      "value": 4.33,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 36,
+        "quote": "b) At 0.8 P.F 4.33",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "maximum hotspot temperature over 32 deg C ambient",
+      "operator": "<=",
+      "value": 98.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "deg. C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 36,
+        "quote": "Max. hotspot temperature over",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "paint scheme",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "PU (As per IS 1180)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 36,
+        "quote": "Paint Scheme PU (As per IS 1180)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "radiator material and thickness",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "CRCA Sheet steel /1mm",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 36,
+        "quote": "Radiator material / thickness CRCA Sheet steel /1mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "insulating oil",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Mineral oil (IS:335)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 36,
+        "quote": "Insulating Oil Mineral oil ( IS:335)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "transformer overloading",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "As per IS 2026 part 7",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 36,
+        "quote": "Transformer overloading As per IS 2026 part 7",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "neutral terminal brought out on LV side",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "On LV side only",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "Neutral terminal to be brought out On LV side only",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "HV bushing insulation level",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "HV=17.5kV/250A",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "HV=17.5kV/250A",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "LV bushing rating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "LV=1.1kV/5000A",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 35,
+        "quote": "LV=1.1kV/5000A",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "other",
+  "facts": [
+    {
+      "parameter": "current-limiting backup fuse interrupting ratings table",
+      "value": null,
+      "value_max": null,
+      "value_text": "Continuous current ratings 30 A to 500 A with minimum interrupting capacity, melt and clear I2t for 8.3 kV, 9.9 kV, 15.5 kV, 17.2 kV, 23 kV and 38 kV",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 8,
+        "quote": "Table 17.0-8. Current-Limiting Backup Fuse Interrupting Ratings",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuse note 8.3 kV, 80 A and 100 A ratings",
+      "value": null,
+      "value_max": null,
+      "value_text": "tested and approved for application at 9.9 kV",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 8,
+        "quote": "The 8.3 kV, 80 A and 100 A ratings have been tested and approved for application at 9.9 kV.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuse note 23 kV, 250 A fuse maximum interrupting rating",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": "parallel 125 A; maximum interrupting rating is 12 kA",
+      "unit": "kA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 8,
+        "quote": "For the 23 kV, 250 A fuse (parallel 125 A) the maximum interrupting rating is 12 kA.",
+        "verified": false
+      }
+    }
+  ]
+}

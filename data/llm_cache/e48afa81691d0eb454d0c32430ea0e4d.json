@@ -1,0 +1,283 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product battery type is not stated in the facts; only battery capacity, charging alternator and starting voltage are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states that electrolyte is furnished separately.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        29,
+        57
+      ],
+      "product_value": 100.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "amps",
+      "reason": "Product facts give a 100 amp battery charging alternator but not a battery charger output current rating to compare against 0.05 ampere hour per battery capacity; a stand-alone battery charger is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charger low/high rate modes are not described; a battery charger is only offered as an option.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charger rectifier construction is not described in the facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charger malfunction alarm contacts are not described; only battery voltage warnings are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [
+        34,
+        35,
+        36,
+        39
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Brushless, 4 pole, drip proof, revolving field; 2/3 pitch; Direct coupled, flexible disc",
+      "product_unit": null,
+      "reason": "Alternator is brushless, 4 pole, drip proof, revolving field, 2/3 pitch and direct coupled, but the permanent magnet excitation is only an option (PMG), so partly matching.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 4.0,
+      "product_value_max": null,
+      "product_value_text": "Brushless, 4 pole, drip proof, revolving field",
+      "product_unit": "poles",
+      "reason": "Product is a 4 pole alternator, matching the required 4 poles.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H per NEMA MG1-1.65",
+      "product_unit": null,
+      "reason": "Product alternator insulation is Class H per NEMA MG1-1.65, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standby rating basis per NEMA MG 1 or manufacturer published curves is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No statement on special or maximum ratings is given; the product lists standard standby and prime ratings only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        8,
+        41
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "low waveform distortion with non-linear loads; < 5% no load to full linear load",
+      "product_unit": null,
+      "reason": "Non-linear load capability is stated only as low waveform distortion, with no percentage rating given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Minimum efficiency is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Instantaneous voltage dip at full load is not stated; only random voltage variation of 1% is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Suitability for parallel operation with future units is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [
+        38
+      ],
+      "product_value": 120.0,
+      "product_value_max": null,
+      "product_value_text": "120 \u00baC (248 \u00b0F) standby",
+      "product_unit": "degrees C",
+      "reason": "Standard temperature rise is 120 \u00b0C standby, while the spec requires 130 degrees C; an alternator temperature rise option of 105 \u00b0C is also offered.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Stator and rotor epoxy impregnation and overcoat is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct coupled, flexible disc",
+      "product_unit": null,
+      "reason": "Direct stator mounting to the engine flywheel housing is not explicitly stated; the alternator is only described as direct coupled with a flexible disc.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct coupled, flexible disc",
+      "product_unit": null,
+      "reason": "Product uses a flexible disc direct coupling, which is a semiflexible-type connection, but the term semiflexible driving flange is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct drive centrifugal blower",
+      "product_unit": null,
+      "reason": "Alternator is cooled by a direct drive centrifugal blower, matching self-ventilating with a suitable blower.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Terminal box size for conduit entrance is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Freedom from critical torsional vibration is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [
+        52
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "One, two or three circuit breaker configurations",
+      "product_unit": null,
+      "reason": "Generator mounted main circuit breaker is only offered as optional circuit breaker configurations; molded case type not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [
+        18
+      ],
+      "product_value": 1.0,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 1.0%",
+      "product_unit": "%",
+      "reason": "Product voltage regulation no load to full load is \u00b11.0%, which is within the 2% maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [
+        19
+      ],
+      "product_value": 1.0,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 1.0%",
+      "product_unit": "%",
+      "reason": "Random voltage variation (steady state modulation) is \u00b11.0%, which exceeds the 0.5% maximum.",
+      "judgement": "deviates"
+    }
+  ]
+}

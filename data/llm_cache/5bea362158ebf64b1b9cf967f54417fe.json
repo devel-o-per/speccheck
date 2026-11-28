@@ -1,0 +1,214 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "manual override facility",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "total manual over ride facility",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The logic panel must be provided with a total manual over ride facility.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "smooth transfer from PLC to manual operation without interruption or tripping",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Smooth transfer of DG set operation from PLC to manual system & vice versa without any interruption/tripping",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "Smooth transfer of DG set operation from PLC to manual system & vice versa without any interruption/tripping.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "logic panel auxiliary relays, timers, contactors, PLC and control wiring",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Auxiliary Relays, Timers, Contactors, Programmable logic controller, control wiring, interconnections",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The logic panel shall be complete with all Auxiliary Relays, Timers, Contactors, Programmable logic controller, control wiring, interconnections etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "control wiring conductor size",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": "PVC insulated, 1.1 KV grade copper conductor",
+      "unit": "sq.mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "with 2.5 sq.mm. PVC insulated, 1.1 KV grade copper conductor wires.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "automatic start and stop of engine on grid failure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "system should come in operation after sensing of grid failure and automatically control the start & stop of engines",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The system should come in operation after sensing of grid failure and automatically control the start & stop of engines",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "engine start attempts",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "first cranking plus two more auto commands",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "In case engine does not start in the first cranking, two more auto commands should be given with proper intervals.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "engine start failure indication on MMI",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "indication must appear on MMI (Man Machine interface)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "indication must appear on MMI (Man Machine interface).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "automatic synchronisation in both auto and manual mode",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "The facility of synchronisation will be available in both Auto & Manual mode",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The facility of synchronisation will be available in both Auto & Manual mode.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "automatic load sharing by sensing active and reactive power",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "load sharing will also be automatic, by sensing both active & reactive power",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The load sharing will also be automatic, by sensing both active & reactive power.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "backup protection functions",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Reverse power, Reverse KVAR, Over Current, Under voltage, Over voltage, Under frequency, Over frequency, synchro-check & earth fault relay except differential relay",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "Reverse power, Reverse KVAR, Over Current, Under voltage, Over voltage, Under frequency, Over frequency, synchro-check & earth fault relay except differential relay.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "PLC master trip relay action on electrical fault",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "PLC shall trigger the master trip relay",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "Due to any electrical fault PLC shall trigger the master trip relay.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "PLC operating environment withstand",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "withstand high temperature, humidity & voltage fluctuations",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The chosen equipment should be able to withstand high temperature, humidity & voltage fluctuations",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "lead generator selection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Selection of any generator as a lead generator to achieve the uniform running hours of all generators",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "Selection of any generator as a lead generator to achieve the uniform running hours of all generators.",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes a voltage level adjustment rheostat; the candidates cover fuel level, fuel warning, and frequency/surge settings only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes a run-off-auto control switch; the candidates cover engine design and the PowerStart electronic control only, which does not state a switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R92",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Shutdown indicator lights are not described; the candidates give shutdown time delays and voltage/frequency shutdown ranges, not indicator lights for overcrank, overspeed, oil pressure or water temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alarm indicator lights are not described; the candidates list air cleaner, fuel filter, and optional battery charger/fuel tank items, none of which are indicator lights.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Prealarm indicator lights are not described; the candidates cover fuel fill, EN emissions/susceptibility certifications, and rental features only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [
+        104
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three alarm inputs (contact closed to ground)",
+      "product_unit": null,
+      "reason": "The control accepts a maximum of three alarm inputs (contact closed to ground), but no fact states a common dry contact or audible alarm.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the remote annunciator circuit voltage; the candidates cover alternator features, an optional circuit breaker, and remote start.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [
+        66
+      ],
+      "product_value": 7.0,
+      "product_value_max": null,
+      "product_value_text": "seven generator set status LED lamps",
+      "product_unit": "lamps",
+      "reason": "The interface includes seven generator set status LED lamps, but no fact confirms red/green signal lamps, buzzer, silencing switch, or lamp test switch.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [
+        118,
+        119,
+        120
+      ],
+      "product_value": 2277.0,
+      "product_value_max": null,
+      "product_value_text": "C60D6R 2277 1038 1937 1490 2000",
+      "product_unit": "mm",
+      "reason": "The enclosure dimensions (2277 x 1038 x 1937 mm) are given, but the sheet's construction (sheet steel, non-walk-in, side panels, louvers, rear door) is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The number of side servicing panel locking points is not stated; the candidates cover quick connectors and frequency settings only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Key lockable doors are not stated; the candidates give dimensions and optional quick connectors only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The enclosure roof type (pitched roof with silencing exhaust muffler) is not stated; the candidates give lifting features and dimensions only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [
+        2,
+        3
+      ],
+      "product_value": 55.0,
+      "product_value_max": null,
+      "product_value_text": "55 kW (68 kVA) prime",
+      "product_unit": "kW",
+      "reason": "Prime rating is 55 kW (68 kVA) at 60 Hz, which is the nameplate rating the load pickup applies to; the one-step 100 percent pickup itself is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [
+        24,
+        39
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "131 \u00baF (55 \u00baC) ambient radiator; Standard Integral set-mounted radiator system",
+      "product_unit": null,
+      "reason": "The cooling system is a standard integral set-mounted radiator with a 131 \u00baF (55 \u00baC) ambient radiator, but no fact states the 50-50 glycol mix or the -30 \u00b0F freeze protection.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product's cranking limit is not stated; facts give start attempts (1-7 cycles) and time delays, but no cranking time limit per cycle.",
+      "judgement": "missing"
+    }
+  ]
+}

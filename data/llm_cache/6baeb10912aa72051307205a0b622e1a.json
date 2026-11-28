@@ -1,0 +1,566 @@
+{
+  "equipment_type": "switchboard",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "hinged lockable doors for each compartment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Sheet steel hinged lockable doors, interlocked with breaker/switch fuse unit in on and off position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Sheet steel hinged lockable doors for each separate compartment shall be provided and duly interlocked",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "separate compartments for instruments, indicating lamps, control contactors and control fuses",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Separate and adequate compartments for circuit breakers",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "separate and adequate compartments shall be provided for accom-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "horizontal wire way",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Horizontal wire way with screwed cover at the top",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "A horizontal wire way with screwed cover shall be provided at the top",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "separate cable compartments",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Separate cable compartments running the height of the board for front access boards, for incoming and outgoing cables",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Separate cable compartments running the height of the Switch Board in the case of front",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "cable support in cable compartments",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Adequate and proper support to support cables",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Adequate and proper support shall be provided in cable compartments to support cables.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "minimum clearance between phases",
+      "operator": ">=",
+      "value": 32.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between phases 32 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "minimum clearance between phases and neutral",
+      "operator": ">=",
+      "value": 26.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between phases and neutral 26 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "minimum clearance between phases and earth",
+      "operator": ">=",
+      "value": 26.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between phases and earth 26 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "minimum clearance between neutral and earth",
+      "operator": ">=",
+      "value": 26.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between neutral and earth 26 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "bus bar material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "electrolytic copper|electrolytic aluminium",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "The Bus Bar and interconnections shall be of electrolytic Copper/Aluminium",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "bus bar cross section",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Rectangular cross sections suitable for full load current for phase bus bars and half rated current for neutral bus bar",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "of rectangular cross sections suitable for full load current for phase bus bars and half rated current for neutral bus bar",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "maximum bus bar current density for copper",
+      "operator": "<=",
+      "value": 1.2,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps per sq. mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "The maximum current density for copper shall be 1.2 amps per sq. mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "maximum bus bar current density for aluminium",
+      "operator": "<=",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps per sq. mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "for Aluminium shall be 0.8 amp per Sq. mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "bus bar fault withstand",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Withstand stresses of 31 MVA fault level at 415 volts for 1 second",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "suitable to withstand the stresses of a 31 MVA fault level or at 415 volts for 1 second",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "bus bar insulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Insulated with insulation tape or fiber glass",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "The bus bars and interconnections shall be insulated with insulation tape/ fiber glass.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "bus bar extensibility",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Extensible on either side of the switch board",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "The bus bars shall be extensible on either side of the Switch Board.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "bus bar supports",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Non-breakable, non-hygroscopic insulated supports at regular intervals",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "The bus bars shall be supported on non-breakable, non-hygroscopic insulated supports",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "bus bar support fault withstand",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Withstand forces from fault level of 31 MVA at 415 volts for 1 second",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "to withstand the forces arising from a fault level of 31 MVA at 415 volts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "bus bar colour coding",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All bus bars colour coded",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "All bus bars shall be colour coded.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "bus bar connection bolts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Brass bolts, washers and nuts",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "All bus bar connections in Switch Boards shall be bolted with brass bolts, washers and nuts.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "interconnections",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Solid copper strips of adequate size to carry full rated current, PVC or fibre glass insulated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "shall be through solid copper strips of adequate size to carry full rated current and PVC/fibre glass insulated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "air circuit breaker drawout cubicles",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fully drawout cubicles without disconnection of wires and cables",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "Air Circuit Breakers shall be provided in fully drawout cubicles.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "power and control contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Self aligning and self isolating contacts",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "The power and control circuits shall have self aligning and self isolating contacts.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "mechanical interlocks on drawout cubicles",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Mechanical interlocks to ensure safety and compliance to relevant standards",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "Mechanical interlocks shall be provided on the drawout cubicles",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "MCCB cubicle type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fixed type cubicles",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "The MCCB\u201fs shall be provided in fixed type cubicles.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "current transformers mounting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Mounted on solid copper/aluminum bus bars with proper supports",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "The current transformers for metering and for protection shall be mounted on the solid",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "wiring insulation for relays and meters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "PVC insulated copper conductor wires",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "All wiring for relays and meters shall be with PVC insulated copper conductor wires.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "wire labelling",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Coded and labelled with approved ferrules",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "The wiring shall be coded and labelled with approved ferrules for identification.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "minimum copper control wire size",
+      "operator": ">=",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sq. mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "The minimum size of copper conductor control wires shall be 1.5 sq. mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "circuit breaker cable terminations",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Brought out to terminal cable sockets at rear of panel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "shall be brought out to terminal cable sockets suitably located at the rear of the panel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "gland plates",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Switch board complete with gland plates",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "The Switch Boards shall be complete with gland plates",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "space heaters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Thermostatically controlled space heaters in each panel with 15 amp 230 volt switch socket outlet to eliminate condensation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "The Switch Board shall have in each panel thermostatically controlled space heaters",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "main earth bar",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Main earth bar of G.I throughout full length with provision to connect to earth stations on both sides",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "A main earth bar of G.I shall be provided throughout the full length of the Switch Board",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "sheet steel rust proofing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Alkaline degreasing, descaling in dilute sulphuric acid, recognised phosphating or sand blasting, then two coats oxide filler primer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "The steel work shall then receive two costs of oxide filler primer before final painting.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R35",
+      "parameter": "paint finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Two coats of shade 692 to IS 5 outside and white inside, properly stoved",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "All sheet steel shall after metal treatment be spray or powder painted with two coats of shade 692 to IS 5 on the outside and white on the inside.",
+        "verified": false
+      }
+    }
+  ]
+}

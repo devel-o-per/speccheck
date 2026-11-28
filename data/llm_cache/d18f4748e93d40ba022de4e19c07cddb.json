@@ -1,0 +1,159 @@
+{
+  "matches": [
+    {
+      "req_id": "R250",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention separate cubicles or individual front access doors for breakers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R253",
+      "fact_ids": [
+        31,
+        91
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper or Aluminum",
+      "product_unit": null,
+      "reason": "Product lists winding materials copper or aluminum, not a bus material of aluminium alloy to IS 5082; partial match only.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R254",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives ambient temperatures and PTC monitoring but no maximum bus temperature of 85 degree C.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R255",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives no-load current percentages, not bus current density in A/sq.mm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R256",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts describe windings and insulation but do not mention insulating sleeves for bus bars or joint surrounds.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R258",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists enclosure colours RAL7032/RAL7035 but nothing about colour-coded bus bar sleeving.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R259",
+      "fact_ids": [
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Top/Top | Bottom/Bottom | Side/Side",
+      "product_unit": null,
+      "reason": "Product lists incoming/outgoing connection options but does not state bolted disconnecting links.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R260",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product short-circuit impedance facts do not state the number of circuit breaker poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R261",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the circuit breaker type (air, single throw, stored energy, trip free).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not describe drawout breaker positions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R265",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state whether breakers of identical rating are interchangeable.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R268",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product only states high electrical safety from foil winding; no racking interlock is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R269",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product only states high electrical safety from foil winding; no automatic shutters are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R271",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product only mentions converter operation variants on request; no operation counter is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R272",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts about partial discharge do not address a mechanism charge/discharge indicator.",
+      "judgement": "missing"
+    }
+  ]
+}

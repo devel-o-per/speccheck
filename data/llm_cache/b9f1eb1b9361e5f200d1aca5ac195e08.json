@@ -1,0 +1,163 @@
+{
+  "manufacturer": "Eaton",
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "standard unit oil-immersed 65 C rise kVA range",
+      "value": null,
+      "value_max": null,
+      "value_text": "3000-5000 kVA",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 20,
+        "quote": "Table 17.0-19. Standard Unit, Oil-Immersed Rated 65 \u00b0C Rise, 3000\u20135000 kVA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "15 kV class delta connected 3000 kVA dimensions A x B x C (in)",
+      "value": null,
+      "value_max": null,
+      "value_text": "A 76.00; B 119.00; C 100.00; D 74.00; E 72.00; F 58.00; weight 12,900 lb (5851 kg); oil 385 gal (1457 L)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 20,
+        "quote": "3000 76.00 (1930.4) 119.00 (3022.6) 100.00 (2540.0) 74.00 (1879.6) 72.00 (1828.8) 58.00 (1473.2) 12,900 (5851) 385 (1457)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "15 kV class wye connected 5000 kVA dimensions and weight",
+      "value": null,
+      "value_max": null,
+      "value_text": "A 91.00; B 119.00; C 108.00; D 84.00; E 80.00; F 68.00; weight 22,000 lb (9979 kg); oil 585 gal (2214 L)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 20,
+        "quote": "5000 91.00 (2311.4) 119.00 (3022.6) 108.00 (2743.2) 84.00 (2133.6) 80.00 (2032.0) 68.00 (1727.2) 22,000 (9979) 585 (2214)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "liquid filled 15 kV primary 55 C rise 3000 kVA total losses at 100% load and 75 C ref temp",
+      "value": 28008.0,
+      "value_max": null,
+      "value_text": "28,008 W total losses (5517 W no load, 22,491 W load)",
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 21,
+        "quote": "3000 5517 22,491 28,008 11,140",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "liquid filled 15 kV primary 65 C rise 5000 kVA total losses at 100% load and 85 C ref temp",
+      "value": 43885.0,
+      "value_max": null,
+      "value_text": "43,885 W total losses (8889 W no load, 34,996 W load)",
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 21,
+        "quote": "5000 8889 34,996 43,885 17,640",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "liquid filled 5 kV primary 55 C rise 5000 kVA total losses at 100% load and 75 C ref temp",
+      "value": 40043.0,
+      "value_max": null,
+      "value_text": "40,043 W total losses (8111 W no load, 31,932 W load)",
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 21,
+        "quote": "5000 8111 31,932 40,043 16,090",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "liquid filled 25 kV primary 55 C rise 3750 kVA total losses at 100% load and 75 C ref temp",
+      "value": 32399.0,
+      "value_max": null,
+      "value_text": "32,399 W total losses (6584 W no load, 25,815 W load)",
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 21,
+        "quote": "3750 6584 25,815 32,399 13,040",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "liquid filled 35 kV primary 55 C rise 5000 kVA total losses at 100% load and 75 C ref temp",
+      "value": 39981.0,
+      "value_max": null,
+      "value_text": "39,981 W total losses (8686 W no load, 31,295 W load)",
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 21,
+        "quote": "5000 8686 31,295 39,981 16,510",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "liquid filled 35 kV primary 65 C rise 5000 kVA total losses at 100% load and 85 C ref temp",
+      "value": 43379.0,
+      "value_max": null,
+      "value_text": "43,379 W total losses (9424 W no load, 33,955 W load)",
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 21,
+        "quote": "5000 9424 33,955 43,379 17,910",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "loss note",
+      "value": null,
+      "value_max": null,
+      "value_text": "Losses offered are typical only, not guaranteed. Losses based on aluminum windings. Losses based on LV rating 0.48 kV.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 21,
+        "quote": "Note: Losses offered are typical only, not guaranteed. Losses based on aluminum windings.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "depth of standard compartment",
+      "value": null,
+      "value_max": null,
+      "value_text": "22.00 inches (558.8 mm) except 200 kV BIL has a depth of 30.00 inches (762.0 mm)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 20,
+        "quote": "Standard compartment depth is 22.00 inches (558.8 mm) except 200 kV BIL has a depth of 30.00",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard low voltages",
+      "value": null,
+      "value_max": null,
+      "value_text": "480Y and 480 delta (through 3750 kVA only). Low voltage above 3750 kVA must be 2400 V or above.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 20,
+        "quote": "Standard low voltages are 480Y and 480 delta (through 3750 kVA only).",
+        "verified": false
+      }
+    }
+  ]
+}

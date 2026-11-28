@@ -1,0 +1,406 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "DG set installation drawings",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "complete details of all the equipments, including their foundations",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 34,
+        "quote": "DG set installation drawings giving complete details of all the equipments, including their foundations.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "capacity after de-ration",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engine and alternator meet the capacity requirement after de-ration as per IS/ BIS",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "The tenderer has to certify that the engine & alternator meets the capacity requirement after de-ration as per IS/ BIS.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "noise and emission type testing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "type tested for Noise and Emission norms/standards as per latest CPCB norms",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "DG Set should be type tested for Noise and Emission norms/standards as per latest CPCB norms.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "acoustic enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "DG sets are required to be supplied with acoustic enclosure as per latest CPCB norms",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 34,
+        "quote": "DG sets are required to be supplied with acoustic enclosure as per latest CPCB norms.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "engine stroke cycle",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": "4 stroke cycles",
+      "unit": "stroke",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "It should be 4 stroke cycles, water cooled",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "engine cooling",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "water cooled",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "It should be 4 stroke cycles, water cooled",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "engine speed",
+      "operator": "==",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "rpm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "at 1500 rpm at actual site conditions",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "rating basis",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "prime",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "capable for delivering specified Prime Power rating at variable loads",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "power factor",
+      "operator": "==",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": "PF of 0.8 lag",
+      "unit": "lag",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "variable loads for PF of 0.8 lag with 10% overload",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "overload capability",
+      "operator": "==",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": "10% overload for one hour in every 12 hours",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "with 10% overload available in excess of specified output for one hour in every 12 hours",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "average load factor over 24 hours",
+      "operator": "==",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": "0.85 (85%) for prime power output",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "The average load factor of the engine over period of 24 hours shall be 0.85 (85%) for prime power output.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "engine compliance standard",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS:10000|ISO 3046|BS:649|BS 5514",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "The engine shall conform to IS:10000/ ISO 3046/ BS:649/ BS 5514 amended up to date.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "engine rating standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528- Part-1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "giving a power rating as per ISO 8528- Part-1 in KVA at the load terminals",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "capacity certificate from manufacturer",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "compliance certificate with capacity, noise and emission norms per latest CPCB guidelines for DG sets up to 2250 KVA, furnished with technical bid",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "should be furnished from the manufacturers along with the technical bid.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "dynamically balanced flywheel",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dynamically balanced Fly wheel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "(i) Dynamically balanced Fly wheel",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "electronic governor",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "An electronic governor to maintain engine speed at all conditions of load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "An electronic governor to maintain engine speed at all conditions of load.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "air cleaner",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "dry|oil bath",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "Air cleaner (dry/ oil bath type) as per manufacturer standard",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "daily fuel service tank",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fabricated from M.S. sheet with inlet, outlet connections, air vent tap, drain plug and level indicator (gauge)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "fabricated from M.S. sheet with inlet, outlet connections air vent tap, drain plug and level indicator (gauge)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "fuel piping",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "M.S. fuel piping from tank to engine with valves, unions, reducers, flexible hose connection and floor mounting pedestals",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "M.S. fuel piping from tank to engine with valves, unions, reducers, flexible hose connection and floor mounting pedestals",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "twin fuel filters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "twin fuel filters and fuel injectors",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "twin fuel filters and fuel injectors",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "exhaust silencer",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dry exhaust manifold with suitable exhaust residential grade silencer to reduce the noise level",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "Dry exhaust manifold with suitable exhaust residential grade silencer to reduce the noise level.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "starter voltage",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "12 V|24 V",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "Suitable self-starter for 12 V/ 24 V DC.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "battery charging alternator and voltage regulator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Battery charging alternator unit and voltage regulator, suitable for starting batteries, battery racks with interconnecting leads and terminals",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "Battery charging alternator unit and voltage regulator, suitable for starting batteries,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "gear driven oil pump",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Necessary gear driven oil pump for lubricating oil, priming of engine bearing as well as fuel systems",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "Necessary gear driven oil pump for lubricating oil, priming of engine bearing as well as fuel systems",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "flexible coupling and guard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Necessary flexible coupling and guard for alternator and engine (applicable only for double bearing alternator)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "Necessary flexible coupling and guard for alternator and engine (applicable only for double bearing",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate fact only says the fusible switches are group or fix mounted; it does not describe double-break poles isolating fuse links in OFF position.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate fact covers only fusible switch mounting and says nothing about shrouding live parts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Switchboard fed by cables, cable bus, bus duct, or transformer",
+      "product_unit": null,
+      "reason": "The candidate fact says the switchboard is fed by cables, cable bus, bus duct, or transformer, but does not mention integral cable sockets for units above 100 A.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate fact only covers group or fix mounting of fusible switches and does not mention a door interlock.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover seismic testing and bus material only; none states the cover and case insulating material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R76",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate fact is about bus rating basis and does not describe the operating handle or its indicators.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate fact covers device mounting orientation and does not mention arc extinguishing devices.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Thermal magnetic, electronic circuit breakers with standard, high kAIC or current limiting capability, 80% or 100% rated",
+      "product_unit": null,
+      "reason": "The fact states the breakers are thermal magnetic or electronic types, which partly matches the tripping unit type, but does not confirm a per-pole thermal/magnetic unit with a common trip bar.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [
+        14,
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Thermal magnetic, electronic circuit breakers; tested to short circuit rating of 3 cycles (.05sec.) or to immediate trip",
+      "product_unit": null,
+      "reason": "The facts give short-circuit test and breaker type information but do not state IDMT overload and short-circuit characteristics.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate fact names bus materials (silver-plated copper or tin-plated aluminum) but says nothing about arc resistant sintered alloy contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R86",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate fact covers device mounting and does not mention a deinterlocking device.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate fact only describes breaker types and does not mention the IS 2705 current transformer standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate fact describes breaker types and does not state a 5 A CT secondary current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The facts cover short-circuit testing and breaker types but do not mention CT withstand capability of 31 MVA on medium voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate fact covers paint finish and does not state any instrument accuracy of 1.5.",
+      "judgement": "missing"
+    }
+  ]
+}

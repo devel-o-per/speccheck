@@ -1,0 +1,38 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "personnel qualification for electrical engineer",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "minimum qualification of degree in electrical engineering",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 80,
+        "quote": "The Electrical Engineer shall have minimum qualification of degree in electrical engineering.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "tools and tackles included with equipment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "special tools and tackles for operation and maintenance provided free of cost",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 81,
+        "quote": "the contractor supplying the equipment shall provide the same free of cost.",
+        "verified": false
+      }
+    }
+  ]
+}

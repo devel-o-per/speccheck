@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R451",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts show delta connection tubes and HV tappings of \u00b12 x 2.5%, but nothing states a spare terminal count of 20%.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R453",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give only transformer ratings and loss data; no power cable construction is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R456",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A general statement about optimal size and power does not state any nameplate size in mm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses cubicle heater, motor heater or plug/socket circuit protection with individual MCB units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R459",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts only address incoming and outgoing connection layout; no incoming supply isolating MCB is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R463",
+      "fact_ids": [
+        118
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "RAL7032 | RAL7035 | Other",
+      "product_unit": null,
+      "reason": "Enclosure color options are listed as RAL7032, RAL7035 or Other, not light gray IS shade 631 with synthetic enamel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R466",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts mention special national regulations and an optional coating, but no set of special tools is supplied.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R467",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the circuit breaker type (VCB).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R468",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a circuit breaker rated voltage of 12 kV.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R469",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a circuit breaker rated current of 1250 A; the listed values are impedance and no-load current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R470",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the circuit breaker number of poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R471",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts describe the high-voltage winding construction only; no trip/close coil voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R472",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Variants available for converter operation (on request)",
+      "product_unit": null,
+      "reason": "Converter operation variants are available on request, but no voltage variation figure is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R473",
+      "fact_ids": [
+        8,
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Variants available for converter operation (on request); 50/60 Hz",
+      "product_unit": "Hz",
+      "reason": "Converter operation variants are available on request, but no frequency variation figure is stated; the frequency fact gives only 50/60 Hz.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R474",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only the frequency rating 50/60 Hz is stated; no combined voltage and frequency variation figure is given.",
+      "judgement": "missing"
+    }
+  ]
+}

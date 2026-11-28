@@ -1,0 +1,169 @@
+{
+  "matches": [
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a 750 KVA capacity, but no fuse interrupting capacity or short-circuit current rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [
+        8,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Wye-N; Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists Wye-N secondary connection and spade terminals, but no cast resin CT type or terminal block wording is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 220 \u00b0C insulation and IP24 rating, but no relaying accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R300",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 220 \u00b0C insulation, but no metering accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R302",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 480.0,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V Wye-N",
+      "product_unit": "V",
+      "reason": "Product secondary voltage is 480Y/277 V Wye-N, which is not 110 or 220 V.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R303",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 220 \u00b0C insulation class, but no indicating instrument accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R308",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists secondary voltage, connection and termination details, but no secondary wiring type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R311",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals for primary and secondary, but crimping type connectors with insulating sleeves are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R312",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals, but no terminal block voltage grade is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R313",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals, but no box-clamp Elemex terminal block type is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R314",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals, but no CT secondary terminal shorting provision is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R315",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals, but no spare terminal percentage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R317",
+      "fact_ids": [
+        16,
+        17,
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals; Drian Valve and Oil Level Gauge",
+      "product_unit": null,
+      "reason": "Product lists spade terminals and a drain valve with oil level gauge, but not the gland plates, cable supports, lugs or compression glands.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists Delta primary and Wye-N secondary connections, but no bus duct connection position is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists primary and secondary connections and accessories, but no matching flange or bus duct provision is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

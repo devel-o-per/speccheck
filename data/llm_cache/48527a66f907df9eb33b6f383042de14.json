@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists only primary and secondary connection types; no spacing from cable connection to gland plate bottom is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R219",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper windings but no bus bar material; enclosure material is NEMA 3R, which does not address bus bar material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R220",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "220 \u00b0C",
+      "product_unit": "\u00b0C",
+      "reason": "Product lists insulation class 220 \u00b0C but does not state air insulation for bus bars.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R223",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product does not state bus bar support material; the candidate facts cover winding and enclosure material only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a three-phase unit, but no insulating phase barriers are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R225",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe fuse base contacts; candidates cover winding and enclosure material only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R228",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state fuse carrier material; candidates cover winding and enclosure material only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R234",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product finish is a painted Munsell colour (Bell Green), not hot dip galvanizing.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R236",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product finish is a painted Munsell colour (Bell Green), not hot dip galvanized cable tray hardware.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R250",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+      "product_unit": null,
+      "reason": "Product lists a dead front, loop feed, fused, non-PCB construction, but does not state a separate cubicle with individual front door for each breaker.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R253",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper windings and NEMA 3R enclosure; no aluminium alloy bus material is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R254",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is 65 \u00b0C, which is within the 85 \u00b0C maximum bus temperature limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+      "product_unit": null,
+      "reason": "Product lists dead front, loop feed, fused, non-PCB construction, but does not mention drawout breaker positions.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R276",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product frequency is 60 Hz, while the required option is 50 Hz; the voltage and phase do not match the listed options.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R283",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the number of trip and close push buttons; enclosure material is unrelated.",
+      "judgement": "missing"
+    }
+  ]
+}

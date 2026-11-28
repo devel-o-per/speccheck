@@ -1,0 +1,258 @@
+{
+  "matches": [
+    {
+      "req_id": "R426",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The submitted IEM facts describe no trip mechanism, spring charging, or anti-pumping feature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R427",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact covers automatic spring charging after breaker closing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R428",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact covers open-close-open operation after power failure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R429",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact covers mechanical safety interlocks for racking.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R430",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact covers trip and close push buttons.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R431",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact covers indicating lights.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R432",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact covers indicating lamp type or replaceability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R433",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a protection CT accuracy class.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R434",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a metering CT accuracy class.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R435",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a current transformer burden.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R436",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes voltage transformers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R437",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a voltage transformer burden.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R438",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a voltage transformer accuracy class.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R439",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact covers voltage transformer high-voltage winding protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R440",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact covers low voltage fuses in secondary leads.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R441",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a relay rated secondary voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R442",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a digital meter accuracy class.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R443",
+      "fact_ids": [
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts mention metering compartments built to Utility standards (F17) but do not state a digital watt-hour meter is provided.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R444",
+      "fact_ids": [
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only general metering compartments are mentioned; per-breaker digital volt, amp and kWh meters are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R445",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact covers wiring of spare contacts to terminal blocks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R446",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states control or current circuit wire size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R447",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states voltage circuit wire size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R448",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact covers wire identification at both ends.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R449",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states terminal block voltage grade.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R450",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the maximum number of wires per terminal.",
+      "judgement": "missing"
+    }
+  ]
+}

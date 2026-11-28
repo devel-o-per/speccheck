@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 50Hz output frequency but no frequency variation tolerance is printed; the bargraph fact is unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        35,
+        44
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "415V/ *3.3/ *6.6/ 11KV - 50Hz; Output - Prime 2603 bhp (1942 kWm)",
+      "product_unit": null,
+      "reason": "Product lists output voltage/frequency and prime output ratings, but nothing states performance at actual site conditions.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists fuel, air intake and waveform distortion data but no voltage dip under step or transient load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives fuel consumption, air intake and waveform data but no efficiency value at full load 0.8 P.F.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists batteries with connecting leads and terminals, but does not state a number of earth terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists batteries with connecting leads and terminals, but no earth terminal hole size is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R97",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists space heaters but does not state a terminal box supply voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Prototype tested: UL, CSA and CE compliant",
+      "product_unit": null,
+      "reason": "Product states UL, CSA and CE compliance, but not the requested IS 4889/BS 269 efficiency declaration method.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Standard enclosure is IP 23, which does not match the required IP-53 for the control panel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists control panel and turbocharger items but no sheet steel thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [
+        25,
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23; auto/manual synchronizing panel offered as option",
+      "product_unit": null,
+      "reason": "Standard enclosure is IP 23, but the requirement is IP-42 conforming to IS 2147 for the synchronizing panel; the synchronizing panel is only an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists panel items but no synchronizing panel sheet steel thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3 phase",
+      "product_unit": null,
+      "reason": "Product is a 3-phase set, but no pilot lamp count is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Bargraph for PC3.3 panel with kW, power factor, frequency, current, voltage",
+      "product_unit": null,
+      "reason": "Bargraph shows kW, power factor, frequency, current and voltage but is only offered as an option; no composite digital meter is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists control panel and communications interfaces but no control wiring conductor size.",
+      "judgement": "missing"
+    }
+  ]
+}

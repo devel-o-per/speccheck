@@ -1,0 +1,297 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three-phase",
+      "product_unit": null,
+      "reason": "Product is a three-phase transformer, matching 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the operating frequency of the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        0,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "mineral oil or less flammable natural esther fluid (Envirotemp FR3)",
+      "product_unit": null,
+      "reason": "Product is liquid-filled, but facts offer mineral oil or less flammable esther fluid rather than confirming self-cooled mineral-oil-immersed cooling.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        0,
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three-phase pad-mounted distribution transformer, liquid-filled",
+      "product_unit": null,
+      "reason": "Product is a pad-mounted transformer with steel compartment barriers, but 'compartmental-type' is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 10000.0,
+      "product_value_max": null,
+      "product_value_text": "45-10000 kVA",
+      "product_unit": "kVA",
+      "reason": "Product range goes up to 10,000 kVA, which exceeds the 2500 kVA maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        2,
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4160 Grd. Y/2400 through 43,800 GY/25,300; 2400i through 46,000i V",
+      "product_unit": null,
+      "reason": "Facts list HV primary options including 4160 Grd. Y/2400 and up to 43,800 GY/25,300, but 12.47GrdY/7.2 kV is not listed; the secondary covers all voltages through 15 kV class.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "available in both deadfront and livefront construction, for radial or loop-feed applications",
+      "product_unit": null,
+      "reason": "No fact states loop-feed bushing configuration; facts only say deadfront/livefront are available for radial or loop-feed applications.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the temperature reference basis for no-load losses; loss tables reference 75 C or 85 C, not 20 C.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "DOE 10 CFR Part 431",
+      "product_unit": null,
+      "reason": "Facts state the product meets DOE 10 CFR Part 431 industry standard.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses corrosion resistant finish or ANSI C57.12.28-2014 coating requirements.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        208
+      ],
+      "product_value": 75.0,
+      "product_value_max": null,
+      "product_value_text": "75 kVA",
+      "product_unit": "kVA",
+      "reason": "Efficiency data is listed for many kVA sizes including 75 kVA; the requirement is a presence check for the 75 kVA size, which is listed.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        208
+      ],
+      "product_value": 99.03,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE 2016 efficiency at 75 kVA is 99.03%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        209
+      ],
+      "product_value": 99.11,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE 2016 efficiency at 112.5 kVA is 99.11%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        210
+      ],
+      "product_value": 99.16,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE 2016 efficiency at 150 kVA is 99.16%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        211
+      ],
+      "product_value": 99.23,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE 2016 efficiency at 225 kVA is 99.23%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        212
+      ],
+      "product_value": 99.27,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE 2016 efficiency at 300 kVA is 99.27%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        213
+      ],
+      "product_value": 99.35,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE 2016 efficiency at 500 kVA is 99.35%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        193
+      ],
+      "product_value": 99.4,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE efficiency at 750 kVA is 99.40%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        214
+      ],
+      "product_value": 99.43,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE 2016 efficiency at 1000 kVA is 99.43%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        215
+      ],
+      "product_value": 99.48,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE 2016 efficiency at 1500 kVA is 99.48%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        216
+      ],
+      "product_value": 99.51,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE 2016 efficiency at 2000 kVA is 99.51%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        194
+      ],
+      "product_value": 99.53,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "DOE efficiency at 2500 kVA is 99.53%, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three-phase pad-mounted distribution transformer, liquid-filled",
+      "product_unit": null,
+      "reason": "Product is a pad-mounted distribution transformer, matching padmounted transformer equipment type.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states weather resistant construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts describe hinged lift-off cabinet doors and tank features but not a bolted or welded cover with access to weak link fuses and bushing replacement.",
+      "judgement": "missing"
+    }
+  ]
+}

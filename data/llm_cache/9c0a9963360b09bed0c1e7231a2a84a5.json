@@ -1,0 +1,342 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "day tank capacity",
+      "operator": "==",
+      "value": 990.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "L",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "DAY TANK ( 990 L Capacity )",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "design code compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS: 10987:1992",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "IS: 10987:1992 and the other complimentary and reference standards stated there in.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "tank material thickness",
+      "operator": ">=",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "shall be of min 3 mm thick M S construction",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "maximum fuel storage temperature",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "suitable for storage of fuel upto a maximum temperature of 50 Deg C at atmospheric pressure",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "design pressure when full of water",
+      "operator": "==",
+      "value": 0.05,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MPA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "The tank shall be designed for a pressure of 0.05 MPA when full of water.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "minimum corrosion allowance",
+      "operator": ">=",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "Minimum corrosion allowance of 1.5 mm shall be considered.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "filling point and drain off point",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Filling point and Drain off point",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "The following accessories shall be part of the tank:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "dip connection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dip Connection",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "Dip Connection",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "vent pipe",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Vent pipe",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "Vent pipe",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "overflow pipe",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Over flow pipe",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "Over flow pipe",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "drain pipe",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Drain-pipe",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "Drain-pipe",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "continuous level gauge with dial type indicator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Continuous Level gauge with dial type indicator on top of the tank",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 78,
+        "quote": "Continuous Level gauge with dial type indicator on top of the tank.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "manhole diameter",
+      "operator": "==",
+      "value": 550.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "550 mm dia manhole with cover and locking arrangement.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "high/low level sensors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "High /Low level sensors",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "High /Low level sensors",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "lifting lugs",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Lifting lugs",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "Lifting lugs",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "anti-corrosive painting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Painting with Anti corrosive treatment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "Painting with Anti corrosive treatment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "spill tray",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Spill tray to be located below the tank and all around it",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "Spill tray to be located below the tank and all around it",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "metal support structure, wear plates, stiffeners",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Metal Support structure, wear plates, stiffeners etc",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "Metal Support structure, wear plates, stiffeners etc",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "fuel piping minimum diameter",
+      "operator": ">=",
+      "value": 25.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "All fuel piping shall be minimum 25mm dia M.S Class B",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "flange rating",
+      "operator": "==",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ASA-Class",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "Flanges shall conform to ASA-Class 150",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "fittings type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "weld neck",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 79,
+        "quote": "All fittings weld neck.",
+        "verified": false
+      }
+    }
+  ]
+}

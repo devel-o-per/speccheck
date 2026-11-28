@@ -1,0 +1,276 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "Three-phase",
+      "product_unit": "phases",
+      "reason": "Product is a three-phase pad-mounted transformer, so it matches 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the rated frequency.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "oil-filled",
+      "product_unit": null,
+      "reason": "Product is oil-filled, which matches self-cooled, oil immersed cooling as printed; the self-cooled designation is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product has a 65 \u00b0C temperature rise, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Pad-Mounted Distribution Transformer",
+      "product_unit": null,
+      "reason": "Product is a three-phase pad-mounted unit, but outdoor and dead-front are not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        6
+      ],
+      "product_value": 35.0,
+      "product_value_max": 35.0,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Primary voltage range is 2.4 through 35 kV, which exceeds the 14400 V maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 600.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Secondary voltage is stated only as up to 600 V; the specific 208Y/120 V or 480Y/277 V options are not listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state an insulating materials rating; only a 65 \u00b0C temperature rise is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mild steel (green color)",
+      "product_unit": null,
+      "reason": "Product is mild steel with green color, but ANSI/IEEE C57.12.28 and the Munsell color are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate contents such as PCB statement, oil volume, and DIV ID are not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the nameplate material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the nameplate fastener material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the nameplate lettering method.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the number of nameplates.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 30.0,
+      "product_value_max": 3000.0,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Product offers 30 through 3000 kVA ratings, but standard continuous ratings are not listed, so the specific sizes cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the rating basis as continuous.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2.4-35 kV",
+      "product_unit": null,
+      "reason": "Primary voltage is given as 2.4 through 35 kV, which does not match 14400 V delta or 7200 x 14400 V.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 150.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Product BIL is 150 kV, which does not match the required 95 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the number of primary bushings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a loop-feed design.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Externally clamped with stainless steel studs and plated hardware",
+      "product_unit": null,
+      "reason": "Product has externally clamped bushings with stainless steel studs, but the six-bushing V arrangement with wells and removable studs is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the primary compartment width.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the bushing well standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the bushing well inserts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the low voltage bushing material.",
+      "judgement": "missing"
+    }
+  ]
+}

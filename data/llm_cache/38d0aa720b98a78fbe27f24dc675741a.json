@@ -1,0 +1,502 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "low voltage fuses in ungrounded secondary leads",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low Voltage fuses, sized to prevent overload, shall be installed in all ungrounded secondary leads",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Low Voltage fuses, sized to prevent overload, shall be installed in all ungrounded secondary leads",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "relay design",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "draw-out design with built-in testing facilities",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Relays shall be of draw-out design with built-in testing facilities",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "relay rated secondary voltage",
+      "operator": "==",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V DC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Relays shall be rated for operation on 24 V DC secondary voltage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "relay rated secondary current",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "and 5A secondary current as shown on drawing",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "digital meter accuracy class",
+      "operator": "<=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "accuracy class of +/-2%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "digital watt-hour meter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Digital Watt-hour meter shall be provided",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Digital Watt-hour meter shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "meter test block",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "test block to facilities testing of meter without disturbing C.T. or P.T. secondary connections",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "they may have test block to facilities testing of meter without disturbing C.T. or P.T. secondary connections",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "per-breaker metering",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "digital volt meter, digital amp meter with selector switches & digital KWH meters",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Each breaker shall be with digital volt meter, digital amp meter with selector switches &",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "secondary wiring",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fully wired at the factory",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "The switchgear shall be fully wired at the factory",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "MCB links for individual circuit isolation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "MCB links shall be provided to permit individual circuit isolation from bus wires",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "MCB links shall be provided to permit individual circuit isolation from bus wires",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "spare contacts wired to terminal blocks",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All spare contacts of relays, switches and other devices shall be wired upto terminal blocks",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "All spare contacts of relays, switches and other devices shall be wired upto terminal blocks",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "switchboard wire insulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "flexible, 650V grade, PVC insulated switchboard wires with stranded copper conductors",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Wiring shall be done with flexible, 650V grade, PVC insulated switchboard wires with stranded copper conductors",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "control and current circuit wire size",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sqmm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "stranded copper conductors of 2.5 sqmm for control and current circuits",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "voltage circuit wire size",
+      "operator": "==",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sqmm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "1.5sqmm for voltage circuits",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "wire identification at both ends",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Each wire shall be identified, at both ends, with permanent markers bearing wire numbers",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Each wire shall be identified, at both ends, with permanent markers bearing wire numbers",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "wire termination type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "crimping type connectors with insulating sleeves",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Wire termination shall be made with crimping type connectors with insulating sleeves.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "terminal block grade",
+      "operator": "==",
+      "value": 660.0,
+      "value_max": null,
+      "value_text": "660V grade box-clamp type",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Terminal blocks shall be 660V grade box-clamp type with marking strips",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "terminal block provision for shorting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Terminals for C.Y. secondary leads shall have provision for shorting",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Terminals for C.Y. secondary leads shall have provision for shorting",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "maximum wires per terminal",
+      "operator": "<=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "wires",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Not more than two wires shall be connected to any terminal.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "spare terminals",
+      "operator": ">=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "% of active terminals",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Spare terminals equal in number to 20% active terminals shall be furnished.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "cable entry",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "designed for cable entry from the bottom",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "Switchgear shall be designed for cable entry from the bottom.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "power cable construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "XLPE insulated, armoured, overall PVC sheathed with stranded aluminium conductor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "Power cables shall be XLPE insulated, armoured, overall PVC sheathed with stranded aluminium conductor.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "control cable construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "PVC insulated armoured, overall PVC sheathed with 2.5 sqmm stranded copper conductor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "Control cables shall be PVC insulated armoured, overall PVC sheathed with 2.5 sqmm stranded copper conductor.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "cable termination accessories",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable gland, plates, cables supports, crimp type tinned copper/aluminium lugs, brass compression glands with tapered washer, terminal blocks",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "including removable gland, plates, cables supports, crimp type tinned copper/aluminium",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "gland plate thickness",
+      "operator": ">=",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "The gland plates to be minimum 4 mm thick.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "ground bus fault current rating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "rated to carry maximum fault current, shall extend full length of the switchgear",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "A ground bus, rated to carry maximum fault current, shall extend full length of the switchgear.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "ground bus two-bolt drilling",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "two-bolt drilling with GI bolts & nuts at each end to receive 50x6mm GI flat",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "The ground bus shall be provided with two-bolt drilling with GI bolts & nuts at each end to receive 50x6mm GI flat.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "nameplate material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "lamicoid or approved equal, 3mm thick with white letter on black background",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "The material shall be lamicoid or approved equal, 3mm thick with white letter on black",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "nameplate fixing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "held by self-tapping screws",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "The nameplates shall be held by self-tapping screws.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "nameplate size for instrument/device",
+      "operator": ">=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": "20x75mm",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "Nameplates size shall be minimum 20x75mm for instrument/device and 40x150mm for panels.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "caution notice on metal at back of vertical panel",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Caution notice on suitable metal shall be affixed at the back of each vertical panel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "Caution notice on suitable metal shall be affixed at the back of each vertical panel.",
+        "verified": false
+      }
+    }
+  ]
+}

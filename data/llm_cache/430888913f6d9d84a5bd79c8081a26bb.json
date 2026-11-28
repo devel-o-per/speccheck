@@ -1,0 +1,294 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a defect liability period.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        29,
+        57
+      ],
+      "product_value": 2500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Rated power list includes 2500 kVA but no 2.5 MVA ONAN rating is stated as required; 2500 kVA is the 2.5 MVA equivalent and is listed as a standard rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        13,
+        121,
+        120
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts show oil-immersed type is not stated; only cast-resin (GEAFOL) transformers with IP20 enclosure, and no OCTC or Level-2 energy class is confirmed; outdoor installation is only an unselected checkbox option.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        16,
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data states three-limb core and 3-phase connection (Yyn0/Dyn11 vector groups), supporting three phases but not stated explicitly.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists frequency as 50/60 Hz only; no 47.5-52.5 Hz range is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No frequency tolerance is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        119
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cooling options listed are AN, AN/AF and AFWF; ONAN is not stated and AN is an unselected option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        21,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists lifting eyes and a clamping frame with truck, but not wheels or rails as mounting type; the truck is a partial match.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        33
+      ],
+      "product_value": 11.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Product lists rated primary voltage 10-11 kV options including 11 kV, which partly matches.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 0.4,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Product lists rated secondary voltage 0.4 kV, not 0.433 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No maximum system voltage ratio of 12 kV / 0.600 kV is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        33,
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 10/11 kV primary and 0.4 kV secondary, not 11 kV / 0.433 kV exactly.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No rated current for HV is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No rated current for LV is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        18,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No number of windings is stated explicitly; the transformer has HV and LV windings per the construction description.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        119
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists cooling methods AN, AN/AF and AFWF; ONAN is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No MVA rating percentage for ONAN cooling is stated; forced-air cooling gives up to approx. 40% extra power.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dyn11",
+      "product_unit": null,
+      "reason": "Dyn11 is listed among vector groups for the product, matching the required vector group.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the LV neutral earthing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        73
+      ],
+      "product_value": 6.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product lists 630 kVA with 6% impedance and 3150 kVA with 8%; no 6.25% value at 75 C is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        120
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists tap changer options Off-load and On-load; OCTC is not explicitly stated, and off-load is only an unselected option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        23,
+        34
+      ],
+      "product_value": 5.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product lists HV tappings \u00b12x2.5% (\u00b15%), which is not the -7.5 to 7.5% range.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No continuous overvoltage capability is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No five-minute overvoltage capability is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No two-minute overvoltage capability is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

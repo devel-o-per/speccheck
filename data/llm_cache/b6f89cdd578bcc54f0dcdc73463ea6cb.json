@@ -1,0 +1,54 @@
+{
+  "matches": [
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F7 is an automatic pressure-relief valve capacity, not a drain valve with sampler, so no fact addresses the drain valve.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F7 gives only the automatic pressure-relief valve capacity (35 SCFM), not a pressure relief valve indicator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F7 gives only the automatic pressure-relief valve capacity (35 SCFM), not a cap or pull ring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact F18 says compliance with Canadian Standards (CSA) is only offered as an option, not DOE efficiency compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact F22 only lists standard primary voltages and delta/wye configurations; it gives no minimum efficiency levels per NEMA TP-1-1996.",
+      "judgement": "missing"
+    }
+  ]
+}

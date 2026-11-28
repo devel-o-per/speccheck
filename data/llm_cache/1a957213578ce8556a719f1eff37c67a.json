@@ -1,0 +1,66 @@
+{
+  "matches": [
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate is listed as a fact but its content does not show gallons of oil or total weight with oil; the efficiency and notes facts do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate fact exists but no PCB statement is printed in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The only candidate is an ambient temperature basis; no guarantee period is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4",
+      "product_unit": null,
+      "reason": "Product lists four lifting hooks, but does not state accessibility for overhead lifting for 2,000 kVA and larger transformers.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give the 30 \u00b0C ambient basis and voltage/BIL data but no cooling class (ONAN, ONAF, etc.) is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states a 65 \u00b0C standard temperature rise at 30 \u00b0C ambient, but no no-load loss reference temperature of 20 \u00b0C is printed.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "matches": [
+    {
+      "req_id": "R342",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016, on request",
+      "product_unit": null,
+      "reason": "Product offers a two-component coating in RAL 7016 only on request, so touch-up paint supply is not clearly confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R343",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a special two-component coating for aggressive environments is mentioned as an option; no special tools or tool box are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R344",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives short-circuit impedance values only; no circuit breaker type or microprocessor release is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R345",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product lists 50/60 Hz as an option for frequency, which is not a fixed 50 Hz breaker rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R346",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives transformer short-circuit impedance values only; no breaking capacity in kA is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R347",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists rated power ranges for transformers in kVA; no rated current in A for outgoings is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R348",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives short-circuit impedance and connection options only; no outgoing breaking capacity in kA is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R350",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data describes high-voltage winding construction only; no trip/close coil voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R352",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives enclosure protection options only; no protection unit such as SR-18G is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R354",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives enclosure protection and connection options only; no incoming feeder relay protection is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R355",
+      "fact_ids": [
+        62,
+        76,
+        77
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20",
+      "product_unit": null,
+      "reason": "Product lists IP20 enclosure rating, but IP20 is only offered as an option and weather-proof sheet steel is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R357",
+      "fact_ids": [
+        13,
+        79
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Up to approx. 40% increase in power possible through forced-air cooling",
+      "product_unit": null,
+      "reason": "Product states forced-air cooling can add up to 40% power, which is an option; standard self-cooling is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [
+        77
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Painted steel | Stainless steel | Aluminum alloy",
+      "product_unit": null,
+      "reason": "Product offers sheet steel only as an optional enclosure material options; standard enclosure material is not clearly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R364",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state any rain water protection design feature; only IP protection options are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R367",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers indoor or outdoor installation as options; no silica-gel breather is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

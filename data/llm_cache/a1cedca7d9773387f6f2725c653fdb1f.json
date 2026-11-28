@@ -1,0 +1,156 @@
+{
+  "matches": [
+    {
+      "req_id": "R410",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only candidate is a note that breakers are UL489 or UL1066 listed; nothing states separate compartments for breakers, instrument transformers, busbars and cable.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R414",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give voltage and bus ampacity ratings only; no main bus maximum temperature is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R420",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Seismic testing fact concerns transformer connections response spectrum, not antioxide greased bus connections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R443",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Salt spray test fact does not address a digital watt-hour meter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R444",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates describe rigid frame construction and UL-listed breakers; no digital volt meter, amp meter or kWh meter per breaker is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R446",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates cover short circuit duration and breaker listing; no control circuit wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R447",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates cover short circuit duration and breaker listing; no voltage circuit wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R450",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Voltage and ampacity ratings do not state a maximum number of wires per terminal.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R453",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus configuration fact about rigid frame construction does not describe power cable construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R454",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus configuration fact about rigid frame construction does not describe control cable construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Uses UL489 or UL1066 listed breakers.",
+      "product_unit": null,
+      "reason": "Breakers are stated to be UL489 or UL1066 listed, but no individual MCB units for cubicle heater or socket protection are described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R459",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rigid frame construction isolating bus and breaker assemblies does not state a 2-pole AC/DC incoming supply MCB.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R460",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rigid frame construction isolating bus and breaker assemblies does not state isolating MCB units at each cubicle.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R465",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Salt spray test fact does not address an impulse test type certificate.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R468",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short circuit, rigid frame and UL listing facts do not state a 12 kV circuit breaker rated voltage.",
+      "judgement": "missing"
+    }
+  ]
+}

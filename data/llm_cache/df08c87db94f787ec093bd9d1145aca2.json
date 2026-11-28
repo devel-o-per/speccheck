@@ -1,0 +1,171 @@
+{
+  "matches": [
+    {
+      "req_id": "R332",
+      "fact_ids": [
+        19
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": "T4 250A Single/Dual V TM/ELT 3-pole UL 489 interrupting capacity 240V",
+      "product_unit": "kA",
+      "reason": "The product data gives 240V interrupting capacity for T4 250A breakers but nothing about a two-feeder single-phase 240V AC bus with auto changeover, so it is only partly addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [
+        19,
+        20,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "T4 250A Single/Dual V TM/ELT 3-pole and T6 600A Single L TM/ELT 3-pole, UL 489 interrupting capacity",
+      "product_unit": null,
+      "reason": "The product lists only 3-pole interrupting ratings for T4 and T6 breakers; no 2-pole single-throw AC or double-throw DC fuse unit is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [
+        7,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tin Plated Aluminum up to 1600A; Silver/Tin Plated Copper up to 2000A",
+      "product_unit": null,
+      "reason": "The product lists distribution bus ratings (1600 A tin plated aluminum, 2000 A silver/tin plated copper) but does not state balanced loading on a three-phase supply.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R347",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product states a short circuit current of 200 kA but no rated current for outgoings, so none of the listed values (2500, 1600, 800 A) is confirmed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Connection Options MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "The product lists connection options MCB, MLO, THROUGH BUS but does not state bolted connections throughout the run.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Connection Options MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "The product lists connection options but does not mention flexible connections between bus sections or at equipment terminations.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Connection Options MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "The product lists connection options but gives no information on connection hardware being non-magnetic or corrosion resistant.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R381",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives a minimum width of 32 in, which is not a clearance between disconnected bus sections of 300 mm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives a 200 kA short circuit rating but nothing about insulator mounting plate design or cantilever loading.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R406",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives a minimum width of 32 in but no sheet steel thickness for front doors and partitions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R419",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives a 200 kA short circuit rating but no bus bar current density value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R420",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Connection Options MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "The product lists connection options but does not state that connections are antioxide greased.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R423",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives a 200 kA short circuit rating but no statement on bus support and bracing or thermal expansion.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R435",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives a 200 kA short circuit rating but no current transformer burden value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R446",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product gives 3 phases, 3 wires and a 200 kA rating but no control or current circuit wire size.",
+      "judgement": "missing"
+    }
+  ]
+}

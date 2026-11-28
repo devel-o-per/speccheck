@@ -1,0 +1,174 @@
+{
+  "matches": [
+    {
+      "req_id": "R145",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product frequency is 60 Hz, not the required 50 Hz.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only an accessories fact (drain valve and oil level gauge) is listed; no short-circuit withstand rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+      "product_unit": null,
+      "reason": "Product is described as dead front, loop feed, fused, but the facts do not confirm metal enclosure, extensibility, or indoor mounting.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is a three-phase unit, but no clearance dimension between phases is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is a three-phase unit, but no clearance dimension between phases and neutral is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [
+        14,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Winding material is copper, but the facts do not state the bus bar material itself; enclosure fact is unrelated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Copper winding material is stated, but no bus bar current density value is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "220 \u00b0C",
+      "product_unit": null,
+      "reason": "Insulation class of 220 \u00b0C is stated, but it is not specified as bus bar insulation tape or fiber glass.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Primary and secondary connection types (Delta, Wye-N) are stated, but no information on bus bar connection bolts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad-Mounted",
+      "product_unit": null,
+      "reason": "Mounting type is pad-mounted; no fact states CT mounting on solid bus bars with supports.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "220 \u00b0C",
+      "product_unit": null,
+      "reason": "Insulation class 220 \u00b0C is stated, but no fact confirms PVC insulated copper wiring for relays and meters.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding material is copper, but no control wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product has spade terminals on primary and secondary, not rear terminal cable sockets.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product capacity is 750 KVA, which is a transformer rating, not a fuse link rupturing capacity of 35 MVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R209",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is listed as dead front, loop feed, fused, but no roof construction detail is given.",
+      "judgement": "missing"
+    }
+  ]
+}

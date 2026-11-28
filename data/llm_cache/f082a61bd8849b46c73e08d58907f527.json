@@ -1,0 +1,160 @@
+{
+  "matches": [
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Frequency is not stated by any candidate fact; the power frequency withstand ratings do not give the system frequency.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        29,
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "externally clamped high voltage bushings (deadfront and livefront options)",
+      "product_unit": null,
+      "reason": "Facts describe deadfront and livefront primary terminations with bushings, but nothing states a loop feed bushing configuration.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        117,
+        131
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "corrosion-resistant plastic / conductive electrode (optional)",
+      "product_unit": null,
+      "reason": "Corrosion-resistant items are only optional accessories (capacitive test point and test point electrode), not the enclosure finish meeting ANSI C57.12.28-2014.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The standard features list does not state weather resistant construction; it lists lifting hooks, terminal compartment, doors, and other items only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give cover-mounted interrupting ratings and gauge/isolation link info but do not state a bolted or welded cover with access to weak link fuses and bushing replacement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover tank ground pads, pressure rating use restriction and an optional on/off/ground feature; none states the tank roof is crowned to shed water.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the cabinet roof load capacity of 500 lb distributed with a 200 lb concentrated load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts show the door has padlock handle and three-point latching, but none states it can be latched in the open position.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bolt material is not stated; the candidate facts cover elbow insulation, probe, and connector barrel materials, not bolts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Overall cabinet width for 75-500 kVA is not given; F177 is a 3000 kVA unit width of 76 in, which is not the 75-500 kVA range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Overall cabinet height for 75-500 kVA is not stated; F134 only gives the height addition for bayonet fusing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Overall cabinet width for 750-2500 kVA is not stated; the candidate facts give weight, efficiency and interrupting data but no width.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Overall cabinet depth for 750-2500 kVA is not stated in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bushing removability from outside is not stated; the removable front sill and removable neutral strap facts do not address bushings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Dust caps on bushing inserts are not mentioned; the bushing well and porcelain bushing options do not state dust caps.",
+      "judgement": "missing"
+    }
+  ]
+}

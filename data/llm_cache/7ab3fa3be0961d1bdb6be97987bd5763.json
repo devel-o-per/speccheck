@@ -1,0 +1,166 @@
+{
+  "matches": [
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        15,
+        46,
+        85,
+        87
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel type is not stated; only optional fuel tank and fuel-level protection features are listed, so the diesel fuel type is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel tank capacity of 100 gallon is not stated; only tank options and a battery rating are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Portable output cabling is not mentioned in any candidate fact; only engine and control features appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "NFPA 101 is not named; the product only cites NFPA 110 Level 1 compliance and a note that standards compliance may not be available for all configurations.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cam-lock disconnect connectors are not mentioned; the candidates cover a redundant start disconnect and fault current regulation only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        12,
+        13,
+        14,
+        48
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure is aluminum with hinged doors and wind rating, but NEMA 250 is not cited; the product does not state the enclosure standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Operation at rated RPM with all accessories is not stated; only optional accessories, warranties and ambient temperature ranges appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product uses a cast iron in-line 4 cylinder block, but removable wet-type cylinder liners are not mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Operation at idle or light loads for extended periods is not stated; only general engine and power quality features are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Individual injection pump per cylinder is not stated; only the lube oil filter type is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Oil cooler type is not stated; the product only mentions turbocharging and charge air cooling.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A built-in gear-type engine-driven fuel pump is not stated; only optional tanks and fuel-level protection appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Positive-engagement starter is not stated; only alternator selectable motor starting capability is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Site glass at top of unit is not stated; only radiator type and duct adapter options are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Day tank construction is not described; only optional sub-base and regional fuel tanks are listed.",
+      "judgement": "missing"
+    }
+  ]
+}

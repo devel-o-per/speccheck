@@ -1,0 +1,102 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "alternator voltage regulation standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 13364 Part I 1992 Alternator - Voltage Regulation upto 20 KVA",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 71,
+        "quote": "IS \u2013 13364 Part I 1992 Alternator - Voltage Regulation upto 20 KVA",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "alternator voltage regulation standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 13364 Part II 1992 Alternator - Voltage Regulation above 20 KVA to 80 KVA",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 72,
+        "quote": "IS \u2013 13364 Part II 1992 Alternator - Voltage Regulation above 20 KVA to 80 KVA",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "alternator efficiency declaration standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 4889/BS - For declaring efficiency of electrical machines",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 71,
+        "quote": "IS 4889/BS - For declaring efficiency of electrical machines.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "alternator overload capability standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 4722 - Capability of machine to withstand over current/overload",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 71,
+        "quote": "IS 4722 - Capability of machine to withstand over current/overload.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "alternator degree of protection standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 4691/85 Alternator (Degree of Protection)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 72,
+        "quote": "IP \u2013 21 IS - 4691/85 Alternator (Degree of Protection)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "rating standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 34-1 Rotating Electrical machines - Rating & Performance",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 72,
+        "quote": "IEC 34 -1 - Rotating Electrical machines - Rating & Performance",
+        "verified": false
+      }
+    }
+  ]
+}

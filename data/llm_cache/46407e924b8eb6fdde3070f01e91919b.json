@@ -1,0 +1,86 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "earthing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "Copper plate earthing (Neutral Grounding) shall be provided for DG Sets",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "body earthing material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "G.I.",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "The body earthing shall generally be of G.I.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "earth bus",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "For body earthing, an earth-bus shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "test joints for earthing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "Test joints should be provided for testing the earthing as and when required.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "earthing conductor strip",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "copper strip for DG set of 500 KVA capacity or above",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "DG Set of 500 KVA capacity or above:- Copper strip",
+        "verified": false
+      }
+    }
+  ]
+}

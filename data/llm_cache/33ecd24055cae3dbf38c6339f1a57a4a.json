@@ -1,0 +1,44 @@
+{
+  "matches": [
+    {
+      "req_id": "R337",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a flywheel housing and flywheel to suit a single bearing alternator, but no integral earthing of the housing is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R338",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The only candidate is a fuel tank capacity fact, which does not address external earthing conductors.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The only candidate is an optional control panel bargraph, which does not state any busbar current rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R340",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives fuel consumption, combustion air and waveform figures but no load trial duration of the assembled DG set.",
+      "judgement": "missing"
+    }
+  ]
+}

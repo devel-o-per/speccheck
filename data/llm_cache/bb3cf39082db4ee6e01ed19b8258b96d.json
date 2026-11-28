@@ -1,0 +1,99 @@
+{
+  "matches": [
+    {
+      "req_id": "R76",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three-phase",
+      "product_unit": null,
+      "reason": "Product facts describe three-phase transformers only, which matches the one_of value 3.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives kVA ranges and losses but does not state the kVA rating basis as nominal ONAN kVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a polarity (additive or subtractive); it only describes three-phase transformers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a cooling class such as ONAN or ONAN/ONAF; only the liquid-filled construction is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [
+        10,
+        11,
+        12
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Standard temperature rise is 65 \u00b0C, which matches the 65 degrees C option; 55 and 75 \u00b0C rises are only offered as options.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [
+        17,
+        48
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "mineral oil or Envirotemp FR3 (FR3 as option)",
+      "product_unit": null,
+      "reason": "Standard fluid is mineral oil per the fluid data, with Envirotemp FR3 only offered as an option, so the match is partial.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [
+        156,
+        160
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "75 \u00b0C or 85 \u00b0C reference",
+      "product_unit": null,
+      "reason": "Product data gives no-load loss only at 75 \u00b0C or 85 \u00b0C reference temperatures, not 20 \u00b0C.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        161,
+        187
+      ],
+      "product_value": 85.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Load loss reference temperature of 85 \u00b0C is stated for the 65 \u00b0C rise units.",
+      "judgement": "complies"
+    }
+  ]
+}

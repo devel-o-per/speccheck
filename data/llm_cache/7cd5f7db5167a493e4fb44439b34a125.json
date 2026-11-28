@@ -1,0 +1,102 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "frequency",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "Nominal operating frequency in hertz, 0 to 99.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "cooling class",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ONAN|ONAN/ONAF|KNAN/KNAF|LNAN/LNAF",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "ONAN,ONAN/ONAF,KNAN/KNAForLNAN/LNAF.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "average winding temperature rise",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "55|55/65|65",
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "55,55/65,65orotherasspecified.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "type of insulating fluid",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "MIN_OIL|FR3|EnviroTemp|RTEMP",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "MIN_OIL,FR3,EnviroTemp,RTEMPorasspe-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "no-load loss reference temperature",
+      "operator": "==",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "Tested no-load losses in watts at nominal kVA, Pri. voltage & 20\u00b0C.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "load loss reference temperature",
+      "operator": "==",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 11,
+        "quote": "Tested load losses in watts at nominal kVA, Pri. voltage & 85\u00b0C.",
+        "verified": false
+      }
+    }
+  ]
+}

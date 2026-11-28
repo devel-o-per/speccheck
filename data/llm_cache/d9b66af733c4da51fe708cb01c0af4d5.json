@@ -1,0 +1,156 @@
+{
+  "matches": [
+    {
+      "req_id": "R305",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 / IS 13018",
+      "product_unit": null,
+      "reason": "Engine standard is ISO 3046 / IS 13018 conformance, which matches the IS 10000 standard only partly; the sheet does not state IS 10000 directly.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R306",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Overload capability (10% for one hour after 12 hours) is not stated in any product fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R311",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator is a Stamford brushless unit, but the product facts do not state a continuous duty rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R317",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists plate type lube oil cooler and full flow filters, but does not state a first fill of lube oil quantity or that it is included.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Load side terminal box is not mentioned; only batteries with leads and terminals are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Exhaust pipe material standard MS B Class IS 3589 is not stated; only the turbocharger/manifold and exhaust temperature are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R321",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Chimney height of 30 meters is not stated; the genset height of 3115 mm is a different quantity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R322",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Exhaust pipe insulation thickness of 75 mm is not stated in any product fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R323",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rockwool insulation density of 96 kg/cu. m is not stated in any product fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R324",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Exhaust pipe wall thickness of 4.85 mm for a 12 inch pipe is not stated in any product fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Exhaust pipe wall thickness of 5 mm for an 18 inch pipe is not stated in any product fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R326",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silencer-to-atmosphere exhaust pipe insulation thickness of 50 mm is not stated in any product fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silencer cladding mineral wool thickness of 50 mm is not stated; the silencer fact only says it is optimized to reduce noise.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silencer cladding mineral wool density of 64 kg/cu. m is not stated in any product fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R330",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Flexible bellows size of 18 inch is not stated; the turbocharger fact mentions stainless steel flexible connections without a size.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "matches": [
+    {
+      "req_id": "R491",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Switchboard is fed by cables, bus duct or transformer, but nothing states top-cover terminals to a detachable cable end box with disconnect link.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R492",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a cable end box type (self supporting, weather proof, air filled); only that the switchboard is fed by cables or bus.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R493",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a removable gland plate on the cable end box; only the general cable supply connection is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R495",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data only states front, rear and side accessibility; nothing about 11 kV bushings or top cover mounted outdoor bushings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R496",
+      "fact_ids": [
+        3,
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Type 1 or 3R enclosures",
+      "product_unit": null,
+      "reason": "Product offers Type 1 or 3R enclosures and states compliance with NEMA 1 and NEMA 3R, but no IPW55 rating is stated, so the IP rating is only partly addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R497",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a marshalling box cubicle lamp or door switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R499",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a removable cable gland plate on the marshalling box; only the general cable supply connection is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R500",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention terminal blocks for owner cable connection in the marshalling box; the listed facts concern bus flexibility and supply connection only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R503",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives bus materials (silver-plated copper, tin-plated aluminum) but no copper wire size for wiring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R509",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ANSI 61 \u2013 Standard",
+      "product_unit": null,
+      "reason": "Product offers ANSI 61 standard paint, which addresses finish, but no touch-up paint furnished statement is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R510",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ANSI 61 \u2013 Standard",
+      "product_unit": null,
+      "reason": "Product offers ANSI 61 standard paint, but nothing states heat resistant insulating varnish on internal surfaces.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R511",
+      "fact_ids": [
+        4,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ANSI 61 \u2013 Standard",
+      "product_unit": null,
+      "reason": "Product offers ANSI 61 standard paint and fully rated bus density ratings, but nothing states tropical heat or rain resistance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R513",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention excitation loss or current measurement voltage levels; only circuit breaker types are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R515",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention over fluxing capability; only circuit breaker types are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R519",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a pressure release device or explosion vent; only device mounting orientation is listed.",
+      "judgement": "missing"
+    }
+  ]
+}

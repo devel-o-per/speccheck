@@ -1,0 +1,156 @@
+{
+  "matches": [
+    {
+      "req_id": "R359",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a bus configuration of non-phase segregated; the candidate fact covers short-circuit testing only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R367",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts state indoor and outdoor applications and an indoor finish, but nothing says a silica-gel breather is present on the bus duct.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts mention bus flexibility for connections and supply by cable or bus duct, but do not state bolted connections throughout the run.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts do not describe connection hardware material or corrosion resistance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R376",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A variety of fully integrated component options is listed, but no microprocessor-based relay type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R377",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only general component options are listed; no inverse time overcurrent relay version of 3 sec is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R378",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only general component options are listed; no definite time overcurrent relay range is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R379",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts mention relay-based transfer schemes and short-circuit testing but do not list contact multiplier, anti-pumping, trip supervision, lockout relays or a test terminal block.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R380",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the lockout relay reset type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover device mounting and breaker mounting and a short-circuit test, but do not state an insulator mounting plate designed for cantilever loading.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R385",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus material is silver-plated copper or tin-plated aluminum, but no bi-metallic connectors are stated as furnished.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R390",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give a bus material and an indoor paint finish exceeding salt spray tests, but no high strength steel hardware is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R393",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus material is listed, but no nameplate material or thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R395",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard paint is ANSI 61, but the product data does not state a primer undercoat with two coats of synthetic enamel.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R396",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Paint facts do not mention touch-up paint or preservatives being furnished.",
+      "judgement": "missing"
+    }
+  ]
+}

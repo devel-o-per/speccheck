@@ -1,0 +1,181 @@
+{
+  "matches": [
+    {
+      "req_id": "R259",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no information on personnel qualifications for an electrical engineer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R260",
+      "fact_ids": [
+        11,
+        18,
+        20,
+        48
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "coolant inhibitor included; battery charging alternator included; first fill lube oil included; InPower service tool available (optional)",
+      "product_unit": null,
+      "reason": "Coolant inhibitor, battery charging alternator and first fill lube oil are listed as included, but special tools are not stated as provided free of cost.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R261",
+      "fact_ids": [
+        25,
+        53,
+        82
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "VPI epoxy impregnated insulation technology",
+      "product_unit": null,
+      "reason": "The alternator uses VPI epoxy impregnated insulation, but no copper wire insulation type (FRLS PVC) is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The protection list covers voltage, frequency and overload, but no multifunction meter with RS-485 port is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R265",
+      "fact_ids": [
+        50,
+        60,
+        63
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "digital frequency synchronization and voltage matching; 3 phase; 16 cylinders",
+      "product_unit": null,
+      "reason": "The product is a 16-cylinder, 3-phase set with digital frequency synchronization, but no 2 x 2250 kVA synchronization count is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R267",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The rated current of 4000 A is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R268",
+      "fact_ids": [
+        23,
+        60,
+        63
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "salient pole revolving field; 3 phase; 16 cylinders",
+      "product_unit": null,
+      "reason": "The product has a salient pole revolving field rotor and 16 cylinders, but the number of alternator poles is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R269",
+      "fact_ids": [
+        54
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Over current and short circuit shutdown",
+      "product_unit": null,
+      "reason": "The protection facts cover short-circuit shutdown but do not state a short-circuit rating of 65 kA.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R273",
+      "fact_ids": [
+        42,
+        44,
+        55
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PowerCommand PC 3.3 with MLD; cranking lockout; fail to start (over crank) shutdown",
+      "product_unit": null,
+      "reason": "The PowerCommand control has battery monitoring and a smart starting system, but three impulse failure to start lockout is not stated; the engine protection lists cranking lockout only.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R275",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "An on/off control circuit switch with indicator is not described; the control panel facts do not mention a switch or indicator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R282",
+      "fact_ids": [
+        47
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Prototype tested: UL, CSA and CE compliant",
+      "product_unit": null,
+      "reason": "The product is prototype tested to UL, CSA and CE, but no IEC 60439-1 and 60439-2 temperature rise compliance is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R285",
+      "fact_ids": [
+        43
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "integral AmpSentry protection",
+      "product_unit": null,
+      "reason": "The product has integral AmpSentry alternator protection, but the ABB PR121 release is not mentioned.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R286",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The compression ratio of 14.5:1 is printed, but no metering CT ratio of 4000/5 A is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R287",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The alternator insulation class H and governor class A1 are printed, but no metering CT accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state a control MCB breaking capacity of 10 kA.",
+      "judgement": "missing"
+    }
+  ]
+}

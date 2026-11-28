@@ -1,0 +1,175 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        37,
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3 phase; 16 cylinders",
+      "product_unit": null,
+      "reason": "Product facts give 3 phase and 16 cylinders, but nothing states the number of DG sets, so this cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        37,
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3 phase; 16 cylinders",
+      "product_unit": null,
+      "reason": "Product facts give 3 phase and 16 cylinders, but nothing states the number of DG sets, so this cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The warranty fact does not address components functioning satisfactorily under all conditions of operation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give battery charging alternator, lube oil, coolant and fuel tank capacities, but nothing states capacity after de-ration per IS/BIS.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts state a 16-cylinder engine with rated speed and conformance to ISO 3046, but do not state the stroke cycle; 4-stroke is not printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        34,
+        36,
+        44
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2250 kVA prime at 0.8 (lag) PF",
+      "product_unit": null,
+      "reason": "Product prime power is 2250 kVA at 0.8 power factor, but no load factor over 24 hours is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give oil, coolant and fuel tank capacities; no capacity certificate from the manufacturer is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        63
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Rotor dynamically balanced with grade 2.5",
+      "product_unit": null,
+      "reason": "Rotor is printed as dynamically balanced with grade 2.5, which meets the dynamically balanced flywheel requirement only partly, as the flywheel itself is not named.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        29,
+        72
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs free standing fuel tank",
+      "product_unit": null,
+      "reason": "A 990 litre free standing fuel tank is listed, but the daily service tank with gauge and drain is not described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        29,
+        72
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs free standing fuel tank",
+      "product_unit": null,
+      "reason": "A 990 litre free standing fuel tank is listed, but the M.S. fuel piping with valves and pedestals is not described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts mention full flow filters and a 2 pump coolant system, but no gear driven oil pump is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        18,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Single bearing standard; double bearing optional",
+      "product_unit": null,
+      "reason": "Product offers a single bearing alternator standard, with double bearing only as an option, which is partly relevant to the coupling requirement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Space heaters are listed, but no crank case heater is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts describe the governor and PowerCommand controller, but no fuel control solenoid is named.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give 1500 RPM rated speed and a full authority electronic fuel system, but no fuel pump with speed adjustment is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

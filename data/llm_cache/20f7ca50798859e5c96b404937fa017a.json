@@ -1,0 +1,260 @@
+{
+  "matches": [
+    {
+      "req_id": "R501",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No terminal block size is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R502",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare terminal percentage is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R503",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No minimum copper wire size for wiring is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R504",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No number of grounding pads is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R505",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No number of grounding pad tapped holes is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R506",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No ground terminals on a marshalling box are stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R507",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No CT secondary terminal shorting provision is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R508",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product data gives only the finish Munsell 7.0 GY 3.29/1.5 Bell Green, not two coats of battleship gray synthetic enamel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R509",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No touch-up paint provision is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R510",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No internal surface paint is stated; only the cooling type (mineral oil) is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R511",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No paint resistance to tropical heat or rain is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R512",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No guaranteed loss figures are stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R513",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No excitation loss or current measurement voltage levels are stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R514",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no system fault level in kA or MVA; only BIL values are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R515",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No over-fluxing capability is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R516",
+      "fact_ids": [
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Drian Valve and Oil Level Gauge",
+      "product_unit": null,
+      "reason": "No oil conservator, filler cap, drain plug or plain oil level gauge is listed; only a drain valve and oil level gauge are stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R517",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No silica gel breather is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R518",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No air release plugs are stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R519",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No pressure release device is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R520",
+      "fact_ids": [
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Drian Valve and Oil Level Gauge",
+      "product_unit": null,
+      "reason": "No magnetic oil level gauge with 150mm dial and alarm contacts is stated; only a generic oil level gauge is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R521",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No winding temperature indicator is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R522",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No thermometer pockets are stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R523",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No Buchholz relay is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R524",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No filter valve with threaded adapter is stated; only a drain valve is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R525",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sampling valve is stated in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

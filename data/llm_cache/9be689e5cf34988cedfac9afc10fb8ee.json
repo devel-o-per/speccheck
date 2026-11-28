@@ -1,0 +1,139 @@
+{
+  "matches": [
+    {
+      "req_id": "R551",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists UL and NEMA standards only; no Indian standard IS 4047-1967 is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R552",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact references IS 375-1963 for switchgear bus bars.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R553",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact references IS 2208-1962 for HRC fuse links.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R554",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact references IS 2675-1966 for distribution fuse boards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R555",
+      "fact_ids": [
+        3,
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Type 1 or 3R enclosures",
+      "product_unit": null,
+      "reason": "Product lists Type 1 or 3R enclosures (NEMA), but no IS 2147-1962 degree of protection is stated; only partial enclosure info.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R556",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product cites UL891, CSA, NEMA PB-2 standards but not IEC 61439 part 1 and II.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R557",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention ISI mark or precedence rules for materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R558",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention BIS certification mark; it only lists UL489/UL1066 breakers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R559",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Indoor and Outdoor Applications",
+      "product_unit": null,
+      "reason": "Product is stated to be suitable for indoor and outdoor applications, which partly addresses site environment, but no statement about the specific site conditions.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R560",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the cable type or earth wire arrangement for electrical connections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R561",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data says only that the switchboard is fed by cables, cable bus, or bus duct; no conduit routing is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R562",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention spill trays or oil spill containment.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R563",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not address chase cutting methods.",
+      "judgement": "missing"
+    }
+  ]
+}

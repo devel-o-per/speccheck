@@ -1,0 +1,159 @@
+{
+  "matches": [
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts only list optional dual wall tanks and an engine protection list; no fuel type (No. 2 Diesel) is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel tank capacity of 100 gallon is not stated; dual wall sub-base tanks are only offered as an option with no capacity given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Portable output cabling of Type DLO conductors is not addressed; the candidate facts cover acceptance, regulation, THD and control functions only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists NFPA 110 single-step acceptance and FCC emissions, but no statement of compliance with NFPA 101.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cam-lock connectors are not stated; the candidate facts cover engine protection and voltage regulator only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is aluminum with powder coat, hinged doors and 180 MPH wind rating, but NEMA 250 enclosure standard is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        64,
+        72
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3-phase line-to-line sensing",
+      "product_unit": null,
+      "reason": "Product uses a digital voltage regulator with 3-phase sensing, which supports 3 phases, but the phase count is not explicitly stated as a rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Base rating operation at rated RPM with all operating accessories is not explicitly stated; facts only give ambient ranges and optional items.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a cast iron in-line 4 cylinder block, but removable wet cylinder liners of close grained alloy iron are not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is rated for emergency standby power with varying load, but operation at idle or light loads for extended periods is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Individual injection pump and valve per cylinder is not stated; only lube oil filter type is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Oil cooler type is not stated; only turbocharged and charge air cooled intake is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel pump type is not stated; dual wall tanks are optional and engine protection does not address the pump.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Radiator site glass is not stated; only a high ambient radiator is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        61
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "low coolant level warning or shutdown",
+      "product_unit": null,
+      "reason": "Low water level cutoff switch is not explicitly stated; engine protection lists low coolant level warning or shutdown, which is related but not the same radiator switch.",
+      "judgement": "unclear"
+    }
+  ]
+}

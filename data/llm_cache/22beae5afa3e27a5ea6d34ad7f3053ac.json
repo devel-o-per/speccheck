@@ -1,0 +1,156 @@
+{
+  "matches": [
+    {
+      "req_id": "R110",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Current transformers are not mentioned; the only candidate is an optional control panel bargraph, which is not about CTs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine shutdown devices are not described in any candidate fact; the candidates only cover engine type, speed, standard and warranty.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Line voltage monitor trip setting range (80-95 %) is not stated; the only candidate is a digital voltage regulator description.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Number of starting attempts is not stated; candidates cover phases, cylinders and alternator model, not starting attempts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "ON-OFF setting period for starting timers is not stated; the starting motor fact only says Electric.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data states the starting motor is electric but does not mention a three attempt starting facility.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "High coolant temperature shutdown is not stated in any candidate fact; the candidates cover engine data only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Designed overload capacity at maximum ambient temperature is not stated; the candidates give oil, coolant, exhaust and fuel data only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit alternator protection is not stated; the candidates describe alternator construction and bearings only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R124",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Backup protection functions are not stated; the only candidate is an optional control panel bargraph.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Over voltage alternator protection is not stated; the candidates describe alternator construction and bearings only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R126",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Bargraph for PC3.3 Panel with kW, Power factor, Frequency, Current, Voltage",
+      "product_unit": null,
+      "reason": "An energy analyzer unit is not stated; the optional bargraph shows kW, power factor, frequency, current and voltage on the PC3.3 panel, which only partly matches the monitoring requirement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Lockable OFF position of the master switch is not stated; the candidates give engine and controller data only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Operation selector switch positions are not stated; the only candidate is an optional control accessories list that mentions AMF and auto/manual panels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "PLC compatibility is not stated; the optional control accessories list mentions a synchronizing panel but not PLC compatibility.",
+      "judgement": "missing"
+    }
+  ]
+}

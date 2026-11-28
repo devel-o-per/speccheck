@@ -1,0 +1,95 @@
+{
+  "matches": [
+    {
+      "req_id": "R76",
+      "fact_ids": [
+        2
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": "phases",
+      "reason": "Product is three-phase, which matches the allowed value 3.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [
+        3,
+        26
+      ],
+      "product_value": 750.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "KVA",
+      "reason": "Product states capacity in KVA but does not say whether the rating is nominal ONAN kVA.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state polarity (additive or subtractive); no fact addresses it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled, but the ONAN cooling class is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is 65 \u00b0C, which matches the allowed value 65 degrees C.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled, which corresponds to MIN_OIL.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the no-load loss reference temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the load loss reference temperature.",
+      "judgement": "missing"
+    }
+  ]
+}

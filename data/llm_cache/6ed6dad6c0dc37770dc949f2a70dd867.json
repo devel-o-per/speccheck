@@ -1,0 +1,279 @@
+{
+  "matches": [
+    {
+      "req_id": "R76",
+      "fact_ids": [
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 0.5%",
+      "product_unit": "%",
+      "reason": "Product voltage regulation is \u00b10.5%, which is within the 1% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Voltage variation is not stated; only voltage regulation (\u00b10.5%) is given, which is a different parameter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No frequency variation value is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "separately excited, self-regulated; PMG based brushless",
+      "product_unit": null,
+      "reason": "Product alternator is separately excited, self-regulated, matching the required separately excited excitation.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Product uses an integrated digital electronic voltage regulator, which is electronic.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [
+        14,
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "single bearing, re-greasable deep groove",
+      "product_unit": null,
+      "reason": "Product has a single re-greasable deep groove bearing (anti-friction, grease lubricated); an optional double bearing is also offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1 | BS 5000 | IS 1460 | ISO 8528",
+      "product_unit": null,
+      "reason": "Product conformance standards list IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528, which does not match IS 4722 or IEC:34 exactly.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no statement on delivering output at actual site conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R84",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "RTD/BTD (without scanner)",
+      "product_unit": null,
+      "reason": "Product includes RTD/BTD space heaters (without scanner).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R85",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford brushless alternator",
+      "product_unit": null,
+      "reason": "Product alternator is a Stamford brushless alternator.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R86",
+      "fact_ids": [
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 0.5%",
+      "product_unit": "%",
+      "reason": "Voltage regulation of \u00b10.5% is within the 1% tolerance limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R87",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Product has an integrated digital electronic voltage regulator (AVR function), though 'as per manufacturer standard practice' is not explicitly addressed.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No emergency trip feature is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Voltage dip for step or transient load is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency at full load 0.8 PF is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [
+        64
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Better than 2%",
+      "product_unit": "%",
+      "reason": "Total harmonic factor is better than 2%, which is within the 3% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R92",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "10% overload capability is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "50% overload capability is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Number of earth terminals is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Earth terminal hole size is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "RTD/BTD (without scanner)",
+      "product_unit": null,
+      "reason": "Product includes space heaters (RTD/BTD), but automatic winding temperature maintenance is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R97",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Space heater terminal box supply voltage is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product cites ISO 3046, IS 13018, ISO 9001 and conformance standards, but not IS 4889/BS 269 declaring efficiency method.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Standard enclosure is IP 23, not IP-53 required for the control panel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control panel sheet steel thickness is not stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

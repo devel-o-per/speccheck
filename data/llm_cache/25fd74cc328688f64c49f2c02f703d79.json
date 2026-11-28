@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R231",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers 990 L free-standing fuel tank, but no supplier free services (5 free services) are stated; only an optional InPower service tool is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R235",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses compliance with Fire Insurance Regulations; the candidates cover voltage regulation only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R240",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel tank is a 990 L free-standing tank, but its material thickness is not stated, so the 3 mm minimum cannot be verified.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R241",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Maximum fuel storage temperature is not stated; the facts give fuel consumption, exhaust temperature and fuel basis, not storage temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R242",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tank design pressure when full of water is not stated; engine facts do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R245",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No dip connection is mentioned; the only related fact is the count of turbochargers (4 turbos).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R249",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a 990 L free-standing tank, but no continuous level gauge with dial indicator is stated; the only related fact is the air cleaner restriction indicator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R256",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel piping minimum diameter is not stated; fuel tank and consumption facts do not address pipe size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R260",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The InPower PC-based service tool is only offered as an option, not confirmed as included free of cost with the equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R261",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions VPI epoxy insulation and Class H insulation but does not state the copper wire insulation (FRLS PVC) type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R268",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a 16-cylinder, 3-phase alternator with salient pole rotor; number of poles is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R273",
+      "fact_ids": [
+        28,
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a PowerCommand PC 3.3 control panel with PCCNet and Modbus, but three-impulse failure-to-start lockout is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R275",
+      "fact_ids": [
+        28,
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a PowerCommand PC 3.3 control panel, but an on/off control circuit switch with indicator is not stated; the related items are optional heater and air starter.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R282",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Temperature rise compliance standard IEC 60439-1 & 60439-2 is not stated; only exhaust temperature is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R286",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Metering CT ratio is not stated in the product data; compression ratio is the only related fact.",
+      "judgement": "missing"
+    }
+  ]
+}

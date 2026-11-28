@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R281",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F11 only gives short-circuit rating duration, not the release type, so the microprocessor release is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F11 gives a tested short-circuit rating duration of 3 cycles, which does not state a fuse minimum interrupting capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates cover paint finish only; no accuracy class for protection relaying is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R305",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates describe bus construction and breaker listing; no voltmeter, ammeter or kWh meter provision is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R307",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates cover short-circuit testing and breaker listing; no fuse or link provision for individual circuit isolation is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R309",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates do not address voltage circuit wire conductor size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R317",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F7 gives bus material options (silver-plated copper or tin-plated aluminum) but not the cable termination accessories listed in the requirement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F13 only states seismic testing and does not give a bus duct connection position.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F13 only states seismic testing; no matching flange or bus duct connection accessories are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R322",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tested to short circuit rating of 3 cycles (.05sec.)",
+      "product_unit": null,
+      "reason": "F11 states a 3-cycle tested short-circuit rating, which partly relates to bracing but does not confirm fully braced connecting bus work.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No nameplate material is stated in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F11 and F16 do not describe space heater circuit switch fuse units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F14 describes rigid frame bus and breaker isolation but not a 2-pole isolating switch fuse unit at incoming supplies.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R336",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F14 describes rigid frame isolation from enclosure but not an isolating switch fuse unit at each cubicle.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R341",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ANSI 61",
+      "product_unit": null,
+      "reason": "F5 gives standard ANSI 61 paint, but the requirement is for two coats of synthetic enamel, which is not stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

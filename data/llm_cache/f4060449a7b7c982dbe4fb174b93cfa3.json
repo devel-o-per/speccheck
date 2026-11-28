@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R145",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": "Hz",
+      "reason": "Fact F30 lists frequency as 50/60 Hz, which includes 50 Hz.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a short-circuit withstand rating in MVA or kA; the candidates are unrelated parameters such as losses, impedance and insulation levels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts describe a transformer core, windings and structure, not a metal-enclosed sheet steel switchboard cubicle.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Sheet steel thickness for the structure is not stated; the enclosure fact only lists material options without a thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Sheet steel thickness for doors and covers is not stated; the enclosure fact lists material options without a thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection options are listed (top, bottom, side) but no bottom blank space above floor of 200 mm is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R158",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes hinged lockable doors interlocked with breaker or switch fuse units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact F123 lists incoming and outgoing connection options but does not state separate cable compartments running the board height.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact F11 only says optimal combination between size and power; no phase clearance dimension is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact F11 only says optimal combination between size and power; no phase-to-neutral clearance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact F11 only says optimal combination between size and power; no neutral-to-earth clearance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [
+        31,
+        91
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper or Aluminum",
+      "product_unit": null,
+      "reason": "Fact F31 and F91 list winding material as copper or aluminum, which matches the bus bar material options, but these are winding materials, not bus bars.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus bar cross-section sizing is not stated; no-load current facts are unrelated to bus bar current capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar current density value is stated; the candidates give winding, dimension and impedance data only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar current density for aluminium is stated; no-load current facts are unrelated.",
+      "judgement": "missing"
+    }
+  ]
+}

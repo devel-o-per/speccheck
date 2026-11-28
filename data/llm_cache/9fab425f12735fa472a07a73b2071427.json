@@ -1,0 +1,179 @@
+{
+  "matches": [
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact describes a seamless stainless steel flexible exhaust adapter; only an optional exhaust muffler is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists engine-mounted instrumentation only in terms of battery capacity and engine details; no gauge or meter fact is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dual wall sub-base fuel tanks are offered as optional features",
+      "product_unit": null,
+      "reason": "Day tank construction is not described in the product data; only optional dual wall sub-base fuel tanks are mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dual wall sub-base fuel tanks are offered as optional features",
+      "product_unit": null,
+      "reason": "Only optional dual wall sub-base fuel tanks are mentioned; the required day tank connections (gauge, fill, vent, drain, pressure relief) are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Low level warning setpoint of 50 % is not stated; the product data only lists general engine protection and AC protection features.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        56,
+        61
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PCCNet RS485 (standard) network interface to remote annunciator; low fuel level warning or shutdown",
+      "product_unit": null,
+      "reason": "Low level warning with remote alarm contacts is supported by the standard PCCNet RS485 network interface for remote annunciators, but no explicit low level contact is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        61
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "low fuel level warning or shutdown",
+      "product_unit": null,
+      "reason": "Critical low level shutoff with contacts for remote alarm is not explicitly stated; only the low fuel level warning or shutdown in engine protection is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        61,
+        69
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "fuel-in-rupture-basin warning or shutdown; PowerCommand 500/550 for remote monitoring and alarm notification (accessory)",
+      "product_unit": null,
+      "reason": "Leak detection alarm is not stated; only fuel-in-rupture-basin warning or shutdown appears in engine protection, and remote monitoring is an optional accessory.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery type (lead acid) is not explicitly stated; only battery capacity and charging alternator data are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        61,
+        44
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "high, low and weak battery voltage warning; Battery charger (optional)",
+      "product_unit": null,
+      "reason": "Battery charger malfunction alarm is partly covered: engine protection lists high, low and weak battery voltage warning, but charger failure alarm is not explicitly stated and the battery charger is only optional.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [
+        0,
+        1
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": "60 kW; 75 kVA",
+      "product_unit": "kW",
+      "reason": "Standby ratings are given (60 kW / 75 kVA), but the NEMA MG 1 and standard published curves basis is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        9,
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50 \u00b0C ambient; 13,000 feet (5,000 meters) altitude",
+      "product_unit": null,
+      "reason": "Product offers a standard cooling package to 50 \u00b0C and altitudes to 13,000 feet, but does not state that special or maximum ratings are unacceptable; the rating basis is not addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "< 5% no load to full linear load, < 3% for any single harmonic",
+      "product_unit": null,
+      "reason": "Product states voltage regulation and harmonic distortion but no non-linear load percentage of 50 % is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives voltage regulation of \u00b1 1.0% but no instantaneous voltage dip at full load value is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Suitable for simultaneous operation with other future units connected in parallel",
+      "product_unit": null,
+      "reason": "Product states suitability for simultaneous operation with other units in parallel, which supports parallel operation with future units.",
+      "judgement": "complies"
+    }
+  ]
+}

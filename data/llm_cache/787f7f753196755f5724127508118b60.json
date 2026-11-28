@@ -1,0 +1,142 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention an integrated primary switch of any type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a number of primary load break switches.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a primary switch continuous current rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a primary switch make-and-latch or momentary rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the location of a dual voltage switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 35.0,
+      "product_value_max": null,
+      "product_value_text": "Automatic pressure-relief valve (35 SCFM).",
+      "product_unit": "SCFM",
+      "reason": "Product includes an automatic pressure-relief valve (35 SCFM), matching the requirement for an automatic pressure relief device.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no indicator color for the pressure relief valve, so orange or red cannot be confirmed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention DOE energy conservation standards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention NEMA TP-1 minimum efficiency levels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the temperature to which no-load losses are corrected.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the temperature to which load losses are corrected.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        21,
+        22
+      ],
+      "product_value": 75.0,
+      "product_value_max": null,
+      "product_value_text": "Standard kVA Ratings 45 225 1000 75 300 1500 112.5 500 2000 150 750 2500",
+      "product_unit": "kVA",
+      "reason": "Standard kVA ratings list includes 75 kVA, but the list does not tie it to the 14400 primary and 208Y/120 secondary of ID 20792, so this is only partly answered.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [
+        21,
+        22
+      ],
+      "product_value": 2500.0,
+      "product_value_max": null,
+      "product_value_text": "Standard kVA Ratings 45 225 1000 75 300 1500 112.5 500 2000 150 750 2500",
+      "product_unit": "kVA",
+      "reason": "Standard kVA ratings list includes 2500 kVA, but the list does not tie it to the 14400 primary and 480Y/277 secondary of ID 20724, so this is only partly answered.",
+      "judgement": "unclear"
+    }
+  ]
+}

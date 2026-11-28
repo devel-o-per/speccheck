@@ -1,0 +1,179 @@
+{
+  "matches": [
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data only lists a short circuit current rating; nothing about space heater plug socket circuits or switch fuse units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [
+        19
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": "T4 250A Single/Dual V TM/ELT 3 100% 200kA 150kA 100kA",
+      "product_unit": "kA",
+      "reason": "Product lists T4 250A breaker at 240V 3-pole with 200 kA interrupting capacity, but no incoming AC supply arrangement for the bus is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [
+        19,
+        20,
+        21
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": "T4 250A Single/Dual V TM/ELT 3 100% 200kA 150kA 100kA",
+      "product_unit": "kA",
+      "reason": "Product lists 3-pole T4 250A and T6 600A breakers with interrupting capacities, but no 2-pole single throw AC or 2-pole double throw DC isolating switch fuse unit is described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [
+        7,
+        8
+      ],
+      "product_value": 1600.0,
+      "product_value_max": null,
+      "product_value_text": "Tin Plated Aluminum up to 1600A; Silver/Tin Plated Copper up to 2000A",
+      "product_unit": "A",
+      "reason": "Product lists distribution bus ratings (tin plated aluminum up to 1600A, silver/tin plated copper up to 2000A) but nothing on balanced loading across three-phase supply.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R344",
+      "fact_ids": [
+        4,
+        23
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": "Short Circuit Current up to 200ka",
+      "product_unit": "kA",
+      "reason": "Product is a Tmax Link with a stated short circuit rating of 200 kA and breaker support, but the breaker type is not stated as a microprocessor release air circuit breaker.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R355",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only an optional OEM UL 891 switchboard program is listed; no enclosure type (weather proof, dust-tight, sheet steel) is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB UL file extension enables OEMs to build and assemble switchboard chassis and enclosures",
+      "product_unit": null,
+      "reason": "Only an optional OEM UL 891 program is listed; bus duct enclosure material is not stated as sheet steel and is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R370",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Breaker support is listed only as breaker plus straps plus breaker support; bus support insulator material (wet process porcelain) is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Connection options MCB, MLO, THROUGH BUS are listed, but no statement that bus connections are bolted throughout the run.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Connection options are listed, but flexible connections between bus sections and at equipment terminations are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Connection options are listed, but connection hardware being non-magnetic with high corrosion resistance is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R381",
+      "fact_ids": [
+        12
+      ],
+      "product_value": 32.0,
+      "product_value_max": null,
+      "product_value_text": "Minimum Width 32\" (38\"w/T5 400A dual mounted)",
+      "product_unit": "in",
+      "reason": "Product minimum width is 32 in, but the requirement is a 300 mm minimum clearance between disconnected bus sections, which is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R382",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Breaker support is listed, but the insulator type (fine glazed porcelain or cast resin) is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [
+        4,
+        22
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": "Short Circuit Current up to 200ka",
+      "product_unit": "kA",
+      "reason": "Short circuit rating of 200 kA and an optional mounting strap kit are listed, but no cantilever-loaded insulator mounting plate design is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R389",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Breaker support is listed, but no support tolerance value in mm is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

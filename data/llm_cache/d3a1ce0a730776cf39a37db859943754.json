@@ -1,0 +1,262 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "manual mode start-up",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "start-up by operator pressing start push button",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "In a manual mode, it shall be feasible to start-up the generator set by the operator on pressing the start push button.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "starting attempts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "three attempt starting facility",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "Three attempt starting facility shall be operative for the start-up function.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "engine shut down protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "low lubricating oil pressure shut down",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "Low lubricating oil pressure shut down. This shall be inoperative during start up and acceleration period.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "engine shut down protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high coolant (water) temperature shut down",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "High coolant (water) temp. shut down.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "engine shut down protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engine over speed shut down",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "Engine over speed shut down.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "alternator protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "over load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "Following protection arrangement shall be made: (i) Over load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "alternator protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "short circuit",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "(ii) Short circuit",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "alternator protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "earth fault",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "(iii) Earth fault",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "alternator protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "over voltage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "(iv) Over voltage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "monitoring device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "energy analyzer unit for visual monitoring of mains, alternator and load voltage, current, frequency, KWH, power factor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 43,
+        "quote": "Necessary energy analyzer unit for visual monitoring of mains, alternator and load voltage, current, frequency, KWH, power factor, etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "audio and visual alarm",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "audio and visual alarm for shutdown and fault indications",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "All these indications shall have an audio and visual alarm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "battery charger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "battery charger with boost/ trickle selector, DC voltmeter and DC ammeter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "Necessary battery charger with boost/ trickle selector, DC voltmeter and DC ammeter.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "master engine control switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "lockable in OFF position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "It shall be feasible to lock the switch in OFF position for maintenance and shut down purposes.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "operation selector switch positions",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "OFF|AUTO|MANUAL|TEST",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "Operation selector switch OFF/AUTO/MANUAL/TEST position.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "PLC compatibility",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "PLC compatibility and required input/output terminal points in synchronizing panel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "PLC compatibility and required nos. of Input/ Output terminals points should be provided in the Synchronizing panel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "battery capacity for above 500 KVA DG set",
+      "operator": "==",
+      "value": 360.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "AH",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 44,
+        "quote": "Above 500 KVA 360 70 24",
+        "verified": false
+      }
+    }
+  ]
+}

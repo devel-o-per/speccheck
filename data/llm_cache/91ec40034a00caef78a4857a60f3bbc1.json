@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R469",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a 1250 A circuit breaker rated current; the candidates only cover test duration, bus construction and breaker listing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R470",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the number of circuit breaker poles; the candidates do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R476",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state tank construction or steel type; the bus configuration fact covers isolation from enclosure only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R482",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only state bus material (silver-plated copper or tin-plated aluminum), not winding conductor material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R483",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not describe an off-circuit tap changer or gang operated switch; candidates cover short-circuit duration and breaker listing only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R485",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state off-circuit tap changer mechanism plating; bus plating facts relate to bus bars, not the tap changer mechanism.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R491",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address top cover terminal brought-out arrangements or cable end boxes; the 200 kA rating fact is unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R496",
+      "fact_ids": [
+        4,
+        14,
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Type 1 or 3R enclosures",
+      "product_unit": null,
+      "reason": "Product facts state enclosures Type 1 or 3R and standards, but the marshalling box enclosure IPW55 (IP rating) is not stated; NEMA types only partly answer it.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R500",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address terminal blocks for owner cable connection in a marshalling box; seismic testing fact is unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R503",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give bus materials and copper bus density but no copper wire size for wiring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R509",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give standard paint ANSI 61 but do not state touch-up paint furnished.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R510",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give standard paint ANSI 61 but do not state internal surface paint or heat resistant varnish.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R511",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give standard paint ANSI 61 but do not state tropical heat or rain resistance of the paint.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R536",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention earthing copper flexible leads with lugs; bus material facts are unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R543",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give standard paint ANSI 61 but do not state cleaning, rust removal or surface polishing.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "cable tray type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "ladder type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "All cable trays shall be ladder type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "cable tray finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "dip galvanized after fabrication",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "Cable trays shall be ladder type and dip galvanized after fabrication.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "cable tray support type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "cantilever type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "Cable tray supports shall be cantilever type for easy installation.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "cable tray support and hardware finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "hot dip galvanized",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "All supports and hardware shall be hot dip galvanized.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "standard cable tray width",
+      "operator": "==",
+      "value": 600.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "Standard cable tray width shall be 600 mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "reduced cable tray width",
+      "operator": "==",
+      "value": 300.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "reduced width of 300 mm shall be used in some place where specifically required.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "cable tray support spacing",
+      "operator": "<=",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "m",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "Trays in general shall be supported at a distance of 1.5 m horizontal run.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "minimum weld throat thickness",
+      "operator": ">=",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "All welds for cable trays shall have a minimum throat thickness of 60mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "cable tray jointing method",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "welding only",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "Jointing of cables trays shall be done by welding only.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "cable tray electrical continuity",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "electrically continuous and grounded",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "Cable trays shall be electrically continuous and grounded.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "spare space in cable tray",
+      "operator": ">=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "Twenty (20%) spare space shall be provided in cable tray.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "main grounding rod diameter",
+      "operator": "==",
+      "value": 40.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 56,
+        "quote": "This shall be comprising of 40mm dia MS rod and earth pit.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "grounding pads per equipment",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 56,
+        "quote": "Electrical equipment shall be provided with two separate and all sealed grounding pads",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "grounding pads",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sealed, each with tapped hole and galvanized spring washer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 56,
+        "quote": "each complete with tapped hole galvanizing spring washer for connection to main ground grid.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "routine test certificates",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "six copies",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 56,
+        "quote": "Six (6) copies of Routine tests Certificate shall be submitted for approval",
+        "verified": false
+      }
+    }
+  ]
+}

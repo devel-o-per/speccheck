@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a short-circuit rating and no current transformer ratios, so the 2500-1600/5-5 ratio is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a short-circuit rating and no current transformer ratios, so the 1600-1250/5-5 ratio is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a short-circuit rating and no current transformer ratios, so the 800-400/5-5 ratio is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R296",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a short-circuit rating and no current transformer ratios, so the 600-300/5-5 ratio is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R297",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a short-circuit rating and no current transformer ratios, so the 400-200/5-5 ratio is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R298",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a short-circuit rating and no current transformer ratios, so the 200-150/5-5 ratio is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R307",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists only a short-circuit rating and says nothing about fuses or links for circuit isolation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R309",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives the system as 3 phases, 3 wires but no voltage circuit wire conductor size, so 2.5 sq.mm is not confirmed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R310",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention wire identification such as ferrules or markers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R311",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention wire termination type or connectors.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB|MLO|THROUGH BUS",
+      "product_unit": null,
+      "reason": "Product data lists connection options MCB, MLO, THROUGH BUS, but does not state that the connection position is top.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB|MLO|THROUGH BUS",
+      "product_unit": null,
+      "reason": "Product data lists connection options but does not mention matching flanges or accessories for bus duct connection.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R322",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kA",
+      "reason": "Product data gives a short-circuit rating of up to 200 kA but does not state that connecting bus work is braced for it.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R323",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kA",
+      "reason": "Product data gives a short-circuit rating of up to 200 kA but says nothing about a ground bus rated for maximum fault current.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention space heaters, plug sockets, or switch fuse units.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "fluid",
+      "value": null,
+      "value_max": null,
+      "value_text": "Envirotemp FR3 fluid",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Envirotemp FR3 Fluid",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fluid fire point",
+      "value": 358.0,
+      "value_max": null,
+      "value_text": "358 \u00baC (676 \u00baF)",
+      "unit": "\u00baC",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Fire point 358 \u00baC (676 \u00baF).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fluid ignition temperature",
+      "value": 428.0,
+      "value_max": null,
+      "value_text": "428 \u00baC (802 \u00baF)",
+      "unit": "\u00baC",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Ignition temperature 428 \u00baC (802 \u00baF).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fluid fire hazard classification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Classed 4 to 5 less hazardous than paraffin oil in respect to fire hazard",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Classed 4 to 5 less hazardous than paraffin oil in respect to fire hazard.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "UL classification",
+      "value": null,
+      "value_max": null,
+      "value_text": "less-flammable liquid per National Electrical Code, for three-phase transformers 45 through 10,000 kVA with use restrictions",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Also classified as a \u201cless-flammable liquid\u201d as specified in the National Electrical Code when used in three-phase transformers, 45 through 10,000 kVA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "use restriction",
+      "value": null,
+      "value_max": null,
+      "value_text": "For use only in three-phase transformers having tanks capable of withstanding an internal pressure of 12 psig without rupture",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "For use only in three-phase transformers having tanks capable of withstanding an internal pressure of 12 psig without rupture.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "use restriction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Required use of pressure relief devices on transformer tank in accordance with the following tabulation to limit internal pressure buildup and prevent tank rupture due to gas generation under low current arcing faults",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Required use of pressure relief devices on transformer tank in accordance with the following tabulation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "use restriction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Required use of current limiting fusing in the transformer primary having I2t characteristics not exceeding the values in the following tabulation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Required use of current limiting fusing in the transformer primary",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "use restriction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Required use of overcurrent protection in the transformer primary having I2t characteristics not exceeding the values in the following tabulation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Required use of overcurrent protection in the transformer primary",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "under-fluid expulsion fuses",
+      "value": null,
+      "value_max": null,
+      "value_text": "Under-fluid expulsion fuses may be used in series with the current-limiting fuses, in accordance with the manufacturer's protection scheme",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Under-fluid expulsion fuses may be used in series with the current-limiting fuses",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "vented fuse location",
+      "value": null,
+      "value_max": null,
+      "value_text": "If the fuse is designed to vent during operation (such as an expulsion fuse), it shall be located external to the transformer tank",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "it shall be located external to the transformer tank.",
+        "verified": false
+      }
+    }
+  ]
+}

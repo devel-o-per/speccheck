@@ -1,0 +1,293 @@
+{
+  "manufacturer": "Eaton",
+  "model_number": null,
+  "equipment_type": "other",
+  "facts": [
+    {
+      "parameter": "fuse type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Partial Range Current Limiting Fuses",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "Partial Range Current Limiting Fuses",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "mounting",
+      "value": null,
+      "value_max": null,
+      "value_text": "Oil immersed, internally block mounted",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "Oil immersed, internally block mounted",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Protection against tank rupture",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "Protection against tank rupture",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bay-o-net-type expulsion fuse drawout",
+      "value": null,
+      "value_max": null,
+      "value_text": "Drawout for fuse replacement",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "Drawout for fuse replacement",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bay-o-net-type expulsion fuse operation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Hookstick operable, load-break design",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "Hookstick operable, load-break design",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional load-sensing dual element or fault sensing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Available with load-sensing dual element or fault sensing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "Available with load-sensing dual element or fault sensing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "oil immersed expulsion fuse",
+      "value": null,
+      "value_max": null,
+      "value_text": "Oil immersed",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "Oil immersed",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional flapper bay-o-net assembly",
+      "value": null,
+      "value_max": null,
+      "value_text": "Flapper Bay-O-Net Assembly (available as sidewall-mounted only) includes a flapper valve inside the housing, which closes when the fuse holder is removed, thus minimizing oil spillage",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "The Flapper\u2122 Bay-O-Net Assembly (available as sidewall-mounted only) includes a flapper valve inside the housing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "backup fuse maximum interrupting current",
+      "value": 50000.0,
+      "value_max": null,
+      "value_text": "50,000 A rms symmetrical",
+      "unit": "A rms symmetrical",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "Backup (partial range) 50,000 A rms symmetrical",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bil and full wave crest 23 kV",
+      "value": null,
+      "value_max": null,
+      "value_text": "150 kV BIL and full wave crest",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "23 150 kV BIL and full wave crest",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "1-minute withstand 23 kV",
+      "value": null,
+      "value_max": null,
+      "value_text": "50 kV 60 Hz, AC, 1-minute withstand",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "50 kV 60 Hz, AC, 1-minute withstand",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bil and full wave crest 38 kV",
+      "value": null,
+      "value_max": null,
+      "value_text": "200 kV BIL and full wave crest",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "38 200 kV BIL and full wave crest",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "1-minute withstand 38 kV",
+      "value": null,
+      "value_max": null,
+      "value_text": "70 kV 60 Hz, AC, 1-minute withstand",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "70 kV 60 Hz, AC, 1-minute withstand",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum single-phase interrupting rating 8.3 kV",
+      "value": 2500.0,
+      "value_max": null,
+      "value_text": "2500 A rms symmetrical",
+      "unit": "A rms symmetrical",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "8.3 2500 A rms symmetrical",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum single-phase interrupting rating 15.5 kV",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": "1500 A rms symmetrical",
+      "unit": "A rms symmetrical",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "15.5 1500 A rms symmetrical",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum single-phase interrupting rating 23 kV cover mount",
+      "value": 1000.0,
+      "value_max": null,
+      "value_text": "1000 A rms asymmetrical",
+      "unit": "A rms asymmetrical",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "23 1000 A rms asymmetrical\u2014 cover mount",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum single-phase interrupting rating 38 kV",
+      "value": null,
+      "value_max": null,
+      "value_text": "900\u20131000 A rms symmetrical",
+      "unit": "A rms symmetrical",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "38 900\u20131000 A rms symmetrical",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load break rating 10.0 kV phase-to-phase at 80% PF",
+      "value": 160.0,
+      "value_max": null,
+      "value_text": "160 A",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "10.0 160 A",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load break rating 15.5 kV phase-to-phase at 80% PF",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": "150 A",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "15.5 150 A",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load break rating 26.7 kV phase-to-phase at 80% PF",
+      "value": 80.0,
+      "value_max": null,
+      "value_text": "80 A",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "26.7 80 A",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load break rating 34.5 kV phase-to-phase at 80% PF",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": "50 A",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "34.5 50 A",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load break rating 38 kV phase-to-phase at 80% PF",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": "50 A",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 7,
+        "quote": "38 50 A",
+        "verified": false
+      }
+    }
+  ]
+}

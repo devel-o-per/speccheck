@@ -1,0 +1,171 @@
+{
+  "matches": [
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H per NEMA MG1-1.65",
+      "product_unit": null,
+      "reason": "Candidate F32 gives only the insulation class (Class H); it does not mention epoxy impregnation or overcoat, so the requirement is only partly addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates only give ambient and operating temperature ranges; none states freedom from critical torsional vibration.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R76",
+      "fact_ids": [
+        64
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Candidate F64 says the regulator is an integrated digital electronic type, not an SCR type, so it deviates from the required SCR type.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates cover load acceptance, wind load, standby definition, voltage regulation and harmonics; none states kVA load sharing unbalance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [
+        64
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Candidate F64 says the regulator is an integrated digital electronic type; it does not state a volts-per-hertz type or its mounting in the generator housing on vibration isolators.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R86",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates list ambient range, altitude, control functions and optional meters; none mentions a run time meter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates show the PowerCommand 2.3 control and related features, but none mentions a governor control rheostat.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates cover load acceptance, sound level, engine protection and enclosure dimensions; none mentions a voltage level adjustment rheostat.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates describe the engine, control system and options; none mentions a run-off-auto control switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates describe AC protection and optional relays and inputs/outputs; none gives interposing relays with a 24 VDC to 120 VAC rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [
+        56,
+        48,
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PCCNet RS485 (standard); Annunciator \u2013 RS485; Remote annunciator with (3) configurable inputs and (4) configurable outputs",
+      "product_unit": null,
+      "reason": "Standard PCCNet RS485 network interface supports remote annunciator use, but no fact states a 24 VDC remote annunciator circuit voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates give operator panel temperature range and an optional remote operator panel; none states side servicing panel locking points.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [
+        10,
+        12,
+        52
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Aluminum with powder coat paint; hinged doors; Exhaust muffler mounted (optional)",
+      "product_unit": null,
+      "reason": "Candidates show aluminum enclosure, hinged doors and an optional exhaust muffler, but none confirms a pitched roof with silencing exhaust muffler as standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [
+        9,
+        27
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": "Standard cooling package provides reliable running at up to 50 \u00b0C (122 \u00b0F) ambient temperature",
+      "product_unit": "\u00b0C",
+      "reason": "Candidates give a 50 \u00b0C standard cooling package, a high ambient radiator and blower details, but none states an antifreeze solution rated to minus 30 degrees F.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates describe the 4-cycle engine, protections and cycle cranking, but none states a cranking limiter time of 75 seconds or less.",
+      "judgement": "missing"
+    }
+  ]
+}

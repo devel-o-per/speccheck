@@ -1,0 +1,155 @@
+{
+  "matches": [
+    {
+      "req_id": "R84",
+      "fact_ids": [
+        92,
+        116,
+        88
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Manual off switch and AC voltage/current metering appear as standard, but no fact shows an AC ammeter with a phase selector switch; AC analog meters are only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R85",
+      "fact_ids": [
+        20,
+        21,
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Frequency regulation is stated (isochronous, \u00b10.50%) and over/under frequency shutdown is listed, but no frequency meter is explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [
+        9,
+        89
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The PowerCommand 2.3 control is standard and an LCD display for setup and adjustments is listed, but no governor control rheostat is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Voltage regulation is stated, but no voltage level adjustment rheostat is printed; the rheostat-like features appear only in options.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [
+        111,
+        64
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Interposing relays are not mentioned; only optional auxiliary relays (2) and an AmpSentry protective relay are listed, with no 24 VDC to 120 VAC rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [
+        112
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The remote annunciator is only offered as an option, and no 24 VDC circuit voltage is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The operator panel is listed with LED lamps and a remote operator panel option, but no count of side servicing panel locking points is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The enclosure has hinged doors and aluminum construction, but no key-lockable doors are stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [
+        54
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Weather protective enclosure dimensions are given, but no pitched roof with silencing exhaust muffler is stated; exhaust muffler mounting is only an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [
+        2,
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The prime rating is 54 kW / 68 kVA, which matches a 100% step pickup capability only if stated; the pickup figure itself is not printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [
+        11,
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard cooling package provides running up to 50 \u00b0C ambient and a high ambient radiator, but no antifreeze solution statement is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [
+        104,
+        81
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cycle cranking and fail-to-crank shutdown are listed, but no cranking limiter time of 75 seconds is printed.",
+      "judgement": "unclear"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "matches": [
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions an earthing conductor strip or copper earthing strip.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a reference total barometric pressure of 100 kPa.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a reference air temperature of 298 K for engine rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a reference relative humidity of 30% for engine rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R180",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a reference cooling air temperature for generator rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R181",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a reference coolant temperature at cooler inlet for generator rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a reference altitude for generator rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a reference ambient temperature for switchgear ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R184",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a reference relative humidity for switchgear ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a nominal ambient temperature for site conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a nominal relative humidity for site conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R187",
+      "fact_ids": [
+        1,
+        57,
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2250-2500 kVA Standby; Power Factor 0.8 (lag)",
+      "product_unit": null,
+      "reason": "Standby power rating is given in kVA, but no fact states the rating basis as kilowatts at 0.8 power factor lagging.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R188",
+      "fact_ids": [
+        59
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "lag",
+      "reason": "Product power factor is printed as 0.8 (lag), matching the requirement of 0.8.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R189",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give only a standby rating (2250-2500 kVA Standby); no continuous power (COP) rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R190",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give only a standby rating; no prime power (PRP) rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R191",
+      "fact_ids": [
+        92
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "for maximum of 500 hours per year",
+      "product_unit": null,
+      "reason": "The product is rated standby, which is limited to 500 hours per year, but the 300 h continuous running limit is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R192",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states additional engine power for governing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R193",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the minimum starting temperature of the engine.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R194",
+      "fact_ids": [
+        68,
+        69,
+        90
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "327/316 ltr/hr at 75% load; 436/426 ltr/hr at 100% load",
+      "product_unit": null,
+      "reason": "Fuel consumption at 75% and 100% load is stated, with a fuel tolerance, but lubricating oil consumption and lower calorific value are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R195",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states running hours or power delivered without replenishment.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R196",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact references CPWD General Specifications for DG Set Works.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R197",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact references CPWD General Specifications for Electrical Works Part-IV.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R198",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states compliance with CPCB emission norms; only UL, CSA, CE and ISO/IS standards are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [
+        1,
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2250-2500 kVA Standby; Standby Power Rating kVA 2250 2500",
+      "product_unit": null,
+      "reason": "Standby rating is printed in kVA (2250 kVA for standby, 2500 kVA for the other rating); the full load kVA output is not explicitly labelled.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R200",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2567 bhp (1950 kWm)",
+      "product_unit": null,
+      "reason": "Output in kW is printed only as standby bhp/kWm for the engine, not as generator full load kW at 0.8 PF.",
+      "judgement": "unclear"
+    }
+  ]
+}

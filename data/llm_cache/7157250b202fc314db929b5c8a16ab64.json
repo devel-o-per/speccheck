@@ -1,0 +1,278 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "hinged door sheet thickness",
+      "operator": ">=",
+      "value": 16.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "SWG",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The hinged doors shall be made from not less than 16 SWG (1.6 mm) thick CRCA sheet",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "hinged door gasket",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "air tight with neoprene rubber gasket",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "made air tight with neoprene rubber gasket and heavy duty locks",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "enclosure finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "powder coated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The enclosure should be powder coated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "fuel gauge",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "calibrated fuel level gauge showing level when DG set not running",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "There should be provision of fuel gauge, which should show the level of the fuel even when the DG Set is not",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "fuel tank cap",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "lockable cap",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "should be with a lockable cap",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "batteries location",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "battery rack inside enclosure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The batteries should be accommodated in the enclosure in battery rack.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "high enclosure temperature safety device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high enclosure temperature safety device",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The canopy should be provided with high enclosure temperature safety device.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "enclosure construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "modular construction",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The complete enclosure shall be of modular construction.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "forced ventilation auto stop delay",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "minutes",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "auto stop arrangement to stop after 5 minutes of the stopping of D.G sets",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "enclosure protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP-65",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "water proof & dust-proof conforming to IP-65 protection",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "enclosure cable connection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable for cable connection or bus-trunking connection",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The acoustic enclosure should be suitable for cable connection/connection through bus-trunking.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "interior luminaires",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": "28 W-T5 fluorescent tube light luminaire",
+      "unit": "nos",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "at least two nos. 28 W-T5 fluorescent tube light luminaire",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "luminaire switch rating",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": "controlled by a 5A switch",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "controlled by a 5A switch",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "acoustic lining insulation material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "rockwool/ glass/ mineral wool/ PU foam, covered with fine glass fiber cloth",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The insulation material shall be covered with fine glass fiber cloth",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "sound level compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "CPCB norms",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "to reduce the sound level as per CPCB norms",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "enclosure access doors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable size and number of hinged type doors along the length on each side",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The enclosure shall be provided with suitable size & No. of hinged type doors along the length of the enclosure on",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "forced ventilation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "axial flow fan with motor and auto-start and axial flow exhaust fan with auto start",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "suitable size axial flow exhaust fan to take the hot air from the enclosure",
+        "verified": false
+      }
+    }
+  ]
+}

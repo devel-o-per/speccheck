@@ -1,0 +1,141 @@
+{
+  "matches": [
+    {
+      "req_id": "R551",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only cover transformer standards (IEC 60076-11, GOST/GB/ANSI); nothing addresses IS 4047-1967 switch fuse units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R552",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses IS 375-1963 switchgear bus bars; the only bus bar fact is an optional bus bar yes/no choice.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R553",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses IS 2208-1962 HRC fuse links.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R554",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses IS 2675-1966 distribution fuse boards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R555",
+      "fact_ids": [
+        116,
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20 (optional IP00)",
+      "product_unit": null,
+      "reason": "Product enclosure is IP20 (optional IP00), but the requirement cites IS 2147-1962 for LV switchgear enclosures; the product facts only partly address degree of protection.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R556",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts cover transformer standards (IEC 60076-11) only; no statement about LT panels or MCC panels to IEC 61439.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R557",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses ISI mark precedence for materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R558",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses BIS certification marks on materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R559",
+      "fact_ids": [
+        3,
+        4,
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Climatic Class C2; Environmental Class E2/E3; Fire Classification F1",
+      "product_unit": null,
+      "reason": "Product is stated to have climatic class C2, environmental class E2/E3 and fire classification F1, which partly address site environmental suitability, but the spec's general suitability clause is not explicitly confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R560",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses electrical connection cable type (3 or 5 core cables with earth wire).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R561",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses underground power cable routing or conduit pipes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R562",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses oil spill containment or spill trays.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R563",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses chase cutting methods.",
+      "judgement": "missing"
+    }
+  ]
+}

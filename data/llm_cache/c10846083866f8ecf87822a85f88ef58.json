@@ -1,0 +1,279 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses a crowned tank roof to shed water.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states cabinet roof load capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Steel high/low voltage compartment barrier",
+      "product_unit": null,
+      "reason": "Product lists a steel high/low voltage compartment barrier, but does not state it is removable.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Hinged, lift-off cabinet doors",
+      "product_unit": null,
+      "reason": "Product lists hinged, lift-off cabinet doors but does not state side-hinged or exclude top-hinged clam-shell doors.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the door latch can hold in the open position.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the bolt material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Interlocked penta-head bolt padlock handle operates a cam assembly",
+      "product_unit": null,
+      "reason": "Product has an interlocked penta-head bolt padlock handle, but does not state the padlock blocking condition.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the cabinet width for 75-500 kVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the cabinet height for 75-500 kVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the cabinet width for 750-2500 kVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the cabinet depth for 750-2500 kVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses removable plastic plugs on grounding pads.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tank ground pads (1 in HV, 1 in LV)",
+      "product_unit": null,
+      "reason": "Product lists tank ground pads, but no fact states bronze grounding lugs.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "pad-mounted green [Munsell Green (#7GY3.29/1.5)]",
+      "product_unit": null,
+      "reason": "Product standard color is pad-mounted green Munsell Green (#7GY3.29/1.5), which matches the specified color; the semi-gloss finish is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states lead-free finish components.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        35,
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "externally clamped high voltage epoxy bushing wells; porcelain bushings",
+      "product_unit": null,
+      "reason": "Product offers deadfront bushing wells and livefront porcelain bushings, but does not state conformance to IEEE 386 for units 2500 kVA and smaller.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "200 A load-break, or 600 A non-load-break inserts",
+      "product_unit": "A",
+      "reason": "Product lists bushing wells for 200 A load-break inserts, but the bushing rating is only an option and the requirement is a 200 A rating for the bushings.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states bushings are removable from the outside.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Parking stands",
+      "product_unit": null,
+      "reason": "Product lists parking stands, but only as an option and not specified per phase position.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses dust caps on bushing inserts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA spade terminals with supports",
+      "product_unit": null,
+      "reason": "Product lists NEMA spade terminals only as an option, without the one-piece tinned copper or twelve-hole detail.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA spade terminals with supports",
+      "product_unit": null,
+      "reason": "Product lists NEMA spade terminals with supports only as an option, which partly matches bushing supports.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2\u20132-1/2% above and below normal, or 4\u20132-1/2% below normal",
+      "product_unit": null,
+      "reason": "Product lists HV taps of 2-2-1/2% above and below, or 4-2-1/2% below normal, but no 480Y/277 V 2.5% tap rating is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Externally operated no load tap changer",
+      "product_unit": null,
+      "reason": "Product has an externally operated no load tap changer, which matches externally operable.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the insulating oil meets ASTM D3487 Type II; product uses mineral oil or FR3 esther fluid.",
+      "judgement": "missing"
+    }
+  ]
+}

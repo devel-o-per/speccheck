@@ -1,0 +1,86 @@
+{
+  "matches": [
+    {
+      "req_id": "R543",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product lists a specific surface finish color (Munsell 7.0 GY 3.29/1.5 Bell Green) but nothing about rust removal or polishing of all parts.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R546",
+      "fact_ids": [
+        14,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper; NEMA Type 3R Heavy Duty Ventilated",
+      "product_unit": null,
+      "reason": "Product lists copper winding and NEMA 3R enclosure materials, but nothing states they are brand new or of best available quality without blemishes.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R549",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is 65 \u00b0C, but no site ambient temperature of 50 \u00b0C is stated, so the ambient requirement cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R557",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper winding and NEMA 3R enclosure materials, but nothing addresses ISI mark precedence.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R558",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper winding and NEMA 3R enclosure materials, but nothing states any BIS certification mark on these materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R560",
+      "fact_ids": [
+        6,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Delta primary; Wye-N secondary",
+      "product_unit": null,
+      "reason": "Product is Delta primary and Wye-N secondary, but nothing states the cable type (3 or 5 core with earth wire) for connections.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R561",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+      "product_unit": null,
+      "reason": "Product is a dead front, loop feed, fused unit, but nothing states that underground power cables are routed in conduit pipes.",
+      "judgement": "unclear"
+    }
+  ]
+}

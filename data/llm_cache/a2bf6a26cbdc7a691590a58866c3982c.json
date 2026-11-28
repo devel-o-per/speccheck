@@ -1,0 +1,345 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "Table 17.0-14 liquid filled 55 C rise 75 kVA no load loss at 75 C ref temp",
+      "value": 175.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "75 175 960 1135 413",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-14 liquid filled 55 C rise 75 kVA load loss at 100% load and 75 C ref temp",
+      "value": 960.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "75 175 960 1135 413",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-14 liquid filled 55 C rise 75 kVA total losses at 100% load and 75 C ref temp",
+      "value": 1135.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "75 175 960 1135 413",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-14 liquid filled 55 C rise 75 kVA total losses at 50% load and 55 C ref temp",
+      "value": 413.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "75 175 960 1135 413",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-15 liquid filled 65 C rise 75 kVA no load loss at 85 C ref temp",
+      "value": 190.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "75 190 950 1140 413",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-15 liquid filled 65 C rise 75 kVA load loss at 100% load and 85 C ref temp",
+      "value": 950.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "75 190 950 1140 413",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-15 liquid filled 65 C rise 75 kVA total losses at 100% load and 85 C ref temp",
+      "value": 1140.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "75 190 950 1140 413",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-15 liquid filled 65 C rise 75 kVA total losses at 50% load and 55 C ref temp",
+      "value": 413.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "75 190 950 1140 413",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-16 Envirotemp FR3 55 C rise 112.5 kVA no load loss at 75 C ref temp",
+      "value": 250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "112.5 250 1250 1500 562",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-17 Envirotemp FR3 65 C rise 112.5 kVA no load loss at 85 C ref temp",
+      "value": 260.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "W",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "112.5 260 1300 1560 562",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 15 kVA",
+      "value": 98.65,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "15 98.65",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 30 kVA",
+      "value": 98.83,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "30 98.83",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 45 kVA",
+      "value": 98.92,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "45 98.92",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 75 kVA",
+      "value": 99.03,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "75 99.03",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 112.5 kVA",
+      "value": 99.11,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "112.5 99.11",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 150 kVA",
+      "value": 99.16,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "150 99.16",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 225 kVA",
+      "value": 99.23,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "225 99.23",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 300 kVA",
+      "value": 99.27,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "300 99.27",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 500 kVA",
+      "value": 99.35,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "500 99.35",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 750 kVA",
+      "value": 99.4,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "750 99.40",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 1000 kVA",
+      "value": 99.43,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "1000 99.43",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 1500 kVA",
+      "value": 99.48,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "1500 99.48",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 2000 kVA",
+      "value": 99.51,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "2000 99.51",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 DOE 2016 three-phase efficiency at 2500 kVA",
+      "value": 99.53,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "2500 99.53",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "Table 17.0-18 notes efficiency basis",
+      "value": null,
+      "value_max": null,
+      "value_text": "Based on transformer operating at 50% of nameplate base kVA",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "1 Based on transformer operating at 50% of nameplate base kVA.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "loss values note",
+      "value": null,
+      "value_max": null,
+      "value_text": "Losses offered are typical only, not guaranteed.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 19,
+        "quote": "Note: Losses offered are typical only, not guaranteed.",
+        "verified": false
+      }
+    }
+  ]
+}

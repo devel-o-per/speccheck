@@ -1,0 +1,294 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "control wiring conductor size",
+      "operator": ">=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": "copper conductor, PVC insulated, 660/1100 V grade",
+      "unit": "sqmm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "not less than 2.5 sqmm copper conductor PVC insulated and 660/ 1100 volts grade",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "labels on internal components",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable identification labels suitably engraved",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "All internal components shall be provided with suitable identification labels suitably engraved",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "panel painting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "primer coat and powder coating with 7 tanks process",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "The entire panel shall be given primer coat after proper treatment and powder coating with 7 tanks process",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "control system equipment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "relays, contactors, timers for automatic operation on mains failure and manual operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Control system equipments and components such as relays, contactors, timers, etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "test mode equipment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "equipment for testing generating set healthiness with test mode and load on mains",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Equipment and components necessary for testing generating set's healthiness with test mode and with load on mains.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "energy analyzer unit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "voltmeter, power factor meter, KW meter, KWH meter, ammeter, frequency meter in one unit with selector switch",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Necessary instruments and accessories such as voltmeter, power factor meter, KW meter, KWH meter, Ammeter, Frequency meter etc. in one energy analyzer unit",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "indication lamps, fuses, terminal blocks, push buttons, control switches",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "as required",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Necessary indication lamps, fuses, terminal blocks, push buttons, control switches etc. as required.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "engine shutdown devices",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "shut down devices due to faults/abnormalities",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Necessary engine/ generating set shut down devices due to faults /abnormalities.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "visual audio alarm indication and annunciation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "as specified",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Necessary visual audio alarm indication and annunciation facility as specified.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "battery charger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "necessary battery charger",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Necessary battery charger.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "excitation control and voltage regulating equipment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "alternatively provided on the alternator itself",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Necessary excitation control and voltage regulating equipment. (Alternatively provided on the Alternator itself).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "overhead bus trunking terminations",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all internal wiring, connections",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Necessary over head bus trunking terminations all internal wiring, connections etc. as required.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "breakers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "as specified in the schedule of work",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "Breakers as specified in the schedule of work.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "line voltage monitor supply voltage trip setting",
+      "operator": "range",
+      "value": 80.0,
+      "value_max": 95.0,
+      "value_text": "of normal value, variable",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "falls below set value (variable between 80 to 95% of the normal value) on any phase",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "start-up time delay adjustment",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 5.0,
+      "value_text": null,
+      "unit": "second",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "a time delay adjustment between 0 to 5 second shall be incorporated in start-up initiation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "number of starting attempts",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "three attempt starting facility",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "A three attempt starting facility shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "ON-OFF setting period for starting timers",
+      "operator": "range",
+      "value": 1.0,
+      "value_max": 10.0,
+      "value_text": null,
+      "unit": "second",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "vary independently ON-OFF setting periods from 1-10 seconds",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "retransfer timer setting",
+      "operator": "range",
+      "value": 1.0,
+      "value_max": 10.0,
+      "value_text": null,
+      "unit": "minute",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 42,
+        "quote": "which can be set between 1 minute to 10 minutes for the load to be transferred automatically to main supply",
+        "verified": false
+      }
+    }
+  ]
+}

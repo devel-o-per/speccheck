@@ -1,0 +1,374 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "defect liability period",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": "Two-years",
+      "unit": "years",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Defect Liability Period Two-years",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rated MVA (ONAN rating)",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Rated MVA (ONAN rating) 2.5 MVA",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "transformer type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Outdoor type oil immersed distribution transformer, Energy efficient (Level-2) with OCTC",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Outdoor type oil immersed distribution transformer, Energy efficient (Level-2)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "number of phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "No. of phases 3",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "type of installation",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Outdoor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Type of installation Outdoor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "frequency",
+      "operator": "range",
+      "value": 47.5,
+      "value_max": 52.5,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Frequency 50 Hz (\u00b1 5%)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "frequency tolerance",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Frequency 50 Hz (\u00b1 5%)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "cooling medium",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "ONAN (oil natural air natural)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Cooling medium ONAN (oil natural air natural)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "type of mounting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "On Wheels, Mounted on rails",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Type of mounting On Wheels, Mounted on rails.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "high voltage winding rated voltage",
+      "operator": "==",
+      "value": 11.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "a) High voltage winding 11 kV",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "low voltage winding rated voltage",
+      "operator": "==",
+      "value": 0.433,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "b) Low voltage winding 0.433 kV",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "maximum system voltage ratio (HV/LV)",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "12kV / 0.600 kV",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "a) Maximum system voltage ratio 12kV / 0.600 kV",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "rated voltage ratio (HV/LV)",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "11kV /0.433 kV",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "b) Rated voltage ratio (HV / LV ) 11kV /0.433 kV",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "rated current HV",
+      "operator": "==",
+      "value": 131.22,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Rated current HV/LV 131.22A/ 3335.43A",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "rated current LV",
+      "operator": "==",
+      "value": 3335.43,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Rated current HV/LV 131.22A/ 3335.43A",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "number of windings",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": "Two",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "No. of windings Two",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "type of cooling",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "ONAN (oil natural air natural)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Type of cooling ONAN (oil natural air natural)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "MVA rating corresponding to ONAN cooling",
+      "operator": "==",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "MVA Rating corresponding to ONAN 100%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "vector group",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dyn 11",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Vector Group Dyn 11",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "system earthing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Neutral of LV side to be solidly earthed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Neutral of LV side to be solidly earthed.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "percentage impedance on MVA base at 75 C",
+      "operator": "==",
+      "value": 6.25,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "% Impedance- 6.25",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "tap changer type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "OFF Circuit Tap Changer (OCTC)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Type of tap changer OFF Circuit Tap Changer. (OCTC)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "tap range",
+      "operator": "range",
+      "value": -7.5,
+      "value_max": 7.5,
+      "value_text": "+ 7.5% to \u2013 7.5% in 6 equal steps of 2.5%",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 34,
+        "quote": "Range of taping + 7.5% to \u2013 7.5% in 6",
+        "verified": false
+      }
+    }
+  ]
+}

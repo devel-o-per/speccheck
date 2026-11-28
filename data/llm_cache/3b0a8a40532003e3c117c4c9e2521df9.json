@@ -1,0 +1,287 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an average load factor over 24 hours.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "conforming to ISO 3046 / IS 13018",
+      "product_unit": null,
+      "reason": "Product lists conformance to ISO 3046 and IS 13018, which matches the 'ISO 3046' option in the one-of list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        73
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 8528",
+      "product_unit": null,
+      "reason": "Product states conformance to ISO 8528, which is the rating standard requested.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses a capacity certificate from the manufacturer for CPCB norms.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the flywheel is dynamically balanced; only that flywheel suits single bearing alternator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        33
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic isochronous governor",
+      "product_unit": null,
+      "reason": "Product has an integrated digital electronic isochronous governor, which is an electronic governor.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dry type replaceable paper element air cleaner",
+      "product_unit": null,
+      "reason": "Product uses a dry type replaceable paper element air cleaner, matching 'dry'.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes a daily fuel service tank with those features; only a 990 liter free standing fuel tank is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes M.S. fuel piping with valves and connections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [
+        10,
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Full flow paper element filters - fuel, lube oil and by-pass; Cummins HPI injectors",
+      "product_unit": null,
+      "reason": "Product lists full flow paper element fuel filters and Cummins HPI injectors, but does not explicitly state twin fuel filters.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Silencer suitably optimized to reduce noise",
+      "product_unit": null,
+      "reason": "Product has a silencer optimized to reduce noise, but no mention of a dry exhaust manifold or residential grade silencer.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the starter voltage; only that the starting motor is electric.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [
+        14,
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battery charging alternator included; Batteries with connecting leads and terminals",
+      "product_unit": null,
+      "reason": "Product includes a battery charging alternator and batteries with connecting leads and terminals, though racks are not mentioned.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a gear driven oil pump.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        36,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Double Bearing (optional); Re-greasable deep groove Single bearing",
+      "product_unit": null,
+      "reason": "Flexible coupling and guard are not mentioned; the product has a single bearing alternator, and double bearing is only an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Full flow paper element filters - fuel, lube oil and by-pass",
+      "product_unit": null,
+      "reason": "Product has full flow paper element lube oil filters, which are replaceable elements.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Plate type lube oil cooler",
+      "product_unit": null,
+      "reason": "Product includes a plate type lube oil cooler.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses a crank case heater.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a fuel control solenoid; only an electronic fuel system is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a full authority electronic fuel system, but no fuel pump with engine speed adjustment is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        29,
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PowerCommand PC 3.3 with MLD; Bargraph for PC3.3 Panel (optional)",
+      "product_unit": null,
+      "reason": "Product control panel is PowerCommand PC 3.3 and the bargraph option is a digital display, but 'fitted with digital display' is not explicitly stated as standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses guarding of moving parts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses sealing between radiator and canopy.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        57,
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Electronic / A1",
+      "product_unit": null,
+      "reason": "Product has an electronic governor class A1 and a 2000-2250 kVA rating, above 200 kVA.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        33
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic isochronous governor",
+      "product_unit": null,
+      "reason": "Product has an integrated digital electronic isochronous governor, but no explicit statement of self-contained speed monitoring.",
+      "judgement": "unclear"
+    }
+  ]
+}

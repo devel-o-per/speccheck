@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R440",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses low voltage fuses in ungrounded secondary leads; only a rated secondary voltage is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R441",
+      "fact_ids": [
+        25
+      ],
+      "product_value": 0.4,
+      "product_value_max": null,
+      "product_value_text": "0.4 3/- Yyn0",
+      "product_unit": "kV",
+      "reason": "Only a 0.4 kV rated secondary voltage is printed, which does not clearly answer the relay voltage requirement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R442",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No digital meter accuracy class is stated; the candidates only give climatic, environmental, fire and power range data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R445",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses wiring of spare contacts to terminal blocks; the only candidate is high-voltage tappings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R446",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product control and current circuit wire size is not stated; candidates only give impedance and no-load current values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R447",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product voltage circuit wire size is not stated; candidates only give impedance and no-load current values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R449",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No terminal block voltage grade is stated; the only candidate is high-voltage tappings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R450",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No maximum wires per terminal is stated; the only candidate is high-voltage tappings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R451",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare terminal percentage is stated; the only candidate is high-voltage tappings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R453",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product power cable construction is not stated; the candidates describe winding construction and ratings only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R454",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product control cable construction is not stated; the candidates describe winding construction only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cubicle heater or MCB protection is stated; the candidates give impedance values and an optional IP enclosure rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R459",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Incoming supply MCB type is not stated; the only candidate is an optional connection arrangement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R463",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "The product coating is RAL 7016 two-component coating, not light gray IS 631 synthetic enamel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R466",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states that a set of special tools and tackles is supplied; the only candidate is an optional special coating.",
+      "judgement": "missing"
+    }
+  ]
+}

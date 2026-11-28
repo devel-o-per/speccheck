@@ -1,0 +1,175 @@
+{
+  "matches": [
+    {
+      "req_id": "R521",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PTC thermistor detector in the high-voltage windings (alternatively: Pt100 sensors)",
+      "product_unit": null,
+      "reason": "Product facts show temperature monitoring with PTC thermistors or Pt100 sensors, but nothing on a 150mm dial, maximum pointer, or separate trip/alarm contacts.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R531",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses rating and terminal marking plates.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R532",
+      "fact_ids": [
+        5,
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-limb core; HV tappings \u00b1 2 x 2.5%",
+      "product_unit": null,
+      "reason": "Core type and HV tappings are listed, but no fact states an HT bushing or LT cable end box.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R536",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give winding and rating data but nothing on a copper flexible earthing lug for radiators and tank cover.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R540",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts list no-load current and enclosure options but nothing on a neutral bushing CT for REF protection rated 5000 A.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R541",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Special tools set is not stated as standard; only a special coating option appears, which does not address tools.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R546",
+      "fact_ids": [
+        21,
+        51,
+        77
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper / Aluminum; enclosure options Painted steel, Stainless steel, Aluminum alloy",
+      "product_unit": null,
+      "reason": "Product facts give winding material and enclosure material options but do not state quality of materials as brand new, best available, without blemishes.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R550",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEC 60076-11",
+      "product_unit": null,
+      "reason": "Product states compliance with IEC 60076-11, not the Indian standard IS 2516-1965 for air-circuit breakers and MCCB.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R551",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEC 60076-11",
+      "product_unit": null,
+      "reason": "Product states compliance with IEC 60076-11, not IS 4047-1967 for switch fuse units.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R552",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEC 60076-11",
+      "product_unit": null,
+      "reason": "Product states compliance with IEC 60076-11, not IS 375-1963 for bus bars.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R553",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEC 60076-11",
+      "product_unit": null,
+      "reason": "Product states compliance with IEC 60076-11, not IS 2208-1962 for HRC fuse links.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R554",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEC 60076-11",
+      "product_unit": null,
+      "reason": "Product states compliance with IEC 60076-11, not IS 2675-1966 for distribution fuse boards.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R557",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give winding and enclosure material options but nothing on ISI mark precedence.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R558",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is certified in accordance with 60076-11, but no fact addresses a BIS certification mark on materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R560",
+      "fact_ids": [
+        87
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Top/Top, Bottom/Bottom, Side/Side (optional)",
+      "product_unit": null,
+      "reason": "Incoming/outgoing connection options are listed as optional, but no fact states the cable type (3 or 5 core with earth wire).",
+      "judgement": "unclear"
+    }
+  ]
+}

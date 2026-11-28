@@ -81,9 +81,14 @@ enclosure, cooling, materials), standards/listings/certifications, fuel, include
 
 Always extract the power ratings from ratings tables: one fact per rating, with the rating type and
 frequency in the parameter (e.g. "standby rating 60 Hz", "prime rating 60 Hz"), in kW and kVA as printed.
-Only extract facts that have a value. Skip headings or labels with no value next to them.
+Skip headings with no content. But EVERY bullet in a feature list ("Standard Features", "Product Features",
+"Bonus Features", "Fittings", "Accessories") IS a fact: parameter = the feature (e.g. "loop feed arrangement",
+"drain valve", "sill", "tamper resistance"), value_text = the bullet text as printed. Do not skip short bullets.
 If a feature or listing is described as optional, "available", "option" or "consult factory", put "optional"
 at the start of the parameter (e.g. "optional UL 2200 listing"), so it is not mistaken for standard equipment.
+In a table with a "Default"/"Standard" column and an "Available"/"Optional" column: one fact for the default
+(e.g. parameter "nameplate", value_text "laser etched aluminum") and one "optional ..." fact for what is
+available (e.g. parameter "optional nameplate", value_text "stainless steel ...").
 
 How to fill each fact:
 - parameter: short plain words, lower case, the same style a spec would use (e.g. "rated voltage").
@@ -353,6 +358,49 @@ def _match(llm: LLM, spec: SpecExtraction, sub: SubmittalExtraction) -> dict[str
     return {m.req_id: m for plan in plans for m in plan.matches}
 
 
+SECOND_LOOK = """SECOND LOOK. A first pass found NO product fact for each requirement below. For each one, only the
+candidate facts listed under it may apply (they share words with it). Read them carefully: a standard
+feature list ("Radial & loop feed arrangements", "Sill. Removable") or a default/available table often
+answers the requirement. Same rules as before; use "missing" only if none of the candidates is about it.
+"""
+_SL_GENERIC = {"shall", "provided", "provide", "required", "equipment", "transformer", "transformers", "generator",
+               "switchgear", "product", "unit", "units", "rated", "rating", "type", "standard", "system", "with",
+               "from", "than", "into", "each", "both", "than", "high", "voltage", "compartment"}
+
+
+def _key_words(text: str) -> set[str]:
+    return {w.rstrip("s") for w in _content_words(text) if len(w) >= 4} - _SL_GENERIC
+
+
+def _second_look(llm: LLM, spec: SpecExtraction, sub: SubmittalExtraction, matches: dict) -> dict:
+    """Code finds the few facts that share key words with each 'missing' requirement and asks the AI
+    again about just those. A focused question misses far less than one long list of 80 x 60 items."""
+    fact_words = [_key_words(f"{f.parameter} {f.value_text or ''} {f.citation.quote}") for f in sub.facts]
+    blocks = []
+    for r in spec.requirements:
+        m = matches.get(r.req_id)
+        if _is_model_list(r) or (m is not None and m.fact_ids and m.judgement != "missing"):
+            continue
+        name = _key_words(r.parameter)
+        allw = name | _key_words(r.value_text or "")
+        cands = [i for i, fw in enumerate(fact_words) if (name & fw) or len(allw & fw) >= 2][:8]
+        if cands:
+            blocks.append(_req_line(r) + "\n" + "\n".join("    " + _fact_line(i, sub.facts[i]) for i in cands))
+    if not blocks:
+        return matches
+    head = (f"{MATCH_INSTRUCTIONS}\n{SECOND_LOOK}\nSubmitted product: manufacturer={sub.manufacturer or 'not stated'}, "
+            f"model={sub.model_number or 'not stated'}\n\nREQUIREMENTS WITH CANDIDATE FACTS:\n")
+    prompts = [head + "\n".join(blocks[i:i + 15]) for i in range(0, len(blocks), 15)]
+    with ThreadPoolExecutor(max_workers=max(1, PARALLEL)) as pool:
+        plans = list(pool.map(lambda pr: llm.extract(pr, _MatchPlan), prompts))
+    out = dict(matches)
+    for plan in plans:
+        for m in plan.matches:
+            if m.fact_ids and m.judgement != "missing":
+                out[m.req_id] = m
+    return out
+
+
 def _is_optional(f: ProductFact) -> bool:
     return f.parameter.strip().lower().startswith("optional")
 
@@ -400,6 +448,19 @@ def _printed_units(x: float, facts: list[ProductFact]) -> dict[str, str]:
                 if b and b[0] != "count":
                     found[b[0]] = unit
     return found
+
+
+_CAPABILITY = re.compile(r"\b(through|thru|available|offered|up\s+to|ratings?|range)\b", re.I)
+
+
+def _capability_fact(facts: list[ProductFact], dim: str) -> Optional[ProductFact]:
+    """A fact that states the range a catalog product is OFFERED in ('Ratings available are 30 through 3000 kVA')."""
+    for f in facts:
+        b = to_base(1, f.unit)
+        if f.value is not None and f.value_max is not None and b and b[0] == dim and \
+                _CAPABILITY.search(f"{f.parameter} {f.value_text or ''} {f.citation.quote}"):
+            return f
+    return None
 
 
 _RANGE_TAIL = re.compile(r"\s*(?:to|through|thru|-|–|—)\s*\+?(-?\d+(?:\.\d+)?)\s*([°º]\s*[cf]\b|%|[a-z]+)?", re.I)
@@ -494,7 +555,8 @@ def _optional_evidence(req: Requirement, facts: list[ProductFact]) -> Optional[P
             continue
         fw = {w.rstrip("s") for w in _content_words(f"{f.parameter} {f.value_text or ''} {f.citation.quote}")}
         common = words & fw
-        if len(common) >= 2:
+        name = {w.rstrip("s") for w in _content_words(req.parameter)} - _OPT_GENERIC
+        if len(common) >= 2 and name & fw:   # 'nameplate material' needs 'nameplate', not just 'stainless steel'
             return f
     return None
 
@@ -763,6 +825,13 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                     read_from_text = True
                     reasons.append("AI's number had the wrong unit; code read the right one from the fact text")
                     printed_units, ai_dim = {}, to_base(1, got[2])
+            rdim = to_base(1, req.unit)
+            cap = _capability_fact(facts, rdim[0]) if rdim else None
+            if cap is not None and m.product_value_max is None and m.product_value in (cap.value, cap.value_max):
+                # AI gave one end of an offered range ("2.4 through 35 kV"): use the whole range
+                m = m.model_copy(update={"product_value": cap.value, "product_value_max": cap.value_max,
+                                         "product_unit": cap.unit})
+                reasons.append("code used the full offered range")
             if req.operator == "range" and m.product_value_max is None:
                 # AI gave one end of a printed range ("0-3600 sec"): use the whole range
                 got = _number_from_facts(req, facts)
@@ -806,8 +875,21 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                 pv, pmax = m.product_value, m.product_value_max
                 if use_abs:
                     pv, pmax = abs(pv), (abs(pmax) if pmax is not None else None)
-                capability = op == "==" and pmax is not None and pmax != pv and req.value_max is None
-                if capability:  # the product is offered across a range: the required value must lie inside it
+                offered = pmax is not None and pmax != pv and _capability_fact(facts, (to_base(1, m.product_unit) or ("",))[0])
+                capability = pmax is not None and pmax != pv and req.value_max is None and (
+                    op == "==" or (op in ("<=", ">=") and offered))
+                if capability and op == "<=":   # "14,400 V and below": can it be supplied at or below the limit?
+                    op_note = "at or below"
+                elif capability and op == ">=":
+                    op_note = "at or above"
+                else:
+                    op_note = None
+                if capability and op_note:   # offered range vs a limit: is some offered rating on the right side?
+                    ok = compare(op, rv, None, runit, min(pv, pmax) if op == "<=" else max(pv, pmax), None, m.product_unit)
+                    note = (f"the product is offered from {pv:g} to {pmax:g} {m.product_unit or ''}; it "
+                            + ("can" if ok else "cannot") + f" be supplied {op_note} {rv:g} {runit or ''}"
+                            + ("; confirm the rating on the order" if ok else ""))
+                elif capability:  # the product is offered across a range: the required value must lie inside it
                     ok = within(rv, runit, pv, pmax, m.product_unit)
                     note = (f"the product is offered from {pv:g} to {pmax:g} {m.product_unit or ''}; "
                             f"the required {rv:g} {runit or ''} " + ("lies inside" if ok else "is outside")
@@ -831,6 +913,17 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                                     f"standard tolerance of ±{tol * 100:g}% of the declared value (IEC 60076-1). "
                                     f"Engineer to decide.")
                             reasons.append("within standard impedance tolerance (checked by code)")
+        elif req.operator == "one_of" and req.unit and len(numbers_in(req.value_text or "")) >= 2 and \
+                to_base(1, req.unit) and (cap := _capability_fact(facts, to_base(1, req.unit)[0])) is not None:
+            vals = numbers_in(req.value_text)
+            inside = [v for v in vals if within(v, req.unit, cap.value, cap.value_max, cap.unit)]
+            if len(inside) == len(vals):
+                verdict, conf = "complies", 0.85
+                reasons.append(f"all {len(vals)} listed ratings lie inside the offered {cap.value:g}-{cap.value_max:g} "
+                               f"{cap.unit}; confirm the ratings on the order")
+            else:
+                verdict, conf = "needs_review", 0.5
+                reasons.append(f"{len(vals) - len(inside)} listed rating(s) outside the offered range")
         elif "volt" in req.parameter.lower() and req.value_text and len(numbers_in(req.value_text)) >= 2:
             need = frozenset(numbers_in(req.value_text))
             offered = [o for f in facts for o in voltage_options(f"{f.value_text or ''} {f.value or ''}")]
@@ -919,7 +1012,7 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
     spec = extract_spec(spec_path, llm)
     sub = extract_submittal(submittal_path, llm, model)
     spec_pages, sub_pages = read_pdf(spec_path), read_pdf(submittal_path)
-    matches = _match(llm, spec, sub)
+    matches = _second_look(llm, spec, sub, _match(llm, spec, sub))
 
     extra = _find_model_list(spec_path, spec_pages, llm, spec.requirements)
     if extra:
@@ -936,7 +1029,20 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
             continue
         m = matches.get(r.req_id)
         ids = [i for i in (m.fact_ids if m else []) if 0 <= i < len(sub.facts)]
-        f = _decide(r, m, [sub.facts[i] for i in ids], spec_pages, sub_pages)
+        facts_r = [sub.facts[i] for i in ids]
+        rdim = to_base(1, r.unit) if r.unit else None
+        if rdim and r.value_max is None and _capability_fact(facts_r, rdim[0]) is None:
+            cap_all = _capability_fact(sub.facts, rdim[0])
+            if cap_all is not None and _same_quantity(r.parameter, cap_all.parameter):
+                facts_r = facts_r + [cap_all]   # an offered range applies to every requirement of that kind
+        f = _decide(r, m, facts_r, spec_pages, sub_pages)
+        if f.verdict == "deviates" and "numeric check by code" not in f.gate.reasons and \
+                (opt := _optional_evidence(r, sub.facts)) is not None:
+            f.verdict = "needs_review"
+            f.explanation = (f"The standard version differs, but the sheet offers this as an option "
+                             f"('{opt.citation.quote[:80]}'): confirm the option is ordered. {f.explanation}")
+            f.gate.passed, f.gate.confidence = False, 0.5
+            f.gate.reasons.append("required variant offered as an option (found by code)")
         if f.verdict == "missing" and (opt := _optional_evidence(r, sub.facts)) is not None:
             f.verdict, f.product_fact = "needs_review", opt
             f.explanation = (f"The data sheet offers this only as an option ('{opt.citation.quote[:80]}'): "

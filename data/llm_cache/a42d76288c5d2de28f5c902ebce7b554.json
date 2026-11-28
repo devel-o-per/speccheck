@@ -1,0 +1,160 @@
+{
+  "matches": [
+    {
+      "req_id": "R253",
+      "fact_ids": [
+        21,
+        51,
+        77
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper | Aluminum",
+      "product_unit": null,
+      "reason": "Product offers aluminum windings as an option, but no bus-bar material of high conductivity aluminium alloy per IS 5082 is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R254",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists ambient temperature options (40/-5\u00baC, 40/-25\u00baC) but no maximum bus temperature of 85 degree C is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R255",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give no-load current percentages, not bus current density in A/sq.mm, so the requirement cannot be verified.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R258",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a two-component coating RAL 7016 on request and enclosure colour options, but no colour coding of bus-bars is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R259",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers incoming/outgoing connection options (Top/Top, Bottom/Bottom, Side/Side) but does not state bolted disconnecting links.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R260",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give short-circuit impedance values but do not state the number of circuit breaker poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R261",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give short-circuit impedance values but do not describe the circuit breaker type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product describes winding construction but does not state a drawout circuit breaker with SERVICE, TEST and DISCONNECTED positions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R265",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state whether circuit breakers of identical rating are physically and electrically interchangeable.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R271",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists converter operation variants on request, but no operation counter is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R272",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product mentions partial discharge freedom of the HV winding, but no mechanism charge/discharge indicator is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R276",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": null,
+      "reason": "Product frequency fact shows 50/60 Hz, but no single phase 240 V or 3 phase 415 V AC 50 Hz supply is stated for MCCB.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R281",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give short-circuit impedance values but no microprocessor-based electronic MCCB release is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give short-circuit impedance values but no fuse minimum interrupting capacity is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states recyclability of cast resin but does not describe a cast resin current transformer with secondary terminal blocks.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "running hours statement without replenishment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "minimum running hours together with power delivered of the generating set without replenishment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 64,
+        "quote": "The manufacturer shall state the minimum running hours together with power delivered",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "installation location",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "AIIMS Rishikesh",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 64,
+        "quote": "The DG Set will be installed at AIIMS Rishikesh",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a general short-circuit rating of 200 kA; no current transformer ratio is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a general short-circuit rating of 200 kA; no current transformer ratio is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a general short-circuit rating of 200 kA; no current transformer ratio is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R296",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a general short-circuit rating of 200 kA; no current transformer ratio is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R297",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a general short-circuit rating of 200 kA; no current transformer ratio is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R298",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a general short-circuit rating of 200 kA; no current transformer ratio is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R305",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists breaker support and straps but does not mention voltmeter, ammeter, or kWh meters on each breaker.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R307",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives a 200 kA short-circuit rating only; no fuses or links for individual circuit isolation are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R309",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives system phase and short-circuit information only; no voltage circuit wire conductor size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R310",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention wire identification such as ferrules or markers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R311",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention wire termination type or connectors.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Product connection options list MCB, MLO and through bus but do not state a top connection position.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Product connection options list MCB, MLO and through bus, but matching flange and accessories are not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R322",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": "Short Circuit Current up to 200ka",
+      "product_unit": "kA",
+      "reason": "Product data gives a short-circuit current rating of up to 200 kA, but does not state that connecting buswork is braced for it.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R323",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": "Short Circuit Current up to 200ka",
+      "product_unit": "kA",
+      "reason": "Product data gives a 200 kA short-circuit rating, but no ground bus rating or full-length extension is stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

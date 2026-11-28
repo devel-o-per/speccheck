@@ -1,0 +1,294 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "site conditions maximum temperature",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 75,
+        "quote": "it is estimated that the maximum temperature as site will be 50\u00baC.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "switchgear type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "indoor, metal-clad, floor mounted, drawout type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "The switchgear shall be indoor, metal-clad, floor mounted, drawout type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "extension capability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "extension at either end",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "Design and construction shall be such as to allow extension at either end.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "enclosure degree of protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP 42",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "The switchgear enclosure shall confirm to the degree of protection IP 42.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "minimum sheet steel thickness for front doors and partitions",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "The minimum thickness of sheet steel used shall be 2mm front doors & partitions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "cubicle construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "continuous, dead-front line up of free standing, vertical cubicles",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "The switchgear assembly shall comprise continuous, dead-front line up of free sanding, vertical cubicles.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "cubicle front door",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "front hinged door with latches",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "Each cubicle shall have a front hinged door with latches and a removable back cover.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "removable back cover",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable back cover",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "Each cubicle shall have a front hinged door with latches and a removable back cover.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "gaskets",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "neoprene gaskets on all covers",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "All covers and shall be provided with neoprene gaskets.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "compartmentalization",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "circuit breakers, instrument transformers, busbars, cable compartment in separate compartments",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "Circuit breakers, instrument transformers, busbars, cable compartment etc. shall be housed in separate compartments within the cubicle.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "relays, meters, switches and lamps mounting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "flush mounted on cubicle door or control cabinet",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "All relays, meters, switches and lamps shall be flush mounted on the respective cubicle door",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "main bus material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "aluminium|aluminium alloy",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "The main buses and connection shall be of high conductivity aluminium/aluminium alloy",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "main bus current rating",
+      "operator": "==",
+      "value": 1250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Amps",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "sized for specified current rating with maximum temperature limited to 850C i.e. 350C rise over 500C ambient suitable for 1250 Amps.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "main bus maximum temperature",
+      "operator": "<=",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "with maximum temperature limited to 850C i.e. 350C rise over 500C ambient",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "main bus temperature rise",
+      "operator": "<=",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "i.e. 350C rise over 500C ambient",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "ambient temperature basis for bus rating",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "350C rise over 500C ambient suitable for 1250 Amps.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "number of step down transformers fed",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "feed 1 No. Step down transformers 11KV /0.433kV",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "system voltage",
+      "operator": "==",
+      "value": 11.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "The switchgear will be used to receive the supply at 11kV",
+        "verified": false
+      }
+    }
+  ]
+}

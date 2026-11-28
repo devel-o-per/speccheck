@@ -1,0 +1,166 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "reference total barometric pressure for RIC engine rated power",
+      "operator": "==",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kPa",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "total barometric pressure, P : 100 kPa (1000 mbar)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "reference air temperature for RIC engine rated power",
+      "operator": "==",
+      "value": 298.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "K",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "air temperature, T: 298 K (25 \u00baC)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "reference relative humidity for RIC engine rated power",
+      "operator": "==",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "relative humidity, \u00d8 : 30%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "reference cooling air temperature for a.c. generator rated power",
+      "operator": "<=",
+      "value": 313.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "K",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "cooling air temperature : below 313 K (40\u00baC)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "reference coolant temperature at cooler inlet for a.c. generator rated power",
+      "operator": "<=",
+      "value": 298.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "K",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "coolant temperature at cooler inlet: below 298 K (25\u00baC)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "reference altitude for a.c. generator rated power",
+      "operator": "<=",
+      "value": 1000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "m",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "altitude: up to 1000 m above sea level.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "reference ambient temperature for switchgear ratings, temporary maximum",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "ambient temperature, temporary maximum 50\u00baC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "reference relative humidity for switchgear ratings",
+      "operator": "==",
+      "value": 95.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "relative humidity: 95% at 50\u00baC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "nominal ambient temperature for site conditions if unknown",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "ambient temperature: 50\u00baC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "nominal relative humidity for site conditions if unknown",
+      "operator": "==",
+      "value": 95.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "relative humidity: 95%",
+        "verified": false
+      }
+    }
+  ]
+}

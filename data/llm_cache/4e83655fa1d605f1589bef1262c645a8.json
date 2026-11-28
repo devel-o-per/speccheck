@@ -1,0 +1,163 @@
+{
+  "matches": [
+    {
+      "req_id": "R414",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists ambient temperature options (40/-5\u00baC, 40/-25\u00baC) but no main bus maximum temperature of 85 degrees C is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R415",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a main bus temperature rise; only temperature monitoring and ambient options are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R416",
+      "fact_ids": [
+        83,
+        84,
+        85
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "40/-5\u00baC or 40/-25\u00baC; annual average 20\u00baC; hottest month average 30\u00baC",
+      "product_unit": null,
+      "reason": "Product offers ambient options 40/-5\u00baC or 40/-25\u00baC, annual average 20\u00baC, and hottest-month average 30\u00baC, but no 50 degrees C bus rating basis is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R419",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no-load current percentages but no bus bar current density value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R420",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers optional incoming and outgoing connection configurations (Top/Top, Bottom/Bottom, Side/Side) but no mention of antioxide greased bus connections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R422",
+      "fact_ids": [
+        8,
+        22,
+        50,
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Epoxy-resin/quartz powder mixture insulation",
+      "product_unit": null,
+      "reason": "Product states bus insulation is an epoxy-resin/quartz powder mixture, with HV insulation levels given, but full insulation for working voltage is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R423",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists short circuit impedance values but no statement on bus support and bracing design.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R425",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists short circuit impedance values but does not state the circuit breaker type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R428",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives rated power and cooling/converter options but nothing on open-close-open operation after power failure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R433",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists climatic, environmental and fire classes but no CT accuracy class of 5P10.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R434",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists climatic, environmental and fire classes but no metering CT accuracy class of 1.0.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R435",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives no-load current values but no current transformer burden of 15 VA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R436",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product mentions only recyclability of cast resin, not a voltage transformer of cast-resin type with 50VA burden and drawout type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R438",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists climatic, environmental and fire classes but no voltage transformer accuracy class of 1.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R439",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives HV winding construction and partial discharge freedom but does not mention current limiting fuses for VT protection.",
+      "judgement": "missing"
+    }
+  ]
+}

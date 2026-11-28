@@ -1,0 +1,140 @@
+{
+  "matches": [
+    {
+      "req_id": "R551",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data is a pad mount transformer and says nothing about IS 4047-1967 switch fuse units on cubicle switchboards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R552",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses compliance with IS 375-1963 switchgear bus bars.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R553",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses compliance with IS 2208-1962 HRC fuse links; the product only lists fused construction generally.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R554",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses compliance with IS 2675-1966 distribution fuse boards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R555",
+      "fact_ids": [
+        19,
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists IP24 and NEMA 3R enclosure ratings, but no IS 2147-1962 degree of protection is stated, so this is only partly answered.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R556",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses IEC 61439 part-1 and II for main LT or MCC panels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R557",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states anything about ISI mark precedence for materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R558",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a BIS certification mark on the materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R559",
+      "fact_ids": [
+        19,
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists a NEMA 3R enclosure and IP24 rating, but does not state suitability for the site environmental conditions; this is only partly related.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R560",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists spade terminals for primary and secondary, but nothing about 3 or 5 core cables with an earth wire.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R561",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses underground power cable routing or conduit pipes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R562",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists a drain valve and oil level gauge, but no spill tray or spill containment is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R563",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses chase cutting methods.",
+      "judgement": "missing"
+    }
+  ]
+}

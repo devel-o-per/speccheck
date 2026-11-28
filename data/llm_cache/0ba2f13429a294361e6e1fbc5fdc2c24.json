@@ -1,0 +1,274 @@
+{
+  "matches": [
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No synchronizing panel enclosure protection rating is stated in the product facts; only the standard generator enclosure IP 23 is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No synchronizing panel sheet steel thickness is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No pilot lamp count is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts mention an operator panel display and PowerCommand panel, but no composite digital meter with voltage, current, power factor, frequency and energy display is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control wiring conductor size is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No labelling of internal components is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No panel painting process is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R108",
+      "fact_ids": [
+        52,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Digital power transfer control (AMF) provides load transfer",
+      "product_unit": null,
+      "reason": "Product has a PowerCommand controller with automatic transfer control (AMF) but relays, contactors and timers are not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R109",
+      "fact_ids": [
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "320 x 240 pixels graphic LED backlight LCD with bar graph for displaying electrical parameters",
+      "product_unit": null,
+      "reason": "The PowerCommand panel has an operator display of electrical parameters, but no single energy analyzer unit with the listed meters and selector switch is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R110",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current transformers are mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [
+        55
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Over speed shutdown; low oil pressure warning and shutdown; high coolant temperature warning and shutdown",
+      "product_unit": null,
+      "reason": "Engine protection includes over speed, low oil pressure, high coolant temperature and other shutdowns, which meets the requirement for shutdown devices on faults.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R112",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No circuit breaker information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R113",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battery charger",
+      "product_unit": null,
+      "reason": "A battery charger is only offered as an option, not as standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R114",
+      "fact_ids": [
+        22,
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "separately excited, self-regulated",
+      "product_unit": null,
+      "reason": "Alternator is separately excited and self-regulated, meaning excitation and voltage regulation are on the alternator itself.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R115",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No overhead bus trunking terminations or internal wiring connections are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No line voltage monitor supply voltage trip setting is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No number of starting attempts is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No ON-OFF setting period for starting timers is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R119",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No retransfer timer setting is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No starting attempts facility is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [
+        55
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "high coolant temperature warning and shutdown",
+      "product_unit": null,
+      "reason": "Engine protection includes a high coolant temperature warning and shutdown.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No designed overload capacity at maximum ambient temperature is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [
+        54
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "over current and short circuit shutdown",
+      "product_unit": null,
+      "reason": "AC protection includes over current and short circuit shutdown on the alternator output.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R124",
+      "fact_ids": [
+        54
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "reverse power and reverse var shutdown; over current; over and under voltage shutdown; over and under frequency shutdown",
+      "product_unit": null,
+      "reason": "AC protection covers reverse power, reverse var, over current, over and under voltage, and over and under frequency, but earth fault and synchro-check are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [
+        54
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "over and under voltage shutdown",
+      "product_unit": null,
+      "reason": "AC protection includes over and under voltage shutdown on the alternator output.",
+      "judgement": "complies"
+    }
+  ]
+}

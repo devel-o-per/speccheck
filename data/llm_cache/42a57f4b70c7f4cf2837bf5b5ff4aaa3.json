@@ -1,0 +1,696 @@
+{
+  "manufacturer": "Prolec GE",
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "frequency",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": "60 Hz operation",
+      "unit": "Hz",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "60 Hz operation.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "average winding rise",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": "65\u00b0C average winding rise",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "65(cid:176)C average winding rise.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "feed arrangement",
+      "value": null,
+      "value_max": null,
+      "value_text": "Radial & loop feed arrangements",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Radial & loop feed arrangements.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "HV terminals",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dead and live front type of HV terminals",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Dead and live front type of HV terminals.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "HV BIL dead front",
+      "value": null,
+      "value_max": null,
+      "value_text": "45 \u2013 150 kV",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "HV BIL 45 \u2013 150 kV (Dead Front) 200 kV (Live Front).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "HV BIL live front",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": "200 kV (Live Front)",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "200 kV (Live Front).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "LV BIL",
+      "value": null,
+      "value_max": null,
+      "value_text": "30 \u2013 60 kV",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "LV BIL 30 \u2013 60 kV.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low-voltage door",
+      "value": null,
+      "value_max": null,
+      "value_text": "Three-point latching of low-voltage door",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Three-point latching of low-voltage door.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "high-voltage door",
+      "value": null,
+      "value_max": null,
+      "value_text": "High-voltage door, which can be opened only after the low-voltage door is opened",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "High-voltage door, which can be opened only after the low-voltage door is opened.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "partition",
+      "value": null,
+      "value_max": null,
+      "value_text": "Rigid steel partition",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Rigid steel partition.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tank construction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Transformer tank welded from cover to base",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Transformer tank welded from cover to base.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "nameplate",
+      "value": null,
+      "value_max": null,
+      "value_text": "Permanent nameplate",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Permanent nameplate.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "filling provision",
+      "value": null,
+      "value_max": null,
+      "value_text": "One-inch NPT pipe cap filling provision",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "One-inch NPT pipe cap filling provision.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tank ground pads",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI tank ground pads",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "ANSI tank ground pads.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "drain valve",
+      "value": null,
+      "value_max": null,
+      "value_text": "One-inch drain valve and sampler",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "One-inch drain valve and sampler.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "pressure-relief valve",
+      "value": null,
+      "value_max": null,
+      "value_text": "Automatic pressure-relief valve (35 SCFM)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Automatic pressure-relief valve (35 SCFM).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tap changer",
+      "value": null,
+      "value_max": null,
+      "value_text": "Tap changer with (2) 2.5% full capacity taps above and below nominal",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Tap changer with (2) 2.5% full capacity taps above and below nominal.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "hand hole",
+      "value": null,
+      "value_max": null,
+      "value_text": "One 10\u201dx18\u201d (or 14\u201dx25\u201d) hand hole in transformer tank cover",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "One 10\u201dx18\u201d (or 14\u201dx25\u201d) hand hole in transformer tank cover.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "color",
+      "value": null,
+      "value_max": null,
+      "value_text": "Painted olive-green color (Munsell 7GY 3.29/1.5)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Painted olive-green color (Munsell 7GY 3.29/1.5).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "design standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Designed, manufactured and tested in accordance with the latest ANSI standards",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Designed, manufactured and tested in accordance with the latest ANSI standards.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional design efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "Broad selection of design efficiencies to meet specific customer applications and the new DOE efficiency requirements",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Broad selection of design efficiencies to meet specific customer applications and the new DOE efficiency requirements.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional 50 Hz operation",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": "50 Hz",
+      "unit": "Hz",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "\u2022 50 Hz.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional insulating fluid",
+      "value": null,
+      "value_max": null,
+      "value_text": "Type II insulating mineral oil",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Type II insulating mineral oil.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional high-fire point fluid",
+      "value": null,
+      "value_max": null,
+      "value_text": "High-fire point fluid, such as silicone, hydrocarbon or vegetable fluids",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "High-fire point fluid, such as silicone, hydrocarbon or vegetable fluids.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional average winding rise",
+      "value": null,
+      "value_max": null,
+      "value_text": "55\u00b0C and 55\u00b0C/65\u00b0C average winding rise",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "55(cid:176)C and 55(cid:176)/65(cid:176)C average winding rise.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional windings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Copper and aluminum windings available",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Copper and aluminum windings available.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional dual high-voltage ratings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dual high-voltage ratings",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Dual high-voltage ratings.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional internal expulsion fuses",
+      "value": null,
+      "value_max": null,
+      "value_text": "Internal expulsion fuses",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Internal expulsion fuses.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional current limiting fuses",
+      "value": null,
+      "value_max": null,
+      "value_text": "Current limiting fuses",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Current limiting fuses.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional internal oil-immersed partial range current-limiting fuses",
+      "value": null,
+      "value_max": null,
+      "value_text": "Internal oil-immersed partial range current-limiting fuses",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Internal oil-immersed partial range current-limiting fuses.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional bayonet fuse holders",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bayonet fuse holders with and without flapper",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Bayonet fuse holders with and without flapper.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional fuseholders",
+      "value": null,
+      "value_max": null,
+      "value_text": "Non-loadbreak and loadbreak dry-well fuseholders",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Non-loadbreak and loadbreak dry-well fuseholders.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional internal oil switch",
+      "value": null,
+      "value_max": null,
+      "value_text": "Internal oil switch (radial or loop)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Internal oil switch (radial or loop).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional under oil internal arresters",
+      "value": null,
+      "value_max": null,
+      "value_text": "Under oil internal arresters",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Under oil internal arresters.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional low-voltage molded-case circuit breaker",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low-voltage molded-case circuit breaker",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Low-voltage molded-case circuit breaker.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional seismic rating",
+      "value": null,
+      "value_max": null,
+      "value_text": "Seismic Zone III and IV",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Seismic Zone III and IV.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional stainless steel construction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stainless steel tank and cabinet construction",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Stainless steel tank and cabinet construction.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional special colors",
+      "value": null,
+      "value_max": null,
+      "value_text": "Special colors",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Special colors.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional RUS acceptance",
+      "value": null,
+      "value_max": null,
+      "value_text": "RUS accepted",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "RUS accepted.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional CSA compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "Compliance with Canadian Standards (CSA)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "Compliance with Canadian Standards (CSA).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum rating ONAN",
+      "value": 5000.0,
+      "value_max": null,
+      "value_text": "ratings up to 5,000 kVA (ONAN)",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "ratings up to 5,000 kVA (ONAN)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum high voltage",
+      "value": 34.5,
+      "value_max": null,
+      "value_text": "high voltages up to 34.5 kV",
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "high voltages up to 34.5 kV",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "test standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "All standard commercial tests in accordance with ANSI C57.12.90 (latest revision)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 1,
+        "quote": "in accordance with ANSI C57.12.90 (latest revision)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard kVA ratings",
+      "value": null,
+      "value_max": null,
+      "value_text": "45 | 75 | 112.5 | 150 | 225 | 300 | 500 | 750 | 1000 | 1500 | 2000 | 2500",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 2,
+        "quote": "Standard kVA Ratings 45 225 1000 75 300 1500 112.5 500 2000 150 750 2500",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard primary voltage ratings minimum BIL 2400 delta or wye",
+      "value": null,
+      "value_max": null,
+      "value_text": "2400 V, BIL 45 kV",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 2,
+        "quote": "2400 45",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard primary voltage 4160 V minimum BIL",
+      "value": null,
+      "value_max": null,
+      "value_text": "4160 V, BIL 60 kV",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 2,
+        "quote": "4160 60",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard primary voltage 12470 V minimum BIL",
+      "value": null,
+      "value_max": null,
+      "value_text": "12470 V, BIL 95 kV",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 2,
+        "quote": "12470 95",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard primary voltage 34500GrdY/19920 minimum BIL",
+      "value": null,
+      "value_max": null,
+      "value_text": "34500GrdY/19920 V, BIL 150 kV",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 2,
+        "quote": "34500GrdY/19920 150",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "75 kVA overall height",
+      "value": 64.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "in",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 2,
+        "quote": "75 64 46 65 2,512 136",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "75 kVA overall width",
+      "value": 46.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "in",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 2,
+        "quote": "75 64 46 65 2,512 136",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "75 kVA overall depth",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "in",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 2,
+        "quote": "75 64 46 65 2,512 136",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "75 kVA typical weight",
+      "value": 2512.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "lb",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 2,
+        "quote": "75 64 46 65 2,512 136",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "75 kVA typical gallons oil",
+      "value": 136.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "gal",
+      "citation": {
+        "doc_id": "ds_transformer_prolecge_padmount.pdf",
+        "page": 2,
+        "quote": "75 64 46 65 2,512 136",
+        "verified": false
+      }
+    }
+  ]
+}

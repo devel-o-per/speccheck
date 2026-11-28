@@ -1,0 +1,176 @@
+{
+  "matches": [
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product's construction is listed as Dead Front, Loop Feed, Fused & Non-PCB, with no mention of drawout SERVICE, TEST and DISCONNECTED positions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R276",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "The product frequency is 60 Hz, which is not in the accepted list (50 Hz).",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R283",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of trip and close push buttons.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The fuse minimum interrupting capacity is not stated; the only capacity fact is the 750 KVA transformer rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [
+        8,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Wye-N; Spade Terminals",
+      "product_unit": null,
+      "reason": "Secondary connection is Wye-N and terminations are spade terminals, but cast resin CT type is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only an IP24 ingress rating is given; no accuracy class for other relaying is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R302",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V Wye-N",
+      "product_unit": null,
+      "reason": "Relay secondary voltage is 480Y/277 V Wye-N, which is not 110 V or 220 V.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R308",
+      "fact_ids": [
+        7,
+        8,
+        9,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V Wye-N; 30 kV BIL; Spade Terminals",
+      "product_unit": null,
+      "reason": "Secondary voltage, connection and terminations are given, but no wire type or insulation specification is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R311",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Terminations are listed as spade terminals; crimping type connectors with insulating sleeves are not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R312",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Terminal voltage grade is not stated; only spade terminal types are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R313",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Spade terminals are listed, but no box-clamp Elemex 10 sq.mm terminal block with marking strips is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R314",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spade terminals are listed, but no provision for shorting CT secondary leads is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R315",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare terminal percentage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R317",
+      "fact_ids": [
+        16,
+        17,
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals; Drian Valve and Oil Level Gauge",
+      "product_unit": null,
+      "reason": "Only spade terminals and a drain valve and oil level gauge are listed; the required gland plates, cable supports, lugs and compression glands are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus duct connection position is not stated; the primary connection is Delta and secondary is Wye-N, neither of which is top.",
+      "judgement": "missing"
+    }
+  ]
+}

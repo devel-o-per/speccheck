@@ -1,0 +1,92 @@
+{
+  "matches": [
+    {
+      "req_id": "R76",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is three-phase (750 KVA, Three-Phase Units), which is in the allowed list of 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts state the capacity as 750 KVA but do not say whether this is nominal ONAN kVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no polarity (additive or subtractive) statement; only a three-phase unit is described, with no polarity printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is cooled by mineral oil, which is ONAN-type cooling, but the sheet does not print the ONAN cooling class designation itself.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": "65\u00b0C",
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is printed as 65 \u00b0C, which matches the 65 degrees C option, though the spec's average winding basis is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product uses mineral oil, which corresponds to MIN_OIL, as printed in the cooling fact.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No-load loss reference temperature is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Load loss reference temperature is not stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

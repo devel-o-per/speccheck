@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R467",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts list only transformer short-circuit impedance and no-load data; no circuit breaker type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R468",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No circuit breaker rated voltage is stated in the product facts; only transformer impedance figures appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R469",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No circuit breaker rated current is stated; the candidate facts are transformer impedance and no-load current values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R470",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No circuit breaker pole count is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R471",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No trip/close coil auxiliary voltage is stated; F6 describes the HV winding construction only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R472",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Variants available for converter operation (on request)",
+      "product_unit": null,
+      "reason": "Converter operation variants are only offered on request, so the voltage variation limit is not stated as standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R473",
+      "fact_ids": [
+        14,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Variants available for converter operation (on request); 50/60 Hz",
+      "product_unit": null,
+      "reason": "Converter operation variants are only offered on request; the frequency variation for continuous operation is not stated, and the 50/60 Hz rating is not a variation limit.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R474",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only the rated frequency of 50/60 Hz is stated; no combined voltage and frequency variation value is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R475",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit withstand duration is not stated; the candidate facts cover winding construction, temperature monitoring and standards only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R476",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts describe winding construction but not the tank construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R480",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The recyclability fact says metal parts and cast resin can be recycled; it does not mention eye bolts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R483",
+      "fact_ids": [
+        80
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Off-load / On-load (options)",
+      "product_unit": null,
+      "reason": "Off-circuit tap changer type is not specified; F80 only offers Off-load or On-load as unchecked options, which is an option rather than standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R485",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No off-circuit tap changer mechanism plating is stated; F80 only lists the tap changer type options.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R490",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bushing terminal connector type is stated; F9 gives only HV tapping range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R491",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No detachable cable end box or disconnect link is stated; F9 gives HV tappings and F13 gives forced-air cooling power increase, both unrelated.",
+      "judgement": "missing"
+    }
+  ]
+}

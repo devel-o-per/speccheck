@@ -1,0 +1,332 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "C60D6R",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "over frequency shutdown/warning setting range",
+      "value": null,
+      "value_max": null,
+      "value_text": "Adjustable from 2-10 Hz above nominal governor set point for 100-2000 half cycles delay",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Settings are adjustable from 2-10 Hz above nominal governor set point for 100-2000 half cycles delay.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "over frequency shutdown/warning default",
+      "value": null,
+      "value_max": null,
+      "value_text": "5 Hz, 1000 half cycles",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Default: 5 Hz, 1000 half cycles.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "loss of sensing voltage shutdown",
+      "value": null,
+      "value_max": null,
+      "value_text": "Shutdown of generator set will occur on loss of voltage sensing inputs to the control",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Shutdown of generator set will occur on loss of voltage sensing inputs to the control.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "current imbalance warning fault",
+      "value": null,
+      "value_max": null,
+      "value_text": "Issues warning when current imbalance is observed per phase when genset is in running state",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Issues warning when current imbalance is observed per phase when genset is in running state.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "communications port",
+      "value": null,
+      "value_max": null,
+      "value_text": "One RS-485 port, usable either for PCTool interface or Modbus master interface based on protocol selection from LCD or InpowerTM",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Control provides one RS-485 port which can be used either for PCTool interface or Modbus master interface",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "modbus RS485 port",
+      "value": null,
+      "value_max": null,
+      "value_text": "Allows the control to communicate with external devices such as PLCs using Modbus protocol",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Modbus RS485 port: Allows the control to communicate with external devices such as PLCs using Modbus protocol.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "PC tool interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "RS-485 communication port allows the control to communicate with a personal computer running InPowerTM software",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "PC tool interface: This RS-485 communication port allows the control to communicate with a personal computer running InPowerTM software.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "software",
+      "value": null,
+      "value_max": null,
+      "value_text": "InPower (beyond 11.5.2.0 version) is a PC-based software service tool designed to directly communicate to Power Start generator sets and transfer switches",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "InPower (beyond 11.5.2.0 version) is a PC-based software service tool",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battle short input",
+      "value": null,
+      "value_max": null,
+      "value_text": "2nd and 3rd inputs get configured to Utility CB status and Genset CB status when Auto mains failure is enabled",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Battle short input. 2nd and 3rd inputs gets configured to Utility CB status and Genset CB status when Auto mains failure is enabled.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable outputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "6 configurable outputs which can be configured to Diagnostic Output, Glow Plug, Ready to load, L series governor",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Control includes 6 configurable outputs which can be configured to Diagnostic Output, Glow Plug, Ready to load, L series governor.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard emissions and immunity compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "EN 50081-1,2 residential/light industrial emissions or industrial emissions; EN 50082-1,2 residential/light industrial or industrial susceptibility; ISO 7637-2 level 2 DC supply surge voltage test",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "EN 50081-1,2 residential/light industrial emissions or industrial emissions.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "manufacturing certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Designed and manufactured in ISO 9001 certified facilities",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Power Start control and generator sets are designed and manufactured in ISO 9001 certified facilities.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "Express limited one year warranty on all components and subsystems",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "All components and subsystems are covered by an express limited one year warranty.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "Other optional and extended factory warranties and local distributor maintenance agreements",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 8,
+        "quote": "Other optional and extended factory warranties and local distributor maintenance agreements are available.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating definition",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power to varying electrical load for the duration of power interruption of a reliable utility source; ESP in accordance with ISO 8528",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "Applicable for supplying power to varying electrical load for the duration of power interruption of a reliable utility source.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating definition",
+      "value": null,
+      "value_max": null,
+      "value_text": "Maximum power available at a variable load for an unlimited number of hours; 10% overload capability available for limited time",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "Prime power is the maximum power available at a variable load for an unlimited number of hours.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "set dimensions A x B x C for C60D6R",
+      "value": null,
+      "value_max": null,
+      "value_text": "A 2277 mm, B 1038 mm, C 1937 mm",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "set weight wet for C60D6R",
+      "value": 2000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "set weight dry for C60D6R",
+      "value": 1490.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "chassis lifting",
+      "value": null,
+      "value_max": null,
+      "value_text": "Four point chassis lifting arrangement ensures the safe and stable lifting of genset",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 10,
+        "quote": "Four point chassis lifting arrangement ensures the safe & stable lifting of genset.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dragbar",
+      "value": null,
+      "value_max": null,
+      "value_text": "Exclusive heavy duty dragbar on chassis front and back for auxiliary handling",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 10,
+        "quote": "Exclusive heavy duty dragbar on chassis front and back for auxiliary handling",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "external fuel filling and fuel indicator",
+      "value": null,
+      "value_max": null,
+      "value_text": "External access to fuel supply and visualization of fuel volume in tank",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 10,
+        "quote": "External fuel filling and fuel Indicator - Guarantees the safety of access to the equipment",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery isolator",
+      "value": null,
+      "value_max": null,
+      "value_text": "Genset power system battery cut off switch, ensuring greater protection and easy serviceability during maintenance",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 10,
+        "quote": "Battery Isolator- Genset Power system battery cut off switch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "design standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Designed to comply with ISO 8528 regulation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 10,
+        "quote": "This generator set has been designed to comply with ISO 8528 regulation.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "manufacturing certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Manufactured in facilities certified to ISO 9001 or ISO 9002",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 10,
+        "quote": "manufactured in facilities certified to ISO 9001 or ISO 9002.",
+        "verified": false
+      }
+    }
+  ]
+}

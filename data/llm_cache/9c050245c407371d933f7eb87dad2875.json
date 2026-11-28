@@ -1,0 +1,284 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state load break switch make-and-latch or momentary ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not mention switch position marking.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state where the dual voltage changeover switch is located.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not specify a pointer handle for the dual voltage switch; only a cap wrench or lever/hook stick handle is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state readability distances for dual voltage switch markings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state the dual voltage switch shipping position.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "1\u201d drain with sampler and fill plug",
+      "product_unit": null,
+      "reason": "The product data does not state a one inch filling plug at the top of the front panel; it only lists a 1-inch drain with sampler and fill plug.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "1\u201d drain with sampler and fill plug",
+      "product_unit": "inch",
+      "reason": "Default fittings include a 1-inch drain with sampler and fill plug, which matches the drain valve requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Various valves and gauges",
+      "product_unit": null,
+      "reason": "The product data does not mention a liquid level indication gauge; only various valves and gauges are offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not mention an automatic pressure relief device.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not mention an automatic pressure relief valve.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not mention a pressure relief valve indicator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not mention a pressure relief valve cap or pull ring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address DOE distribution transformer energy conservation compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address NEMA TP-1-1996 efficiency levels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not address load losses corrected to 85 degrees C.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        5,
+        6,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "30-3000 kVA; 2.4 through 35 kV; up to 600 volts",
+      "product_unit": "kVA",
+      "reason": "The product data gives kVA range 30-3000 and primary up to 35 kV, but does not confirm this specific 75 kVA 14400 V to 208Y/120 V standard unit.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        5,
+        6,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "30-3000 kVA; 2.4 through 35 kV; up to 600 volts",
+      "product_unit": "kVA",
+      "reason": "The product data gives kVA range 30-3000 and primary up to 35 kV, but does not confirm this specific 150 kVA 14400 V to 480Y/277 V standard unit.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [
+        5,
+        6,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "30-3000 kVA; 2.4 through 35 kV; up to 600 volts",
+      "product_unit": "kVA",
+      "reason": "The product data gives kVA range 30-3000 and primary up to 35 kV, but does not confirm a 7200 x 14400 V primary standard unit at 75 kVA.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2.4 through 35 kV (150 kV BIL)",
+      "product_unit": null,
+      "reason": "The product data gives primary voltage 2.4 through 35 kV, which does not state the 7200 x 14400 V value.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "up to 600 volts",
+      "product_unit": null,
+      "reason": "The product data gives secondary voltage up to 600 volts but no model is stated, so the ID 61533/61534 match cannot be confirmed; 208Y/120 is not explicitly listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "30-3000 kVA",
+      "product_unit": "kVA",
+      "reason": "The product data gives kVA range 30-3000 but does not confirm a 1000 kVA unit for ID 61533.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "30-3000 kVA",
+      "product_unit": "kVA",
+      "reason": "The product data gives kVA range 30-3000 but does not confirm a 1500 kVA unit for ID 61534.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "30-3000 kVA",
+      "product_unit": "kVA",
+      "reason": "The product data gives kVA range 30-3000 but does not confirm a 150 kVA unit for ID 61535.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "30-3000 kVA",
+      "product_unit": "kVA",
+      "reason": "The product data gives kVA range 30-3000 but does not confirm a 300 kVA unit for ID 61537.",
+      "judgement": "unclear"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R312",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists high-voltage tappings of \u00b12\u00d72.5% on the HV side, but no terminal block voltage grade of 660 V is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R313",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes a terminal block type or box-clamp Elemex terminals; the only candidate covers HV tappings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R314",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states that CT secondary terminals have a shorting provision; the candidates cover tappings and secondary voltage only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R315",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states spare terminals; the HV tappings fact does not address spare terminal capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R317",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts describe winding construction and materials and no-load losses, but none state removable gland plates, cable supports, lugs, glands or terminal blocks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [
+        87
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Top/Top | Bottom/Bottom | Side/Side",
+      "product_unit": null,
+      "reason": "Product offers incoming/outgoing connection options (Top/Top, Bottom/Bottom, Side/Side) only as options, but no bus duct matching flange is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R322",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give short-circuit impedance values but nothing about bracing of connecting bus work for short-circuit current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R323",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give no-load current values but nothing about a ground bus rated for fault current extending full switchgear length.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give winding material (Copper/Aluminum) and optional enclosure materials, but no nameplate material is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R329",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses a caution notice metal plate on vertical panels; the recyclability fact is unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes space heater plug socket circuits or individual switch fuse units; the candidates are impedance values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes a 240V single-phase two-feeder auto changeover AC supply for the bus; only connection orientation options are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes a 2-pole isolating switch fuse unit at incoming supplies; the connection orientation option is unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give three-phase transformer losses and no-load current, but nothing states balanced loading on the supply system.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Product lists a two-component coating RAL 7016 on request, but no phosphate pretreatment is stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "matches": [
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact in the product data gives the number of side servicing panel locking points.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states that the enclosure doors and panels are key lockable.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes a pitched roof or silencing exhaust muffler on the enclosure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the load pickup capability in one step; the data only defines prime power as a maximum power for variable load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives the antifreeze solution mix or its freezing temperature; only a standard 131 \u00baF (55 \u00baC) ambient radiator is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [
+        99
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "configurable for 1 to 7 starting cycles and duration of crank and rest periods",
+      "product_unit": null,
+      "reason": "The product data gives a cycle cranking configuration of 1 to 7 cycles and crank/rest durations but no cranking limiter time value for each cycle; the limit cannot be verified.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [
+        99
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "configurable for 1 to 7 starting cycles and duration of crank and rest periods",
+      "product_unit": null,
+      "reason": "The product data says the crank and rest period durations are configurable but does not state a fixed 15 second cycle crank period.",
+      "judgement": "unclear"
+    }
+  ]
+}

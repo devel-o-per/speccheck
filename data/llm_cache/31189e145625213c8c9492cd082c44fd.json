@@ -1,0 +1,276 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a short-circuit withstand time in seconds.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [
+        31,
+        55,
+        69,
+        73
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "47 dB (100 kVA) to 64 dB (3150 kVA), Lpa-1",
+      "product_unit": null,
+      "reason": "Product notes noise levels in dB (Lpa-1) per rating, but no NEMA TR-1 reference is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No top oil temperature rise figure is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No winding temperature rise figure is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        21,
+        51
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper / Aluminum",
+      "product_unit": null,
+      "reason": "Product states winding material as copper or aluminum options, not specifically electrolytic copper.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No current density value is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PTC thermistor detector in the high-voltage windings",
+      "product_unit": null,
+      "reason": "Product uses PTC thermistor detectors in HV windings (alternatively Pt100), which is a temperature monitoring system, not a stated count of one indicator.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Total loss at 50% load is not stated; only no-load and on-load losses at rated power are given, and no single rating matches the 50% load total.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        28,
+        29,
+        47,
+        72
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "No-load and on-load losses per rating (e.g., 1.57 kW + 0.4 kW at 100 kVA)",
+      "product_unit": null,
+      "reason": "Total loss at 100% load is not stated as a sum; the product gives no-load and on-load losses per rating, and no rating is clearly the one required.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [
+        30,
+        53,
+        54,
+        75
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 % (100 kVA); 6 %; 8 %",
+      "product_unit": null,
+      "reason": "Product gives short-circuit impedance of 4 % (100 kVA), 6 %, and 8 % for various ratings, but no 6.25 % value.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency values are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency values are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency values are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency values are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency values are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency values are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency values are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency values are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No maximum efficiency value is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No load at maximum efficiency is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No regulation values are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No regulation values are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No hotspot temperature value is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Product states two-component coating RAL 7016, which is a paint color, not the PU paint scheme per IS 1180.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No radiator material or thickness is stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

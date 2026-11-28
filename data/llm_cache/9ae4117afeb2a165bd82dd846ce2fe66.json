@@ -1,0 +1,258 @@
+{
+  "matches": [
+    {
+      "req_id": "R351",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spring charging motor voltage is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R352",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No protection unit is stated in the product data; the product is a pad-mount transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R353",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No interlocking arrangement is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R354",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No incoming feeder protection relay is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R355",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA Type 3R Heavy Duty Ventilated",
+      "product_unit": null,
+      "reason": "Enclosure is NEMA Type 3R ventilated, which is not stated to be a weatherproof, dust-tight sheet steel enclosure.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R356",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP24 Rated",
+      "product_unit": null,
+      "reason": "Product ingress protection is IP24, which does not match the required IP 55.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R357",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct cooling statement is in the product data; the transformer is mineral oil cooled, which is a different item.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct enclosure material is stated; the product enclosure is NEMA Type 3R, not sheet steel as specified.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R359",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus configuration is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R360",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Finish is Munsell 7.0 GY Bell Green; no statement on tropical or fungus-resistant treatment.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R361",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No ventilation openings or filtered drains are stated for a bus duct.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R362",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No circumferential gasket information is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R363",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No expansion joint information is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R364",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No rain water accumulation protection is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R365",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No inspection openings or gaskets are stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R366",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No seal-off bushings for building wall penetration are stated; the product lists only Safe Break Bushings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R367",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No silica-gel breather is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R368",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No filtered drains are stated; the product lists only a drain valve and oil level gauge.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R369",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus conductor material is stated; the product lists copper winding material only, which is a different item.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R370",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus support insulator material is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus connection information is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No flexible connection information is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R373",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No contact surface plating is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No connection hardware information is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R375",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No disconnect link information is stated in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

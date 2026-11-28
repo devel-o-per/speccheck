@@ -1,0 +1,160 @@
+{
+  "matches": [
+    {
+      "req_id": "R114",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only list system phases (3 phases, 3 wires); no voltmeter range is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only list system phases; no power factor meter phase angle accuracy is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only give a short-circuit current rating of 200 kA; no over current relay type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only give a short-circuit current rating; no over current relay setting range is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only give a short-circuit current rating; no relay secondary current rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only give a short-circuit current rating; no earth fault relay setting range is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50 Hz, 60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product lists frequency 50 Hz and 60 Hz, so 50 Hz is available but the fact is not specific to the capacitor.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 2.2,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV RMS",
+      "reason": "Product gives a dielectric test voltage of 2.2 kV RMS, not a 2500 V AC power frequency test voltage; frequency fact is not a test voltage.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R155",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 68.75,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "in",
+      "reason": "Product interior height is up to 68.75 in (about 1746 mm), but overall switchboard height is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives interior height only; no operating handle height is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R160",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a rated horizontal bus up to 5000 A, but no horizontal wire way with screwed cover is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives minimum width 32 in, but no phase-to-phase clearance in mm is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives minimum width 32 in, but no phase-to-neutral clearance in mm is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives minimum width 32 in, but no neutral-to-earth clearance in mm is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only list system phases; no bus bar cross section description is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

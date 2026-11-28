@@ -1,0 +1,294 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "alternator efficiency at full load and 0.8 pf",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Efficiency of alternator at full load and 0.8 pf",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "alternator insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "H class",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Insulation class/Temp. rise H class with temp. rise to that of class H",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "alternator temperature rise",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "class H temperature rise",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "rise to that of class H",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "alternator protection degree",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Protection Degree IP",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "alternator excitation type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Excitation type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "alternator AVR type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "AVR type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "alternator regulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Regulation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "alternator bearing type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Bearing type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "specific fuel consumption",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Ltrs/bhp-hr.",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Specific fuel consumption",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "permissible overload",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "10% for 1 Hr in any 12 Hrs operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 77,
+        "quote": "10% for 1 Hr in any 12 Hrs operation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "warranty period from successful commissioning or dispatch",
+      "operator": "==",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 77,
+        "quote": "24 months from the date of dispatch whichever is earlier",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "supplier free services",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "5 free services",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 77,
+        "quote": "supplier shall provide 5 free services plus any",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "compliance with Bureau of Indian Standards",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bureu of Indian Standards",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 77,
+        "quote": "The system shall be designed, supplied and executed in accordance with prevailing and",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "compliance with Indian Electricity Rules",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indian Electricity Rules",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 77,
+        "quote": "The system shall be designed, supplied and executed in accordance with prevailing and",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "compliance with Indian Electricity Act",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indian Electricity Act",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 77,
+        "quote": "The system shall be designed, supplied and executed in accordance with prevailing and",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "compliance with Fire Insurance Regulations",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fire Insurance Regulations",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 77,
+        "quote": "The system shall be designed, supplied and executed in accordance with prevailing and",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "compliance with Indian Factory Act",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indian Factory Act",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 77,
+        "quote": "The system shall be designed, supplied and executed in accordance with prevailing and",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "compliance with State Statutory Requirement",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "State Statutory Requirement",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 77,
+        "quote": "The system shall be designed, supplied and executed in accordance with prevailing and",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "matches": [
+    {
+      "req_id": "R495",
+      "fact_ids": [
+        87
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Top/Top | Bottom/Bottom | Side/Side",
+      "product_unit": null,
+      "reason": "Only top/top, bottom/bottom, side/side incoming and outgoing connection options are listed as unchecked choices; no outdoor top-cover bushing type is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R496",
+      "fact_ids": [
+        61,
+        62
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20",
+      "product_unit": null,
+      "reason": "Marshalling box dimensions and IP20 enclosure rating are stated, but IPW55 is not stated; IP20 is the only rating printed as standard, and IP00 and other options are unselected.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R500",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states terminal blocks for owner cable connection in the marshalling box.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R501",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the terminal block size for the marshalling box.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R502",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states spare terminals in the marshalling box.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R503",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the minimum copper wire size for wiring; the facts only describe winding materials and ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R506",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states ground terminals on the marshalling box.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R507",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states CT secondary terminals or shorting provision.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R509",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016, on request",
+      "product_unit": null,
+      "reason": "No fact states touch-up paint is furnished; only a two component coating RAL 7016 on request is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R510",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016, on request",
+      "product_unit": null,
+      "reason": "Only a two component coating RAL 7016 is listed; no internal surface paint or heat resistant insulating varnish is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R511",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a two component coating RAL 7016 is listed; no tropical heat or rain resistance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R512",
+      "fact_ids": [
+        28,
+        29,
+        34,
+        35,
+        36,
+        37,
+        38,
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "100 kVA no-load 0.4 kW; on-load 120\u00baC 1.57 kW; 200 kVA 0.74 kW; 250 kVA 0.85 kW; 315 kVA 0.97 kW; 400 kVA 1.16 kW; 500 kVA 1.35 kW",
+      "product_unit": null,
+      "reason": "Guaranteed no-load and on-load loss figures are printed for various ratings, but no statement that they are guaranteed under penalty appears.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R513",
+      "fact_ids": [
+        5,
+        16,
+        28,
+        29,
+        31,
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Measurement at 90%, 100%, 110% not stated",
+      "product_unit": null,
+      "reason": "Core type and partial discharge data are given, but no measurement voltage levels at 90%, 100% and 110% are stated; loss and current values are printed for 100 kVA only.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R514",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A system fault level of 25 kA is not stated; only insulation and noise levels are printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R520",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a magnetic oil level gauge or low level alarm contacts.",
+      "judgement": "missing"
+    }
+  ]
+}

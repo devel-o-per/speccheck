@@ -1,0 +1,273 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of phases of the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": "60 Hz operation.",
+      "product_unit": "Hz",
+      "reason": "Product is standard 60 Hz operation, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        2
+      ],
+      "product_value": 5000.0,
+      "product_value_max": null,
+      "product_value_text": "ratings up to 5,000 kVA (ONAN)",
+      "product_unit": "kVA",
+      "reason": "No fact states the cooling type; only the ONAN rating basis is given, which is not the same as the requirement's cooling type.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": "65(cid:176)C average winding rise.",
+      "product_unit": "\u00b0C",
+      "reason": "Product has a 65 \u00b0C average winding rise, matching the requirement; 55 \u00b0C options are also offered.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "HV BIL 45 \u2013 150 kV (Dead Front)",
+      "product_unit": null,
+      "reason": "Facts give dead-front HV BIL and an olive-green color but do not state pad-mounted or outdoor mounting.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "34500GrdY/19920",
+      "product_unit": null,
+      "reason": "Standard primary voltage list includes values up to 34500 V, which exceeds 14400 V; the list is not fully confirmed for the requirement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states secondary voltage ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the insulating materials rating; only average winding rise is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "olive-green (Munsell 7GY 3.29/1.5)",
+      "product_unit": null,
+      "reason": "Product is painted olive-green (Munsell 7GY 3.29/1.5), matching the color, but no fact addresses ANSI/IEEE C57.12.28 tank coating standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses nameplate contents.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses nameplate material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses nameplate fasteners.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses nameplate lettering.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses number of nameplates.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "45 | 75 | 112.5 | 150 | 225 | 300 | 500 | 750 | 1000 | 1500 | 2000 | 2500 kVA",
+      "product_unit": null,
+      "reason": "Standard kVA ratings include 75, 150, 300, 500, 750, 1000, 1500, 2000 and 2500 kVA, all within the required list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the rating basis as continuous; ONAN rating is given only as a maximum.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "24940GrdY/14400",
+      "product_unit": null,
+      "reason": "Standard primary voltages list 14400 values only as 13800GrdY/7970 and 24940GrdY/14400 style entries; no 14400 V delta or 7200 x 14400 V rating is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        4,
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "HV BIL 45 \u2013 150 kV (Dead Front)",
+      "product_unit": null,
+      "reason": "Product lists HV BIL of 45\u2013150 kV (dead front) and 200 kV (live front); 95 kV is within the dead-front range but the BIL is not specifically stated as 95 kV.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of primary bushings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses loop-feed design.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses the primary bushing arrangement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the primary compartment width.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses bushing well standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses bushing well inserts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses low voltage bushing material.",
+      "judgement": "missing"
+    }
+  ]
+}
