@@ -10,14 +10,16 @@ Usage (from the repo root):
     python eval/score.py --run                             # first run S1 for each pair, then score
 
 How a label row is matched to an S1 finding (same test pair only):
-    1. Same spec page, and the quotes overlap: after lowercasing and keeping only
-       letters and digits, one quote contains the other, or they share 30+ characters.
-       If several findings overlap, the one with the closest requirement name wins.
-       Exception: if that name fits poorly (< 0.6) and another finding's name fits
-       clearly better, the other finding is used (S1 took the requirement from a
-       different sentence or page).
-    2. Otherwise, the most similar requirement name (difflib ratio >= 0.6).
-    A label row with no matching finding counts as wrong ("not_found": S1 missed it).
+    1. Same spec page, and the evidence overlaps: after lowercasing and keeping only
+       letters and digits, the label quote and the requirement's quote or value text
+       contain one another or share 30+ characters, or both name the same model code
+       (e.g. C60D6C). If several findings overlap, the closest requirement name wins.
+       Exception: if that name fits poorly and another finding's name fits clearly
+       better (>= 0.7), the other finding is used.
+    2. Otherwise, the most similar requirement name: >= 0.6 on the same page, >= 0.8
+       on any other page.
+    Names must share at least half their key words, so 'efficiency' never pairs with
+    'frequency'. A label row with no match counts as wrong ("not_found": S1 missed it).
     Rows matched by name only are counted in the report, so they can be checked by eye.
     Findings that no label row points to are not scored (they only count in the
     "needs_review rate, all findings" line).
@@ -53,7 +55,11 @@ DOC_FOLDERS = ["data/specs", "data/submittals", "data/heldout"]
 BUCKETS = [(0.0, 0.5), (0.5, 0.7), (0.7, 0.8), (0.8, 0.9), (0.9, 1.0001)]
 QUOTE_MIN_SHARED = 30      # characters shared by two quotes to count as "overlapping"
 QUOTE_MIN_CONTAINED = 8    # a contained quote must be at least this long
-PARAM_MIN_RATIO = 0.6
+PARAM_MIN_RATIO = 0.6     # requirement names this similar can pair on the same page
+PARAM_ANY_PAGE = 0.8      # ... or on any page
+PARAM_OVERRIDE = 0.7      # a name this close beats a quote match whose name fits poorly
+WORD_MIN_OVERLAP = 0.5    # share of key words two names must have in common
+CODE_TOKEN_SCORE = 20     # overlap score for a shared model code on the same page
 
 
 # --------------------------------------------------------------------------- helpers
@@ -80,8 +86,34 @@ def quote_overlap(a: str, b: str) -> int:
     return m.size if m.size >= QUOTE_MIN_SHARED else 0
 
 
+STOPWORDS = {"of", "and", "the", "a", "an", "for", "to", "in", "at", "per", "on", "with", "or", "by"}
+
+
+def _words(text: str) -> set[str]:
+    """Key words of a requirement name: lowercase, no stopwords, plural 's' removed."""
+    out = set()
+    for w in re.findall(r"[a-z0-9]+", clean_param(text)):
+        if w in STOPWORDS:
+            continue
+        if len(w) > 3 and w.endswith("s"):
+            w = w[:-1]
+        out.add(w)
+    return out
+
+
 def param_ratio(a: str, b: str) -> float:
+    """Similarity of two requirement names (0-1). Names that share too few key words
+    score 0, so 'alternator efficiency' never pairs with 'alternator frequency'."""
+    wa, wb = _words(a), _words(b)
+    if not wa or not wb or len(wa & wb) / len(wa | wb) < WORD_MIN_OVERLAP:
+        return 0.0
     return SequenceMatcher(None, clean_param(a), clean_param(b)).ratio()
+
+
+def code_tokens(text: str) -> set[str]:
+    """Model numbers and similar codes: letters and digits mixed, e.g. 'c60d6c'."""
+    return {t for t in re.findall(r"[a-z0-9]+", (text or "").lower())
+            if len(t) >= 4 and re.search(r"[a-z]", t) and re.search(r"[0-9]", t)}
 
 
 def find_doc(name: str) -> Path | None:
@@ -142,41 +174,64 @@ def run_s1(spec_doc: str, submittal_doc: str, model: str, out_file: Path) -> Non
 
 # --------------------------------------------------------------------------- matching
 
+def evidence_overlap(label: dict, req: dict) -> int:
+    """How well a label's spec quote fits one requirement on the same page.
+    Looks at the requirement's quote AND its value text (the AI often quotes only part
+    of a sentence and puts the key detail, e.g. 'Subpart IIII', in the value)."""
+    cit = req.get("citation") or {}
+    best = max(quote_overlap(label["spec_quote"], cit.get("quote", "")),
+               quote_overlap(label["spec_quote"], req.get("value_text") or ""))
+    if not best:
+        shared = code_tokens(label["spec_quote"]) & code_tokens(
+            f"{cit.get('quote', '')} {req.get('value_text') or ''}")
+        if shared:
+            best = CODE_TOKEN_SCORE
+    return best
+
+
 def match_finding(label: dict, findings: list[dict]):
     """Return (finding, method) for one label row, or (None, 'not_found')."""
     page = int(label["spec_page"])
 
-    # 1. same page + overlapping quote; among those, the closest requirement name wins
+    # 1. same page + overlapping evidence; among those, the closest requirement name wins
     #    (one spec sentence can hold several requirements, e.g. kW, V and Hz)
     by_quote, by_quote_key = None, None
     for f in findings:
-        cit = (f.get("requirement") or {}).get("citation") or {}
-        if cit.get("page") != page:
+        req = f.get("requirement") or {}
+        if (req.get("citation") or {}).get("page") != page:
             continue
-        ov = quote_overlap(label["spec_quote"], cit.get("quote", ""))
+        ov = evidence_overlap(label, req)
         if ov:
-            ratio = round(param_ratio(label["parameter"], f["requirement"].get("parameter", "")), 2)
+            ratio = round(param_ratio(label["parameter"], req.get("parameter", "")), 2)
             key = (ratio, ov)
             if by_quote_key is None or key > by_quote_key:
                 by_quote, by_quote_key = f, key
 
-    # 2. most similar requirement name anywhere in the report
+    # 2. most similar requirement name: same page needs >= 0.6, another page >= 0.8
     by_name, by_name_key = None, None
     for f in findings:
         req = f.get("requirement") or {}
         ratio = round(param_ratio(label["parameter"], req.get("parameter", "")), 2)
-        if ratio >= PARAM_MIN_RATIO:
-            same_page = (req.get("citation") or {}).get("page") == page
+        same_page = (req.get("citation") or {}).get("page") == page
+        if ratio >= PARAM_ANY_PAGE or (same_page and ratio >= PARAM_MIN_RATIO):
             key = (ratio, same_page)
             if by_name_key is None or key > by_name_key:
                 by_name, by_name_key = f, key
 
-    # A quote match wins, unless its name fits poorly and another finding's name fits
-    # clearly better (S1 took that requirement from a different sentence or page).
+    # 3. an evidence match wins, unless its name fits poorly and a finding elsewhere has
+    #    a clearly matching name (S1 took the requirement from another sentence or page)
     if by_quote is not None:
         quote_ratio = by_quote_key[0]
-        if quote_ratio >= PARAM_MIN_RATIO or by_name is None or by_name_key[0] <= quote_ratio:
-            return by_quote, "page+quote"
+        override = None
+        if quote_ratio < PARAM_MIN_RATIO:
+            for f in findings:
+                req = f.get("requirement") or {}
+                r = round(param_ratio(label["parameter"], req.get("parameter", "")), 2)
+                if r >= PARAM_OVERRIDE and r > quote_ratio and (override is None or r > override[0]):
+                    override = (r, f)
+        if override:
+            return override[1], "parameter"
+        return by_quote, "page+quote"
     if by_name is not None:
         return by_name, "parameter"
     return None, "not_found"
