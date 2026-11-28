@@ -16,7 +16,8 @@ How a label row is matched to an S1 finding (same test pair only):
        (e.g. C60D6C). If several findings overlap, the closest requirement name wins.
        Exception: if that name fits poorly and another finding's name fits clearly
        better (>= 0.7), the other finding is used.
-    2. Otherwise, the most similar requirement name: >= 0.6 on the same page, >= 0.8
+    2. Otherwise, the same model code or standard name (e.g. 'UL 2200') on any page.
+    3. Otherwise, the most similar requirement name: >= 0.6 on the same page, >= 0.8
        on any other page.
     Names must share at least half their key words, so 'efficiency' never pairs with
     'frequency'. A label row with no match counts as wrong ("not_found": S1 missed it).
@@ -110,10 +111,19 @@ def param_ratio(a: str, b: str) -> float:
     return SequenceMatcher(None, clean_param(a), clean_param(b)).ratio()
 
 
+UNIT_VALUE = re.compile(r"^\d+(kw|kva|kv|v|hz|a|ka|mva|va|w|mm|cm|m|db|dba|ph|rpm|hp|ah|vdc|vac|c|f|s|min|hr|hrs|yr|ft|in|lb|kg|gal|l)$")
+STANDARD_ID = re.compile(r"\b(UL|IEC|NEMA|IEEE|ANSI|NFPA|ASTM|BS|EN|IS)\s?(\d[\dA-Za-z.\-]*)")
+
+
 def code_tokens(text: str) -> set[str]:
-    """Model numbers and similar codes: letters and digits mixed, e.g. 'c60d6c'."""
-    return {t for t in re.findall(r"[a-z0-9]+", (text or "").lower())
-            if len(t) >= 4 and re.search(r"[a-z]", t) and re.search(r"[0-9]", t)}
+    """Identifiers: model codes with letters and digits mixed (e.g. 'c60d6c') and
+    standard names (e.g. 'UL 2200' -> 'ul2200', 'IEC 60076-1' -> 'iec60076-1')."""
+    text = text or ""
+    tokens = {t for t in re.findall(r"[a-z0-9]+", text.lower())
+              if len(t) >= 4 and re.search(r"[a-z]", t) and re.search(r"[0-9]", t)
+              and not UNIT_VALUE.match(t)}  # '60kw', '120v', '50hz' are values, not codes
+    tokens |= {(a + b).lower().rstrip(".-") for a, b in STANDARD_ID.findall(text)}
+    return tokens
 
 
 def find_doc(name: str) -> Path | None:
@@ -207,7 +217,23 @@ def match_finding(label: dict, findings: list[dict]):
             if by_quote_key is None or key > by_quote_key:
                 by_quote, by_quote_key = f, key
 
-    # 2. most similar requirement name: same page needs >= 0.6, another page >= 0.8
+    # 2. the same model code or standard name (e.g. 'UL 2200') on any page: the AI
+    #    often cites a standard from the spec's standards list instead of the
+    #    sentence the label quotes
+    by_code, by_code_key = None, None
+    label_codes = code_tokens(label["spec_quote"]) | code_tokens(label["parameter"])
+    if by_quote is None and label_codes:
+        for f in findings:
+            req = f.get("requirement") or {}
+            cit = req.get("citation") or {}
+            shared = label_codes & code_tokens(f"{cit.get('quote', '')} {req.get('value_text') or ''}")
+            if shared:
+                ratio = round(param_ratio(label["parameter"], req.get("parameter", "")), 2)
+                key = (len(shared), ratio, cit.get("page") == page)
+                if by_code_key is None or key > by_code_key:
+                    by_code, by_code_key = f, key
+
+    # 3. most similar requirement name: same page needs >= 0.6, another page >= 0.8
     by_name, by_name_key = None, None
     for f in findings:
         req = f.get("requirement") or {}
@@ -218,7 +244,7 @@ def match_finding(label: dict, findings: list[dict]):
             if by_name_key is None or key > by_name_key:
                 by_name, by_name_key = f, key
 
-    # 3. an evidence match wins, unless its name fits poorly and a finding elsewhere has
+    # 4. an evidence match wins, unless its name fits poorly and a finding elsewhere has
     #    a clearly matching name (S1 took the requirement from another sentence or page)
     if by_quote is not None:
         quote_ratio = by_quote_key[0]
@@ -232,6 +258,8 @@ def match_finding(label: dict, findings: list[dict]):
         if override:
             return override[1], "parameter"
         return by_quote, "page+quote"
+    if by_code is not None:
+        return by_code, "code"
     if by_name is not None:
         return by_name, "parameter"
     return None, "not_found"
