@@ -1,0 +1,269 @@
+{
+  "matches": [
+    {
+      "req_id": "R151",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No nameplate thickness is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No space heater or plug socket is mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No auto changeover bus incoming AC supply voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R154",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Up to 250VDC maximum",
+      "product_unit": "VDC",
+      "reason": "Product facts give only a voltage rating of up to 250VDC maximum, not a 110 V control DC voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R155",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ANSI 61",
+      "product_unit": null,
+      "reason": "Standard finish is ANSI 61, not light gray (IS shade 631); other colors only as options and none specified.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Uses UL489 or UL1066 listed breakers",
+      "product_unit": null,
+      "reason": "Product uses UL489 or UL1066 listed breakers, but no air circuit breaker type with microprocessor release is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No circuit breaker rated voltage of 433 V is stated; only switchboard voltage up to 600VAC.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R158",
+      "fact_ids": [
+        2,
+        3
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kA",
+      "reason": "Product lists UL 200kA at 480V and 100kA at 600V, which do not explicitly state a 70 kA incomer/bus coupler rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R159",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 12000.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "A",
+      "reason": "Maximum bus rating is 12,000 A, but no outgoing feeder rated current is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R160",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No outgoing feeder short-circuit rating is stated; only the general ratings of 200 kA and 100 kA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Number of poles is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No trip/close coil auxiliary voltage is stated; only a 250VDC maximum voltage rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spring charging motor voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No IP degree of protection is stated; enclosures are Type 1 or 3R.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure material is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cooling method is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Phase segregation type is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus connection continuous rating matching the switchgear bus is not stated; only general bus density figures are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "silver-plated copper bus or tin-plated aluminum bus",
+      "product_unit": null,
+      "reason": "Product offers silver-plated copper or tin-plated aluminum bus, not aluminium alloy conductor specifically.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R170",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "silver-plated copper bus",
+      "product_unit": null,
+      "reason": "Silver-plated copper bus is standard, matching the silver plated contact finish requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection hardware material is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R172",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Minimum clearance between disconnected bus sections is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R173",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus support insulator type is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R174",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Misalignment tolerance at equipment termination is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R175",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Ground bus size is not stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

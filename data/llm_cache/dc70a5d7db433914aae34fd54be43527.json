@@ -1,0 +1,374 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "standby rating standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NFPA 70 Article 702",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "1. Optional standby power during a utility power outage, NFPA 70, Article 702.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "emissions standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "40 CFR Part 60 Subpart IIII",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "a. Environmental Protection Agencies (USEPA) New Source Performance Standards (NSPS), 40 CFR Part 60, Subpart IIII.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "standards compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "4. Standards: UL 2200.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "rated power",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "rated voltage",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "208/120",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "phase count",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "wire count",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "rated frequency",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "engine cycle",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "four-cycle",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "1. Four-cycle, full compression ignition, single acting, solid-injection unit",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "fuel type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "No. 2 Diesel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "2. Fuel supply: No. 2 Diesel.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "speed regulation",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "actuator capable of providing accurate speed control within 1% of rated speed",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "day tank type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "double wall sub-base",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "1. Double wall sub-base day tank mounted underneath engine generator unit.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "low fuel level alarm setpoint",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "a. Set to alarm at 50% of capacity.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "leak detection alarm",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "7. Leak detection alarm with contacts for remote alarm.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "battery type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "lead acid",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "1. Lead acid type.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "battery charger input voltage",
+      "operator": "==",
+      "value": 115.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "VAC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "2. Solid state rectifiers, DC voltmeter and ammeter, fuse input and output, and 115 VAC input.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "number of poles",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "1. Brushless, 4-pole drip-proof revolving field type with permanent magnet, 2/3 pitch stator, direct-coupled rotor, Class H insulation.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "1. Brushless, 4-pole drip-proof revolving field type with permanent magnet, 2/3 pitch stator, direct-coupled rotor, Class H insulation.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "generator standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA MG 1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "b. Substantiated by manufacturer's standard published curves and conform to NEMA MG 1 specification.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "non-linear load capability",
+      "operator": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "3. Rated to serve up to 50% non-linear load without exceeding rated temperature rise.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "minimum efficiency",
+      "operator": ">=",
+      "value": 92.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "4. Minimum efficiency: 92% at 50 to 110% of nominal standby rating",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "voltage dip",
+      "operator": "<=",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "less than 30% instantaneous voltage dip at full load and rated power factor",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "temperature rise",
+      "operator": "<=",
+      "value": 130.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "5. Stator and rotor: 130 degrees C temperature rise with minimum Class H insulated",
+        "verified": true
+      }
+    }
+  ]
+}

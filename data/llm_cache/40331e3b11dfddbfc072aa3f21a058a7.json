@@ -1,0 +1,358 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "drive coupling",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "semiflexible driving flange",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Drive rotor through semiflexible driving flange to ensure permanent alignment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "cooling",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "self-ventilating with suitable blower",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Self-ventilating with suitable blower, air inlet and outlet openings.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "generator mounted main circuit breaker type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "solid state molded case",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Solid state molded case type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "voltage regulator type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "SCR type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "SCR type, to maintain 2% voltage regulation from 0 to full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "voltage regulation",
+      "operator": "<=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "to maintain 2% voltage regulation from 0 to full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "steady state voltage modulation",
+      "operator": "<=",
+      "value": 0.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "steady state modulation not exceeding plus 1/2% including cross-current compensation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "kVA load sharing unbalance",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "to provide maximum of 5% unbalance in kVA load sharing",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "voltage level control range",
+      "operator": "range",
+      "value": -5.0,
+      "value_max": 5.0,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Provide voltage level control with minimum range of plus or minus 5% from rated voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "voltage regulator type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "volts per hertz type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Mount regulator, volts per hertz type, in generator housing on suitable vibration isolators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "instrument and control panel enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Generator mounted NEMA 3R type, illuminated vibration isolated instrument and control panel(s).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "cool down time delay",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 15.0,
+      "value_text": null,
+      "unit": "minutes",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Cool down time delay 0-15 minute adjustable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "low engine water temperature alarm threshold",
+      "operator": "<=",
+      "value": 70.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Low engine water temperature (less than 70 degrees F).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "day tank leak detection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "day tank leak alarm",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Day tank leak.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "remote annunciator enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Surface mounted NEMA 3R enclosure.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "remote annunciator circuit voltage",
+      "operator": "==",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "VDC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "24 VDC powered from starting batteries.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "sound attenuating enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Level 2 Sound Attenuating, NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Level 2 Sound Attenuating, NEMA 3R Enclosure:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "sound measuring instrument standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI S1.4 Type 1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Use a precision sound measuring instrument meeting ANSI S1.4 Type 1.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "source quality test duration",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Continuously test for a period not less than two hours.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "load acceptance step",
+      "operator": "==",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "pick up 100 percent of nameplate KW rating at rated power factor in one step.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "anti-freeze coolant protection temperature",
+      "operator": "<=",
+      "value": -30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "to prevent freezing at temperatures as low as minus 30 degrees F.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "emergency stop",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "emergency stop",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Emergency stop.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "remote monitoring",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "web-based interface",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "System shall support remote monitoring via web-based interface.",
+        "verified": false
+      }
+    }
+  ]
+}

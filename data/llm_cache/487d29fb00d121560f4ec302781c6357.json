@@ -1,0 +1,54 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "suitability for environmental conditions",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All equipment and their components suitable for the environmental conditions at the location of the work",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 112,
+        "quote": "All equipment and their components, and all the materials to be used in the work shall be suitable for the environmental conditions at the location of the work.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "material certification",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Articles bearing BIS certification mark shall only be used unless no manufacturer has got BIS/ISI mark",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 112,
+        "quote": "Articles bearing BIS certifications mark shall only be used unless no manufacturer has got BIS/ISI mark for the particular material.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "new materials",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All materials used in the work shall be new and of good quality, conforming to the relevant specifications",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 113,
+        "quote": "All materials used in the work shall be new and of good quality, conforming to the relevant specifications as per good engineering practice.",
+        "verified": false
+      }
+    }
+  ]
+}

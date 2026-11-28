@@ -1,0 +1,290 @@
+{
+  "matches": [
+    {
+      "req_id": "R126",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact in the product data mentions CPWD General Specifications or Part VII DG Sets\u20132013; only generic standards (IS/IEC 60034-1, ISO 8528, etc.) are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives only a 990 litre fuel tank and 398 litre oil capacity, with no minimum running hours stated at a power output.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No steady-state or transient frequency regulation value is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [
+        2,
+        40
+      ],
+      "product_value": 16.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "cylinders",
+      "reason": "Product data states the engine has 16 cylinders.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "RPM",
+      "reason": "Product data states the engine rated speed is 1500 RPM.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data says only 'Prototype tested: UL, CSA and CE compliant'; no CPCB emission norm compliance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [
+        0,
+        34
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": "2000-2250 kVA Prime",
+      "product_unit": "kVA",
+      "reason": "Prime rating is 2000-2250 kVA and the prime power rating is 2250 kVA; the full load output in kVA is stated as prime power, which is the rating printed.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R133",
+      "fact_ids": [
+        36,
+        34
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "power factor",
+      "reason": "Product data gives prime rating in kVA and power factor 0.8 lag, but no kW figure at 0.8 PF is printed for the alternator; the engine output in kWm is not an alternator kW rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No alternator design overload capacity at maximum ambient temperature is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No alternator efficiency at full load is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class F",
+      "product_unit": "class",
+      "reason": "Product data gives alternator insulation class as Class F (and Class H printed in the table), but it is not stated specifically for the rotor.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product data gives standard enclosure as IP 23.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No noise level at one metre with acoustic enclosure is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R139",
+      "fact_ids": [
+        68,
+        69,
+        70
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "6175 x 2494 x 3115 mm",
+      "product_unit": null,
+      "reason": "Product data gives genset length 6175 mm, width 2494 mm and height 3115 mm.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [
+        71
+      ],
+      "product_value": 16546.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kg",
+      "reason": "Product data gives genset wet weight of 16546 kg.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "441/430 ltr/hr",
+      "product_unit": "ltr/hr",
+      "reason": "Product data gives fuel consumption at 100% load with radiator/heat exchanger as 441/430 ltr/hr, and at 75% load as 331/321 ltr/hr; full load value is 441/430 ltr/hr.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives fuel consumption in litres per hour only; no specific fuel oil consumption in gm/BHP/hr is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Electric starting motor",
+      "product_unit": null,
+      "reason": "Product data states the engine starting is by electric starting motor.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [
+        41
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Turbocharged - LTA Aftercooled",
+      "product_unit": null,
+      "reason": "Product data states the engine is turbocharged with LTA aftercooling.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R145",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No acoustic enclosure lining material or make is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions an optional AMF control panel but does not state whether it is floor or wall mounted.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R147",
+      "fact_ids": [
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins",
+      "product_unit": null,
+      "reason": "Submitted manufacturer is Cummins, which is in the accepted list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R148",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford-HT",
+      "product_unit": null,
+      "reason": "Alternator make is Stamford-HT, which matches the accepted STAMFORD make.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [
+        6,
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528, IS 13018, ISO 3046, ISO 9001",
+      "product_unit": null,
+      "reason": "Product data cites conformance to ISO 3046 and ISO 8528 among other standards, matching the accepted list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R150",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2000-2250 kVA Prime",
+      "product_unit": "KVA",
+      "reason": "The requirement asks the bidder to furnish the KVA rating; the product data gives prime rating 2000-2250 kVA.",
+      "judgement": "complies"
+    }
+  ]
+}

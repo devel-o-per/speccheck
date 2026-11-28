@@ -1,0 +1,265 @@
+{
+  "matches": [
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention Indian Standards or Indian Electricity Rules.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention Bureau of Indian Standards compliance; only a DOE efficiency rating is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare space information in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [
+        23,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP24 Rated",
+      "product_unit": null,
+      "reason": "Product is rated IP24, but the requirement asks for IP 42; the facts give IP24 only and no NEMA-to-IP mapping is printed, so the match is unclear.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad-Mounted",
+      "product_unit": null,
+      "reason": "Product is pad-mounted, which does not match the required floor mounting.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+      "product_unit": null,
+      "reason": "Product is a dead front, loop feed pad mount transformer; the requirement for metal enclosed sheet steel extensible cubicle is not addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Sheet steel thickness is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R108",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Sheet steel thickness for doors and covers is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R109",
+      "fact_ids": [
+        21
+      ],
+      "product_value": 72.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "inch",
+      "reason": "Overall height is printed as 72.00 inches (about 1829 mm), which is within 2300 mm; the unit conversion is simple.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R110",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No blank space between floor and bottom unit is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No operating handle height is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R112",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No base channel size is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R113",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Busbar material is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R114",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No copper busbar current density is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R115",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No aluminium busbar current density is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No busbar fault withstand rating is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No busbar fault withstand voltage is stated; the 480Y/277 V secondary voltage is not a busbar rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No neutral busbar current rating is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R119",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No busbar colour coding is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No space heater information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Paint finish is Munsell 7.0 GY 3.29/1.5 Bell Green, not shade 692 to IS 5; no IS 5 reference is given.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Earth bar material is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control wire size is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R124",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Clearance between phases is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Clearance between phases and neutral is not stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

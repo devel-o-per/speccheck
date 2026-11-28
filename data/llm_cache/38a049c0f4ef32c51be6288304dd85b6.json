@@ -1,0 +1,282 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 750.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "KVA",
+      "reason": "Product is rated 750 KVA, not 2.5 MVA; no ONAN MVA rating is printed.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        0,
+        1,
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad Mount Transformer, Pad-Mounted, Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is a pad-mounted, three-phase, mineral oil cooled transformer; no energy efficiency level or OCTC is stated, so only partly matched.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is three-phase, matching the required 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product is rated 60 Hz, while the spec requires 50 Hz.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled; ONAN cooling designation is not printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 12470.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Product primary voltage is 12470 V, not 11 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V",
+      "product_unit": "V",
+      "reason": "Product secondary voltage is 480Y/277 V, not 0.433 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Vector group is not stated; only Delta primary and Wye-N secondary connections are printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Percentage impedance is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "5 Taps Center @ 100%",
+      "product_unit": null,
+      "reason": "Tap changer is listed as 5 taps center at 100%; the externally operated lockable ON circuit type is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Overvoltage operating capability is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 95.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Primary BIL is 95 kV, not 75 KVP.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Power frequency withstand is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit withstand time is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Noise level standard is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Top oil temperature rise is not stated; only overall temperature rise of 65 \u00b0C is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is 65 \u00b0C, which exceeds the 45 \u00b0C maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Product winding material is Copper, but electrolytic copper is not specified.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Current density is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Total loss at 50% load is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Total loss at 100% load is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Efficiency at 100% load is not stated; only a general 2016 DOE compliance is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Maximum efficiency is not stated; only a general 2016 DOE compliance is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Percent regulation is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Percent regulation at 0.8 power factor is not stated in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

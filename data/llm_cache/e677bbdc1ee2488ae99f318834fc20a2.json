@@ -1,0 +1,241 @@
+{
+  "manufacturer": "Eaton",
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "transformer type",
+      "value": null,
+      "value_max": null,
+      "value_text": "three-phase pad-mounted liquid-filled distribution",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "Liquid-filled, three-phase, commercial pad-mounted distribution transformers",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "kVA rating range",
+      "value": 45.0,
+      "value_max": 10000.0,
+      "value_text": "45\u201310,000 kVA",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "45\u201310,000 kVA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "high voltage (primary) rating",
+      "value": null,
+      "value_max": null,
+      "value_text": "4160 Grd. Y/2400 through 43,800 GY/25,300; 2400i through 46,000i",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "High voltages (primary): 4160 Grd. Y/2400 2400i through through 43,800 GY/25,300 46,000i",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low voltage (secondary) rating",
+      "value": null,
+      "value_max": null,
+      "value_text": "All voltages through 15 kV class",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "All voltages through 15 kV class",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "HV taps",
+      "value": null,
+      "value_max": null,
+      "value_text": "2\u20132-1/2% above and below normal, or 4\u20132-1/2% below normal",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "HV Taps: 2\u20132-1/2% above and below on the source voltage normal, or 4\u20132-1/2% below normal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard BIL levels",
+      "value": null,
+      "value_max": null,
+      "value_text": "1.2 kV class 30 kV BIL; 2.5 kV class 45 kV BIL; 5.0 kV class 60 kV BIL; 8.7 kV class 75 kV BIL; 15.0 kV class 95 kV BIL; 25.0 kV class 125 or 150 kV BIL; 34.5 kV class 150 kV BIL; 46 kV class 250 kV BIL",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "Standard BIL levels: kV Class BIL (kV) 1.2 30",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional UL listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL listing and/or classification available",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "UL listing and/or classification available",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional Factory Mutual approval",
+      "value": null,
+      "value_max": null,
+      "value_text": "Factory Mutual Approval available",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "Factory Mutual Approval available",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "nominal impedance 45 kVA",
+      "value": null,
+      "value_max": null,
+      "value_text": "2.70\u20135.75 %Z",
+      "unit": "%Z",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "45 2.70\u20135.75",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "impedance tolerance",
+      "value": 7.5,
+      "value_max": null,
+      "value_text": "\u00b17.5% impedance tolerance (NEMA/IEEE)",
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "Subject to NEMA/IEEE \u00b17.5% impedance tolerance.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard temperature rise",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": "Ambient 30 \u00b0C, rise 65 \u00b0C (standard)",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "Standard 30 \u00b0C 65 \u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional temperature rise 55 \u00b0C",
+      "value": 55.0,
+      "value_max": null,
+      "value_text": "Ambient 30 \u00b0C, rise 55 \u00b0C (optional)",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "Optional 30 \u00b0C 55 \u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional temperature rise 75 \u00b0C",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": "Ambient 30 \u00b0C, rise 75 \u00b0C (optional)",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "Optional 30 \u00b0C 75 \u00b0C 4",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard exterior color",
+      "value": null,
+      "value_max": null,
+      "value_text": "pad-mounted green [Munsell Green (#7GY3.29/1.5)]",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "Standard color is pad-mounted green",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional ANSI paint color",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI #24, 61 and 70 are available as options",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "ANSI #24, 61 and 70 are available as options.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "industry standards",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEEE C57.12.00, IEEE C57.12.34, IEEE C57.12.28, IEEE C57.12.29, IEEE C57.12.70, IEEE C57.12.80, IEEE C57.12.90, IEEE C57.91, DOE 10 CFR Part 431, NEMA",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "Pad-mounted transformers meet industry standards: IEEE\u00ae C57.12.00,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum altitude",
+      "value": 3300.0,
+      "value_max": null,
+      "value_text": "not to exceed 3300 ft (1006 m)",
+      "unit": "ft",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "Altitudes not to exceed 3300 ft (1006 m).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional fluid",
+      "value": null,
+      "value_max": null,
+      "value_text": "less flammable natural esther fluid (Envirotemp FR3) or mineral oil",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 2,
+        "quote": "The choice of fluid, mineral oil or less flammable natural esther fluid",
+        "verified": false
+      }
+    }
+  ]
+}

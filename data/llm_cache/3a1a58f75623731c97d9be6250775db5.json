@@ -1,0 +1,246 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "hinged door sheet thickness",
+      "operator": ">=",
+      "value": 16.0,
+      "value_max": null,
+      "value_text": "16 SWG (1.6 mm)",
+      "unit": "SWG",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The hinged doors shall be made from not less than 16 SWG (1.6 mm) thick CRCA sheet",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "enclosure finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "powder coated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The enclosure should be powder coated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "fuel tank lockable cap",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "lockable cap",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The fuel tank should be filled from the out side as in automobiles and should be with a lockable cap.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "fuel level gauge",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "calibrated fuel gauge showing level when DG set not running",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "There should be provision of fuel gauge, which should show the level of the fuel even when the DG Set is not running.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "high enclosure temperature safety device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high enclosure temperature safety device",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The canopy should be provided with high enclosure temperature safety device.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "enclosure protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP-65",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "Such arrangements on acoustic enclosure should be water proof & dust-proof conforming to IP-65 protection.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "enclosure construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "modular construction",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The complete enclosure shall be of modular construction.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "forced ventilation auto stop delay",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "minutes",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "auto stop arrangement to stop after 5 minutes of the stopping of D.G sets.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "enclosure lighting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "at least two 28 W-T5 fluorescent tube luminaires controlled by 5A switch",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The inside of enclosure should be provided with at least two nos. 28 W-T5 fluorescent tube light luminaire",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "batteries location",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "battery rack inside enclosure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 47,
+        "quote": "The batteries should be accommodated in the enclosure in battery rack.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "PLC control logic panel manual override",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "total manual override facility",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The logic panel must be provided with a total manual over ride facility.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "control wiring conductor size",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": "2.5 sq.mm PVC insulated, 1.1 KV grade copper conductor",
+      "unit": "sq.mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "with 2.5 sq.mm. PVC insulated, 1.1 KV grade copper conductor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "overcurrent and earth fault protection relays",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "reverse power, reverse KVAR, over current, under voltage, over voltage, under frequency, over frequency, synchro-check and earth fault relay",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "Reverse power, Reverse KVAR, Over Current, Under voltage, Over voltage, Under frequency, Over frequency, synchro-check & earth fault relay except differential relay.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "controller environmental withstand",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "withstand high temperature, humidity & voltage fluctuations",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The chosen equipment should be able to withstand high temperature, humidity & voltage fluctuations",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "automatic load sharing basis",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sensing both active and reactive power",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 48,
+        "quote": "The load sharing will also be automatic, by sensing both active & reactive power.",
+        "verified": false
+      }
+    }
+  ]
+}

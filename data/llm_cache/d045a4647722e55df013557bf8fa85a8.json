@@ -1,0 +1,310 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "approved manufacturers for air circuit breaker",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Siemens|Schneider|L&T|Legrand|C&S|ABB",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "43 Air Circuit Breaker Siemens / Schneider/ L&T/ Legrand/ C&S/ ABB",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "approved manufacturers for surge voltage protection",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Siemens|L&T|Schneider|ABB",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "44 Surge Voltage Protection Siemens/L&T/Schneider / ABB",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "approved manufacturers for earth fault module",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Siemens|Schneider|L&T|Legrand",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "45 Earth fault module Siemens/Schneider/L&T/Legrand",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "approved manufacturers for protection relays",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Siemens|Areva|L&T|Legrand",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "46 Protection relays Siemens/ Areva/ L&T/ Legrand",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "approved manufacturers for CTs and PTs",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Kappa|AE|Matrix",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "47 C.Ts and PTs Kappa / AE/ Matrix",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "approved manufacturers for digital meters",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Siemens (PAC)|Schneider|(conzerv)|Secure|Enersol|L&T|Neptune",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "48 Digital Meters Siemens (PAC)/ Schneider/ (conzerv) / Secure",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "approved manufacturers for indicating lamps",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ESBEE|Schneider|Siemens|Vaishno|Neptune",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "49 Indicating lamps ESBEE/Schneider/Siemens/Vaishno/Neptune",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "approved manufacturers for power capacitors",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Epcos|Neptune|Legrand|ABB|L&T",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "50 Power capacitors Epcos/ Neptune / Legrand /ABB/ L&T",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "approved manufacturers for automatic power factor correction relay",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Epcos|Siemens (PAC)|Schneider|(Conzerv)|L&T|Neptune",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "51 Automatic Power factor Epcos/Siemens (PAC) /Schneider",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "battery type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Sealed Maintenance Free",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "52 Sealed Maintenance Free Exide/Panasonic/Amara Raja/HBL",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "approved manufacturers for battery",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Exide|Panasonic|Amara Raja|HBL",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "52 Sealed Maintenance Free Exide/Panasonic/Amara Raja/HBL",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "approved manufacturers for battery charger",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Caldyne|Chhabi Electricals|Statcon|Max Power",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 107,
+        "quote": "53 Battery charger Caldyne/Chhabi Electricals/Statcon/Max Power",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "approved manufacturers for UPS",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "APC(Schneider)|Vertiv|ABB|Numeric|Delta|Tmeic",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 109,
+        "quote": "102 UPS APC(Schneider)/Vertiv/ABB/Numeric/Delta/Tmei",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "approved manufacturers for AMF panel",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "L&T|Siemens|ABB|Excel Control|Modern Switchgear",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 109,
+        "quote": "103 AMF Panel L&T/ Siemens/ ABB/ Excel Control/ Modern Switchgear",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "approved manufacturers for HT panel 11 kV",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ABB|Schneider|CGL (Crompton Greaves Ltd.)|Siemens",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 109,
+        "quote": "99 HT panel 11 KV ABB/ Schneider/ CGL (Crompton Greaves Ltd.)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "approved manufacturers for bus duct",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "C&S|Neptune|Milestone|Tricolite",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 109,
+        "quote": "100 Bus Duct C&S /Neptune / Milestone/ Tricolite",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "approved manufacturers for bus trunking",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "C&S|L&T|Schneider",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 109,
+        "quote": "98 Bus Trunking C&S / L&T/ Schneider as per standard practice of",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "approved manufacturers for HT/LT transformers",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ABB|Schneider|CGL (Crompton Greaves Ltd.)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 108,
+        "quote": "78 HT/LT transformers ABB/Schneider /CGL (Crompton Greaves Ltd.)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "approved manufacturers for HT SF-6 circuit breakers / VCB",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Siemens|ABB|CGL|Schneider",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 108,
+        "quote": "79 HT SF-6 circuit breakers / Siemens/ ABB/ CGL / Schneider",
+        "verified": false
+      }
+    }
+  ]
+}

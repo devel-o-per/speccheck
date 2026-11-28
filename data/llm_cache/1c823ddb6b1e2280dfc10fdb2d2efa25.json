@@ -1,0 +1,259 @@
+{
+  "matches": [
+    {
+      "req_id": "R276",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No circuit breaker spring charging motor voltage is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R277",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No earthing equipment is mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R278",
+      "fact_ids": [
+        9,
+        24
+      ],
+      "product_value": 2.5,
+      "product_value_max": 5.0,
+      "product_value_text": "\u00b1 2 x 2.5%",
+      "product_unit": "%",
+      "reason": "Product high-voltage tappings are \u00b12 x 2.5%, which is within the 10% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R279",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No statement about operation at rated kVA on any tap is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R280",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No extra first filling of oil is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R281",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No oil preservation method is stated; the product is a cast resin transformer (epoxy-resin insulation).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R282",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bushing type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R283",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No marshalling box enclosure rating is stated; only a general enclosure rating of IP20 or IP00 options appears.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R284",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No terminal block specification is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R285",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control wire size is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R286",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare terminal information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R287",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No neutral bushing current transformer type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Product paint is Two component coating, RAL 7016, which does not match battle ship gray (IS shade 632) synthetic enamel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R289",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No grounding pad tapped hole count is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R290",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cable end box type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No no-load losses penalty rate is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R292",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No load losses penalty rate is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No auxiliary losses penalty rate is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No excitation loss or current measurement voltage levels are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product short-circuit values are impedances, not a system fault level; no 25 kA rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R296",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No over fluxing capability is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R297",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No oil conservator is stated in the product facts; the product is a cast resin design.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R298",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No pressure release device type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No oil level gauge dial size is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R300",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No oil temperature indicator dial size is stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

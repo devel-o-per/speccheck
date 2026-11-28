@@ -1,0 +1,266 @@
+{
+  "matches": [
+    {
+      "req_id": "R151",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states single step block load capability, so it is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Alternator protection degree is stated as IP 23 as the standard enclosure, which the spec asks the bidder to furnish.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class F",
+      "product_unit": null,
+      "reason": "Product alternator insulation class is Class F, while the spec requires H class; facts also show Class H on the alternator insulation line, which is ambiguous.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R154",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a maximum ambient temperature at site.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R155",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states permissible overload capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [
+        29
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "ltrs",
+      "reason": "Product lists a 990 ltrs free standing fuel tank, matching the 990 L day tank capacity.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the day tank design and construction standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R158",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the HSD tank minimum wall thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R159",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the fuel storage maximum temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R160",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the day tank design pressure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the minimum corrosion allowance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the manhole diameter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists only a free standing fuel tank and silencer-type items; none of the required day tank components (filling point, dip connection, vent pipe, level gauge, sensors, spill tray, etc.) are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the fuel piping minimum diameter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the flange rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the chimney design code.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "bargraph with kW, power factor, frequency, current, voltage",
+      "product_unit": null,
+      "reason": "No product fact lists multifunction meter parameters; the control panel is PowerCommand PC 3.3 with a bargraph showing kW, power factor, frequency, current and voltage, which is not the same as a multifunction meter with kWh and kVA.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PCCNet and Modbus",
+      "product_unit": null,
+      "reason": "Product communications interface is PCCNet and Modbus, not RS-485 as required.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "auto/manual synchronizing panel (optional)",
+      "product_unit": null,
+      "reason": "No product fact addresses suitability for synchronization of 2x2250 kVA DG sets, although an optional auto/manual synchronizing panel is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R170",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a main breaker rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the number of breaker poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R172",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the breaker interrupting rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R173",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a breaker type; only the PowerCommand controller is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R174",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the protection release model.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R175",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the metering CT rating.",
+      "judgement": "missing"
+    }
+  ]
+}

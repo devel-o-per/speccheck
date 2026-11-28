@@ -1,0 +1,50 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product states it is mineral oil cooled but does not give an ONAN/ONAF/KNAN/KNAF/LNAN/LNAF cooling class designation.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is 65 \u00b0C, which matches the allowed value 65 degrees C.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled, which corresponds to MIN_OIL; no other fluid type is listed.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no volume unit of measure for oil (no liters or gallons quantity is printed).",
+      "judgement": "missing"
+    }
+  ]
+}

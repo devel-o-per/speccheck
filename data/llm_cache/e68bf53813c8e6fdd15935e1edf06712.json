@@ -1,0 +1,190 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact addresses a voltage regulator type; only voltage regulation percentages are given."
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No instrument and control panel enclosure type is stated in the product facts."
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        89
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "0-3600 sec",
+      "product_unit": "sec",
+      "judgement": "complies",
+      "reason": "Engine cooldown time delay is adjustable 0-3600 sec, which is wider than the required 0-15 minute range; the printed range is in seconds, so the requirement is met only if the range is read as covering 0-15 minutes (900 sec)."
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No low engine water temperature alarm threshold is stated in the product facts."
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No day tank leak detection or day tank leak alarm is stated in the product facts."
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No remote annunciator enclosure type is stated in the product facts."
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No remote annunciator circuit voltage is stated in the product facts; the 12V and 24V references relate to battery operation only."
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No sound attenuating enclosure type is stated in the product facts."
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No sound measuring instrument standard is stated in the product facts."
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No source quality test duration is stated in the product facts."
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No load acceptance step percentage is stated in the product facts."
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No anti-freeze coolant protection temperature is stated; the coolant heater is listed only as an option without a temperature."
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [
+        77
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "generator set immediately shuts down on emergency stop signal",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "The control includes an emergency stop that immediately shuts down the generator set."
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No remote monitoring or web-based interface is stated; only a Modbus interface and RS-485 port are listed."
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No cranking limiter time for cycle crank is stated in the product facts."
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No cycle crank automatic crank period is stated in the product facts."
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No cycle crank rest period is stated in the product facts."
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        69
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "1-7 cycles",
+      "product_unit": "cycles",
+      "judgement": "complies",
+      "reason": "Starting cycles are configurable from 1 to 7, which meets the requirement of at least 2 cranking attempts."
+    }
+  ]
+}

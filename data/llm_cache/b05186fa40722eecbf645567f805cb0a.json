@@ -1,0 +1,258 @@
+{
+  "matches": [
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses a calibrated fuel gauge.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses a high enclosure temperature safety device.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product enclosure is IP 23, not the required IP-65.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses enclosure construction method.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses forced ventilation auto stop delay.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses enclosure lighting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states batteries are located in a rack inside the enclosure; only batteries with leads and terminals are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R108",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses control wiring conductor size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R109",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts list PowerCommand controller and PC 3.3 panel but no protection relay list, so the required relays are not confirmed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R110",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses controller withstand of high temperature, humidity or voltage fluctuations.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses load sharing or active/reactive power sensing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R112",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses copper plate earthing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R113",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses copper strip earthing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R114",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses earthing points on the genset body.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R115",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses classification society requirements; the product lists only UL, CSA and CE compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the standard reference cooling air temperature for rated power.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the standard reference altitude for rated power.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses switchgear ambient temperature ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R119",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses relative humidity for switchgear ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": "2250 kVA",
+      "product_unit": "kVA",
+      "reason": "Prime power is printed in kVA, not kilowatts, so the required kW unit is not met.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses additional engine power for governing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses limited-time running power annual hours.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses limited-time running power maximum continuous hours.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R124",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses the customer-stated ambient temperature range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses installation location AIIMS Rishikesh.",
+      "judgement": "missing"
+    }
+  ]
+}

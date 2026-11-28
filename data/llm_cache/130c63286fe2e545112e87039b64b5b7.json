@@ -1,0 +1,22 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "final coat colour",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "colour of the final coat approved by the Owner",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 98,
+        "quote": "The colour of the final coat shall be approved by the Owner.",
+        "verified": false
+      }
+    }
+  ]
+}

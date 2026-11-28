@@ -1,0 +1,422 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "Generator equipment manufacturer's standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Generator equipment manufacturer\u2019s standard.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "Radiator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Radiator: a. Generator equipment manufacturer\u2019s standard.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "Vibration isolators",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Vibration isolators: a. Generator equipment manufacturer\u2019s standard.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "Day tank",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Day tank: a. Generator equipment manufacturer\u2019s standard.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "Engine generator use case",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Optional standby power during a utility power outage, NFPA 70, Article 702",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Optional standby power during a utility power outage, NFPA 70, Article 702.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "Emissions compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "comply with Laws and Regulations",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Each generator system\u2019s exhaust emissions shall comply with Laws and Regulations.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "USEPA NSPS",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "40 CFR Part 60, Subpart IIII",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Environmental Protection Agencies (USEPA) New Source Performance Standards (NSPS), 40 CFR Part 60, Subpart IIII.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "Air permitting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Virginia Department of Environmental Quality",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Air permitting per Virginia Department of Environmental Quality.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "Engine Generator Unit mounting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Diesel engine direct-connected to alternating current generator mounted on suitable rigid steel skid supports",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Diesel engine direct-connected to alternating current generator mounted on suitable rigid steel skid supports.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "Skid suitability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable for installation on portable trailer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Mount unit on skid suitable for installation on portable trailer.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "Base rating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "operation at rated RPM when equipped with all operating accessories",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Base rating on operation at rated RPM when equipped with all operating accessories.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "Standards",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Standards: UL 2200.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "Power rating",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "Voltage",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "208/120V",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "Phase",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "3-phase",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "Number of wires",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "4-wire",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "Frequency",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "Engine cycle",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Four-cycle, full compression ignition, single acting, solid-injection unit",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Four-cycle, full compression ignition, single acting, solid-injection unit, either vertical or V-type pistons naturally aspirated with inner and after cooling.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "Fuel supply",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "No. 2 Diesel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Fuel supply: No. 2 Diesel.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "Cylinder liners",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Removable full wet-type cylinder liners of close grained alloy iron",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Removable full wet-type cylinder liners of close grained alloy iron, heat treated for proper hardness to obtain maximum life.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "Injection pump and valve type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Type not requiring adjustment in service, which may be individually removed and replaced",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Type not requiring adjustment in service, which may be individually removed and replaced.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "Injection pump and valve configuration",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Individual injection pump and valve for each cylinder",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Individual injection pump and valve for each cylinder.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "Fuel injection pump mechanism",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Positive action, constant-stroke, actuated by cam driven by gears from engine crankshaft",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Fuel injection pumps: Positive action, constant-stroke, actuated by cam driven by gears from engine crankshaft.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "Fuel lines",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Heavy seamless steel tubing",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Fuel lines between injection pumps and valves: Heavy seamless steel tubing.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "Fuel line connectors",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Flexible fuel line connectors for supply and return connections at pump",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Flexible fuel line connectors for supply and return connections at pump.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "Oil pump type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Gear-type lubricating oil pump",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Gear-type lubricating oil pump to supply oil under pressure to main bearings, crank pin bearings, pistons, timing gears, camshaft bearings and valve rocker mechanism.",
+        "verified": true
+      }
+    }
+  ]
+}

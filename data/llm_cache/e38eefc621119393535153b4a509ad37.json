@@ -1,0 +1,98 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "fluid type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Envirotemp FR3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Envirotemp FR3 Fluid",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fluid fire point",
+      "value": 358.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00baC",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Fire point 358 \u00baC (676 \u00baF)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fluid ignition temperature",
+      "value": 428.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00baC",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Ignition temperature 428 \u00baC (802 \u00baF)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fluid fire hazard classification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Classed 4 to 5 less hazardous than paraffin oil in respect to fire hazard",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Classed 4 to 5 less hazardous than paraffin oil in respect to fire hazard.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "listing as less-flammable liquid",
+      "value": null,
+      "value_max": null,
+      "value_text": "less-flammable liquid per National Electrical Code when used in three-phase transformers, 45 through 10,000 kVA",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "Also classified as a \u201cless-flammable liquid\u201d as specified in the National Electrical Code",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "use restriction",
+      "value": null,
+      "value_max": null,
+      "value_text": "For use only in three-phase transformers having tanks capable of withstanding an internal pressure of 12 psig without rupture",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "For use only in three-phase transformers having tanks capable of withstanding an internal pressure of 12 psig without rupture.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three-phase transformer rating range for UL classification",
+      "value": null,
+      "value_max": null,
+      "value_text": "45 through 10,000",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 6,
+        "quote": "45 through 10,000 kVA",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "equipment_type": "switchboard",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "number of DG sets synchronized",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "SWITCHBOARD: AUTO SYNC, AUTO LOAD SHARING PANEL SUITABLE FOR 2X2250KVA DG SETS",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "dg set rating",
+      "operator": "==",
+      "value": 2250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "SUITABLE FOR 2X2250KVA DG SETS",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "sheet material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "CRCA Sheet, Load Bearing Member",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "CRCA Sheet, Load Bearing Member",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "sheet thickness",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Sheet Material & thickness 2.0mm, Doors & Cover 1.6mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "door and cover thickness",
+      "operator": "==",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Doors & Cover 1.6mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "horizontal and vertical bus bar material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Alu.TPN",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Horizontal & Vertical Bus -Bar Alu.TPN",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "paint shade",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "RAL 7035",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Paint shade 7 Thickness RAL 7035 (50 micron (Min)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "paint thickness",
+      "operator": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "micron",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "RAL 7035 (50 micron (Min)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "type test standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 60439 (partially type tested)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Partially type tested IEC 60439",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indoor IP 52",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Cosntruction of Panel Type Indoor IP 52",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "approximate weight",
+      "operator": "<=",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Kg",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Weight in KG (Approx.) 1500Kg.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "dg incomer breaker rating",
+      "operator": "==",
+      "value": 4000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "4000A 65KA FP EDO ACB with O/L,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "dg incomer breaker short-circuit rating",
+      "operator": "==",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "4000A 65KA FP EDO ACB with O/L,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "breaker protection release",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "ABB- PR121 Microprocessor Based Protection Release",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Protection Release ABB- PR121 Reputed",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "metering CT ratio",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "4000/5A",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "4000/5A Metering CT 15V A,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "metering CT accuracy class",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Accuracy CL-1.0 Saviour/Matrix/Reputed 3 No",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "control mcb short-circuit rating",
+      "operator": "==",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Control MCB 10 KA C Type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "digital multifunction meter communication port",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "RS-485",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Digitial Multifunction Meter Acc CL - 1.0 RS-485",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "multifunction meter parameters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Voltage, Current, Frequency, PF, kwh, kva",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 84,
+        "quote": "Multifunction meter (consisiting of Voltage, Current, Frequency, PF , kwh, kva parameter) with RS-485 port.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "dg incomer breaker count",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "4000A 65KA FP EDO ACB with O/L,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "auto/manual/test selector switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Auto / Manual Sel. Switch 3P, 3 way+ off",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Auto / Manual Sel. Switch 3P, 3 way+",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "battery charger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Battery charger with selector switch",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "Battery charger with selector switch for",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "energy analyzer",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Energy Analyzer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 85,
+        "quote": "Energy Analyzer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "protection provisions",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "overload, short circuit, restricted earth fault, under frequency protection",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 84,
+        "quote": "provision for overload, short circuit, restricted earth fault, under frequency protection",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "emergency stop push button",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Emergency Stop Push Button (Stayput Type)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 86,
+        "quote": "Emergency Stop Push Button",
+        "verified": false
+      }
+    }
+  ]
+}

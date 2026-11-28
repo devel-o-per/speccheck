@@ -1,0 +1,256 @@
+{
+  "matches": [
+    {
+      "req_id": "R151",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data is a transformer spec; no fuse carrier wedge action is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuse carrier viewing aperture is addressed in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No withdrawable fuse carriers are described in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R154",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No solid links in lieu of fuses are mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R155",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar support material is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus bar joint type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cable tray width is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R158",
+      "fact_ids": [
+        62
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20",
+      "product_unit": null,
+      "reason": "Product enclosure is rated IP20 (F62), while the requirement is IP4x; IP20 does not equal IP4x and no IP4x option is printed.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R159",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet metal thickness is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R160",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product bus material is not stated; winding material is copper or aluminum, which is not a bus specification.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus construction standard IS 5082 is mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No maximum bus temperature is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus temperature rise is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus current density is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address circuit breaker poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address circuit breaker type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No working height range is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address circuit breaker draw-out type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address circuit breaker motor voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R170",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No mechanical safety interlock for racking is described in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No automatic safety shutters are described in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R172",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a control supply voltage for closing, tripping and indication.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R173",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address MCCB supply rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R174",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address MCCB pole configuration.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R175",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address MCCB electronic release protection.",
+      "judgement": "missing"
+    }
+  ]
+}

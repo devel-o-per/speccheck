@@ -1,0 +1,59 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "C60D6R",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "control system",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerStart 600",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Control system PS0600 \u2013 Standard Controller",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "control operating voltage range",
+      "value": null,
+      "value_max": null,
+      "value_text": "8VDC to 16 VDC",
+      "unit": "VDC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "functions over a voltage range from 8VDC to 16 VDC.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "battery operation",
+      "value": null,
+      "value_max": null,
+      "value_text": "12 and 24V",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "\u25fc 12 and 24V battery operation",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "transfer mode",
+      "value": null,
+      "value_max": null,
+      "value_text": "Open Transition",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "AMF Provides load transfer operation in open transition mode",
+        "verified": true
+      }
+    }
+  ]
+}

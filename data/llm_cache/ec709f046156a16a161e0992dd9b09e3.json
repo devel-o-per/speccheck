@@ -1,0 +1,262 @@
+{
+  "matches": [
+    {
+      "req_id": "R151",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Single step block load capability is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product alternator is not stated with an IP protection degree beyond the standard enclosure IP 23.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Product alternator insulation is Class H, matching the H class requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R154",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Maximum ambient temperature at site is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R155",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Permissible overload rating is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "ltrs",
+      "reason": "Product fuel tank is 990 litres, matching the day tank capacity requirement of 990 L, though it is a free standing fuel tank rather than a day tank.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Day tank design and construction standard is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R158",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "HSD tank minimum wall thickness is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R159",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel storage maximum temperature is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R160",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Day tank design pressure is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Minimum corrosion allowance is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Manhole diameter is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Day tank included components are not listed in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel piping minimum diameter is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Flange rating is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Chimney design code is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Multifunction meter parameters are not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PCCNet and Modbus",
+      "product_unit": null,
+      "reason": "Communication interface is PCCNet and Modbus, not RS-485 as required.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Suitability for 2x2250 kVA DG set synchronization is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R170",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Main breaker rating is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Number of breaker poles is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R172",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Breaker interrupting rating is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R173",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Breaker type is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R174",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Protection release model is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R175",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Metering CT rating is not stated in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

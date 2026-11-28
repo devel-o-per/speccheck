@@ -1,0 +1,98 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states a remote annunciator circuit voltage."
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states a load acceptance step percentage."
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states an anti-freeze coolant protection temperature; only an optional coolant heater is listed without a temperature."
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        77
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "generator set immediately shuts down on emergency stop signal",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "The control includes an emergency stop that immediately shuts down the generator set."
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact mentions a web-based interface; the control has a local LCD display and a Modbus/RS-485 port only."
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states a cranking limiter time for cycle crank."
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states a cycle crank automatic crank period."
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states a cycle crank rest period."
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        69
+      ],
+      "product_value": 7.0,
+      "product_value_max": 7.0,
+      "product_value_text": "1-7 cycles",
+      "product_unit": "starting cycles",
+      "judgement": "complies",
+      "reason": "Start attempts are configurable from 1 to 7 cycles, which meets the minimum of 2."
+    }
+  ]
+}

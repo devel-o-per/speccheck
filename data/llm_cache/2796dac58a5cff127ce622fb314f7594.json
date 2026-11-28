@@ -1,0 +1,285 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        6
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": "60 kW",
+      "product_unit": "kW",
+      "judgement": "complies",
+      "reason": "The generator standby power rating is 60 kW."
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 cycle",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Engine cycle is listed as 4-cycle industrial diesel engine, but specific fuel type diesel is not explicitly named in a separate fuel type fact."
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No information about permanent trailer assembly mounting is provided."
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12hrs. dual wall fuel tank | 24hrs. single wall fuel tank | 24hrs. dual wall fuel tank",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Fuel tank options are given in hours rather than gallons."
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No information regarding an enclosure type is provided in the product facts."
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        57
+      ],
+      "product_value": -15.0,
+      "product_value_max": null,
+      "product_value_text": "-15 \u00b0C",
+      "product_unit": "\u00b0C",
+      "judgement": "complies",
+      "reason": "The minimum ambient temperature is -15 C, which meets the requirement."
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        58
+      ],
+      "product_value": 70.0,
+      "product_value_max": null,
+      "product_value_text": "70 \u00b0C",
+      "product_unit": "\u00b0C",
+      "judgement": "complies",
+      "reason": "The maximum ambient temperature is 70 C, which satisfies the maximum limit."
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins C60D6R",
+      "product_unit": null,
+      "judgement": "deviates",
+      "reason": "The submitted model is C60D6R, which is not in the list of acceptable models."
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        6
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": "60 kW",
+      "product_unit": "kW",
+      "judgement": "complies",
+      "reason": "The standby power rating is 60 kW."
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        41
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "208/120 | 240/139 | 416/240 | 440/255 | 480/277",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "208/120 V is listed as an available 3-phase voltage."
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        41
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "3 phase",
+      "product_unit": "phase",
+      "judgement": "complies",
+      "reason": "The unit supports 3-phase available voltages."
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No information about the number of wires is provided."
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": "60 Hz",
+      "product_unit": "Hz",
+      "judgement": "complies",
+      "reason": "The frequency is 60 Hz."
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO8528 G2",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Governor regulation class is ISO8528 G2, but speed regulation percentage is not directly stated."
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        23
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": "65 AH",
+      "product_unit": "AH",
+      "judgement": "complies",
+      "reason": "Battery capacity is 65 AH, meeting the capacity requirement."
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        3,
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Insulation system is Class H."
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Non-linear load capability is not specified."
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Minimum efficiency is not stated in the product facts."
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Instantaneous voltage dip is not provided."
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 163.0,
+      "product_value_max": null,
+      "product_value_text": "Standby 50/60 Hz \u2013 163 \u00baC/27 \u00baC ambient",
+      "product_unit": "\u00baC",
+      "judgement": "deviates",
+      "reason": "Standard temperature rise for standby is 163 degrees C, which exceeds the required 130 degrees C."
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        13
+      ],
+      "product_value": 0.63,
+      "product_value_max": null,
+      "product_value_text": "0.63 %",
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Voltage regulation no load to full load is 0.63%, which is less than or equal to 2%."
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        14
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": "0.5 %",
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Random voltage variation is 0.5%, meeting the 0.5% limit."
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Voltage level control range is not specified."
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Instrument and control panel enclosure type is not specified."
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Cool down time delay is not stated."
+    }
+  ]
+}

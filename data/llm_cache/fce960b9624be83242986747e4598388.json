@@ -1,0 +1,283 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "judgement": "complies",
+      "reason": "Standby rating is 60 kW, matching the 60 kW requirement."
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fuel type stated in the product facts."
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        47,
+        48,
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Only optional 12hr and 24hr fuel tanks are listed, with no gallon capacity stated."
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No enclosure type (sound-attenuated, weatherproof level 2) is stated; only enclosure dimensions are given."
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        42,
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product offers chassis lifting and drag bars, but no permanent trailer assembly is stated."
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No output cable type is stated in the product facts."
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No load bank test duration is stated."
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No ambient air temperature operating range is stated for the generator set; only control and radiator temperatures are given."
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No site elevation rating is stated."
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No NEMA 250 enclosure standard is stated."
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Product is listed as EPA Tier 3 emissions compliant; the spec's USEPA NSPS Subpart IIII citation is not explicitly printed, so this is partial."
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No UL 2200 listing is stated in the product facts."
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        116
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No spare parts supply period is stated; only a one year warranty is given."
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Submitted manufacturer Cummins with model C60D6R; the spec lists Cummins C60D6C, which is a different model suffix."
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No standby power application or NFPA 70 Article 702 statement is given."
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "UL 2200 is not stated as a standard compliance in the product facts."
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "judgement": "complies",
+      "reason": "Standby rating is 60 kW, matching the 60 kW rated power requirement."
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "208/120",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product lists 208/120 among available 60 Hz voltages, but availability on all models is not confirmed."
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "1-Phase",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Phase count is not explicitly stated; the voltage list is only described as 1-Phase."
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No wire count is stated in the product facts."
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50 Hz or 60 Hz",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Product is configured for 60 Hz, matching the 60 Hz requirement."
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 cycle",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Engine is a 4 cycle design."
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 0.195,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Random frequency variation is \u00b10.195% and isochronous governing applies, within the 1% limit."
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [
+        103
+      ],
+      "product_value": 30.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "unclear",
+      "reason": "Product shows a default low fuel level warning threshold of 30%, not 50%."
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No day tank construction is stated; only fuel tank options are listed."
+    }
+  ]
+}

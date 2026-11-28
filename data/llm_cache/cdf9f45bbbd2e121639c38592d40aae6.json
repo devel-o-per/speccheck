@@ -1,0 +1,287 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "judgement": "complies",
+      "reason": "Standby rating is 60 kW, matching the required 60 kW generator rating."
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fuel type stated in the product facts."
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        47,
+        48,
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No fuel tank capacity of 100 gallon is stated; only hour-based tank options (12hrs, 24hrs) are listed."
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Product facts do not state an enclosure type of level 2 sound-attenuated, weatherproof."
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        42,
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Facts mention genset lifting and drag bars for rental use but do not state a permanent trailer assembly."
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No output cable type is stated in the product facts."
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        24
+      ],
+      "product_value": 131.0,
+      "product_value_max": null,
+      "product_value_text": "131 \u00baF (55 \u00baC) ambient radiator",
+      "product_unit": "\u00baF",
+      "judgement": "unclear",
+      "reason": "Only a radiator cooling rating of 131 \u00baF (55 \u00baC) ambient is stated, not an operating air temperature range."
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Site elevation rating is not stated in the product facts."
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No enclosure standard (NEMA 250) is stated."
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "EPA Tier 3",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product lists EPA Tier 3 emissions compliance, not USEPA NSPS 40 CFR Part 60 Subpart IIII."
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No UL 2200 listing is stated in the product facts."
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins C60D6R",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Submitted manufacturer Cummins with model C60D6R; the accepted list contains Cummins C60D6C, which is a different model suffix, so this is not an exact match."
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No standby power application statement (NFPA 70 Article 702) is stated."
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "208/120",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product lists available 60 Hz voltages including 208/120 but notes some voltages may not be available on all models."
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "1-Phase",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product facts list 1-Phase voltages only; 3-phase is not clearly stated."
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Number of wires is not stated in the product facts."
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50 Hz or 60 Hz",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Product is configurable for 50 Hz or 60 Hz and the 60 Hz rating is listed."
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 cycle",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Engine design is 4 cycle."
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Governor is listed as 6% droop for 50 Hz and isochronous for 60 Hz; no speed control accuracy percentage is stated."
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        103
+      ],
+      "product_value": 30.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "missing",
+      "reason": "No low level warning alarm setpoint of 50% is stated; the default low fuel warning threshold is 30%."
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Day tank construction is not stated in the product facts."
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No day tank leak detection alarm is stated."
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        17,
+        19
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "AH",
+      "judgement": "complies",
+      "reason": "Battery is a 12 Volt battery with 65 AH capacity; lead acid type is not explicitly printed, so this is only partially supported."
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [
+        46,
+        18
+      ],
+      "product_value": 37.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Amp",
+      "judgement": "complies",
+      "reason": "Battery charger is offered as an option only; output current is not stated, so the 1/20 of 65 AH (3.25 A) requirement cannot be verified from the facts."
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Insulation system is Class H."
+    }
+  ]
+}

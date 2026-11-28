@@ -1,0 +1,262 @@
+{
+  "matches": [
+    {
+      "req_id": "R226",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No gland plate thickness is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R227",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No nameplate material is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R228",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No space heater or thermostat information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R229",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No incoming isolating MCB configuration for AC supply is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R230",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No incoming isolating MCB configuration for DC supply is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R231",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No auxiliary bus voltage is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R232",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control DC supply voltage is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R233",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Up to 600VAC, Up to 250VDC maximum",
+      "product_unit": null,
+      "reason": "Product voltage is up to 600VAC and 250VDC; no 12 kV circuit breaker rating is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R234",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No circuit breaker number of poles is stated; facts only say UL489 or UL1066 listed breakers are used.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R235",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No circuit breaker trip/close coil auxiliary voltage is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R236",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spring charging motor voltage is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R237",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No impulse type test is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R238",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No auxiliary AC load phase balance is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R239",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Tap voltage variation is a transformer parameter not addressed by the switchboard product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R240",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "First oil fill is a transformer parameter not addressed by the switchboard product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R241",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Oil preservation method is a transformer parameter not addressed by the switchboard product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R242",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bushing type is a transformer parameter not addressed by the switchboard product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R243",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Off-circuit tap changer is a transformer parameter not addressed by the switchboard product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R244",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No marshalling box enclosure rating is stated; product enclosures are listed as Type 1 or 3R.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R245",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No terminal block specification is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R246",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No minimum control wire size is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R247",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare terminal percentage is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R248",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No neutral CT type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R249",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ANSI 61",
+      "product_unit": null,
+      "reason": "Product standard paint is ANSI 61, not battle ship gray (IS shade 632) synthetic enamel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R250",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No number of paint coats is stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

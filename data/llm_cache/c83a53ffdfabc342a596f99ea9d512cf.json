@@ -1,0 +1,293 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "emissions rating",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "EPA Tier 3 emissions",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "maximum ambient temperature",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "provides reliable running at up to 50 \u00b0C (122 \u00b0F) ambient temperature.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "enclosure wind load rating",
+      "value": 180.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mph",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "designed to withstand 180 MPH wind loads in accordance with ASCE7-10.",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "governor regulation class",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528 Part 1 Class G3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Governor regulation class ISO 8528 Part 1 Class G3",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "voltage regulation",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Voltage regulation, no load to full load \u00b1 1.0%",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "random voltage variation",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Random voltage variation \u00b1 1.0%",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "frequency regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Isochronous",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Frequency regulation Isochronous",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "random frequency variation",
+      "value": 0.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Random frequency variation \u00b1 0.50%",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "radio frequency emissions compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "FCC code title 47 part 15 class A and B",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Radio frequency emissions compliance FCC code title 47 part 15 class A and B",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "engine bore",
+      "value": 107.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Bore 107 mm (4.21 in)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "engine stroke",
+      "value": 124.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Stroke 124 mm (4.88 in)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "engine displacement",
+      "value": 4.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "L",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Displacement 4.5 liters (272 in3)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "battery capacity",
+      "value": 850.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Battery capacity 850 amps per battery at ambient temperature of 0 \u00b0C (32 \u00b0F)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "battery charging alternator rating",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Battery charging alternator 100 amps",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "starting voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "2x12 volt in parallel, negative ground",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Starting voltage 2x12 volt in parallel, negative ground",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "rated speed",
+      "value": 1800.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "rpm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Rated speed 1800 rpm",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "insulation system class",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H per NEMA MG1-1.65",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Insulation system Class H per NEMA MG1-1.65",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "standard temperature rise",
+      "value": 120.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Standard temperature rise 120 \u00baC (248 \u00b0F) standby",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "telephone influence factor",
+      "value": null,
+      "value_max": 50.0,
+      "value_text": null,
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Telephone influence factor (TIF) < 50 per NEMA MG1-22.43",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "telephone harmonic factor",
+      "value": null,
+      "value_max": 3.0,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Telephone harmonic factor (THF) <3%",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "available 1-phase voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "120/240",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "\u2022 120/240",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "available 3-phase voltages",
+      "value": null,
+      "value_max": null,
+      "value_text": "120/208 | 120/240 | 277/480 | 347/600 | 127/220",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "\u2022 120/208 \u2022 120/240 \u2022 277/480 \u2022 347/600 \u2022 127/220",
+        "verified": true
+      }
+    }
+  ]
+}

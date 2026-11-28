@@ -1,0 +1,38 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "other",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "classification society additional requirements",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "additional requirements of the classification society shall be observed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 53,
+        "quote": "the additional requirements of the classification society shall be observed",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "regulatory authority additional requirements",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "special requirements from regulations of any other authority shall be met",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 53,
+        "quote": "If special requirements from regulations of any other authority (e.g. Inspecting and/or legislative authorities) have to be met",
+        "verified": false
+      }
+    }
+  ]
+}

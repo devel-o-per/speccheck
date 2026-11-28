@@ -1,0 +1,267 @@
+{
+  "matches": [
+    {
+      "req_id": "R126",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses drawout air circuit breaker cubicles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses engraved name plates or feeder labels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses rubber matting thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses rubber matting width.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses rubber mat dielectric withstand voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses rubber mat leakage current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [
+        4,
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA 1 and NEMA 3R enclosures",
+      "product_unit": null,
+      "reason": "Product facts give enclosure types Type 1 and 3R and NEMA 1/3R standards, not the ISI IP 54 standard required.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R133",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses feeder pillar mounting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [
+        2,
+        3
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kA",
+      "reason": "Product lists 200 kA at 480V and 100 kA at 600V short-circuit ratings but no fuse rupturing capacity in MVA.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Up to 600VAC, Up to 250VDC maximum",
+      "product_unit": null,
+      "reason": "Product voltage rating is up to 600VAC, which does not state a 440 volt rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the number of phases.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the number of wires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses sheet steel cubicle thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R139",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses hinged door thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses door gaskets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses number of lifting hooks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses slanted top construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses the rust proofing process.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "silver-plated copper bus, or tin-plated aluminum bus",
+      "product_unit": null,
+      "reason": "Product lists silver-plated copper or tin-plated aluminum bus; electrical grade copper is only partly matched by the copper option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R145",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the bus bar insulation type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [
+        9,
+        10
+      ],
+      "product_value": 1000.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "A per sq in",
+      "reason": "Product gives a fully rated copper density of 1000 A per sq in, which is not expressed in amps per square mm, so the limit cannot be verified.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R147",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses fuse base contact material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R148",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses spacing between fuse bases.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses fuse carrier material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R150",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses fuse carriers being fitted as standard.",
+      "judgement": "missing"
+    }
+  ]
+}

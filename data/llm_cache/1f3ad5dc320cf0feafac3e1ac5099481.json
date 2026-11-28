@@ -1,0 +1,306 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "bay-o-net fusing height addition",
+      "value": 9.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "inches",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "Add 9.00 inches (228.6 mm) to the height when using bayonet fusing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "isolation link requirement",
+      "value": null,
+      "value_max": null,
+      "value_text": "Isolation link is not required if the Bay-O-Net fuse is used in series with a backup energy limiting fuse",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 17,
+        "quote": "Isolation link is not required if the Bay-O-Net fuse is used in series with a backup",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "BOL-T loadbreak reducing tap plug rating",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": "200 A, three-phase loadbreak and three-phase fault close rated",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 16,
+        "quote": "Loadbreak reducing tap pug (BLRTP) is 200 A, three-phase loadbreak and three-phase fault close rated.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dead-break connector rating",
+      "value": 600.0,
+      "value_max": null,
+      "value_text": "600 A, 15/25 kV Class BOL-T Dead-Break Connector",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 16,
+        "quote": "Figure 17.0-7. 600 A, 15/25 kV Class BOL-T Dead-Break Connector",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "semi-conductive shield standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEEE Std 592-2007",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 16,
+        "quote": "meets the requirements of IEEE (243.8) Std 592-2007 standard.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cable adapter insulation diameter range",
+      "value": null,
+      "value_max": null,
+      "value_text": "0.640 to 1965 inches (16.3 to 49.9 mm)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 16,
+        "quote": "sized to fit cable insulation diameters from 0.640 to 1965 inches (16.3 to 49.9 mm)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional capacitive test point",
+      "value": null,
+      "value_max": null,
+      "value_text": "Optional capacitive test point on molded T-body with snap-on cap",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 16,
+        "quote": "Optional capacitive test point on molded T-body with snap-on cap provides a shielded",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "EPDM insulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "high quality peroxide-cured EPDM insulation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 16,
+        "quote": "High quality peroxide-curred EPDM insulation is mixed and formulated in-house",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "hex head connection tightening size",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": "One-inch hex head",
+      "unit": "in",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 16,
+        "quote": "One-inch hex head is used to tighten the connection.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "45 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "98.92%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "45 50 68 39 42 26 68 20 115 2150 98.92%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "75 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.03%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "75 50 68 39 42 26 68 20 125 2350 99.03%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "112.5 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.11%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "112.5 50 68 39 42 26 68 20 135 2600 99.11%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.16%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "150 50 68 49 42 26 68 20 150 2900 99.16%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "225 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.23%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "225 50 72 53 42 30 72 20 170 3400 99.23%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "300 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.27%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "300 50 72 55 42 30 72 20 190 3950 99.27%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "500 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.35%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "500 50 72 61 42 30 72 20 240 5300 99.35%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "750 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.40%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "750 64 72 63 42 30 72 20 300 7150 99.40%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "1000 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.43%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "1000 64 72 64 42 30 72 20 350 8950 99.43%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "1500 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.48%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "1500 73 89 71 42 30 72 24 400 11,450 99.48%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "2000 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.51%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "2000 73 101 75 42 30 72 24 525 13,800 99.51%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "2500 kVA DOE 2016 efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "99.53%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "2500 73 101 99 42 30 72 24 600 16,750 99.53%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "45 kVA approximate weight",
+      "value": 2150.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "lb",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "45 50 68 39 42 26 68 20 115 2150 98.92%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "2500 kVA approximate weight",
+      "value": 16750.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "lb",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 18,
+        "quote": "2500 73 101 99 42 30 72 24 600 16,750 99.53%",
+        "verified": false
+      }
+    }
+  ]
+}

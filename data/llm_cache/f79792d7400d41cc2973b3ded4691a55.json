@@ -1,0 +1,202 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "optional externally operable visible break load-break switch",
+      "value": null,
+      "value_max": null,
+      "value_text": "external visible load-break option",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 11,
+        "quote": "With the external visible load-break option from Eaton, operators can more easily and safely verify an electrical disconnection",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional on/off/ground feature",
+      "value": null,
+      "value_max": null,
+      "value_text": "on/off/ground feature",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 11,
+        "quote": "The optional on/off/ ground feature also allows the end user to internally ground the transformer windings to the tank",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "visible load-break assembly includes large viewing window",
+      "value": null,
+      "value_max": null,
+      "value_text": "Large viewing window for quick verification of circuit isolation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 11,
+        "quote": "Large viewing window for quick verification of circuit isolation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "visible load-break assembly includes rotary handle",
+      "value": null,
+      "value_max": null,
+      "value_text": "Rotary handle for operating the isolating contacts",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 11,
+        "quote": "Rotary handle for operating the isolating contacts",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "visible load-break assembly includes gauges mounted on box with padlockable cover",
+      "value": null,
+      "value_max": null,
+      "value_text": "Gauges mounted on box, shielded with padlockable cover, for easy access",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 11,
+        "quote": "Gauges mounted on box, shielded with padlockable cover, for easy access",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional gauges, pressure relief device and drain valve and sampler located external to low voltage termination compartment",
+      "value": null,
+      "value_max": null,
+      "value_text": "Eaton also offers options for simply locating gauges, pressure relief device and drain valve and sampler external to the low voltage termination compartment",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 11,
+        "quote": "Eaton also offers options for simply locating gauges, pressure relief device and drain valve and sampler external",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "insulation system",
+      "value": null,
+      "value_max": null,
+      "value_text": "thermally upgraded kraft paper, biodegradable Envirotemp FR3 dielectric fluid, and an optimized core and coil design",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 12,
+        "quote": "advanced high-temperature insulation system comprised of thermally upgraded kraft paper, biodegradable Envirotemp\u2122 FR3\u2122 dielectric fluid",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional 65/75 \u00baC AWR slash rating overload capacity",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": "12% beyond full rated base load",
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 12,
+        "quote": "operate PEAK three-phase transformers 12% beyond full rated base load with a 65/75 \u00baC AWR slash-rating",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional 55/75 \u00baC AWR slash rating overload capacity",
+      "value": 22.0,
+      "value_max": null,
+      "value_text": "22% beyond full-rated base load",
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 12,
+        "quote": "Customers are able to operate PEAK three-phase transformers 22% beyond full-rated base load with a 55/75 \u00baC AWR slash rating",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dielectric fluid",
+      "value": null,
+      "value_max": null,
+      "value_text": "soybean oil-based fluid recognized by UL and FM Global as a less flammable fluid",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 12,
+        "quote": "Filled with a soybean oil-based dielectric fluid\u2013recognized by UL and FM Global as a less flammable fluid",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "transformer standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEEE Std C57.154-2012",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 12,
+        "quote": "The IEEE Std C57.154-2012 standard, covering the design, testing, and applications of transformers operating at elevated temperatures",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three-phase pad-mounted transformer kVA range",
+      "value": null,
+      "value_max": null,
+      "value_text": "45\u201312,000 kVA",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 12,
+        "quote": "45\u201312,000 kVA three-phase pad-mount transformers",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "single-phase pad-mounted transformer kVA range",
+      "value": null,
+      "value_max": null,
+      "value_text": "5\u2013167 kVA",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 12,
+        "quote": "5\u2013167 kVA single-phase pad-mount transformers",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "three-phase substation transformer kVA range",
+      "value": null,
+      "value_max": null,
+      "value_text": "300\u201312,000 kVA",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 12,
+        "quote": "300\u201312,000 kVA three-phase substation transformers",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "single-phase substation transformer kVA range",
+      "value": null,
+      "value_max": null,
+      "value_text": "500\u20136667 kVA",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_transformer_eaton_padmount.pdf",
+        "page": 12,
+        "quote": "500\u20136667 kVA single-phase substation transformers",
+        "verified": false
+      }
+    }
+  ]
+}

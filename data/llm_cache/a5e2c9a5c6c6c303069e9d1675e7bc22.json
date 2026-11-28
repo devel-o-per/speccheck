@@ -1,0 +1,274 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Brushless, single bearing, revolving field",
+      "product_unit": null,
+      "judgement": "deviates",
+      "reason": "Product alternator is brushless, single bearing, revolving field, but no 4-pole or permanent magnet design is stated."
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Number of poles is not stated in the product data."
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "designed to comply with ISO 8528 regulation",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product states it is designed to comply with ISO 8528, not NEMA MG 1."
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No non-linear load capability percentage is stated; only waveform distortion limits are given."
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Alternator efficiency is not stated in the product data."
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Instantaneous voltage dip at full load is not stated."
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        29
+      ],
+      "product_value": 163.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00baC",
+      "judgement": "complies",
+      "reason": "Standby temperature rise is 163 \u00baC, which exceeds the 130 degree limit."
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Stator and rotor impregnation method is not stated; only Class H insulation is given."
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Oil cooler type is not stated in the product data."
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "turbocharged after-cooled",
+      "product_unit": null,
+      "judgement": "deviates",
+      "reason": "Engine is turbocharged after-cooled, not naturally aspirated."
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Engine-mounted instruments are not listed in the product data."
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Auxiliary contacts are not stated in the product data."
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Silencer type is not stated in the product data."
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Drive coupling is described as flexible disc coupling on the alternator, not a semiflexible driving flange; no match stated."
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct drive centrifugal fan",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Alternator uses a direct drive centrifugal fan for cooling, which is a blower-based self-ventilating arrangement."
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Generator-mounted main circuit breaker type is not stated; only a 4-pole circuit breaker option is listed."
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Voltage regulator type (SCR) is not stated."
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        7
+      ],
+      "product_value": 0.63,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Voltage regulation no load to full load is \u00b10.63%, which is within the 2% limit."
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Random voltage variation is \u00b10.50%, within the 0.5% limit."
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "kVA load sharing unbalance is not stated in the product data."
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Voltage level control range is not stated in the product data."
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Volts per hertz regulator type is not stated."
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Sound attenuating enclosure type (Level 2, NEMA 3R) is not stated."
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        89
+      ],
+      "product_value": 0.0,
+      "product_value_max": 3600.0,
+      "product_value_text": null,
+      "product_unit": "sec",
+      "judgement": "complies",
+      "reason": "Engine cooldown time delay is adjustable from 0-3600 seconds, which is 0-60 minutes, so 0-15 minutes falls within range; the product range covers the requirement."
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Low engine water temperature alarm threshold is not stated."
+    }
+  ]
+}

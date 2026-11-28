@@ -1,0 +1,258 @@
+{
+  "matches": [
+    {
+      "req_id": "R126",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses air circuit breakers or drawout cubicles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses name plates or labels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses rubber matting thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses rubber matting width.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses rubber mat dielectric withstand voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses rubber mat leakage current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give enclosure protection only as IP00 or IP20 options; no ISI IP 54 feeder pillar standard is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R133",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses feeder pillar mounting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses fuse rupturing capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [
+        25
+      ],
+      "product_value": 0.4,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Product rated secondary voltage is 0.4 kV (400 V), not 440 V as required; the product is a transformer and no 440 V rating is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [
+        66
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3/-",
+      "product_unit": null,
+      "reason": "Product facts state 3/- phase notation only in a vector-group context; no explicit phase count is stated, so unclear.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses the number of wires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses sheet steel cubicle thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R139",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses hinged door thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses door gaskets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses lifting hooks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses top construction of an enclosure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses rust proofing process; only the coating F11 (Two component coating, RAL 7016) is stated, which does not describe the process.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states bus bar material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R145",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states bus bar insulation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states bus bar current density.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R147",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses fuse base contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R148",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses spacing between fuse bases.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses fuse carrier material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R150",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses fuse carriers.",
+      "judgement": "missing"
+    }
+  ]
+}

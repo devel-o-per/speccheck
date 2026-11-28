@@ -1,0 +1,514 @@
+{
+  "manufacturer": "Cummins Power Generation",
+  "model_number": "C60D6C",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "control system",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand 2.3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Control system PowerCommand 2.3",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "network interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "PCCNet RS485 (standard)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "PCCNet RS485 - Network interface (standard) to devices such as remote annunciator for NFPA 110 applications.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control boards",
+      "value": null,
+      "value_max": null,
+      "value_text": "potted for environmental protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Control boards - Potted for environmental protection.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ambient operating temperature range",
+      "value": null,
+      "value_max": null,
+      "value_text": "-40\u00b0C to +70\u00b0C",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Suitable for operation in ambienet temperatures from -40\u00b0C to +70\u00b0C and altitudes to 13,000 feet (5,000 meters).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum altitude",
+      "value": null,
+      "value_max": null,
+      "value_text": "13,000 feet (5,000 meters)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "altitudes to 13,000 feet (5,000 meters)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AC protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "AmpSentry protective relay; over current warning and shutdown; over and under voltage shutdown; over and under frequency shutdown; over excitation (loss of sensing) fault; field overload; overload warning; reverse kW shutdown; reverse VAR shutdown; short circuit protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "AC Protection \u2022 AmpSentry protective relay",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "overspeed shutdown; low oil pressure warning and shutdown; high coolant temperature warning and shutdown; low coolant level warning or shutdown; low coolant temperature warning; high, low and weak battery voltage warning; fail to start (overcrank) shutdown; fail to crank shutdown; redundant start disconnect; cranking lockout; sensor failure indication; low fuel level warning or shutdown; emergency stop; fuel-in-rupture-basin warning or shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Engine protection \u2022 Overspeed shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "operator display",
+      "value": null,
+      "value_max": null,
+      "value_text": "320 x 240 pixels graphic LED backlight LCD with push button access; English, Spanish, or French",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "320 x 240 Pixels graphic LED backlight LCD with push button access",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "operator panel ambient operating temperature range",
+      "value": null,
+      "value_max": null,
+      "value_text": "-20\u00b0C to +70\u00b0C",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Suitable for operation in ambient temperatures from -20\u00b0C to +70\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "integrated digital electronic voltage regulator; 3-phase line-to-line sensing; configurable torque matching; fault current regulation under single or three phase fault conditions",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Integrated digital electronic voltage regulator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control functions",
+      "value": null,
+      "value_max": null,
+      "value_text": "time delay start and cooldown; cycle cranking; PCCNet interface; (2) configurable inputs; (2) configurable outputs; remote emergency stop; automatic transfer switch (ATS) control; generator set exercise, field adjustable",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Time delay start and cooldown \u2022 Cycle cranking",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional auxiliary output relays",
+      "value": null,
+      "value_max": null,
+      "value_text": "(2)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Auxiliary output relays (2)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional remote annunciator",
+      "value": null,
+      "value_max": null,
+      "value_text": "with (3) configurable inputs and (4) configurable outputs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Remote annunciator with (3) configurable inputs and (4) configurable outputs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional PMG alternator excitation",
+      "value": null,
+      "value_max": null,
+      "value_text": "PMG alternator excitation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "PMG alternator excitation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional PowerCommand 500/550 remote monitoring (accessory)",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand 500/550 for remote monitoring and alarm notification",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "PowerCommand 500/550 for remote monitoring and alarm notification (accessory)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional auxiliary configurable signal inputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "8",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Auxiliary, configurable signal inputs (8) and configurable relay outputs (8)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional configurable relay outputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "8",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Auxiliary, configurable signal inputs (8) and configurable relay outputs (8)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional AC output analog meters (bargraph)",
+      "value": null,
+      "value_max": null,
+      "value_text": "color-coded graphical display of 3-phase AC voltage, 3-phase current, frequency, kVA",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "AC output analog meters (bargraph)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional remote operator panel",
+      "value": null,
+      "value_max": null,
+      "value_text": "remote operator panel",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 3,
+        "quote": "Remote operator panel",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "open set dimension A",
+      "value": null,
+      "value_max": null,
+      "value_text": "2482 (98)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 965 (38) 1321 (52) 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "open set dimension B",
+      "value": null,
+      "value_max": null,
+      "value_text": "965 (38)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 965 (38) 1321 (52) 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "open set dimension C",
+      "value": null,
+      "value_max": null,
+      "value_text": "1321 (52)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 965 (38) 1321 (52) 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "open set weight wet",
+      "value": null,
+      "value_max": null,
+      "value_text": "1006 (2217)",
+      "unit": "kg (lbs)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 965 (38) 1321 (52) 1006 (2217)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "weather protective enclosure dimension A",
+      "value": null,
+      "value_max": null,
+      "value_text": "2482 (98)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 1016 (40) 1473 (58) 1087 (2396)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "weather protective enclosure dimension B",
+      "value": null,
+      "value_max": null,
+      "value_text": "1016 (40)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 1016 (40) 1473 (58) 1087 (2396)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "weather protective enclosure dimension C",
+      "value": null,
+      "value_max": null,
+      "value_text": "1473 (58)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 1016 (40) 1473 (58) 1087 (2396)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "weather protective enclosure weight wet",
+      "value": null,
+      "value_max": null,
+      "value_text": "1087 (2396)",
+      "unit": "kg (lbs)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 2482 (98) 1016 (40) 1473 (58) 1087 (2396)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sound attenuated enclosure level 1 dimension A",
+      "value": null,
+      "value_max": null,
+      "value_text": "3016 (119)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 3016 (119) 1016 (40) 1473 (58) 1137 (2507)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sound attenuated enclosure level 1 weight wet",
+      "value": null,
+      "value_max": null,
+      "value_text": "1137 (2507)",
+      "unit": "kg (lbs)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 3016 (119) 1016 (40) 1473 (58) 1137 (2507)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sound attenuated enclosure level 2 dimension A",
+      "value": null,
+      "value_max": null,
+      "value_text": "3456 (136)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 3456 (136) 1016 (40) 1473 (58) 1144 (2522)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sound attenuated enclosure level 2 weight wet",
+      "value": null,
+      "value_max": null,
+      "value_text": "1144 (2522)",
+      "unit": "kg (lbs)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "C60D6C 3456 (136) 1016 (40) 1473 (58) 1144 (2522)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emergency standby power definition",
+      "value": null,
+      "value_max": null,
+      "value_text": "applicable for supplying power to varying electrical load for the duration of power interruption of a reliable utility source; in accordance with ISO 8528",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "Emergency standby power (ESP): Applicable for supplying power to varying electrical load for the duration of power interruption of a reliable utility source.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime power definition",
+      "value": null,
+      "value_max": null,
+      "value_text": "ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 4,
+        "quote": "Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "certified to International Building Code",
+      "value": null,
+      "value_max": null,
+      "value_text": "IBC 2012",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "The generator set is certified to International Building Code (IBC) 2012.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prototype test support (PTS) program",
+      "value": null,
+      "value_max": null,
+      "value_text": "meets prototype test requirements of NFPA 110 for Level 1 systems",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "meet the prototype test requirements of NFPA 110 for Level 1 systems.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional UL 2200 listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stationary Engine Generator Assemblies",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "The generator set is available Listed to UL 2200, Stationary Engine Generator Assemblies.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "CSA certification (low voltage models)",
+      "value": null,
+      "value_max": null,
+      "value_text": "product class 4215-01",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "All low voltage models are CSA certified to product class 4215-01.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine emissions certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "U.S. EPA SI Stationary Emission Regulation 40 CFR, Part 60",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "Engine certified to U.S. EPA SI Stationary Emission Regulation 40 CFR, Part 60.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "design facility certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 9001",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 5,
+        "quote": "This generator set is designed in facilities certified to ISO 9001",
+        "verified": false
+      }
+    }
+  ]
+}

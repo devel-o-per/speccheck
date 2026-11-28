@@ -1,0 +1,282 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "reason": "Standby rating is 60 kW, which matches the 60 kW requirement exactly.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel type is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel tank capacity is not stated; only optional dual wall sub-base fuel tanks are mentioned without capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        50,
+        84
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Sound Level 1 or Level 2 enclosure (optional); sound attenuated enclosure level 2 dimensions listed",
+      "product_unit": null,
+      "reason": "Product offers an optional Sound Level 2 enclosure and weather protective enclosure, but the product facts do not state a level 2 sound-attenuated weatherproof enclosure as standard; sound level options are only offered as options.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Mounting as a permanent trailer assembly for mobile use is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Output cable type is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "-40\u00b0C to +70\u00b0C",
+      "product_unit": null,
+      "reason": "Product is rated for operation from -40\u00b0C to +70\u00b0C, which does not match the 0-100 \u00b0F range; the spec range is not fully covered by the stated range, and 0-100 \u00b0F corresponds to about -18 to 38 \u00b0C, which is within the stated range, so the product covers it.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        59
+      ],
+      "product_value": 13000.0,
+      "product_value_max": 13000.0,
+      "product_value_text": null,
+      "product_unit": "feet",
+      "reason": "Product is rated for altitudes to 13,000 feet (5,000 meters), which covers 35 feet, but no exact site elevation is stated as a match.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "NEMA 250 enclosure standard is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        90,
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "U.S. EPA SI Stationary Emission Regulation 40 CFR, Part 60; EPA Tier 3",
+      "product_unit": null,
+      "reason": "Product is certified to U.S. EPA SI Stationary Emission Regulation 40 CFR Part 60, but USEPA NSPS Subpart IIII is not stated; EPA Tier 3 emissions are listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        88
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stationary Engine Generator Assemblies (available Listed to UL 2200, optional)",
+      "product_unit": null,
+      "reason": "Product is available listed to UL 2200, Stationary Engine Generator Assemblies, as an option.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins C60D6C",
+      "product_unit": null,
+      "reason": "Submitted manufacturer and model Cummins Power Generation C60D6C is in the accepted list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Emergency standby power (ESP) definition for power interruption of a reliable utility source",
+      "product_unit": null,
+      "reason": "Product is an emergency standby power unit; optional standby power during a utility outage per NFPA 70 Article 702 is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "120/240 | 120/208 | 277/480 | 347/600 | 127/220",
+      "product_unit": null,
+      "reason": "Available voltages include 120/208 but the product lists many options and does not specify 208/120V as a single rated voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Three-phase operation is not explicitly stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Number of wires is not explicitly stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product is rated for 60 Hz operation.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4-cycle",
+      "product_unit": null,
+      "reason": "Product engine is a rugged 4-cycle industrial diesel.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        16
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product frequency regulation is isochronous \u00b10.50%, which is within the 1% limit; governor speed control accuracy is stated as frequency regulation.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Low level warning alarm setpoint is not stated; only a low fuel level warning or shutdown is listed without a setpoint.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dual wall sub-base fuel tanks (optional)",
+      "product_unit": null,
+      "reason": "Product offers dual wall sub-base fuel tanks only as an option; steel construction of a day tank is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Leak detection alarm with contacts is not stated; only fuel-in-rupture-basin warning is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery type is not stated as lead acid; only battery capacity and voltage are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charger output current is not stated; a battery charger is only offered as an option without rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Alternator insulation is Class H per NEMA MG1-1.65, matching the Class H requirement.",
+      "judgement": "complies"
+    }
+  ]
+}

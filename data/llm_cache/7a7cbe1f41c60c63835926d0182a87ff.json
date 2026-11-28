@@ -1,0 +1,454 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "emergency manual trip on breaker",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "emergency manual trip, mechanical ON/OFF, indication, operation counter and mechanism charge/discharge indicator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Each breaker shall be provided with an emergency manual trip, mechanical ON/OFF,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "auxiliary switch contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "6 NO + 6 NC contacts, mounted on the drawout portion",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Auxiliary switch, with 6 NO +6 NC contacts, mounted on the drawout portion of the",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "position/cell switch contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "4 NO + 4 NC contacts, one each for TEST and SERVICE position",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Position/cell switch with 4 NO + 4 NC contacts one each for TEST and SERVICE",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "test-normal-service selector switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "stay put type with pistol grip handle and key interlock",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "One (1) TEST-NORMAL-SERVICE selector switch stay put type with pistol grip handle and",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "trip and close push buttons",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": "heavy duty oil tight",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Two (2) heavy duty oil tight, push buttons for trip & close.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "indicating lights on front of compartments",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "green, red, amber, white",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Three (7) indicating lights on front of compartments:-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "indicating lamp type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "LED",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "Lamps shall be LED type; lamp and lens shall be replaceable from the front.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "current transformer type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "cast resin",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Current transformers shall be cast resin type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "protection CT accuracy class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "5P10",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Class 5P10 for other relaying (protection).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "metering CT accuracy class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "1.0",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Class 1.0 and ISF< 5 for metering.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "current transformer burden",
+      "operator": "==",
+      "value": 15.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "VA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "The burden of CT shall be of 15 VA.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "voltage transformer type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "cast-resin, drawout type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Voltage transformer shall be of cast- resin 50VA burden, drawout type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "voltage transformer burden",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "VA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "Voltage transformer shall be of cast- resin 50VA burden",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "voltage transformer accuracy class",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 78,
+        "quote": "shall have an accuracy class of 1.0 Voltage Transformer mounted on breaker carriage is not acceptable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "relay operating voltage",
+      "operator": "==",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V DC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Relays shall be rated for operation on 24 V DC secondary voltage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "relay secondary current",
+      "operator": "==",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "and 5A secondary current as shown on drawing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "digital meter accuracy class",
+      "operator": "<=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "accuracy class of +/-2%.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "meter type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "digital switchboard type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Indicating instruments of shall be digital switchboard type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "secondary wire insulation",
+      "operator": "==",
+      "value": 650.0,
+      "value_max": null,
+      "value_text": "flexible, 650V grade, PVC insulated switchboard wires with stranded copper conductors",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Wiring shall be done with flexible, 650V grade, PVC insulated switchboard wires",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "control and current circuit wire size",
+      "operator": "==",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sqmm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "stranded copper conductors of 2.5 sqmm for control and current circuits",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "voltage circuit wire size",
+      "operator": "==",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sqmm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "and 1.5sqmm for voltage circuits.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "terminal block grade",
+      "operator": "==",
+      "value": 660.0,
+      "value_max": null,
+      "value_text": "box-clamp type",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Terminal blocks shall be 660V grade box-clamp type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "spare terminals",
+      "operator": ">=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": "of active terminals",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 79,
+        "quote": "Spare terminals equal in number to 20% active terminals shall be furnished.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "power cable insulation",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "XLPE insulated, armoured, overall PVC sheathed with stranded aluminium conductor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "Power cables shall be XLPE insulated, armoured, overall PVC sheathed with stranded",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "gland plate thickness",
+      "operator": ">=",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "The gland plates to be minimum 4 mm thick.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "cable entry",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "bottom",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "Switchgear shall be designed for cable entry from the bottom.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "ground bus rating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "rated to carry maximum fault current, extends full length of the switchgear",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "A ground bus, rated to carry maximum fault current, shall extend full length of the switchgear.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "nameplate material",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "lamicoid, 3mm thick, white letter on black background",
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 80,
+        "quote": "The material shall be lamicoid or approved equal, 3mm thick with white letter on black",
+        "verified": false
+      }
+    }
+  ]
+}

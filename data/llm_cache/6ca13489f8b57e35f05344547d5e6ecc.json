@@ -1,0 +1,438 @@
+{
+  "equipment_type": "switchboard",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "equipment standards compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bureau of Indian Standards Standards and Codes",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "shall comply to the relevant Standards and Codes of the Bureau of Indian Standards",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "spare space provision",
+      "operator": ">=",
+      "value": 25.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "with a provision of 25% spare space",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP 42",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "to provide a degree of protection of IP 42",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "mounting type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "floor mounting",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "dead front, floor mounting type and suitable for indoor mounting",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "enclosure construction",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "metal enclosed, sheet steel cubicle pattern, extensible, dead front",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "metal enclosed, sheet steel cubicle pattern, extensible, dead front",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "installation location",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "indoor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "suitable for indoor mounting",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "sheet steel thickness for enclosure",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "fabricated with CRCA Sheet Steel of thickness not less than",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "sheet steel thickness for doors and covers",
+      "operator": ">=",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "constructed from CRCA sheet steel of thickness not less than 1.6 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "overall height",
+      "operator": "<=",
+      "value": 2300.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "The overall height of the Switch Board shall be limited to 2300 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "minimum blank space between floor and bottom unit",
+      "operator": ">=",
+      "value": 200.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "A minimum of 200 mm blank space between the floor of switch board and bottom most",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "operating handle height",
+      "operator": "range",
+      "value": 300.0,
+      "value_max": 1800.0,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "restricted between 300 mm and 1800 mm from finished floor level",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "base channel size",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "75 mm x 5 mm thick",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "A base channel 75 mm x 5 mm thick shall be provided at the bottom",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "busbar material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "electrolytic copper|electrolytic aluminium",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "The Bus Bar and interconnections shall be of electrolytic Copper/Aluminium",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "maximum current density for copper busbar",
+      "operator": "<=",
+      "value": 1.2,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps per sq. mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "The maximum current density for copper shall be 1.2 amps per sq. mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "maximum current density for aluminium busbar",
+      "operator": "<=",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps per sq. mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "for Aluminium shall be 0.8 amp per Sq. mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "busbar fault withstand",
+      "operator": ">=",
+      "value": 31.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "suitable to withstand the stresses of a 31 MVA fault level",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "busbar fault withstand voltage",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "at 415 volts for 1 second",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "neutral busbar current rating",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "% of phase bus current",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "half rated current for neutral bus bar",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "busbar color coding",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all bus bars colour coded",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "All bus bars shall be colour coded.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "space heaters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "thermostatically controlled space heaters in each panel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "thermostatically controlled space heaters",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "paint shade",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "shade 692 to IS 5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "two coats of paint shade 692 to IS 5 on the outside",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "earth bar material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "G.I",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "A main earth bar of G.I shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "control wire minimum size",
+      "operator": ">=",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sq. mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "The minimum size of copper conductor control wires shall be 1.5 sq. mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "clearance between phases",
+      "operator": ">=",
+      "value": 32.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between phases 32 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "clearance between phases and neutral",
+      "operator": ">=",
+      "value": 26.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between phases and neutral 26 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "clearance between phases and earth",
+      "operator": ">=",
+      "value": 26.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between phases and earth 26 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "Air circuit breaker drawout",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "air circuit breakers in fully drawout cubicles",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Air Circuit Breakers shall be provided in fully drawout cubicles.",
+        "verified": false
+      }
+    }
+  ]
+}

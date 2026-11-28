@@ -1,0 +1,518 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "name plates and labels",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engraved white on black name plates and identification labels of metal indicating feeder number and feeder designation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "Suitable engraved white on black name plates and identification labels of metal for all Switch Boards and Circuits shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rubber matting thickness",
+      "operator": "==",
+      "value": 15.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "A 15 mm thick rubber matting of approved make on a 100 mm high timber platform",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "rubber matting width",
+      "operator": "==",
+      "value": 1000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "The width of the matting shall be 1000 mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "rubber mat dielectric withstand voltage",
+      "operator": "==",
+      "value": 15.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "The rubber mat shall withstand 15 KV for 1 minute",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "rubber mat leakage current",
+      "operator": "<=",
+      "value": 160.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mA/sq. metre",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "leakage current shall not exceed 160 mA/sq. metre.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "feeder pillar enclosure standard",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISI IP 54",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "conforming to ISI IP 54 incorporating phenolic moulded fuse fittings",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "feeder pillar mounting",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "floor mounting type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "The feeder pillar shall be of the floor mounting type, totally enclosed, and weather proof",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "fuse rupturing capacity",
+      "operator": ">=",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "certified rupturing capacity of not less than 35 MVA at 433 volts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "rated voltage",
+      "operator": "==",
+      "value": 440.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "volts",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "The feeder pillar shall be suitable for 440 volts 3 phase 4 wires, 50 cycles AC supply.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "suitable for 440 volts 3 phase 4 wires, 50 cycles AC supply.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "wires",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "suitable for 440 volts 3 phase 4 wires, 50 cycles AC supply.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "frequency",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "440 volts 3 phase 4 wires, 50 cycles AC supply.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "sheet steel cubicle thickness",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "fabricated out of heavy gauge sheet steel of thickness not less than 2 mm thick",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "hinged door thickness",
+      "operator": ">=",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "Hinged doors of not less than 1.6 mm thick should be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "door gaskets",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "dust excluding neoprene gaskets on all doors",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "All doors should be fitted with dust excluding neoprene gaskets.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "lifting hooks",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "Two lifting hooks shall be provided at the top.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "top construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "slanting construction in all directions to prevent collection of water",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "The top of the feeder pillar is of slanting construction in all directions to prevent any collection of water due to rain.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "rust proofing process",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "alkaline degreasing, descaling in dilute sulfuric acid solution and recognized phosphating process",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 53,
+        "quote": "comprising alkaline degreasing, descaling in dilute sulfuric acid solution and recognized phosphating process.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "bus bar material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "electrical grade copper",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "The bus bars should be of electrical grade copper.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "bus bar insulation",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "air insulated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "They should be air insulated with adequate clearances between conductors and between conductors and earth.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "bus bar current density",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps per square mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "The current density for bus bars shall not be more than 1.0 amps per square mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "fuse base contacts material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "copper",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "The fuse base contacts should be of copper comprising one top contact",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "spacing between fuse bases",
+      "operator": ">=",
+      "value": 40.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "The spacing between the respective fuse bases should not be less than 40mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "fuse carrier material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "phenolic moulded",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "The carriers should be phenolic moulded, designed to accommodate HRC fuse-links",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "fuse carriers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fitted as standard to all fuses",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "The fuse carriers should be fitted as standard to all fuses",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "fuse carrier wedge action",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "wedge action device operated externally by insulated thumb screws",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "should incorporate a wedge action device for tightening the fuse-link to the base contact.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "fuse carrier viewing aperture",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "viewing aperture to locate blown fuse",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "A viewing aperture should be provided on the carrier to facilitate location of a \u201eblown\u201f fuse.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "fuse carriers withdrawable",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "easily withdrawable in service",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "The fuse carriers should also be easily withdrawable in service.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "solid links in lieu of fuses",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "carriers fitted with solid links in lieu of fuses when incoming links are called for",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "it should be possible to fit the carriers with solid links in lieu of fuses.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "bus bar supports material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Hylam|Permali|Formica",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "such as Hylam, Permali or Formics.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "bus bar joints",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "clamped type as far as possible",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 54,
+        "quote": "All bus bar joints and tapings should be of the clamped type as far as possible",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "cable trays width",
+      "operator": "==",
+      "value": 600.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 55,
+        "quote": "Standard cable tray width shall be 600 mm.",
+        "verified": false
+      }
+    }
+  ]
+}

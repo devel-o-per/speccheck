@@ -1,0 +1,72 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "C60D6R",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "set weight dry",
+      "value": 1490.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "set weight wet",
+      "value": 2000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "enclosure model dimension a",
+      "value": 2277.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "enclosure model dimension b",
+      "value": 1038.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "enclosure model dimension c",
+      "value": 1937.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 9,
+        "quote": "C60D6R 2277 1038 1937 1490 2000",
+        "verified": true
+      }
+    }
+  ]
+}

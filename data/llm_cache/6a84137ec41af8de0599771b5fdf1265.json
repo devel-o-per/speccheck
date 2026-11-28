@@ -1,0 +1,406 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "location",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "AIIMS Rishikesh",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 64,
+        "quote": "The DG Set will be installed at AIIMS Rishikesh",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "CPWD General Specifications for Electrical Works (Part VII DG Sets\u20132013)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 64,
+        "quote": "The work shall be executed as per CPWD General Specifications for Electrical Works (Part VII DG Sets\u20132013), as per relevant IS",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "fuel and lubricating oil tank capacity running hours",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "manufacturer shall state minimum running hours together with power delivered without replenishment",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 64,
+        "quote": "The manufacturer shall state the minimum running hours together with power delivered",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "frequency regulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "steady-state and transient frequency regulation, if stated by customer as important",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 64,
+        "quote": "The steady-state and transient frequency regulation may be a important requirement",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "voltage regulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "steady-state and transient voltage regulation, if stated by customer as important",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 64,
+        "quote": "If voltage regulation is an important requirement, then it shall be clearly stated by the customer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "engine cylinders",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "No. of cylinders",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "3. No. of cylinders",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "engine rated speed",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Rated R.P.M.",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "4. Rated R.P.M.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "emissions compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Whether meets CPCB norms for Emission",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Whether meets CPCB norms for Emission",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "alternator full load output",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Full Load output in KVA",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Full Load output in KVA",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "alternator full load output at 0.8 power factor",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Full Load output in KW at 0.8 PF",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Full Load output in KW at 0.8 PF",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "alternator design overload capacity at max ambient",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Designed over load capacity at max. ambient temp.",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Designed over load capacity at max. ambient temp.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "alternator efficiency at full load",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Efficiency at full load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Efficiency at full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "rotor insulation class",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class of Insulation of rotor",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Class of Insulation of rotor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "stator insulation class",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class of Insulation stator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Class of Insulation stator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "alternator enclosure details",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Enclosure Details",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Enclosure Details",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "noise level at one metre with acoustic enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Noise Level of DG Set at one Metre with Acoustic Enclosure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Noise Level of DG Set at one Metre with",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "overall dimensions",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Overall Length of DG set L x W x H",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Overall Length of DG set L x W x H",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "overall weight",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Overall Weight of DG set",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Overall Weight of DG set",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "fuel consumption at full load",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuel Consumption at full load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Fuel Consumption at full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "specific fuel oil consumption",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Specific Fuel oil consumption (gm/BHP/hr.)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "Specific Fuel oil consumption (gm/BHP/hr.)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "engine brake horsepower",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "BHP",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "7. BHP",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "engine starting method",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Method of Starting",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "5. Method of Starting",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "engine aspiration method",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Aspiration Method",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 66,
+        "quote": "6. Aspiration Method",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "acoustic enclosure acoustic lining material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Details of Acoustic lining Material & Make",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Details of Acoustic lining Material & Make",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "AMF panel type",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Floor|Wall mounted",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 67,
+        "quote": "Type (Floor/Wall mounted)",
+        "verified": false
+      }
+    }
+  ]
+}

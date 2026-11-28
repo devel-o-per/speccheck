@@ -1,0 +1,644 @@
+{
+  "manufacturer": "Cummins Power Generation",
+  "model_number": null,
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "standby rating 60 hz",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C50D6C 50 63 45 56 NAD-6212-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 hz",
+      "value": 63.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C50D6C 50 63 45 56 NAD-6212-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 hz",
+      "value": 45.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C50D6C 50 63 45 56 NAD-6212-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 hz",
+      "value": 56.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C50D6C 50 63 45 56 NAD-6212-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 hz",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 hz",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 hz",
+      "value": 54.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 hz",
+      "value": 68.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 hz",
+      "value": 80.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C80D6C 80 100 72 90 NAD-6214-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 hz",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C80D6C 80 100 72 90 NAD-6214-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 hz",
+      "value": 72.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C80D6C 80 100 72 90 NAD-6214-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 hz",
+      "value": 90.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C80D6C 80 100 72 90 NAD-6214-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 hz",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C100D6C 100 125 90 113 NAD-6215-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 hz",
+      "value": 125.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C100D6C 100 125 90 113 NAD-6215-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 hz",
+      "value": 90.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C100D6C 100 125 90 113 NAD-6215-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 hz",
+      "value": 113.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C100D6C 100 125 90 113 NAD-6215-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 hz",
+      "value": 125.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C125D6C 125 156 112.5 141 NAD-6216-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 hz",
+      "value": 156.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C125D6C 125 156 112.5 141 NAD-6216-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 hz",
+      "value": 112.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C125D6C 125 156 112.5 141 NAD-6216-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 hz",
+      "value": 141.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C125D6C 125 156 112.5 141 NAD-6216-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "governor regulation class",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528 Part 1 Class G3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Governor regulation class ISO 8528 Part 1 Class G3",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage regulation, no load to full load",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 1.0%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Voltage regulation, no load to full load \u00b1 1.0%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "random voltage variation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 1.0%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Random voltage variation \u00b1 1.0%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "frequency regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Isochronous",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Frequency regulation Isochronous",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "random frequency variation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 0.50%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Random frequency variation \u00b1 0.50%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "radio frequency emissions compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "FCC code title 47 part 15 class A and B",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Radio frequency emissions compliance FCC code title 47 part 15 class A and B",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine design",
+      "value": null,
+      "value_max": null,
+      "value_text": "Turbocharged and charge air cooled",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Design Turbocharged and charge air cooled",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bore",
+      "value": 107.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Bore 107 mm (4.21 in)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "stroke",
+      "value": 124.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Stroke 124 mm (4.88 in)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "displacement",
+      "value": 4.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "liters",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Displacement 4.5 liters (272 in3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cylinder block",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cast iron, in-line 4 cylinder",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Cylinder block Cast iron, in-line 4 cylinder",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery capacity",
+      "value": 850.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Battery capacity 850 amps per battery at ambient temperature of 0 \u00b0C (32 \u00b0F)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charging alternator",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Battery charging alternator 100 amps",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "starting voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "2x12 volt in parallel, negative ground",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Starting voltage 2x12 volt in parallel, negative ground",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "lube oil filter type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Spin-on with relief valve",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Lube oil filter type(s) Spin-on with relief valve",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard cooling system",
+      "value": null,
+      "value_max": null,
+      "value_text": "High ambient radiator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Standard cooling system High ambient radiator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "rated speed",
+      "value": 1800.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "rpm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Rated speed 1800 rpm",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator design",
+      "value": null,
+      "value_max": null,
+      "value_text": "Brushless, 4 pole, drip proof, revolving field",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Design Brushless, 4 pole, drip proof, revolving field",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "stator",
+      "value": null,
+      "value_max": null,
+      "value_text": "2/3 pitch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Stator 2/3 pitch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "rotor",
+      "value": null,
+      "value_max": null,
+      "value_text": "Direct coupled, flexible disc",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Rotor Direct coupled, flexible disc",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "insulation system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H per NEMA MG1-1.65",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Insulation system Class H per NEMA MG1-1.65",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard temperature rise",
+      "value": 120.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00baC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Standard temperature rise 120 \u00baC (248 \u00b0F) standby",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exciter type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Torque match (shunt) with PMG as option",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Exciter type Torque match (shunt) with PMG as option",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator cooling",
+      "value": null,
+      "value_max": null,
+      "value_text": "Direct drive centrifugal blower",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Alternator cooling Direct drive centrifugal blower",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ac waveform total harmonic distortion",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 5% no load to full linear load, < 3% for any single harmonic",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "AC waveform total harmonic distortion < 5% no load to full linear load, < 3% for any single harmonic",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "telephone influence factor (tif)",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 50 per NEMA MG1-22.43",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Telephone influence factor (TIF) < 50 per NEMA MG1-22.43",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "telephone harmonic factor (thf)",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 3%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Telephone harmonic factor (THF) <3%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "available voltages 1-phase",
+      "value": null,
+      "value_max": null,
+      "value_text": "120/240",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "1-phase \u2022 120/240",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "available voltages 3-phase",
+      "value": null,
+      "value_max": null,
+      "value_text": "120/208 | 120/240 | 277/480 | 347/600 | 127/220",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "3-phase \u2022 120/208 \u2022 120/240 \u2022 277/480 \u2022 347/600 \u2022 127/220",
+        "verified": false
+      }
+    }
+  ]
+}

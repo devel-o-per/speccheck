@@ -1,0 +1,86 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "other",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "installation configuration",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fixed|Transportable|Mobile",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 58,
+        "quote": "This configuration includes all generating sets which are permanently installed.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "standard reference conditions for rated power of a.c. generator, cooling air temperature",
+      "operator": "<=",
+      "value": 40.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "cooling air temperature : below 313 K (40\u00baC)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "standard reference conditions for rated power of a.c. generator, altitude",
+      "operator": "<=",
+      "value": 1000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "m",
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "altitude: up to 1000 m above sea level.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "ambient temperature for switchgear ratings, temporary maximum",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "ambient temperature, temporary maximum 50\u00baC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "relative humidity for switchgear ratings",
+      "operator": "==",
+      "value": 95.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "relative humidity: 95% at 50\u00baC",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "matches": [
+    {
+      "req_id": "R201",
+      "fact_ids": [
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1 | BS 5000 | IS 1460 | ISO 8528",
+      "product_unit": null,
+      "reason": "Product lists conformance to IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528; neither IS 4722 nor BS 2613 is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R202",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "ltrs",
+      "reason": "Product fuel tank capacity is 990 ltrs, meeting the 990 Ltrs minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R203",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Chimney height is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R204",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Exhaust pipe standard IS 3589 B class is not stated; only exhaust flexible connections are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Silencer suitably optimized to reduce noise",
+      "product_unit": null,
+      "reason": "Product includes a silencer suitably optimized to reduce noise.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R206",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Busduct enclosure protection is not addressed by the generator product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R207",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Busduct insulation class is not addressed by the generator product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R208",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Busduct rated current is not addressed by the generator product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R209",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Busduct busbar material is not addressed by the generator product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R210",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Busduct system phases and wires are not addressed; generator is 3 phase but that is not a busduct spec.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R211",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Busduct number of poles is not addressed by the generator product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R212",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Busduct enclosure material thickness is not addressed by the generator product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R213",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Busduct earth housing is not addressed by the generator product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R214",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Load trial duration of 12 hours is not stated in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

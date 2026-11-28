@@ -1,0 +1,119 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention gallons of oil or nameplate weight with oil; only total weight of 9100 lbs is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No guarantee period after energization is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is three-phase, which is one of the acceptable phase counts.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 750.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "KVA",
+      "reason": "Product capacity is 750 KVA, not the required 37.5 kVA.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        4,
+        6
+      ],
+      "product_value": 12470.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Primary voltage is 12470 V Delta, not 12470GrdY/7200 V.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V",
+      "product_unit": "V",
+      "reason": "Secondary voltage is 480Y/277 V, not 240/120 V.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled; the cooling class (ONAN etc.) is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 65.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Product temperature rise is 65 \u00b0C, which matches the allowed value 65.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled, which corresponds to MIN_OIL; the fluid type is stated only as mineral oil.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No-load loss value is not stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

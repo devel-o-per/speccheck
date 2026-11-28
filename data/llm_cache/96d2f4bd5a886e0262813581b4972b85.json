@@ -1,0 +1,292 @@
+{
+  "matches": [
+    {
+      "req_id": "R126",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states compliance with CPWD General Specifications for Electrical Works (Part VII DG Sets\u20132013); the product only lists IS/IEC, BS, IS and ISO standards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs. free standing fuel tank",
+      "product_unit": "ltrs",
+      "reason": "Fuel tank capacity is given as 990 ltrs but no minimum running hours at a power output are stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic isochronous governor",
+      "product_unit": null,
+      "reason": "Only an isochronous governor is listed; no steady-state or transient frequency regulation figures are stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [
+        2
+      ],
+      "product_value": 16.0,
+      "product_value_max": null,
+      "product_value_text": "16 cylinder",
+      "product_unit": "cylinders",
+      "reason": "Product is a 16-cylinder engine, matching the cylinder count requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": "rated at 1500 RPM",
+      "product_unit": "RPM",
+      "reason": "Engine is rated at 1500 RPM.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states whether the product meets CPCB emission norms.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [
+        33
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": "Standby Power Rating kVA 2250 2500",
+      "product_unit": "kVA",
+      "reason": "Standby rating is 2250 kVA; the prime rating is not stated, so full load output is matched to the standby value.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R133",
+      "fact_ids": [
+        33,
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2250 kVA at power factor 0.8 (lag)",
+      "product_unit": null,
+      "reason": "Output in kW at 0.8 power factor is not stated; only the kVA rating and the power factor of 0.8 are given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Designed overload capacity at maximum ambient temperature is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator efficiency at full load is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Insulation Class H",
+      "product_unit": null,
+      "reason": "Alternator insulation class is Class H, but the rotor insulation class is not separately stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Alternator enclosure is IP 23 standard.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No noise level at one metre with acoustic enclosure is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R139",
+      "fact_ids": [
+        69,
+        70,
+        71
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "5950 x 2594 x 3304 mm",
+      "product_unit": "mm",
+      "reason": "Genset dimensions are 5950 mm long, 2594 mm wide and 3304 mm high.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [
+        72
+      ],
+      "product_value": 17547.0,
+      "product_value_max": null,
+      "product_value_text": "17547 kg",
+      "product_unit": "kg",
+      "reason": "Genset weight is stated as 17547 kg.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [
+        45
+      ],
+      "product_value": 436.0,
+      "product_value_max": 426.0,
+      "product_value_text": "436/426 ltr/hr",
+      "product_unit": "ltr/hr",
+      "reason": "Fuel consumption at 100% load is 436/426 ltr/hr, and at 75% load 327/316 ltr/hr; the full load figure is the 100% load value.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Specific fuel oil consumption in gm/BHP/hr is not stated; only total fuel consumption in ltr/hr is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "air starter (optional)",
+      "product_unit": null,
+      "reason": "Starting method is not stated as standard; an air starter is listed only as an optional item.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [
+        40
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Turbocharged - LTA Aftercooled",
+      "product_unit": null,
+      "reason": "Engine is turbocharged with LTA aftercooling.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R145",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No acoustic lining material or make is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No AMF panel mounting (floor or wall) is stated; the AMF panel is only listed as an option.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R147",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins",
+      "product_unit": null,
+      "reason": "Engine make is Cummins, which is in the accepted list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R148",
+      "fact_ids": [
+        55
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford-LT",
+      "product_unit": null,
+      "reason": "Alternator make is Stamford-LT, which is in the accepted list (STAMFORD).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [
+        22,
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 / IS 13018; ISO 8528",
+      "product_unit": null,
+      "reason": "Product states conformance to ISO 3046 and IS 13018 and ISO 8528, matching accepted standards.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R150",
+      "fact_ids": [
+        33
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": "Standby Power Rating kVA 2250 2500",
+      "product_unit": "KVA",
+      "reason": "Rated capacity is stated as 2250 kVA standby.",
+      "judgement": "complies"
+    }
+  ]
+}

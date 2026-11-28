@@ -1,0 +1,286 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "reason": "Product standby rating is 60 kW, which meets the 60 kW requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the fuel type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of generator units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a permanent trailer assembly mounting; the product is not described as trailer-mounted.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "dual wall sub-base fuel tanks (optional)",
+      "product_unit": null,
+      "reason": "Product facts mention only optional sub-base fuel tanks, not an included sub-base.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the fuel tank capacity in gallons.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        50,
+        51,
+        84
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Sound Level 2 enclosure (optional)",
+      "product_unit": null,
+      "reason": "Product offers an optional aluminum weather protective enclosure in green, and optional Sound Level 1 or Level 2 enclosures, which are only offered as options; the Level 2 enclosure is listed as an option, not standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the output cabling type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the disconnect method for portable cabling.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        90
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "U.S. EPA SI Stationary Emission Regulation 40 CFR, Part 60",
+      "product_unit": null,
+      "reason": "Engine is certified to U.S. EPA SI Stationary Emission Regulation 40 CFR Part 60, which is partly matching; the Subpart IIII and NSPS wording is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "-40\u00b0C to +70\u00b0C",
+      "product_unit": null,
+      "reason": "Product is rated for ambient operation from -40\u00b0C to +70\u00b0C, which does not state the 0-100 \u00b0F site range as a comparison and is in different units; the range is not confirmed as matching.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "13,000 feet (5,000 meters)",
+      "product_unit": null,
+      "reason": "Product is rated to altitudes up to 13,000 feet; the 35 feet site elevation is within this limit but no exact elevation is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "dual wall sub-base fuel tanks (optional)",
+      "product_unit": null,
+      "reason": "No fact states a fuel storage tank capacity; only optional dual wall sub-base fuel tanks are mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        0,
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "standby rating 60 Hz",
+      "product_unit": null,
+      "reason": "Product rating is standby; the requirement asks for minimum continuous standby, and the facts list standby ratings without a 'minimum continuous' basis.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        88
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stationary Engine Generator Assemblies (optional UL 2200 listing)",
+      "product_unit": null,
+      "reason": "Product is available Listed to UL 2200 as an option only.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "120/208",
+      "product_unit": null,
+      "reason": "Available voltages include 120/208, matching 208/120V, but the facts do not state the rated voltage of this unit.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of phases; only that voltage regulation uses 3-phase sensing and 3-phase AC meters are optional.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of wires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        0,
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "60 Hz",
+      "product_unit": null,
+      "reason": "Product standby and prime ratings are for 60 Hz, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4-cycle",
+      "product_unit": null,
+      "reason": "Product engine is a rugged 4-cycle industrial diesel, matching four-cycle.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        16
+      ],
+      "product_value": 0.5,
+      "product_value_max": 0.5,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product voltage/frequency regulation is isochronous \u00b10.50%, which is within 1% of rated speed.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the oil cooler type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "dual wall sub-base fuel tanks (optional)",
+      "product_unit": null,
+      "reason": "No fact describes a day tank; only optional dual wall sub-base fuel tanks are mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a day tank leak detection alarm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a low level warning alarm setpoint for a day tank.",
+      "judgement": "missing"
+    }
+  ]
+}

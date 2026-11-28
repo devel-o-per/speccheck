@@ -1,0 +1,294 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "tap voltage variation",
+      "operator": "<=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "the voltage does not vary by more than \u00b1 10% of the rated voltage corresponding to the tap",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "operation at rated kVA on any tap",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "transformer capable of operation at rated KVA on any tap",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "The transformer shall be capable of operation at its rated KVA on any tap provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "insulating oil type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "mineral insulating oil (IS 335)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "The transformer shall be filled with mineral insulating oil suitable inhibited to prevent sludging.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "extra first filling of oil",
+      "operator": ">=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "First filling of oil along with 10% excess shall be furnished for the transformer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "oil preservation method",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "conservator tank with silica gel breather and oil seal",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "Oil preservation shall be by mean of conservator tank complete with silica gel breather & oil seal",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "bushing type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "solid porcelain oil communicating type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 86,
+        "quote": "Bushing shall be solid porcelain oil communicating type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "marshalling box enclosure",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IPW55",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "A sheet steel, weather proof, IPW55 marshalling box shall be provided for the transformer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "terminal blocks",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "ELMEX 10mm\u00b2 or approved equal",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Terminal blocks shall be ELMEX 10mm\u00b2 or approved equal.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "minimum control wire size",
+      "operator": ">=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm\u00b2",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "minimum wire size shall be 2.5mm\u00b2 copper",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "spare terminals",
+      "operator": ">=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "10% spare terminals shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "neutral bushing current transformer type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "cast resin",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "The current transformer shall be cast resin type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "external paint finish colour",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "battle ship gray (IS shade # 632) synthetic enamel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "The transformer shall be finished with two coats of battle ship gray (IS shade # 632)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "grounding pad tapped holes",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Grounding pad shall have clean buffed surface with two tapped holes",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "cable end box type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "self supporting, weather proof, air filled",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 87,
+        "quote": "Cable end box shall be self supporting, weather proof, air filled type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "no-load losses penalty rate",
+      "operator": "==",
+      "value": 100000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Rs per KW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "Rs.1,00,000 per KW of No-load losses.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "load losses penalty rate",
+      "operator": "==",
+      "value": 50000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Rs per KW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "Rs. 50,000 per KW of load losses",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "auxiliary losses penalty rate",
+      "operator": "==",
+      "value": 25000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Rs per KW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "Rs. 25,000 per KW of Auxiliary losses",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "compliance with IS routine tests",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS routine tests",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 88,
+        "quote": "all transformer shall be subjected to the IS routine",
+        "verified": false
+      }
+    }
+  ]
+}

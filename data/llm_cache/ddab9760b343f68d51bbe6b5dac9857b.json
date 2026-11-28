@@ -1,0 +1,200 @@
+{
+  "matches": [
+    {
+      "req_id": "R326",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "Submitted make ABB is not in the approved earth fault module makes (Siemens, Schneider, L&T, Legrand).",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "Submitted make ABB is not in the approved protection relay makes (Siemens, Areva, L&T, Legrand).",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "Submitted make ABB is not in the approved C.T. and P.T. makes (Kappa, AE, Matrix).",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R329",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "Submitted make ABB is not in the approved battery charger makes (Caldyne, Chhabi Electricals, Statcon, Max Power).",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R330",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "Submitted make ABB is not in the approved sealed maintenance free battery makes (Exide, Panasonic, Amara Raja, HBL).",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "ABB is in the approved HT/LT transformer makes list (ABB, Schneider, CGL).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "Submitted make ABB is not in the approved alternator makes (STAMFORD, Crompton Greaves, Kirlosker, Leroy Somer).",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R333",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "Submitted make ABB is not in the approved DG set engine makes list.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R334",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "ABB is in the approved UPS makes list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "ABB is in the approved AMF panel makes list (L&T, Siemens, ABB, Excel Control, Modern Switchgear).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R336",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB",
+      "product_unit": null,
+      "reason": "ABB is in the approved HT panel 11 kV makes list (ABB, Schneider, CGL, Siemens).",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses ISI mark precedence for materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R338",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states suitability for site environmental conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states conformance of materials to relevant specifications beyond certification UL891, which is not the same requirement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R340",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a BIS certification mark.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R341",
+      "fact_ids": [
+        4,
+        9,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB Tmax Link; short circuit current 200 kA; connection options MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Product make is ABB, model Tmax Link; facts give ratings (short circuit, bus, interrupting capacities) and connection options, but protection, metering, indicating and interlock details are only partly covered.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R342",
+      "fact_ids": [
+        7,
+        8,
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tin Plated Aluminum up to 1600A; Silver/Tin Plated Copper up to 2000A; Rated Horizontal Bus up to 5000A",
+      "product_unit": null,
+      "reason": "Facts give bus bar ratings and materials (tin plated aluminum, silver/tin plated copper) but not sheet steel material or size.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R343",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states conformance to BIS specifications; only UL891 certification is listed.",
+      "judgement": "missing"
+    }
+  ]
+}

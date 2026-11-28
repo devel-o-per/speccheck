@@ -1,0 +1,274 @@
+{
+  "matches": [
+    {
+      "req_id": "R201",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50 Hz, 60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product lists frequency 50 Hz and 60 Hz, so 50 Hz is covered.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R202",
+      "fact_ids": [
+        16,
+        17,
+        19,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "T2 65 kA at 480V; T4 100 kA at 600V; 150 kA and 200 kA at 240V",
+      "product_unit": "kA",
+      "reason": "Product interrupting capacity for T4 at 240V is 200 kA and T2 at 240V is 150 kA; no 70 kA rating for incomer or bus coupler is stated for 480V or 600V, so it cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R203",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a rated current for outgoings of 2500, 1600 or 800 A; the only ratings listed are for busbars and breakers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R204",
+      "fact_ids": [
+        13,
+        14,
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50 kA at 240V; 22 kA at 480V; 10 kA at 600V",
+      "product_unit": "kA",
+      "reason": "Outgoing breaker ratings are 50 kA at 240V (T1), 22 kA at 480V and 10 kA at 600V; 50 kA only applies at 240V, so the requirement is not met at all voltages.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [
+        13,
+        18,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3-pole",
+      "product_unit": "poles",
+      "reason": "Product facts state 3-pole breakers and a 3 phases, 3 wires system, but not the number of poles of the circuit breakers as a stated requirement; the 3-pole breaker facts match.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R206",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No trip or close coil auxiliary voltage is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R207",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spring charging motor voltage is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R208",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists T1, T2, T3, T4 and T6 breakers but no protection unit equivalent to SR-18G with fault indication and thermal memory is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R209",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct enclosure degree of protection is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R210",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct enclosure material is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R211",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct cooling method is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R212",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct phase segregation type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R213",
+      "fact_ids": [
+        7,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tin Plated Aluminum; Silver/Tin Plated Copper",
+      "product_unit": null,
+      "reason": "Product lists tin plated aluminum and silver/tin plated copper distribution bus, but no aluminium alloy conductor is named explicitly.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R214",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Silver/Tin Plated Copper",
+      "product_unit": null,
+      "reason": "Product states silver/tin plated copper distribution bus, which partly matches silver plating, but the requirement for silver plated contact surface is only partly addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R215",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No minimum clearance between disconnected bus sections with link removed is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R216",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus support insulator type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R217",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No misalignment tolerance at the equipment termination is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No ground bus size is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R219",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No support tolerance is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R220",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No steel member finish is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R221",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No space heater wiring conductor cross section is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R222",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare terminal percentage in terminal blocks is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R223",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No exterior surface shade is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No name plate material is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R225",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No power cable spacing in cable tray is stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "single genset",
+      "product_unit": null,
+      "reason": "Product is a single genset (C2250 D5 P), so one DG set is quoted.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 2250.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kVA",
+      "reason": "Product prime power rating is 2250 kVA, matching the 2250 KVA requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": 1.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "DG set",
+      "reason": "Only one genset is submitted, not two DG sets.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "prime",
+      "product_unit": null,
+      "reason": "Product rating is prime, matching the prime rating basis.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states alternator output capacity at the site.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "415V/ *3.3/ *6.6/ 11KV - 50Hz",
+      "product_unit": "V",
+      "reason": "Output voltage is 415V, matching the 415 V requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Output frequency is 50 Hz, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "self-regulated",
+      "product_unit": null,
+      "reason": "Product lists a brushless alternator that is self-regulated, but no digital voltage regulator is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        29,
+        32,
+        30,
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "fuel tank, batteries with leads, silencer, base rail, control panel",
+      "product_unit": null,
+      "reason": "Product lists fuel tank, batteries, silencer, base and control panel, but not all required systems are confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        67,
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1, IS 1460, IS 13018",
+      "product_unit": null,
+      "reason": "Product states conformance to IS 13018, IS/IEC 60034-1, IS 1460 and ISO standards, but not the 'relevant and latest' Indian Standards wording.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses the Indian Electricity Act or Rules.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 415.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Output voltage is 415V, matching the 415 volts supply requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        33
+      ],
+      "product_value": 2.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "years",
+      "reason": "Warranty is 2 years / 5000 hrs, which exceeds the 12 months minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        1,
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine is a 4-stroke design per the QSK60 series, but the word '4 stroke' is not printed; only '4 crankshaft' appears, so this is unclear.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "water cooled",
+      "product_unit": null,
+      "reason": "Engine is water cooled, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        36
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "lag",
+      "reason": "Power factor is 0.8 (lag), matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No overload capability percentage is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No average load factor over 24 hours is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        3
+      ],
+      "product_value": 1500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "rpm",
+      "reason": "Engine rated speed is 1500 RPM, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        34,
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product rating is given in kVA prime power, but ISO 8528 at alternator terminals and site conditions are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses capacity after de-ration.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046 / IS 13018",
+      "product_unit": null,
+      "reason": "Engine conforms to ISO 3046 and IS 13018, and ISO 3046 is in the accepted list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        51
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Electronic / A1",
+      "product_unit": null,
+      "reason": "Governor class is A1, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No frequency variation at constant load figure is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No starting battery voltage is stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

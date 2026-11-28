@@ -1,0 +1,326 @@
+{
+  "equipment_type": "transformer",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "low-voltage terminal arrangement",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.34-2009, Figure 8(a)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Low-voltageterminalsshallbearrangedinaccordancewithANSIC57.12.34-2009,Figure8(a).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "low-voltage terminal type for transformers 500 kVA and larger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "one-piece NEMA tinned copper spades with minimum twelve usable holes",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Transformers500kVAandlargershallbeequippedwithone-pieceNEMAtinnedcopperspadeswithaminimumoftwelve",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "primary tap configuration for 480Y/277 V transformers",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": "two (2) 2.5% taps above and below rated voltage",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "Transformer(s)with480Y/277voltlow-voltageratingsshallhavetwo(2)2.5%tapsaboveandbelowratedvoltage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "transformer oil standard",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "ASTM D3487 Type II (inhibited) oil",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "OilshallmeettherequirementsofASTMD",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "PCB content of insulating oil",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ppm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 5,
+        "quote": "shallcontainlessthan(1)ppmPCBcertifiablebya",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "fuse holder type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "bayonet style fuse holder assembly with valve to minimize oil spillage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "Eachtransformershallbeprovidedwithabayonetstylefuseholderassembliesequippedwithavalvetominimizeoilspillage",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "fuse compatibility",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cooper Bay-O-Net fuses",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "FuseholdershallbefullycompatiblewithCooperBay-O-Netfuses.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "fuse contacts for 1000 kVA and larger transformers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "silver plated contacts",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 6,
+        "quote": "Fuseassembliesfor1000kVAand",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "sound level for 75-750 kVA transformers",
+      "operator": "<=",
+      "value": 57.0,
+      "value_max": null,
+      "value_text": "average sound level, measured per ANSI C57.12.90-2010; 750 kVA row shown",
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "750 57",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "sound level for 0-50 kVA two-winding",
+      "operator": "<=",
+      "value": 48.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "0-50 48",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "sound level for 51-100 kVA two-winding",
+      "operator": "<=",
+      "value": 51.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "51-100 51",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "sound level for 101-300 kVA two-winding",
+      "operator": "<=",
+      "value": 55.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "101-300 55",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "sound level for 301-500 kVA two-winding",
+      "operator": "<=",
+      "value": 56.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "301-500 56",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "sound level for 1000 kVA two-winding",
+      "operator": "<=",
+      "value": 58.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "1000 58",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "sound level for 1500 kVA two-winding",
+      "operator": "<=",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "1500 60",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "sound level for 2000 kVA two-winding",
+      "operator": "<=",
+      "value": 61.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "2000 61",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "sound level for 2500 kVA two-winding",
+      "operator": "<=",
+      "value": 62.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "decibels",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "2500 62",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "nameplate standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.00-2010",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "Acorrosion-resistantnameplateshallbeprovidedwhichconformstoANSIC57.12.00-2010.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "nameplate barcoding standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI C57.12.35-2013",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 7,
+        "quote": "NameplatesshallbebarcodedinaccordancewithANSIC57.12.35-2013.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "short-circuit test standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ANSI/IEEE C57.12.00-2010 and C57.12.90-2010",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_transformer_us_snopud.pdf",
+        "page": 8,
+        "quote": "Short-circuittestsshallbeinaccordancewithANSI/IEEEC57.12.00-2010andC57.12.90-2010.",
+        "verified": false
+      }
+    }
+  ]
+}

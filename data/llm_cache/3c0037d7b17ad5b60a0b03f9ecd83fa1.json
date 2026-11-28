@@ -1,0 +1,198 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "standby power rating",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rated voltage",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "208/120",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "number of phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "phase",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "number of wires",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "wire",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "frequency",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "speed control regulation",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "F. Governor: Fully enclosed electronic type governor with actuator capable of providing accurate speed control within 1% of rated speed",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "battery charger output current rating",
+      "operator": ">=",
+      "value": 0.05,
+      "value_max": null,
+      "value_text": "1/20th",
+      "unit": "ampere hour capacity",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "1. Output current rating of at least 1/20th of ampere hour capacity of battery",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "1. Brushless, 4-pole drip-proof revolving field type with permanent magnet, 2/3 pitch stator, direct-coupled rotor, Class H insulation.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "non-linear load capability",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "3. Rated to serve up to 50% non-linear load without exceeding rated temperature rise.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "minimum efficiency",
+      "operator": ">=",
+      "value": 92.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "4. Minimum efficiency: 92% at 50 to 110% of nominal standby rating",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "instantaneous voltage dip",
+      "operator": "<=",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "less than 30% instantaneous voltage dip at full load and rated power factor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "stator and rotor temperature rise",
+      "operator": "==",
+      "value": 130.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "5. Stator and rotor: 130 degrees C temperature rise with minimum Class H insulated",
+        "verified": false
+      }
+    }
+  ]
+}

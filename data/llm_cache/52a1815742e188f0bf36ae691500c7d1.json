@@ -1,0 +1,272 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact addresses day tank leak detection or leak alarm contacts."
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Starting battery chemistry (lead acid) is not stated; only capacity, voltage and alternator data are given."
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Battery charger is listed only as an optional item with no output current stated."
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        33
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H per NEMA MG1-1.65",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Alternator insulation system is Class H, matching the requirement."
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        30,
+        70
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Brushless, 4 pole, drip proof, revolving field",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product is brushless, 4-pole, drip proof, revolving field, but a permanent magnet excitation is only offered as an option (PMG), not stated as standard."
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        30
+      ],
+      "product_value": 4.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "poles",
+      "judgement": "complies",
+      "reason": "Alternator is listed as 4 pole."
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No statement of conformance to NEMA MG 1 for the standby rating; only an insulation reference to NEMA MG1-1.65 and NEMA MG1-22.43 is given."
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No non-linear load capability rating is stated; only THD figures are given."
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Generator minimum efficiency is not stated in the product facts."
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Instantaneous voltage dip at full load is not stated."
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        34
+      ],
+      "product_value": 120.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "judgement": "complies",
+      "reason": "Standard standby temperature rise is 120 \u00b0C, which is at or below 130 \u00b0C."
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Stator and rotor insulation impregnation process is not stated."
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Oil cooler type is not stated; only a high ambient radiator cooling system is listed."
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Turbocharged and charge air cooled",
+      "product_unit": null,
+      "judgement": "deviates",
+      "reason": "Engine is turbocharged and charge air cooled, not naturally aspirated."
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Engine-mounted instruments (oil pressure, water temperature, run time, battery voltage gauges) are not listed."
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Auxiliary contact count is not stated; only auxiliary output relays (2) are listed as optional."
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Silencer type is not stated; only an optional exhaust muffler is listed."
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct coupled, flexible disc",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Alternator is direct coupled with a flexible disc, which matches a semiflexible driving coupling."
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        36,
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct drive centrifugal blower; High ambient radiator",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Alternator uses a direct drive centrifugal blower, but the cooling system is described only as a high ambient radiator; self-ventilating is not stated."
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Generator-mounted main circuit breaker type is not stated; circuit breaker options are listed without type."
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Voltage regulator type is given as integrated digital electronic, not SCR; SCR type is not stated."
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 1.0%",
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Voltage regulation no load to full load is \u00b11.0%, within 2%."
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Steady state voltage modulation is not stated."
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "kVA load sharing unbalance is not stated."
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Voltage level control range is not stated."
+    }
+  ]
+}

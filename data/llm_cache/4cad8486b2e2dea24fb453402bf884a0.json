@@ -1,0 +1,761 @@
+{
+  "manufacturer": "Cummins Power Generation",
+  "model_number": "C60D6C",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "standby rating 60 Hz",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 Hz",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 Hz",
+      "value": 54.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 Hz",
+      "value": 68.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine series",
+      "value": null,
+      "value_max": null,
+      "value_text": "QSB5",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "QSB5 series engine",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine cycle",
+      "value": null,
+      "value_max": null,
+      "value_text": "4-cycle",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "Rugged 4-cycle industrial diesel",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emissions rating",
+      "value": null,
+      "value_max": null,
+      "value_text": "EPA Tier 3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "EPA Tier 3 emissions",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control system",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand 2.3 electronic control, standard equipment",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "The PowerCommand\u00ae 2.3 electronic control is standard equipment",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "NFPA 110 Level 1 compliance",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "auto-shutdown at fault detection and NFPA 110 Level 1 compliance",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full rated load single step acceptance",
+      "value": null,
+      "value_max": null,
+      "value_text": "accepts full rated load in a single step in accordance with NFPA 110 for Level 1 systems",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "The generator set accepts full rated load in a single step in accordance with NFPA 110 for Level 1 systems.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard cooling package maximum ambient temperature",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "Standard cooling package provides reliable running at up to 50 \u00b0C (122 \u00b0F) ambient temperature.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure material",
+      "value": null,
+      "value_max": null,
+      "value_text": "Aluminum with powder coat paint",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "Aluminum material plus durable powder coat paint",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure wind load rating",
+      "value": 180.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MPH",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "withstand 180 MPH wind loads in accordance with ASCE7-10",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure doors",
+      "value": null,
+      "value_max": null,
+      "value_text": "hinged doors",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "The design has hinged doors to provide easy access",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional fuel tanks",
+      "value": null,
+      "value_max": null,
+      "value_text": "dual wall sub-base fuel tanks",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "Dual wall sub-base fuel tanks are offered as optional features",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "governor regulation class",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528 Part 1 Class G3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "ISO 8528 Part 1 Class G3",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage regulation, no load to full load",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 1.0%",
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Voltage regulation, no load to full load \u00b1 1.0%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "frequency regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Isochronous \u00b1 0.50%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Isochronous \u00b1 0.50%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "radio frequency emissions compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "FCC code title 47 part 15 class A and B",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "FCC code title 47 part 15 class A and B",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine air intake",
+      "value": null,
+      "value_max": null,
+      "value_text": "Turbocharged and charge air cooled",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Turbocharged and charge air cooled",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bore",
+      "value": 107.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "107 mm (4.21 in)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "stroke",
+      "value": 124.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "124 mm (4.88 in)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "displacement",
+      "value": 4.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "liters",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "4.5 liters (272 in3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cylinder block",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cast iron, in-line 4 cylinder",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Cast iron, in-line 4 cylinder",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery capacity",
+      "value": 850.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps per battery at ambient temperature of 0 \u00b0C (32 \u00b0F)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "850 amps per battery at ambient temperature of 0 \u00b0C (32 \u00b0F)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charging alternator",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amps",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "100 amps",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "starting voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "2x12 volt in parallel, negative ground",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "2x12 volt in parallel, negative ground",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "lube oil filter type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Spin-on with relief valve",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Spin-on with relief valve",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard cooling system",
+      "value": null,
+      "value_max": null,
+      "value_text": "High ambient radiator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "High ambient radiator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "rated speed",
+      "value": 1800.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "rpm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "1800 rpm",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator design",
+      "value": null,
+      "value_max": null,
+      "value_text": "Brushless, 4 pole, drip proof, revolving field",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Brushless, 4 pole, drip proof, revolving field",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator pitch",
+      "value": null,
+      "value_max": null,
+      "value_text": "2/3 pitch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "2/3 pitch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator coupling",
+      "value": null,
+      "value_max": null,
+      "value_text": "Direct coupled, flexible disc",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Direct coupled, flexible disc",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "insulation system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H per NEMA MG1-1.65",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Class H per NEMA MG1-1.65",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard temperature rise",
+      "value": 120.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "120 \u00baC (248 \u00b0F) standby",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional exciter type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Torque match (shunt) with PMG as option",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Torque match (shunt) with PMG as option",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator cooling",
+      "value": null,
+      "value_max": null,
+      "value_text": "Direct drive centrifugal blower",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Direct drive centrifugal blower",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AC waveform total harmonic distortion",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 5% no load to full linear load, < 3% for any single harmonic",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "< 5% no load to full linear load, < 3% for any single harmonic",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "telephone influence factor (TIF)",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 50 per NEMA MG1-22.43",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "< 50 per NEMA MG1-22.43",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "telephone harmonic factor (THF)",
+      "value": null,
+      "value_max": null,
+      "value_text": "<3%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "<3%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "available voltages",
+      "value": null,
+      "value_max": null,
+      "value_text": "120/240 | 120/208 | 277/480 | 347/600 | 127/220",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "\u2022 120/240 \u2022 120/208 \u2022 120/240 \u2022 277/480 \u2022 347/600 \u2022 127/220",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional alternator heater",
+      "value": null,
+      "value_max": null,
+      "value_text": "Alternator heater, 120V",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Alternator heater, 120V",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional engine air cleaner",
+      "value": null,
+      "value_max": null,
+      "value_text": "normal or heavy duty",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Engine air cleaner \u2013 normal or heavy duty",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional engine oil heater",
+      "value": null,
+      "value_max": null,
+      "value_text": "Engine oil heater",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Engine oil heater",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional alternator temperature rise",
+      "value": null,
+      "value_max": null,
+      "value_text": "120 \u00b0C temperature rise alternator | 105 \u00b0C temperature rise alternator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "120 \u00b0C temperature rise alternator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional circuit breakers",
+      "value": null,
+      "value_max": null,
+      "value_text": "One, two or three circuit breaker configurations | 80% or 100% rated LSI circuit breakers",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "One, two or three circuit breaker configurations",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional battery charger",
+      "value": null,
+      "value_max": null,
+      "value_text": "Battery charger",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Battery charger",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional coolant heater",
+      "value": null,
+      "value_max": null,
+      "value_text": "Coolant heater",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Coolant heater",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional battery heater kit",
+      "value": null,
+      "value_max": null,
+      "value_text": "Battery heater kit",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Battery heater kit",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional remote control displays",
+      "value": null,
+      "value_max": null,
+      "value_text": "Remote control displays",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Remote control displays",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional annunciator",
+      "value": null,
+      "value_max": null,
+      "value_text": "Annunciator \u2013 RS485",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Annunciator \u2013 RS485",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional audible alarm",
+      "value": null,
+      "value_max": null,
+      "value_text": "Audible alarm",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Audible alarm",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional sound level",
+      "value": null,
+      "value_max": null,
+      "value_text": "Sound Level 1 or Level 2 enclosure",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Sound Level 1 or Level 2, sandstone or green color",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional aluminum weather protective enclosure",
+      "value": null,
+      "value_max": null,
+      "value_text": "green color",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Aluminum weather protective enclosure, green color",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional exhaust muffler",
+      "value": null,
+      "value_max": null,
+      "value_text": "Exhaust muffler mounted",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Exhaust muffler mounted",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional base warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "2 year/400 hours standby",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Base warranty \u2013 2 year/400 hour s, standby",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional enclosure sound level upgrade kit",
+      "value": null,
+      "value_max": null,
+      "value_text": "Enclosure Sound Level 1 to Sound Level 2 upgrade kit",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Enclosure Sound Level 1 to Sound Level 2 upgrade kit",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional base barrier",
+      "value": null,
+      "value_max": null,
+      "value_text": "Base barrier \u2013 elevated generator set",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Base barrier \u2013 elevated generator set",
+        "verified": false
+      }
+    }
+  ]
+}

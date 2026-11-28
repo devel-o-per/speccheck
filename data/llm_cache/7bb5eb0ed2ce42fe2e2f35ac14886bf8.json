@@ -1,0 +1,918 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "gen-1",
+      "parameter": "drive coupling type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "semiflexible driving flange",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Drive rotor through semiflexible driving flange to ensure permanent alignment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-2",
+      "parameter": "cooling method",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "self-ventilating with suitable blower, air inlet and outlet openings",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Self-ventilating with suitable blower, air inlet and outlet openings.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-3",
+      "parameter": "terminal box",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "adequate size for entrance of conduit and termination of conductors",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Provide terminal box of adequate size for entrance of conduit and termination of conductors.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-4",
+      "parameter": "torsional vibration",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "free from critical torsional vibration within operating range",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Generator drive free from critical torsional vibration within operating range.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-5",
+      "parameter": "main circuit breaker type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "solid state molded case",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Solid state molded case type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-6",
+      "parameter": "main circuit breaker sizing basis",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "generator manufacturer's established full-load output current at 208V, 3-phase",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Sized in accordance with generator manufacturer's established full-load output current at 208V, 3-phase, and not smaller than required for the full rated generator output.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-7",
+      "parameter": "voltage regulator type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "SCR type",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "SCR type, to maintain 2% voltage regulation from 0 to full load with steady state modulation not exceeding plus 1/2% including cross-current compensation to provide maximum of 5% unbalance in kVA load sharing between this unit and possible future generators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-8",
+      "parameter": "voltage regulation",
+      "operator": "<=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "SCR type, to maintain 2% voltage regulation from 0 to full load with steady state modulation not exceeding plus 1/2% including cross-current compensation to provide maximum of 5% unbalance in kVA load sharing between this unit and possible future generators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-9",
+      "parameter": "steady state modulation",
+      "operator": "<=",
+      "value": 0.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "SCR type, to maintain 2% voltage regulation from 0 to full load with steady state modulation not exceeding plus 1/2% including cross-current compensation to provide maximum of 5% unbalance in kVA load sharing between this unit and possible future generators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-10",
+      "parameter": "kva load sharing unbalance",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "SCR type, to maintain 2% voltage regulation from 0 to full load with steady state modulation not exceeding plus 1/2% including cross-current compensation to provide maximum of 5% unbalance in kVA load sharing between this unit and possible future generators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-11",
+      "parameter": "short circuit protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "automatic protection against short circuits on system",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Automatic protection against short circuits on system.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-12",
+      "parameter": "no load operation below rated frequency",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "permit unit to operate at no load below rated frequency for engine start up and shut down procedures",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Permit unit to operate at no load below rated frequency for engine start up and shut down procedures.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-13",
+      "parameter": "voltage level and gain controls",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "provide voltage level and gain controls for normal operating adjustments",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Provide voltage level and gain controls for normal operating adjustments.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-14",
+      "parameter": "voltage level control range",
+      "operator": ">=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Provide voltage level control with minimum range of plus or minus 5% from rated voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-15",
+      "parameter": "voltage regulator mounting",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "in generator housing on suitable vibration isolators",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Mount regulator, volts per hertz type, in generator housing on suitable vibration isolators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-16",
+      "parameter": "instrument and control panel enclosure",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R type, illuminated vibration isolated",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Generator mounted NEMA 3R type, illuminated vibration isolated instrument and control panel(s).",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-17",
+      "parameter": "ac voltmeter with phase selector",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "AC voltmeter and phase selector switch",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "AC voltmeter and phase selector switch.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-18",
+      "parameter": "ac ammeter with phase selector",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "AC ammeter and phase selector switch",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "AC ammeter and phase selector switch.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-19",
+      "parameter": "frequency meter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "frequency meter",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Frequency meter.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-20",
+      "parameter": "run-off-auto engine start-stop control switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "run-off-auto engine, start-stop control switch",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Run-off-auto engine, start-stop control switch.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-21",
+      "parameter": "emergency stop",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "emergency stop",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Emergency stop.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-22",
+      "parameter": "run time meter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "run time meter",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Run time meter.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-23",
+      "parameter": "governor control rheostat",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "governor control rheostat",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Governor control rheostat.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-24",
+      "parameter": "voltage level adjustment rheostat",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "voltage level adjustment rheostat",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Voltage level adjustment rheostat.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-25",
+      "parameter": "cool down time delay",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 15.0,
+      "value_text": null,
+      "unit": "minute",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Cool down time delay 0-15 minute adjustable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-26",
+      "parameter": "cycle cranking control",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cycle cranking control",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Cycle cranking control.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-27",
+      "parameter": "shutdown indicating lights",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "overcrank, overspeed, low lubricating oil pressure, high engine water temperature",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Minimum red shut down indicating lights as follows: a. Overcrank. b. Overspeed. c. Low lubricating oil pressure. d. High engine water temperature.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-28",
+      "parameter": "alarm indicator lights",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "control switch not in auto position, low engine water temperature (less than 70 degrees F), low fuel in day tank, day tank leak, battery charger malfunctioning, low battery voltage",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Minimum amber alarm indicator lights as follows: a. Control switch not in auto position. b. Low engine water temperature (less than 70 degrees F). c. Low fuel in day tank. d. Day tank leak. e. Battery charger malfunctioning. f. Low battery voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-29",
+      "parameter": "prealarm indicator lights",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high engine water temperature",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Minimum amber prealarm indicator lights as follows: a. High engine water temperature.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-30",
+      "parameter": "common dry contact and audible alarm",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "common dry contact and audible alarm to indicate when one or more alarm or prealarm conditions exist",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Common dry contact and audible alarm to indicate when one or more alarm or prealarm conditions exist.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-31",
+      "parameter": "vibration isolators",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engine and generator mount isolators with or without additional mechanical spring isolators rubber pads to control both high and low frequency vibrations",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Vibration system shall consist of engine and generator mount isolators with or without additional mechanical spring isolators rubber pads to control both high and low frequency vibrations between major components, sub-base and structural foundation and to provide required vibration isolation for the seismic zone of the Project.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-32",
+      "parameter": "interposing relays",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "24 VDC to 120 VAC as required for interfacing monitoring system",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Provide interposing relays (24 VDC to 120 VAC) as required for interfacing monitoring system.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-33",
+      "parameter": "remote monitoring",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "web-based interface",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "System shall support remote monitoring via web-based interface.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-34",
+      "parameter": "remote annunciator panel enclosure",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "surface mounted NEMA 3R enclosure",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Surface mounted NEMA 3R enclosure.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-35",
+      "parameter": "remote annunciator power",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "24 VDC powered from starting batteries",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "24 VDC powered from starting batteries.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-36",
+      "parameter": "remote annunciator components",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "red and green signal lamps, buzzer, silencing switch, lamp test switch, relays, solid-state components, and engraved function identifications",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Provide red and green signal lamps, buzzer, silencing switch, lamp test switch, relays, solid-state components, and engraved function identifications.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-37",
+      "parameter": "remote annunciator green light",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "green light ON to indicate generator is operating to supply power to load",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Green light \"ON\" to indicate generator is operating to supply power to load.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-38",
+      "parameter": "remote annunciator shutdown lights",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "overcrank, overspeed, low lubricating oil pressure, high engine water temperature",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Shut down indicating lights as follows: 1) Overcrank. 2) Overspeed. 3) Low lubricating oil pressure. 4) High engine water temperature.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-39",
+      "parameter": "remote annunciator alarm lights",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "control switch not in auto position, low engine water temperature (less than 70 degrees F), low fuel in day tank, fuel in day tank rupture basin, battery charger malfunctioning, low battery voltage",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Alarm indicator lights as follows: 1) Control switch not in auto position. 2) Low engine water temperature (less than 70 degrees F). 3) Low fuel in day tank. 4) Fuel in day tank rupture basin. 5) Battery charger malfunctioning. 6) Low battery voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-40",
+      "parameter": "remote annunciator prealarm lights",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high engine water temperature, low lubricating oil pressure",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Prealarm indicator lights as follows: 1) High engine water temperature. 2) Low lubricating oil pressure.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-41",
+      "parameter": "enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "sheet steel with side servicing panels, air intake louvers and rear control panel access door",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Sheet steel with side servicing panels, air intake louvers and rear control panel access door.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-42",
+      "parameter": "enclosure panel locking",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "side servicing panels shall have two locking points; all panels and doors shall be key lockable",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Side servicing panels shall have two locking points; all panels and doors shall be key lockable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-43",
+      "parameter": "enclosure roof",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "pitched roof with silencing exhaust muffler",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Pitched roof with silencing exhaust muffler.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-44",
+      "parameter": "enclosure installation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "completely install enclosure on generator set mounting base",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Completely install enclosure on generator set mounting base.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-45",
+      "parameter": "enclosure sound attenuation level",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Level 2 Sound Attenuating",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Level 2 Sound Attenuating, NEMA 3R Enclosure:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-46",
+      "parameter": "enclosure NEMA rating",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Level 2 Sound Attenuating, NEMA 3R Enclosure:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-47",
+      "parameter": "factory test duration",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Continuously test for a period not less than two hours.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-48",
+      "parameter": "factory test load step",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "pick up 100 percent of nameplate KW rating at rated power factor in one step",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Start prime mover and upon reaching rated RPM, pick up 100 percent of nameplate KW rating at rated power factor in one step.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-49",
+      "parameter": "cooling system antifreeze protection",
+      "operator": "<=",
+      "value": -30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Fill cooling system with solution of 50-50 water and ethylene glycol anti-freeze to prevent freezing at temperatures as low as minus 30 degrees F.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-50",
+      "parameter": "engine wiring conduit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "install all wiring to engine in conduit",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Install all wiring to engine in conduit.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-51",
+      "parameter": "engine control wiring loom",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "control wiring on engine may be factory installed in high temperature loom",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Control wiring on engine may be factory installed in high temperature loom.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-52",
+      "parameter": "control wiring conduit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "provide control wiring in conduit between generator control panel, remote annunciator panel(s) and remote devices",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Provide control wiring in conduit between generator control panel, remote annunciator panel(s) and remote devices as described under generator instrument and controls paragraph and remote annunciator paragraph of this Specification.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-53",
+      "parameter": "warranty",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "1-year standard warranty as part of initial generator purchase",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Provide 1-year standard warranty as part of initial generator purchase. Include options for purchasing extended warranties through generator manufacturer at the time of bid.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-54",
+      "parameter": "field sound test instrument",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "precision sound measuring instrument meeting ANSI S1.4 Type 1",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Use a precision sound measuring instrument meeting ANSI S1.4 Type 1.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-55",
+      "parameter": "field load tests",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "tests",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Provide two load tests and one cycle crank test.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-56",
+      "parameter": "field load test duration",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Tests one and two shall be for continuous period of no less than two hours each.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "gen-57",
+      "parameter": "field test notification",
+      "operator": ">=",
+      "value": 7.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "days",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Engineer and Owner shall be notified seven days prior to testing.",
+        "verified": false
+      }
+    }
+  ]
+}

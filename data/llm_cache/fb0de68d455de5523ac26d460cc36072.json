@@ -1,0 +1,280 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the battery type (lead acid is not mentioned).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives battery charger output current; the battery charger is only listed as an option without a rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives the battery charger input voltage; the charger is only listed as an option.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        29,
+        68
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Brushless, 4 pole, drip proof, revolving field; PMG alternator excitation only offered as an option",
+      "product_unit": null,
+      "reason": "Alternator is brushless, 4 pole, drip proof, revolving field, but no permanent magnet is stated; the PMG is only an option for excitation.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        29
+      ],
+      "product_value": 4.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "poles",
+      "reason": "Alternator is stated as 4 pole.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H per NEMA MG1-1.65",
+      "product_unit": null,
+      "reason": "Insulation system is Class H per NEMA MG1-1.65.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standby rating standard is not stated; only NEMA MG1-1.65 for insulation is given, and ISO 8528 is cited for emergency standby power definition.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states non-linear load capability; only THD figures are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency value is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No instantaneous voltage dip value is stated; only voltage regulation and frequency regulation are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        33
+      ],
+      "product_value": 120.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Standard temperature rise is 120 \u00b0C, which is within the 130 \u00b0C maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H per NEMA MG1-1.65",
+      "product_unit": null,
+      "reason": "Class H insulation is stated, but 100 percent epoxy impregnation is not mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a low water level cutoff switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives auxiliary contact configuration; only the optional auxiliary output relays count (2) is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spin-on with relief valve",
+      "product_unit": null,
+      "reason": "Lube oil filter is spin-on with relief valve; resin-impregnated cellulose element is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states whether electrolyte is furnished separately.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [
+        0,
+        1
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": "Standby 60 kW / 75 kVA",
+      "product_unit": "kW",
+      "reason": "Product is rated as standby with 60 kW / 75 kVA, but no statement on minimum continuous rating basis is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct coupled, flexible disc",
+      "product_unit": null,
+      "reason": "Alternator is direct coupled with flexible disc; a semiflexible driving flange is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct drive centrifugal blower",
+      "product_unit": null,
+      "reason": "Alternator is cooled by a direct drive centrifugal blower, matching self-ventilating with blower.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No generator-mounted main circuit breaker type is stated; only optional circuit breaker configurations are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        64
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Voltage regulator type is a digital electronic regulator; SCR is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [
+        15
+      ],
+      "product_value": 1.0,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 1.0%",
+      "product_unit": "%",
+      "reason": "Voltage regulation is \u00b11.0%, which is within the 2% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        16
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": "Isochronous \u00b1 0.50%",
+      "product_unit": "%",
+      "reason": "Frequency regulation is isochronous \u00b10.50%, which is within the 0.5% steady state limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives unbalance in kVA load sharing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a voltage level control range.",
+      "judgement": "missing"
+    }
+  ]
+}

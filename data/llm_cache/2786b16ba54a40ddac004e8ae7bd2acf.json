@@ -1,0 +1,1014 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "spec_generator_us_vre.pdf-1",
+      "parameter": "application",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "optional standby power",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Optional standby power during a utility power outage, NFPA 70, Article 702.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-2",
+      "parameter": "standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Standards: UL 2200.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-3",
+      "parameter": "rated power",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-4",
+      "parameter": "rated voltage",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "208/120V",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-5",
+      "parameter": "phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "phase",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-6",
+      "parameter": "wires",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "wire",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-7",
+      "parameter": "frequency",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-8",
+      "parameter": "engine cycle",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "four-cycle",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Four-cycle, full compression ignition, single acting, solid-injection unit, either vertical or V-type pistons naturally aspirated with inner and after cooling.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-9",
+      "parameter": "fuel type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "No. 2 Diesel",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Fuel supply: No. 2 Diesel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-10",
+      "parameter": "cylinder liner type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable full wet-type cylinder liners of close grained alloy iron, heat treated",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Removable full wet-type cylinder liners of close grained alloy iron, heat treated for proper hardness to obtain maximum life.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-11",
+      "parameter": "light load operation capability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "capable of operating at idle or light loads for extended periods of time",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Capable of operating at idle or light loads for extended periods of time.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-12",
+      "parameter": "injection pump type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "positive action, constant-stroke, actuated by cam driven by gears from engine crankshaft",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Fuel injection pumps: Positive action, constant-stroke, actuated by cam driven by gears from engine crankshaft.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-13",
+      "parameter": "fuel line type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "heavy seamless steel tubing",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Fuel lines between injection pumps and valves: Heavy seamless steel tubing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-14",
+      "parameter": "flexible fuel line connectors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "flexible fuel line connectors for supply and return connections at pump",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Flexible fuel line connectors for supply and return connections at pump.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-15",
+      "parameter": "oil pump type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "gear-type lubricating oil pump",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Gear-type lubricating oil pump to supply oil under pressure to main bearings, crank pin bearings, pistons, timing gears, camshaft bearings and valve rocker mechanism.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-16",
+      "parameter": "piston cooling and lubrication",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "spray cool and lubricate pistons",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Spray cool and lubricate pistons.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-17",
+      "parameter": "oil filter type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "effective full flow, replaceable resin-impregnated cellulose type",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Filter elements: Effective full flow, replaceable resin-impregnated cellulose type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-18",
+      "parameter": "oil filter bypass valve",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "spring-loaded by-pass valve",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Equip filter system with spring-loaded by-pass valve.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-19",
+      "parameter": "oil cooler type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "water-cooled, engine-mounted",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Oil cooler: Water-cooled, engine-mounted.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-20",
+      "parameter": "fuel pump type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "built-in gear-type, engine-driven fuel transfer pump",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Fuel pump: Built-in gear-type, engine-driven fuel transfer pump.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-21",
+      "parameter": "fuel filter arrangement",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "replaceable fuel filter elements arranged for easy removal without breaking any fuel line connections",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Equip fuel system with replaceable fuel filter elements arranged for easy removal without breaking any fuel line connections or disturbing fuel pumps or any other part of engine.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-22",
+      "parameter": "fuel filter location",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "accessible housing, ahead of injection pumps",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Locate all fuel filters in an accessible housing, ahead of injection pumps to thoroughly filter fuel before it reaches the pump.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-23",
+      "parameter": "governor type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fully enclosed electronic type governor with actuator",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Fully enclosed electronic type governor with actuator capable of providing accurate speed control within 1% of rated speed, complete with panel-mounted electronic assembly with ramp generator and speed-sensing modules.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-24",
+      "parameter": "speed regulation",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Fully enclosed electronic type governor with actuator capable of providing accurate speed control within 1% of rated speed, complete with panel-mounted electronic assembly with ramp generator and speed-sensing modules.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-25",
+      "parameter": "air cleaner type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engine-mounted, dry type air cleaners of sufficient capacity",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Air Cleaners: Engine-mounted, dry type air cleaners of sufficient capacity.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-26",
+      "parameter": "starter motor feature",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "positive-engagement feature",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Starter motors with positive-engagement feature.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-27",
+      "parameter": "cooling water pump type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engine driven, centrifugal type water circulating pump",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Engine driven, centrifugal type water circulating pump and thermostatic valve to maintain the engine at recommended temperature level.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-28",
+      "parameter": "radiator type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "unit mounted radiator",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Unit mounted radiator.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-29",
+      "parameter": "radiator sight glass",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "site glass at top of unit",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Site glass at top of unit.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-30",
+      "parameter": "radiator fan type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engine driven blower fan",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Engine driven blower fan.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-31",
+      "parameter": "low water level cutoff switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "low water level cutoff switch",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Low water level cutoff switch.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-32",
+      "parameter": "fan guards",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fan guards",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Provide fan guards.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-33",
+      "parameter": "jacket water heater",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "thermostatically controlled jacket water heater(s) to maintain cooling jacket at manufacturer's recommended temperature at specified low ambient temperature",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Thermostatically controlled jacket water heater(s) to maintain cooling jacket at the manufacturer's recommended temperature at the specified low ambient temperature.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-34",
+      "parameter": "silencer type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable type critical silencing",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Suitable type critical silencing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-35",
+      "parameter": "exhaust adapter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "seamless, stainless steel, flexible, exhaust adapter",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Seamless, stainless steel, flexible, exhaust adapter for exhaust outlet to silencer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-36",
+      "parameter": "engine-mounted instruments",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "oil pressure gauge, water temperature gauge, run time meter, battery voltage meter",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 5,
+        "quote": "Engine-mounted instruments: a. Oil pressure gauge. b. Water temperature gauge. c. Run time meter. d. Battery voltage meter.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-37",
+      "parameter": "automatic cycle cranking and over-crank protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "automatic cycle cranking and over-crank protection",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Automatic cycle cranking and over-crank protection.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-38",
+      "parameter": "safety shutdowns",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "low lubricating oil pressure, high jacket water temperature, overspeed or overcrank",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Safety controls: Equip engine with automatic safety controls to shut down engine in event of low lubricating oil pressure, high jacket water temperature, overspeed or overcrank.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-39",
+      "parameter": "auxiliary contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "three NO auxiliary contacts for interface with louvers, fans or other miscellaneous equipment",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Three NO auxiliary contacts for interface with louvers, fans or other miscellaneous equipment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-40",
+      "parameter": "auxiliary contact operation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "contacts shall close when generator is started",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Contacts shall close when generator is started.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-41",
+      "parameter": "day tank type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "double wall sub-base day tank mounted underneath engine generator unit",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Double wall sub-base day tank mounted underneath engine generator unit.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-42",
+      "parameter": "day tank construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "steel construction, top and bottom baffles, steel channel side supports, weatherproof secondary containment, rust preventive interior coating, rust proofed and finish painted exterior",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Steel construction, top and bottom baffles, steel channel side supports, weatherproof secondary containment, rust preventive interior coating, rust proofed and finish painted exterior.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-43",
+      "parameter": "day tank connections",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fuel level gauge, fuel lines to generator, fill, vent, drain and pressure relief",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Tank connections: Fuel level gauge, fuel lines to generator, fill, vent, drain and pressure relief.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-44",
+      "parameter": "day tank overfill protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "manual overfill protection",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Manual overfill protection.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-45",
+      "parameter": "day tank low level alarm setpoint",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Low level warning with contacts for remote alarm. a. Set to alarm at 50% of capacity.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-46",
+      "parameter": "day tank critical low level shutoff",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "critical low level shutoff with contacts for remote alarm",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Critical low level shutoff with contacts for remote alarm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-47",
+      "parameter": "day tank leak detection alarm",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "leak detection alarm with contacts for remote alarm",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Leak detection alarm with contacts for remote alarm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-48",
+      "parameter": "battery type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "lead acid",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Lead acid type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-49",
+      "parameter": "battery charger output current rating",
+      "operator": ">=",
+      "value": null,
+      "value_max": null,
+      "value_text": "1/20th of ampere hour capacity of battery",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Output current rating of at least 1/20th of ampere hour capacity of battery and capable of automatically switching between low rate (float) mode and high rate (equalize) mode.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-50",
+      "parameter": "battery charger modes",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "automatically switching between low rate (float) mode and high rate (equalize) mode",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Output current rating of at least 1/20th of ampere hour capacity of battery and capable of automatically switching between low rate (float) mode and high rate (equalize) mode.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-51",
+      "parameter": "battery charger components",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "solid state rectifiers, DC voltmeter and ammeter, fuse input and output, and 115 VAC input",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Solid state rectifiers, DC voltmeter and ammeter, fuse input and output, and 115 VAC input.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-52",
+      "parameter": "battery charger alarm contacts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "low and high battery voltage, weak battery and charger failure",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Malfunction alarm contacts (minimum): low and high battery voltage, weak battery and charger failure.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-53",
+      "parameter": "generator type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "brushless, 4-pole drip-proof revolving field type with permanent magnet, 2/3 pitch stator, direct-coupled rotor",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Brushless, 4-pole drip-proof revolving field type with permanent magnet, 2/3 pitch stator, direct-coupled rotor, Class H insulation.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-54",
+      "parameter": "insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Brushless, 4-pole drip-proof revolving field type with permanent magnet, 2/3 pitch stator, direct-coupled rotor, Class H insulation.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-55",
+      "parameter": "standby rating substantiation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "substantiated by manufacturer's standard published curves and conform to NEMA MG 1 specification",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Substantiated by manufacturer's standard published curves and conform to NEMA MG 1 specification.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-56",
+      "parameter": "non-linear load capability",
+      "operator": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Rated to serve up to 50% non-linear load without exceeding rated temperature rise.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-57",
+      "parameter": "minimum efficiency",
+      "operator": ">=",
+      "value": 92.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Minimum efficiency: 92% at 50 to 110% of nominal standby rating, less than 30% instantaneous voltage dip at full load and rated power factor and suitable for simultaneous operation with other future units connected in parallel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-58",
+      "parameter": "instantaneous voltage dip",
+      "operator": "<=",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Minimum efficiency: 92% at 50 to 110% of nominal standby rating, less than 30% instantaneous voltage dip at full load and rated power factor and suitable for simultaneous operation with other future units connected in parallel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-59",
+      "parameter": "parallel operation capability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable for simultaneous operation with other future units connected in parallel",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Minimum efficiency: 92% at 50 to 110% of nominal standby rating, less than 30% instantaneous voltage dip at full load and rated power factor and suitable for simultaneous operation with other future units connected in parallel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-60",
+      "parameter": "temperature rise",
+      "operator": "==",
+      "value": 130.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Stator and rotor: 130 degrees C temperature rise with minimum Class H insulated with 100 percent epoxy impregnation and overcoat of resilient insulating material to reduce possible fungus and/or abrasive deterioration.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-61",
+      "parameter": "stator and rotor insulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "minimum Class H insulated with 100 percent epoxy impregnation and overcoat of resilient insulating material",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Stator and rotor: 130 degrees C temperature rise with minimum Class H insulated with 100 percent epoxy impregnation and overcoat of resilient insulating material to reduce possible fungus and/or abrasive deterioration.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-62",
+      "parameter": "stator connection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "directly connect stator to engine flywheel housing",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 6,
+        "quote": "Directly connect stator to engine flywheel housing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "spec_generator_us_vre.pdf-63",
+      "parameter": "emissions compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "comply with Laws and Regulations. Federal, State and Local government requirements, including but not limited to: Environmental Protection Agencies (USEPA) New Source Performance Standards (NSPS), 40 CFR Part 60, Subpart IIII. Air permitting per Virginia Department of Environmental Quality.",
+      "unit": "",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Each generator system's exhaust emissions shall comply with Laws and Regulations. Federal, State and Local government requirements, including but not limited to: a. Environmental Protection Agencies (USEPA) New Source Performance Standards (NSPS), 40 CFR Part 60, Subpart IIII. b. Air permitting per Virginia Department of Environmental Quality.",
+        "verified": false
+      }
+    }
+  ]
+}

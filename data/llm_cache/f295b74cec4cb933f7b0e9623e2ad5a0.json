@@ -1,0 +1,134 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "other",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "performance class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "G2",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 57,
+        "quote": "7.2 Performance class G2",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "performance class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "G3",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 57,
+        "quote": "7.3 Performance class G3",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "performance class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "G4",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 57,
+        "quote": "7.4 Performance class G4",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "installation configuration",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fixed|Transportable|Mobile",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 58,
+        "quote": "8.1 Installation configurations",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "generating set configuration",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "A|B|C|D|E",
+      "unit": null,
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 58,
+        "quote": "In order to simplify contractual information for various RIC engine driven generating set applications",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "ambient temperature during operation (controlgear and switchgear reference)",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "ambient temperature, temporary maximum 50\u00baC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "relative humidity (switchgear reference)",
+      "operator": "<=",
+      "value": 95.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "relative humidity: 95% at 50\u00baC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "altitude",
+      "operator": "<=",
+      "value": 1000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "m",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 59,
+        "quote": "altitude: up to 1000 m above sea level.",
+        "verified": false
+      }
+    }
+  ]
+}

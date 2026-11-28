@@ -103,8 +103,19 @@ class ScopeLine(BaseModel):
                                              description="vendor -> priced | included | option | excluded | not_mentioned")
 
 
+class LeadTime(BaseModel):
+    """A bid's delivery time counted from the purchase order (code-normalized; used by S3)."""
+    vendor: str
+    weeks_after_po_min: Optional[float] = None
+    weeks_after_po_max: Optional[float] = None
+    quoted: str = ""                       # e.g. "14-16 weeks after approved submittals"
+    how: str = ""                          # how code converted it to "after PO"
+    citation: Optional[Citation] = None
+
+
 class S2Report(BaseModel):
     bids: list[LeveledBid]
+    lead_times: list[LeadTime] = []
     scope: list[ScopeLine] = []
     recommendation: Optional[str] = None
     recommendation_reasons: list[str] = []
@@ -395,8 +406,17 @@ def level_bids_report(spec_path: str | Path, bid_paths: list, compliance: list[C
     plan = _align(spec_pages, extracted, llm)
     bids, scope = _level(plan, extracted)
     rec, reasons, conflicts, assumptions, notes = _recommend(bids, extracted, pages, compliance or [])
-    return S2Report(bids=bids, scope=scope, recommendation=rec, recommendation_reasons=reasons,
-                    conflicts=conflicts, assumptions=assumptions, notes=notes)
+    lead_times = []
+    for bid, pg in zip(extracted, pages):
+        rng, _, how = _weeks_after_po(bid, pg)
+        quoted = "" if bid.lead_time_weeks_min is None else \
+            f"{bid.lead_time_weeks_min:g}-{(bid.lead_time_weeks_max or bid.lead_time_weeks_min):g} weeks {bid.lead_time_basis or ''}".strip()
+        lead_times.append(LeadTime(vendor=bid.vendor, weeks_after_po_min=rng[0] if rng else None,
+                                   weeks_after_po_max=rng[1] if rng else None, quoted=quoted, how=how,
+                                   citation=bid.lead_time_citation if bid.lead_time_citation and
+                                   bid.lead_time_citation.verified else None))
+    return S2Report(bids=bids, lead_times=lead_times, scope=scope, recommendation=rec,
+                    recommendation_reasons=reasons, conflicts=conflicts, assumptions=assumptions, notes=notes)
 
 
 def level_bids(spec_path: str | Path, bid_paths: list, compliance: list[ComplianceReport] | None = None,

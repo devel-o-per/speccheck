@@ -1,0 +1,277 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "judgement": "complies",
+      "reason": "Standby rating at 60 Hz is 60 kW."
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Fuel type is not specified in the product data."
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Mounting type is not specified in the product data."
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Fuel tank capacity in gallons is not specified in the product data."
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Enclosure type is not specified in the product data."
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Output cabling type is not specified in the product data."
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Disconnect connector type is not specified in the product data."
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        87
+      ],
+      "product_value": -15.0,
+      "product_value_max": 70.0,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "judgement": "complies",
+      "reason": "Operating ambient temperature range is -15 to +70 \u00b0C."
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins C60D6R",
+      "product_unit": null,
+      "judgement": "deviates",
+      "reason": "Submitted model Cummins C60D6R is not in the list of acceptable models."
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "EPA Tier 3",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product complies with EPA Tier 3, but 40 CFR Part 60 Subpart IIII is not explicitly mentioned."
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "UL 2200 compliance is not mentioned in the product data."
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Rated generator output voltage is not specified in the product data."
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "A (U), B (V), C (W)",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Phase rotation is specified but 4-wire configuration is not explicitly stated."
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        0
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "judgement": "complies",
+      "reason": "Standby rating frequency is 60 Hz."
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4 cycle, in-line, turbocharged after-cooled",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Engine design is 4 cycle."
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "6% Droop for 50 Hz and Isochronous for 60 Hz",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Frequency regulation is Isochronous for 60 Hz."
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Silencer grade is not specified in the product data."
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        40,
+        42
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12hrs. dual wall fuel tank",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Dual wall fuel tank is only offered as an option."
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Battery type is not specified in the product data."
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "available",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Battery charger is only offered as an option and input voltage is not specified."
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2/3 pitch winding",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Stator winding pitch is 2/3 pitch."
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Insulation system class is Class H."
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "NEMA MG 1 compliance is not mentioned in the product data."
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Non-linear load capability is not specified in the product data."
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Minimum efficiency is not specified in the product data."
+    }
+  ]
+}

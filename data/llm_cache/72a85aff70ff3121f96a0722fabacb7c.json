@@ -1,0 +1,293 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": null,
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "control system",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerStart 600 Standard Controller (PS0600)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Generator set control PowerStart 600 \u2013 The PowerStart control is a microprocessor-based generator set monitoring and control system.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control type",
+      "value": null,
+      "value_max": null,
+      "value_text": "microprocessor-based generator set monitoring and control system",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "The PowerStart control is a microprocessor-based generator set monitoring and control system.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable frequency",
+      "value": null,
+      "value_max": null,
+      "value_text": "50 Hz or 60 Hz",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "can be configured for either 50 Hz or 60 Hz and voltage and power connection from 190-600 VAC line-to-line.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage range line-to-line",
+      "value": 190.0,
+      "value_max": 600.0,
+      "value_text": "190-600 VAC line-to-line",
+      "unit": "VAC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "voltage and power connection from 190-600 VAC line-to-line.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "application",
+      "value": null,
+      "value_max": null,
+      "value_text": "non-paralleling applications; suitable for reconnectable or non-reconnectable generators",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "suitable for use on a wide range of generator sets in non-paralleling applications.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "display",
+      "value": null,
+      "value_max": null,
+      "value_text": "integrated 128x64 pixel monochrome graphic LCD display with LED backlit LCD",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Integrated 128x64 Pixel monochrome graphic LCD Display",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery voltage operation",
+      "value": null,
+      "value_max": null,
+      "value_text": "12V and 24V battery operation",
+      "unit": "VDC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "12 and 24V battery operation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control power supply voltage range",
+      "value": 8.0,
+      "value_max": 16.0,
+      "value_text": "8VDC to 16 VDC",
+      "unit": "VDC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "functions over a voltage range from 8VDC to 16 VDC.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "generator set status LED lamps",
+      "value": 7.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "lamps",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "The interface includes seven generator set status LED lamps",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "operation interface soft switches",
+      "value": 6.0,
+      "value_max": null,
+      "value_text": "six tactile-feel soft switches",
+      "unit": "switches",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Six tactile-feel soft switches for LCD navigation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fault history",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": "up to 5 events stored in non-volatile memory",
+      "unit": "events",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Up to 5 events are stored in the control non-volatile memory.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "start attempts",
+      "value": 1.0,
+      "value_max": 7.0,
+      "value_text": "configurable 1 to 7 cranking cycles",
+      "unit": "cycles",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 5,
+        "quote": "Configurable for the number of starting cycles (1 to 7)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "automatic mains failure (AMF) transfer",
+      "value": null,
+      "value_max": null,
+      "value_text": "open transition transfer mode",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 5,
+        "quote": "AMF provides load transfer operation in Open Transition transfer mode.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional AMF test with or without load",
+      "value": null,
+      "value_max": null,
+      "value_text": "AMF Test with or without load options",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "AMF Test with or without load options",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel level measurement input",
+      "value": 4.0,
+      "value_max": 20.0,
+      "value_text": "4-20mA input sensor",
+      "unit": "mA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Fuel level measurement using 4-20mA input sensor",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable for generator sets designed, manufactured, tested and certified relevant ISO, IEC and CE standards",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Certification-suitable for use on generator sets that are designed, manufactured, tested and certified relevant ISO, IEC and CE standards.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "communication interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "Modbus interface for interconnecting to customer PLC/BMS",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Modbus interface for interconnecting to customer PLC/BMS",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "service tool",
+      "value": null,
+      "value_max": null,
+      "value_text": "InPower PC based software service tool",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Advanced service ability using InpowerTM a PC based Software service tool",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exerciser clock",
+      "value": null,
+      "value_max": null,
+      "value_text": "exerciser clock and time of delay start/stop to initiate a test without load",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "Exerciser clock and time of delay start/stop initiate a test without load",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emergency stop",
+      "value": null,
+      "value_max": null,
+      "value_text": "generator set immediately shuts down on emergency stop signal",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 5,
+        "quote": "the generator set immediately shuts down.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "remote start",
+      "value": null,
+      "value_max": null,
+      "value_text": "accepts ground signal from remote devices to automatically start the generator set (Auto mode)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 5,
+        "quote": "Accepts a ground signal from remote devices to automatically start the generator set.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fault history log",
+      "value": null,
+      "value_max": null,
+      "value_text": "current active fault and time-ordered history of the five previous faults",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6r_60hz.pdf",
+        "page": 4,
+        "quote": "The control displays the current active fault and a time-ordered history of the five previous faults.",
+        "verified": false
+      }
+    }
+  ]
+}

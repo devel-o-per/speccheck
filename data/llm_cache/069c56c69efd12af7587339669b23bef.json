@@ -1,0 +1,230 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "site maximum temperature",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 75,
+        "quote": "the maximum temperature as site will be 50\u00baC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rated voltage",
+      "operator": "==",
+      "value": 11.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "receive the supply at 11kV & feed 1 No. Step down",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "enclosure degree of protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP 42",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "The switchgear enclosure shall confirm to the degree of protection IP 42.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "enclosure sheet steel minimum thickness (front doors and partitions)",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "The minimum thickness of sheet steel used shall be 2mm front doors & partitions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "installation type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "indoor, metal-clad, floor mounted, drawout type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "The switchgear shall be indoor, metal-clad, floor mounted, drawout type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "bus temperature rise limit over ambient",
+      "operator": "<=",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "maximum temperature limited to 850C i.e. 350C rise over 500C ambient",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "bus current rating",
+      "operator": "==",
+      "value": 1250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "suitable for 1250 Amps.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "bus material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "aluminium|aluminium alloy",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 76,
+        "quote": "high conductivity aluminium/aluminium alloy",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "bus bar maximum current density",
+      "operator": "<=",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A/sqmm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "maximum current density of 0.8A/sqmm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "bus insulator flammability",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "flame-retardant, track resistant type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Bus insulator shall be flame-retardant, track resistant type with high creepage surface.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "circuit breaker type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "triple pole VCB",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Circuit breaker shall be triple pole VCB Type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "circuit breaker mounting",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "drawout type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Circuit breaker shall be drawout type, having SERVICE, TEST AND DISCONNECTED",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "circuit breaker trip mechanism",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "motor wound spring charged trip mechanism with anti-pumping feature and shunt trip",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Circuit breaker shall have motor wound spring charged trip mechanism with anti-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "circuit breaker shutters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "automatic safety shutters covering female primary disconnects",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 77,
+        "quote": "Automatic safety shutters shall be provided to fully cover the female primary disconnects",
+        "verified": false
+      }
+    }
+  ]
+}

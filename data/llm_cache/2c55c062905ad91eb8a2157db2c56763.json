@@ -1,0 +1,230 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "main circuit breaker type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "solid state molded case",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Solid state molded case type.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rated voltage",
+      "operator": "==",
+      "value": 208.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "full-load output current at 208V, 3-phase",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "number of phases",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "full-load output current at 208V, 3-phase",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "voltage regulator type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "SCR",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "SCR type, to maintain 2% voltage regulation",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "voltage regulation",
+      "operator": "<=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "SCR type, to maintain 2% voltage regulation from 0 to full load",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "steady state modulation",
+      "operator": "<=",
+      "value": 0.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "with steady state modulation not exceeding plus 1/2%",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "kVA load sharing unbalance",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "to provide maximum of 5% unbalance in kVA load sharing",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "voltage level adjustment range",
+      "operator": ">=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Provide voltage level control with minimum range of plus or minus 5% from rated voltage.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "control panel enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 7,
+        "quote": "Generator mounted NEMA 3R type, illuminated vibration isolated instrument and control panel(s).",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "remote annunciator panel enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Surface mounted NEMA 3R enclosure.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "remote annunciator power supply voltage",
+      "operator": "==",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "VDC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "24 VDC powered from starting batteries.",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "generator enclosure rating",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Level 2 Sound Attenuating, NEMA 3R Enclosure:",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "generator enclosure sound attenuation level",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Level 2",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 8,
+        "quote": "Level 2 Sound Attenuating, NEMA 3R Enclosure:",
+        "verified": true
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "warranty",
+      "operator": ">=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "year",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Provide 1-year standard warranty as part of initial generator purchase.",
+        "verified": true
+      }
+    }
+  ]
+}

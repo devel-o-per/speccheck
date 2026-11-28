@@ -1,0 +1,270 @@
+{
+  "matches": [
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts cite UL, CSA, NEMA standards only; no Indian Standards compliance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts cite UL, CSA, NEMA and IEEE standards only; no Bureau of Indian Standards compliance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare space provision is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Type 1 or 3R",
+      "product_unit": null,
+      "reason": "Product is listed as NEMA Type 1 or 3R enclosures, not IP 42; NEMA types do not directly map to an IP rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No mounting type is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not describe sheet steel cubicle pattern, extensibility, or dead front construction; only rigid frame construction is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet steel thickness for the enclosure is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R108",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet steel thickness for doors and covers is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R109",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No overall height is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R110",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No blank space between floor and bottom unit is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No operating handle height is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R112",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No base channel size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R113",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "silver-plated copper bus, or tin-plated aluminum bus",
+      "product_unit": null,
+      "reason": "Product uses silver-plated copper or tin-plated aluminum bus; electrolytic copper or aluminium grade is not stated, so compliance cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R114",
+      "fact_ids": [
+        9
+      ],
+      "product_value": 1000.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "A per sq in",
+      "reason": "Product gives fully rated copper bus density of 1000 A per sq in, which is not expressed in amps per sq. mm and cannot be converted here without outside data.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R115",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 750.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "A per sq in",
+      "reason": "Product gives fully rated aluminum bus density of 750 A per sq in, which is not expressed in amps per sq. mm and cannot be converted here without outside data.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [
+        2,
+        3
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kA",
+      "reason": "Product lists UL 200 kA rating at 480V, and UL 100 kA at 600V; the MVA rating is not stated, and kA values are not directly comparable to MVA without voltage conversion, so this is partial.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [
+        2,
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480V and 600V",
+      "product_unit": null,
+      "reason": "Product lists fault ratings at 480V and 600V, not a 415 V busbar fault withstand voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No neutral busbar current rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R119",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No busbar color coding is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No space heaters are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ANSI 61",
+      "product_unit": null,
+      "reason": "Product uses ANSI 61 standard paint; shade 692 to IS 5 is not stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No earth bar material is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R124",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No clearance between phases is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No clearance between phases and neutral is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

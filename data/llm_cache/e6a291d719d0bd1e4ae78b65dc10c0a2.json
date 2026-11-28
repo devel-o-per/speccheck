@@ -1,0 +1,280 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a battery starting time.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a starting ambient temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a battery charger voltage; battery charger is only offered as an option.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AMF control panel; battery charger; remote/auto start panel; auto/manual synchronizing panel; audio/visual annunciation for faults",
+      "product_unit": null,
+      "reason": "Battery charger is only listed as an optional item with no printed components such as transformer or rectifier.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the exhaust pipe material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address a permissible average power output limit over 24 hours.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state an exhaust silencer pipe schedule.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a cooling system design ambient temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state an exhaust stack height.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dry type replaceable paper element with restriction indicator",
+      "product_unit": null,
+      "reason": "Product facts do not state the air cleaner duty type; only a dry paper element type is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "restriction indicator",
+      "product_unit": null,
+      "reason": "Air cleaner has a restriction indicator, which is a form of vacuum indicator.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a common bed plate for engine and alternator; only a sturdy base rail is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [
+        16,
+        18,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford brushless alternator, single bearing (double bearing optional)",
+      "product_unit": null,
+      "reason": "Product alternator is a brushless, self-regulated Stamford with single bearing; the spec requires double bearing, and double bearing is only an option.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [
+        36
+      ],
+      "product_value": 0.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Power factor of 0.8 matches the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 415.0,
+      "product_value_max": null,
+      "product_value_text": "415V/ *3.3/ *6.6/ 11KV - 50Hz",
+      "product_unit": "V",
+      "reason": "Product output voltage is 415V, matching the 415 volt requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        37
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "3 phase",
+      "product_unit": "phases",
+      "reason": "Product is 3 phase, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product facts state IP 23 enclosure, not SPDP.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        60
+      ],
+      "product_value": 23.0,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "Product degree of protection is IP 23, matching IP-23.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "water cooled, 2 pump 2 loop coolant system",
+      "product_unit": null,
+      "reason": "Product facts state a water cooled engine, not self ventilated air cooled alternator cooling.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a design ambient temperature of 50 degrees C.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class F",
+      "product_unit": null,
+      "reason": "Product alternator insulation class is Class F (with H printed in the insulation class row), not H.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state temperature rise limits.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        58
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 0.5%",
+      "product_unit": "%",
+      "reason": "Product voltage regulation is \u00b10.5%, which differs from the required 1%.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a voltage variation of 5%; only voltage regulation of \u00b10.5% is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state overload capability.",
+      "judgement": "missing"
+    }
+  ]
+}

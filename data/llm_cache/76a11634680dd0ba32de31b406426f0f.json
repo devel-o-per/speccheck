@@ -1,0 +1,98 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states a remote annunciator circuit voltage; the annunciator is listed only as an option (RS485)."
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 100.0,
+      "product_value_max": null,
+      "product_value_text": "accepts full rated load in a single step",
+      "product_unit": "%",
+      "judgement": "complies",
+      "reason": "Generator set accepts full rated load in a single step per NFPA 110 Level 1, matching 100% load acceptance."
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact gives an anti-freeze coolant protection temperature; only the ambient operating range (-40\u00b0C to +70\u00b0C) is stated."
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Emergency stop is listed among engine protection features in F61 and as a control function in F65, so presence is stated. Note: this is a complies-level match, see below."
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PCCNet RS485 network interface",
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product has a PCCNet RS485 network interface, but no fact states a web-based interface."
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states a cranking limiter time for cycle cranking."
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states a cycle crank automatic crank period."
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states a cycle crank rest period."
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No product fact states the number of cranking termination means."
+    }
+  ]
+}

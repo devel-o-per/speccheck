@@ -424,6 +424,32 @@ def _effective_rule(req: Requirement, prod_unit):
     return op, v, vmax, unit, use_abs, note
 
 
+_SAME_KIND = [{"regulation", "variation", "accuracy", "tolerance", "deviation", "band"},
+              {"rating", "power", "output", "capacity", "kw", "kva"},
+              {"voltage", "volts"}, {"frequency", "hz"}, {"temperature", "rise"}]
+_GENERIC = {"rated", "maximum", "minimum", "max", "min", "standard", "nominal", "value", "level", "total", "at",
+            "full", "load", "steady", "state", "random", "percent", "type"} | _FILLER
+
+
+def _head(param: str) -> str:
+    """The quantity a parameter names: its last meaningful word ('steady state voltage modulation' -> 'modulation')."""
+    words = [w for w in _norm_text(re.sub(r"\(.*?\)", " ", param)).split()
+             if w not in _GENERIC and not w.isdigit() and to_base(1, w) is None]  # skip units ('60 hz')
+    return words[-1] if words else ""
+
+
+def _same_quantity(req_param: str, fact_param: str) -> bool:
+    """False when the requirement and the fact clearly name different quantities
+    ('voltage modulation' vs 'voltage variation'). Unsure -> True."""
+    hr, hf = _head(req_param), _head(fact_param)
+    if not hr or not hf or hr == hf:
+        return True
+    words_r, words_f = set(_norm_text(req_param).split()), set(_norm_text(fact_param).split())
+    if hr in words_f or hf in words_r:
+        return True
+    return any(hr in g and hf in g for g in _SAME_KIND)
+
+
 def _count_word(unit) -> str:
     return (unit or "").lower().strip().rstrip("s")
 
@@ -554,22 +580,73 @@ def _model_fact(model: str | None, sub_pages: list[Page]) -> ProductFact | None:
     return None
 
 
+_LIST_TRIGGER = re.compile(r"(manufacturers?|makes?|models?|vendors?)\s+(are|is)\s+acceptable|following manufacturers"
+                           r"|approved\s+makes?|acceptable\s+(manufacturers?|makes?|models?)|^\s*\d*\s*make\b", re.I | re.M)
+
+MODEL_LIST_INSTRUCTIONS = """From these specification pages, extract ONLY the list of acceptable / approved manufacturers,
+makes or models for the MAIN equipment of this specification (the generator set, transformer or switchgear).
+Return one requirement: parameter "acceptable manufacturer/model", operator "one_of", value_text = the names exactly
+as printed, separated by "|" (e.g. "Bobcat PG70|Generac MDG75DF4|Cummins C60D6C"), citation = the line that introduces
+or holds the list. Ignore lists for other items (cables, fittings, lamps...). If there is no such list, return no requirements.
+"""
+
+
+def _find_model_list(spec_path, spec_pages: list[Page], llm: LLM, reqs: list[Requirement]) -> Optional[Requirement]:
+    """Safety net: the acceptable-makes list decides an award, so if the main extraction missed it,
+    code finds the pages that announce such a list and asks the AI for that one item only."""
+    if any(_is_model_list(r) for r in reqs):
+        return None
+    hits = [p for p in spec_pages if _LIST_TRIGGER.search(p.raw_text)][:4]
+    if not hits:
+        return None
+    doc_id = Path(spec_path).name
+    out = llm.extract(f"{MODEL_LIST_INSTRUCTIONS}\nDocument: {doc_id} (use doc_id='{doc_id}' in every citation)\n\n"
+                      f"{pages_to_prompt(hits)}", SpecExtraction)
+    for r in out.requirements:
+        if r.operator == "one_of" and r.value_text and "|" in r.value_text:
+            r.citation.doc_id = doc_id
+            r.parameter = "acceptable manufacturer/model"
+            r.req_id = f"R{len(reqs) + 1}"
+            return r
+    return None
+
+
+def _maker_word(manufacturer: str | None) -> str | None:
+    """'Cummins Power Generation' -> 'Cummins' (the word printed on the sheet's lines)."""
+    words = [w for w in re.findall(r"[A-Za-z]{3,}", manufacturer or "")
+             if w.lower() not in {"power", "generation", "inc", "ltd", "limited", "company", "corp", "the", "and"}]
+    return words[0] if words else None
+
+
 def _is_model_list(req: Requirement) -> bool:
     p = req.parameter.lower()
     return req.operator == "one_of" and any(w in p for w in ("manufacturer", "model", "make"))
 
 
-def _decide_model_list(req: Requirement, model_fact: ProductFact | None, spec_pages, sub_pages) -> Finding:
-    """'Acceptable manufacturers/models' is checked by code: is the submitted model in the list?"""
+def _decide_model_list(req: Requirement, model_fact: ProductFact | None, spec_pages, sub_pages,
+                       maker_fact: ProductFact | None = None) -> Finding:
+    """'Acceptable manufacturers/models' is checked by code: is the submitted model in the list?
+    If the list names makes only (no model numbers), the manufacturer printed on the data sheet is checked."""
     cite_ok = verify_citation(req.citation, spec_pages).verified
     reasons = ["acceptable-models list checked by code"]
-    if model_fact is None:
+    options = [o.strip() for o in (req.value_text or "").split("|") if o.strip()]
+    makes_only = options and not any(re.search(r"\d", o) for o in options)
+    if makes_only and maker_fact is not None:
+        cite_ok = cite_ok and verify_citation(maker_fact.citation, sub_pages).verified
+        key = re.sub(r"[^a-z0-9]", "", (maker_fact.value_text or "").lower())
+        norm = [re.sub(r"[^a-z0-9]", "", o.lower()) for o in options]
+        listed = any(key and o and (o in key or key in o) for o in norm)
+        verdict, conf = ("complies", 0.9) if listed else ("deviates", 0.85)
+        expl = (f"Manufacturer {maker_fact.value_text} is on the approved makes list." if listed else
+                f"Manufacturer {maker_fact.value_text} is not on the approved makes list: approval needed.")
+        model_fact = maker_fact
+    elif model_fact is None:
         verdict, conf, expl = "needs_review", 0.4, "Submitted model not stated or not printed in the data sheet."
         cite_ok = cite_ok and True
     else:
         cite_ok = cite_ok and verify_citation(model_fact.citation, sub_pages).verified
         key = re.sub(r"[^a-z0-9]", "", (model_fact.value_text or "").lower())
-        options = [re.sub(r"[^a-z0-9]", "", o.lower()) for o in (req.value_text or "").split("|")]
+        options = [re.sub(r"[^a-z0-9]", "", o.lower()) for o in options]
         listed = any(key and (key in o or o.endswith(key)) for o in options if o)
         verdict, conf = ("complies", 0.95) if listed else ("deviates", 0.9)
         expl = (f"Submitted model {model_fact.value_text} is on the acceptable list." if listed else
@@ -706,6 +783,11 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
         elif m.judgement in ("complies", "deviates") and verdict in ("complies", "deviates") and m.judgement != verdict:
             conf = min(conf, 0.5)
             reasons.append(f"code says {verdict} but AI said {m.judgement}")
+        elif verdict == "deviates" and numeric and facts and \
+                not _same_quantity(req.parameter, (_evidence_fact(m, facts) or facts[0]).parameter):
+            conf = min(conf, 0.5)  # the matched fact may describe a different quantity: a person checks
+            ev = _evidence_fact(m, facts) or facts[0]
+            reasons.append(f"matched fact '{ev.parameter}' may not be the same quantity as '{req.parameter}'")
         elif read_from_text and verdict == "deviates":
             conf = min(conf, 0.6)  # a number picked out of printed text may be the wrong number
             reasons.append("deviation based on a number read from printed text: a person confirms")
@@ -764,12 +846,18 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
     spec_pages, sub_pages = read_pdf(spec_path), read_pdf(submittal_path)
     matches = _match(llm, spec, sub)
 
+    extra = _find_model_list(spec_path, spec_pages, llm, spec.requirements)
+    if extra:
+        spec.requirements.append(extra)
     model_fact = _model_fact(model or sub.model_number, sub_pages)
+    maker_fact = _model_fact(_maker_word(sub.manufacturer), sub_pages)
+    if maker_fact:
+        maker_fact.parameter, maker_fact.value_text = "manufacturer", sub.manufacturer
     contradictions = _spec_contradictions(spec.requirements)
     findings = []
     for r in spec.requirements:
         if _is_model_list(r):
-            findings.append(_decide_model_list(r, model_fact, spec_pages, sub_pages))
+            findings.append(_decide_model_list(r, model_fact, spec_pages, sub_pages, maker_fact))
             continue
         m = matches.get(r.req_id)
         ids = [i for i in (m.fact_ids if m else []) if 0 <= i < len(sub.facts)]

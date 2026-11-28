@@ -1,0 +1,197 @@
+{
+  "matches": [
+    {
+      "req_id": "R326",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Submitted manufacturer is IEM and the product facts give no earth fault module make; IEM is not in the approved list.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Submitted manufacturer IEM is not in the approved protection relay makes list and no relay make is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product facts address C.T. or P.T. makes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R329",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product facts address battery charger makes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R330",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product facts address sealed maintenance free battery makes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product facts address HT/LT transformer makes; IEM is not in the approved list.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product facts address alternator makes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R333",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product facts address DG set engine makes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R334",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product facts address UPS makes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Submitted manufacturer IEM is not in the approved AMF panel makes list.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R336",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Submitted manufacturer IEM is not in the approved HT panel makes list.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product facts address ISI mark precedence for materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R338",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give enclosure types and listings but do not state suitability for site environmental conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [
+        12,
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts state UL or cUL listing and standards, which partly relate to conformance to relevant specifications; no statement that all materials are new and of good quality.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R340",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product facts address BIS certification marks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R341",
+      "fact_ids": [
+        0,
+        1,
+        2,
+        3,
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give voltage, bus ampacity and short circuit ratings but no make, and protection, metering, indicating and interlock details are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R342",
+      "fact_ids": [
+        7,
+        9,
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts state bus material (silver-plated copper or tin-plated aluminum) but not sheet steel material or size.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R343",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts cite UL, CSA, NEMA and IEEE standards but no BIS specifications are mentioned.",
+      "judgement": "missing"
+    }
+  ]
+}

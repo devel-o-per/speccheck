@@ -1,0 +1,285 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        45
+      ],
+      "product_value": 2500.0,
+      "product_value_max": null,
+      "product_value_text": "2500 3.87 19.4 59 0.5",
+      "product_unit": "kVA",
+      "reason": "Product data gives 2500 kVA rated power with no-load loss, but no ONAN-specific rating is stated and the 2.5 MVA figure is only implied by the kVA table.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        81,
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts show an outdoor installation option and an oil-free cast resin design, but no oil-immersed type, energy efficiency level or OCTC tap changer is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        5,
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts mention three-limb core and three-phase vector groups but do not explicitly state the number of phases.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": null,
+      "reason": "Product data states frequency 50/60 Hz, which covers 50 Hz but is not a 50 Hz-only rating.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        79
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AN | AN/AF | AFWF",
+      "product_unit": null,
+      "reason": "Product data gives no cooling medium matching ONAN; the only cooling option is AN, AN/AF or AFWF, and it is only offered as an option, and the product is cast resin, not oil.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        23
+      ],
+      "product_value": 11.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Product lists 11 kV among rated primary voltages (6 to 11 kV), so the 11 kV requirement is covered.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        25
+      ],
+      "product_value": 0.4,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Product secondary voltage is 0.4 kV, which differs from the required 0.433 kV.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dyn11",
+      "product_unit": null,
+      "reason": "Product lists Dyn11 among vector group options, which matches Dyn 11.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        53
+      ],
+      "product_value": 6.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product short circuit impedance is listed as 4 %, 6 % or 8 % depending on rating, with no 6.25 % value.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        80
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Off-load | On-load",
+      "product_unit": null,
+      "reason": "Product lists off-load and on-load tap changer options, but not an externally electrically operated lockable ON circuit tap changer.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no continuous overvoltage operating capability figure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "28/75",
+      "product_unit": null,
+      "reason": "Product insulation level HV is 28/75 for one rating, which is AC/LI and not 75 kVP impulse alone; the 75 is printed as the LI value.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        22
+      ],
+      "product_value": 28.0,
+      "product_value_max": null,
+      "product_value_text": "28/75",
+      "product_unit": "kV",
+      "reason": "Product insulation level HV is 28/75 kV (AC/LI), so the 28 kV power frequency value is printed for one rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no short-circuit withstand time.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        31
+      ],
+      "product_value": 47.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "dB",
+      "reason": "Product notes a noise level in dB (Lpa-1) per rating but does not reference NEMA Publication No. TR-1.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no top oil temperature rise value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no winding temperature rise value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        6,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states the HV and LV windings use aluminum/copper, not electrolytic copper only.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no current density figure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product no-load and on-load losses at 50% load are not stated; the 100 kVA row alone gives 0.4 kW no-load and 1.57 kW on-load, which is not a 50% total loss figure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product 2500 kVA row gives no-load loss 3.87 kW and on-load loss not clearly printed as total; no total loss at 100% load is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no efficiency figure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no maximum efficiency figure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no percent regulation figure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no percent regulation figure at 0.8 power factor.",
+      "judgement": "missing"
+    }
+  ]
+}

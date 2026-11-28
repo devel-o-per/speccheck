@@ -1,0 +1,254 @@
+{
+  "manufacturer": "Siemens",
+  "model_number": null,
+  "equipment_type": "transformer",
+  "facts": [
+    {
+      "parameter": "standard compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 60076-11",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 2,
+        "quote": "comply with IEC 60076-11 or DIN/EN 60076-11 as well as.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Certified in accordance with 60076-11",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 4,
+        "quote": "Certified in accordance with 60076-11",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "climatic class",
+      "value": null,
+      "value_max": null,
+      "value_text": "C2",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 4,
+        "quote": "Climatic Class C2, Environmental Class E2/E3, and Fire Classification F1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "environmental class",
+      "value": null,
+      "value_max": null,
+      "value_text": "E2/E3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 4,
+        "quote": "Climatic Class C2, Environmental Class E2/E3, and Fire Classification F1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fire classification",
+      "value": null,
+      "value_max": null,
+      "value_text": "F1",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 4,
+        "quote": "Climatic Class C2, Environmental Class E2/E3, and Fire Classification F1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "core type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Three-limb core made of grain-oriented, low-loss electric sheet steel insulated on both sides",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 5,
+        "quote": "Three-limb core made of grain-oriented, low-loss electric sheet steel insulated on both sides",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "high-voltage winding construction",
+      "value": null,
+      "value_max": null,
+      "value_text": "individual aluminum/copper coils using foil technology and vacuum casting",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 5,
+        "quote": "High-voltage winding made of individual aluminum/copper coils using foil technology and vacuum casting",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low-voltage winding construction",
+      "value": null,
+      "value_max": null,
+      "value_text": "aluminum/copper strip",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 5,
+        "quote": "Low-voltage winding made of alumi- num/copper strip",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "insulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "epoxy-resin/quartz powder mixture",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 5,
+        "quote": "Insulation made of an epoxy-resin/ quartz powder mixture",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "high-voltage tappings",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 2 x 2.5%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 5,
+        "quote": "High-voltage tappings \u00b1 2 x 2.5% (on the HV terminal side)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "temperature monitoring",
+      "value": null,
+      "value_max": null,
+      "value_text": "PTC thermistor detector in the high-voltage windings (alternatively: Pt100 sensors)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 5,
+        "quote": "Temperature monitoring with PTC thermistor detector in the high-voltage windings (alter- natively: Pt100 sensors)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "paint color",
+      "value": null,
+      "value_max": null,
+      "value_text": "Two component coating, RAL 7016",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 5,
+        "quote": "Two component coating, RAL 7016, on request",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional special two-component coating for aggressive environments",
+      "value": null,
+      "value_max": null,
+      "value_text": "special two-component coating for particularly aggressive environments",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 5,
+        "quote": "special two-component coating for particularly aggressive environments",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional forced-air cooling power increase",
+      "value": 40.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 4,
+        "quote": "Up to approx. 40% increase in power possible through forced-air cooling",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional converter operation variants",
+      "value": null,
+      "value_max": null,
+      "value_text": "Variants available for converter operation (on request)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 4,
+        "quote": "Variants available for converter operation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional mechanically reinforced designs",
+      "value": null,
+      "value_max": null,
+      "value_text": "Mechanically reinforced designs available (on request)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 4,
+        "quote": "Mechanically reinforced designs available",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "partial discharge freedom",
+      "value": null,
+      "value_max": null,
+      "value_text": "HV winding free of partial discharges (< ambient noise level) up to twice the rated voltage",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 4,
+        "quote": "HV winding free of partial discharges",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional other standards",
+      "value": null,
+      "value_max": null,
+      "value_text": "GOST, GB, or ANSI/ IEEE, can also be taken into account on request",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 3,
+        "quote": "Other standards, such as GOST, GB, or ANSI/ IEEE, can also be taken into account on request.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "recyclability",
+      "value": null,
+      "value_max": null,
+      "value_text": "All metal parts as well as the cast resin can be recycled",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_siemens_geafol_50hz.pdf",
+        "page": 3,
+        "quote": "All metal parts as well as the cast resin can be recycled in an environmentally friendly way.",
+        "verified": false
+      }
+    }
+  ]
+}

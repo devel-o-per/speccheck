@@ -1,0 +1,262 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "shipping length of bus duct",
+      "operator": "<=",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "m",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "Shipping length of the bus duct shall be not more than three (3) meters in length.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "bus conductor material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "aluminium alloy",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "The bus conductor shall be of high conductivity, aluminium allow, supported on wet process porcelain insulators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "contact surface finish",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "silver plated",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "All contact surfaces shall be silver plated to ensure an efficient and trouble-free connection.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "connection hardware material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "non-magnetic with high corrosion resistance",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "All connection hardware shall be non-magnetic and shall have high corrosion resistance.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "minimum clearance between disconnected bus sections",
+      "operator": ">=",
+      "value": 300.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "A minimum clearance of 300mm (12\u201d) shall be provided between the disconnected bus sections with the link removed.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "bus support insulator type",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "wet process fine glazed porcelain|good quality cast resin",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "Bus support insulators shall be interchangeable, high creep, high strength, wet process, fine glazed porcelain. Alternatively good quality cast resin insulators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "misalignment tolerance at equipment termination",
+      "operator": ">=",
+      "value": 25.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "At all equipment termination to provide for misalignment upto 25mm (1\u201d) in all directions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "ground bus size",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "50x6 mm GI flat",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 70,
+        "quote": "A separately run 50x6mm GI flat suitably clamped along the enclosure shall be used as the ground bus.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "support tolerance",
+      "operator": "==",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "Supports shall be designed to provide tolerance of plus/minus 12mm (1/2\u201d) in the horizontal and vertical directions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "space heater wiring conductor cross section",
+      "operator": ">=",
+      "value": 2.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sq mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "insulated stranded copper conductor of not less than 2.5 sqmm cross section.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "spare terminals in terminal block",
+      "operator": ">=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "At least 20% spare terminals shall be furnished in the terminal block.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "name plate material thickness",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "Materials for name plate shall be plastic/lamicoid, 3mm thick, using white letters on black background.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "exterior surface finish shade",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "battle ship gray shade 632 as per IS-5",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "The shade of exterior surface finish will be battle ship gray shade 632 as per IS-5.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "structural steel finish",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "hot dip galvanized",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 71,
+        "quote": "All steel members shall be hot dip galvanized after fabrication.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "bus enclosure outdoor design",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "designed to prevent accumulation of rain water on top sheet",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "All outdoor bus enclosures shall be so designed & constructed as to prevent accumulation of rain water on top sheet.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "silica-gel breather",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "on both indoor and outdoor portions of bus duct",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 69,
+        "quote": "Silica-gel breather shall be provided on both indoor and outdoor portions of the bus duct.",
+        "verified": false
+      }
+    }
+  ]
+}

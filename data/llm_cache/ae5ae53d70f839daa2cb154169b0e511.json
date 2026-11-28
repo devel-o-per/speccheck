@@ -1,0 +1,70 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "make and ratings of switchgear",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "make and ratings of switchgear with details of protection, metering, indicating and interlock",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 121,
+        "quote": "make and ratings of switchgear i/c details of protection, metering,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "material and size of sheet steel and bus bars",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "material and size of sheet steel/bus bars / inter connections",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 121,
+        "quote": "showing material and size of sheet steel/bus bars / inter connections",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "conformance to relevant BIS specifications",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "relevant BIS specifications",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 120,
+        "quote": "All materials should conform to relevant BIS specifications wherever the same exists in absence of stipulation in this tender document.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "routine and acceptance tests",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all acceptance and routine tests as per relevant Indian Standards",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 121,
+        "quote": "witness of all acceptance and routine tests as per relevant Indian Standards.",
+        "verified": false
+      }
+    }
+  ]
+}

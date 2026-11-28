@@ -1,0 +1,326 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "engine stroke cycle",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "4 stroke",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "It should be 4 stroke cycles, water cooled, naturally aspirated/ turbo charged",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "engine cooling",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "water cooled",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "It should be 4 stroke cycles, water cooled, naturally aspirated/ turbo charged",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "rating basis",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "prime",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "capable for delivering specified Prime Power rating at variable loads for PF of 0.8",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "power factor",
+      "operator": "==",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": "0.8 lag",
+      "unit": "lag",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "for PF of 0.8 lag with 10% overload",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "overload capability",
+      "operator": ">=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "with 10% overload available in excess of specified output for one hour in every 12 hours",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "average load factor over 24 hours for prime power",
+      "operator": "==",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "The average load factor of the engine over period of 24 hours shall be 0.85 (85%) for prime power output.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "engine speed",
+      "operator": "==",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "rpm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "at 1500 rpm at actual site conditions",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "engine rating basis",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "power rating in KVA at alternator load terminals per ISO 8528 Part-1 at actual site conditions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "giving a power rating as per ISO 8528- Part-1 in KVA at the load terminals of alternator at 1500 rpm at actual site conditions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "capacity after de-ration",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engine and alternator meet capacity requirement after de-ration as per IS/ BIS",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "The tenderer has to certify that the engine & alternator meets the capacity requirement after de-",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "engine conformance standard",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS:10000|ISO 3046|BS:649|BS 5514",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "The engine shall conform to IS:10000/ ISO 3046/ BS:649/ BS 5514 amended up to date.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "governor class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "A1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Electronic governor of class A1 for capacity above 200 KVA, as per ISO 3046/ BS 5514",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "frequency variation at constant load including no load",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "% of rated frequency",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "frequency variation at constant load including no load shall remain within a band of 1% of rated frequency",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "starting battery voltage",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "12 V|24 V",
+      "unit": "V DC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "necessary set of heavy duty batteries 12V/ 24V DC (as per manufacturer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "engine speed governor",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "electronic governor to maintain engine speed at all conditions of load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "An electronic governor to maintain engine speed at all conditions of load.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "fuel type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "diesel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "naturally aspirated/ turbo charged (as per manufacturer standard), diesel engine",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "daily fuel service tank",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fabricated from M.S. sheet with inlet, outlet connections, air vent tap, drain plug and level indicator",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "fabricated from M.S. sheet with inlet,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "sound level and emissions type testing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "DG set type tested for Noise and Emission norms/standards as per latest CPCB norms",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "DG Set should be type tested for Noise and Emission norms/standards as per latest CPCB norms.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "acoustic enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "DG sets supplied with acoustic enclosure as per latest CPCB norms",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 34,
+        "quote": "DG sets are required to be supplied with acoustic enclosure as per latest CPCB norms.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "lubrication oil filters",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "replaceable elements",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Lubrication oil filters with replaceable elements",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "alternator frequency rating",
+      "operator": "==",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "frequency variation at constant load including no load",
+        "verified": false
+      }
+    }
+  ]
+}

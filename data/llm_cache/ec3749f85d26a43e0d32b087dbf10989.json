@@ -1,0 +1,358 @@
+{
+  "manufacturer": "CWS Engineering",
+  "model_number": "CWS-750-3P-12.4-480Y",
+  "equipment_type": "other",
+  "facts": [
+    {
+      "parameter": "transformer type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Pad Mount Transformer",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "1.2 Transformer Type Pad Mount Transformer",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "mounting type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Pad-Mounted",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "1.3 Mounting Type Pad-Mounted",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "phase",
+      "value": null,
+      "value_max": null,
+      "value_text": "Three-Phase Units",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "1.4 Phase Three-Phase Units",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "capacity",
+      "value": 750.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KVA",
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.1 Capacity KVA 750 KVA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "primary voltage",
+      "value": 12470.0,
+      "value_max": null,
+      "value_text": "12470 V Delta",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.2a Primary Voltage V 12470 V Delta",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "primary BIL",
+      "value": 95.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.2b Primary BIL kV 95 kV",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "primary connection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Delta",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.2c Primary Connection Delta",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "secondary voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "480Y/277 V Wye-N",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.3a Secondary Voltage 480Y/277 V Wye-N",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "secondary connection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Wye-N",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.3b Secondary Connection Wye-N",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "secondary BIL",
+      "value": 30.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kV",
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.3c Secondary BIL kV 30 kV",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "frequency",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.4 Frequency Hz 60 Hz",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "temperature rise",
+      "value": 65.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.5 Temperature Rise \u00b0C 65\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "taps",
+      "value": null,
+      "value_max": null,
+      "value_text": "5 Taps Center @ 100%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.6 Taps 5 Taps Center @ 100%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "efficiency",
+      "value": null,
+      "value_max": null,
+      "value_text": "2016 DOE Compliant",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.7 Efficiency 2016 DOE Compliant",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "winding material",
+      "value": null,
+      "value_max": null,
+      "value_text": "Copper",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.8 Winding Material Copper",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "insulation",
+      "value": 220.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "2.9 Insulation 220 \u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "primary termination",
+      "value": null,
+      "value_max": null,
+      "value_text": "Spade Terminals",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "3.1a Primary Termination (Std) Spade Terminals",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "secondary termination",
+      "value": null,
+      "value_max": null,
+      "value_text": "Spade Terminals",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "3.1b Secondary Termination (Std) Spade Terminals",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "accessories",
+      "value": null,
+      "value_max": null,
+      "value_text": "Drian Valve and Oil Level Gauge",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "3.2 Accessories Drian Valve and Oil Level Gauge",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure material",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA Type 3R Heavy Duty Ventilated",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "3.3 Enclosure Material NEMA Type 3R Heavy Duty Ventilated",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "finish",
+      "value": null,
+      "value_max": null,
+      "value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "3.4 Finish Munsell 7.0 GY 3.29/1.5 Bell Green",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dimensions",
+      "value": null,
+      "value_max": null,
+      "value_text": "72.00\"H x 74.00\"W x 48.00\"D",
+      "unit": "inch",
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "3.5 Dimensions inch 72.00\"H x 74.00\"W x 48.00\"D",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "weight",
+      "value": 9100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "lbs",
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "3.6 Weight lbs 9100 lbs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ingress protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP24 Rated",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "3.7 IP24 Rated",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bushings",
+      "value": null,
+      "value_max": null,
+      "value_text": "Safe Break Bushings",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "3.8 Safe Break Bushings",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "construction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "3.9 Dead Front, Loop Feed, Fused & Non-PCB",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cooling",
+      "value": null,
+      "value_max": null,
+      "value_text": "Mineral Oil Cooled",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+        "page": 1,
+        "quote": "Ratings Mineral Oil Cooled",
+        "verified": false
+      }
+    }
+  ]
+}

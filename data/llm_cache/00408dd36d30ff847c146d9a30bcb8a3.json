@@ -1,0 +1,215 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [
+        66
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "judgement": "deviates",
+      "reason": "Product uses an integrated digital electronic voltage regulator, not a volts-per-hertz type."
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No instrument and control panel enclosure type is stated in the product data."
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No cool down time delay range is stated; only that time delay start and cooldown exists as a function."
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        63
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No low engine water temperature alarm threshold is stated; only a low coolant temperature warning exists."
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        63
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No day tank leak detection or day tank leak alarm is stated; only fuel-in-rupture-basin warning is listed."
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        69
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Remote annunciator enclosure type is not stated."
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [
+        69
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Remote annunciator circuit voltage is not stated."
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [
+        52
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "Sound attenuated enclosure Level 2 exists, but NEMA 3R type is not stated."
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No sound measuring instrument standard is stated."
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No source quality test duration is stated."
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No load acceptance percentage for single step is printed; only that full rated load is accepted in a single step per NFPA 110 Level 1."
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        47
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No anti-freeze coolant protection temperature is stated; only the optional coolant heater is listed."
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [
+        63
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "complies",
+      "reason": "Engine protection includes emergency stop."
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [
+        58,
+        71
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Product has PCCNet RS485 network interface and PowerCommand 500/550 remote monitoring option, but no web-based interface is stated."
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No cranking limiter time for cycle crank is stated."
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No cycle crank automatic crank period is stated."
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        67
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "missing",
+      "reason": "No cycle crank rest period is stated."
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        63
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "judgement": "unclear",
+      "reason": "Cycle cranking is listed, but the number of cranking termination means is not stated; fail-to-start and crank-related shutdowns are listed."
+    }
+  ]
+}

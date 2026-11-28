@@ -1,0 +1,278 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a frequency regulation value; only isochronous governing is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Seperately excited, self-regulated",
+      "product_unit": null,
+      "reason": "Product is a separately excited, self-regulated alternator, matching the required separately excited excitation.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Product uses an integrated digital electronic voltage regulator, matching the electronic AVR requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        14,
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Re-greasable deep groove Single bearing",
+      "product_unit": null,
+      "reason": "Product uses a single re-greasable deep groove bearing, an anti-friction bearing with grease lubrication; a double bearing is only offered as an option.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        22,
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1; ISO 3046 / IS 13018",
+      "product_unit": null,
+      "reason": "Product conforms to ISO 3046 / IS 13018 and IS/IEC 60034-1, but IS 4722 & IEC:34 is not listed; the stated standards do not match the required list.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "RTD/BTD (without scanner)",
+      "product_unit": null,
+      "reason": "Product includes space heaters RTD/BTD (without scanner), which addresses RTD and BTD presence.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product voltage dip on step or transient load is not stated in the facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product efficiency at full load is not stated; only fuel consumption figures are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        64
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Better than 2%",
+      "product_unit": null,
+      "reason": "Product total harmonic factor is better than 2%, which is within the 3% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product short-time overload capability is not stated in the facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        65,
+        66
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IS/IEC 60034-1 | BS 5000 | IS 1460 | ISO 8528; IS 13018 | ISO 3046 | ISO 9001",
+      "product_unit": null,
+      "reason": "Product lists IS/IEC 60034-1, BS 5000, IS 1460, ISO 8528 and IS 13018, ISO 3046; none of the one_of standards (IS 4722, IS 4889, BS 2613, BS 269) is listed.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Space heaters, RTD/BTD - (without scanner)",
+      "product_unit": null,
+      "reason": "Product has RTD/BTD space heaters, but the heater terminal box and 230 V AC rating are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control panel degree of protection is not stated for the product; only alternator enclosure IP 23 is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Synchronizing panel degree of protection is not stated in the facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control panel sheet steel thickness is not stated in the facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "AMF control panel, Battery charger, Remote/Auto",
+      "product_unit": null,
+      "reason": "Battery charger is only offered as part of an optional AMF control panel, not as standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product metering details such as a composite digital meter are not stated in the facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a fuel water separator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product exhaust muffler grade is not stated; only a silencer optimized to reduce noise is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control and small wiring conductor size is not stated in the facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control wiring insulation voltage grade is not stated in the facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Panel painting finish is not stated in the facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not list control relays, contactors, or timers; only a PowerCommand controller is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not list the metering instruments; only a PowerCommand PC 3.3 control panel is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [
+        11,
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic voltage regulator; Seperately excited, self-regulated",
+      "product_unit": null,
+      "reason": "Product uses an integrated digital electronic voltage regulator, which provides voltage regulating equipment, though excitation equipment is described only as separately excited, self-regulated.",
+      "judgement": "unclear"
+    }
+  ]
+}

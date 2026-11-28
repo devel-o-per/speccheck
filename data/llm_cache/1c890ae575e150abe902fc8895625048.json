@@ -1,0 +1,38 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "operation and comprehensive maintenance period of DG sets",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "years",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 83,
+        "quote": "Operation and comprehensive maintenance of DG sets for 2 years that is during warranty period of 2 years after successful handing over",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "electrical engineer minimum qualification",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "degree in electrical engineering",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 80,
+        "quote": "The Electrical Engineer shall have minimum qualification of degree in electrical engineering.",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "maximum site temperature",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 103,
+        "quote": "it is estimated that the maximum temperature as site will be 50\u00baC.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "degree of protection of enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS 2147-1962",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 103,
+        "quote": "i) Degree of protection provided by enclosure For low voltage switchgear IS 2147-1962",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "engine stroke cycle",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "4 stroke",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "It should be 4 stroke cycles, water cooled, naturally aspirated/ turbo charged",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "engine cooling",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "water cooled",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "It should be 4 stroke cycles, water cooled, naturally aspirated/ turbo charged",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "engine speed",
+      "operator": "==",
+      "value": 1500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "rpm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "at 1500 rpm at actual site conditions",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "power rating standard",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528-Part-1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "as per ISO 8528- Part-1 in KVA at the load terminals",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "power factor",
+      "operator": "==",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "lag",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "for PF of 0.8 lag with 10% overload",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "overload capability",
+      "operator": "==",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "with 10% overload available in excess of specified output for one hour in every 12 hours",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "average load factor for prime power over 24 hours",
+      "operator": "==",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "The average load factor of the engine over period of 24 hours shall be 0.85 (85%) for prime power output.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "engine compliance standard",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "IS:10000|ISO 3046|BS:649|BS 5514",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "The engine shall conform to IS:10000/ ISO 3046/ BS:649/ BS 5514 amended up to date.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "frequency variation at constant load",
+      "operator": "<=",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "% of rated frequency",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "frequency variation at constant load including no load shall remain within a band of 1% of rated frequency",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "governor class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "A1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 36,
+        "quote": "Electronic governor of class A1 for capacity above 200 KVA",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "starting battery voltage",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "12V|24V",
+      "unit": "V DC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "Suitable self-starter for 12 V/ 24 V DC.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "fuel type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "diesel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 35,
+        "quote": "Diesel engine developing suitable BHP",
+        "verified": false
+      }
+    }
+  ]
+}

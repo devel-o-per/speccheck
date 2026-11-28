@@ -1,0 +1,70 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "other",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "power rating expression",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "kilowatts at rated frequency and power factor 0.8 lagging",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "Power ratings of generating sets shall be expressed in kilowatts at rated frequency and a power factor (cos \u00d8) of 0.8 lagging unless otherwise stated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "power factor",
+      "operator": "==",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": "lagging",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "power factor (cos \u00d8) of 0.8 lagging unless otherwise stated.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "governing additional engine power",
+      "operator": "==",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "This additional engine power is usually 10% of the rated power of the generating set",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "rating basis",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "continuous power (COP) defined as capable of delivering continuously for unlimited hours per year",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "Continuous power is that which a generating set is capable of delivering continuously",
+        "verified": false
+      }
+    }
+  ]
+}

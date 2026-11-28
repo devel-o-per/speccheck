@@ -1,0 +1,182 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "applicable engine standard",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528 Chapter 1|ISO 3046 Chapter 1|BS 5000|BS/IS",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 75,
+        "quote": "Applicable standard ISO 8528 1 Chapter 1,ISO 3046 Chapter 1,BS 5000 BS/IS",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rated capacity",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "to be furnished by bidder (KVA)",
+      "unit": "KVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 75,
+        "quote": "Rated capacity KVA",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "single step block load capability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "to be furnished by bidder (% of prime)",
+      "unit": "% of prime",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 75,
+        "quote": "Single step block load capability % of prime",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "alternator efficiency at full load and 0.8 pf",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "to be furnished by bidder",
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Efficiency of alternator at full load and 0.8 pf",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "alternator protection degree",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP (to be furnished by bidder)",
+      "unit": "IP",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Protection Degree IP",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "alternator insulation class",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "H class",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Insulation class/Temp. rise H class with temp. rise to that of class H",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "alternator power factor",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "to be furnished by bidder",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Power factor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "alternator rated voltage variation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "to be furnished by bidder",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Rated Voltage, variation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "alternator rated frequency variation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "to be furnished by bidder",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Rated Frequency, variations",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "alternator voltage regulation",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "to be furnished by bidder",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 76,
+        "quote": "Regulation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "maximum ambient temperature at site",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "to be furnished by bidder (Deg C design temp.)",
+      "unit": "degrees C",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 75,
+        "quote": "Design Temp. Deg C",
+        "verified": false
+      }
+    }
+  ]
+}

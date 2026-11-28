@@ -1,0 +1,342 @@
+{
+  "equipment_type": "switchboard",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "equipment compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bureau of Indian Standards",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "All equipment used to configure the Switch Board shall comply to the relevant Standards and Codes of the Bureau of Indian Standards",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "enclosure type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "metal enclosed, sheet steel cubicle pattern, dead front, floor mounting, suitable for indoor mounting",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "The Switch Boards shall be metal enclosed, sheet steel cubicle pattern, extensible, dead front, floor mounting type and suitable for indoor mounting.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "degree of protection",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "IP 42",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "to provide a degree of protection of IP 42",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "sheet steel thickness for enclosure",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "CRCA Sheet Steel of thickness not less than 2.0 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "sheet steel thickness for doors and covers",
+      "operator": ">=",
+      "value": 1.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "shall be constructed from CRCA sheet steel of thickness not less than 1.6 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "overall height",
+      "operator": "<=",
+      "value": 2300.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "The overall height of the Switch Board shall be limited to 2300 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "base channel size",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "75 mm x 5 mm thick",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 50,
+        "quote": "A base channel 75 mm x 5 mm thick shall be provided at the bottom.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "clearance between phases",
+      "operator": ">=",
+      "value": 32.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between phases 32 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "clearance between phases and neutral",
+      "operator": ">=",
+      "value": 26.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between phases and neutral 26 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "clearance between phases and earth",
+      "operator": ">=",
+      "value": 26.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between phases and earth 26 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "clearance between neutral and earth",
+      "operator": ">=",
+      "value": 26.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "Between neutral and earth 26 mm",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "bus bar material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "electrolytic copper|electrolytic aluminium",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "The Bus Bar and interconnections shall be of electrolytic Copper/Aluminium",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "maximum bus bar current density for copper",
+      "operator": "<=",
+      "value": 1.2,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A/mm2",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "The maximum current density for copper shall be 1.2 amps per sq. mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "maximum bus bar current density for aluminium",
+      "operator": "<=",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A/mm2",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "for Aluminium shall be 0.8 amp per Sq. mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "bus bar fault withstand level",
+      "operator": "==",
+      "value": 31.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "MVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 51,
+        "quote": "suitable to withstand the stresses of a 31 MVA fault level or at 415 volts for 1 second",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "bus bar voltage for fault withstand",
+      "operator": "==",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "The Bus Bar and interconnections shall be of electrolytic Copper/Aluminium",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "space heater switch socket outlet rating",
+      "operator": "==",
+      "value": 15.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "amp",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "with a controlling 15 amp 230 volt switch socket outlet",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "space heater switch socket outlet voltage",
+      "operator": "==",
+      "value": 230.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "with a controlling 15 amp 230 volt switch socket outlet",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "minimum control wire size",
+      "operator": ">=",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "sq. mm",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "The minimum size of copper conductor control wires shall be 1.5 sq. mm.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "paint shade",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "shade 692 to IS 5 on the outside and white on the inside",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "two coats of shade 692 to IS 5 on the outside and white on the inside",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "main earth bar material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "G.I",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 52,
+        "quote": "A main earth bar of G.I shall be provided",
+        "verified": false
+      }
+    }
+  ]
+}

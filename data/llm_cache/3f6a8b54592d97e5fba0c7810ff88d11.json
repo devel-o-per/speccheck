@@ -1,0 +1,22 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "generator rating",
+      "operator": "==",
+      "value": 2250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "KVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 20,
+        "quote": "Planning, designing, supply, installation, testing, commissioning and handing over of 1 x 2250 KVA DG Set",
+        "verified": false
+      }
+    }
+  ]
+}

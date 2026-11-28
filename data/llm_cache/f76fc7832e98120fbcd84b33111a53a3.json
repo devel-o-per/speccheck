@@ -1,0 +1,54 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "load test duration at rated kW",
+      "operator": "==",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 32,
+        "quote": "operated for a period of 12 hours on the rated KW at DG set\u2019s KW rating including one hour",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "overload test capability",
+      "operator": "==",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 32,
+        "quote": "including one hour on 10% overload after continuous run of the 12 Hours",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "guarantee period",
+      "operator": ">=",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "months",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 33,
+        "quote": "for a period of 12 months from the date of taking over the",
+        "verified": false
+      }
+    }
+  ]
+}

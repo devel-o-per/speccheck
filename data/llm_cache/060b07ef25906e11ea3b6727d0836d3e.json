@@ -1,0 +1,101 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a remote annunciator circuit voltage; the annunciator is only listed as an option without voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 100.0,
+      "product_value_max": null,
+      "product_value_text": "accepts full rated load in a single step",
+      "product_unit": "%",
+      "reason": "Product accepts full rated load in a single step per NFPA 110 Level 1, which is 100% load acceptance.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No anti-freeze or coolant protection temperature is stated; only a coolant heater is offered as an option.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        61
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "emergency stop",
+      "product_unit": null,
+      "reason": "Engine protection includes emergency stop, and AC/engine protection facts list it as a standard feature.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        56,
+        69
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PCCNet RS485 network interface; PowerCommand 500/550 for remote monitoring and alarm notification (accessory)",
+      "product_unit": null,
+      "reason": "Product has PCCNet RS485 network interface as standard, and remote monitoring is offered via PowerCommand 500/550 (optional accessory); a web-based interface is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cranking limiter time for cycle crank is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cycle cranking is listed as a feature but its automatic crank period of 15 seconds is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cycle cranking is listed as a feature but its rest period is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No number of cranking termination means is stated; only fail to start and fail to crank shutdowns are listed.",
+      "judgement": "missing"
+    }
+  ]
+}

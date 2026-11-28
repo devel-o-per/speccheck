@@ -1,0 +1,118 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "cable shop tests",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "routine tests on each drum, acceptance tests on sampled drums, type tests on each cable type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 94,
+        "quote": "4.01.01 Routine tests on each drum of cables",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "test certificates",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "certified reports of all shop tests in six (6) copies",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 94,
+        "quote": "Certified reports of all the tests carried out at the works shall be furnished in six (6) copies",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "special tools and tackles",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "splice-cum-insulation remover for control cable, hand operated compression tools with dies, hydraulically operated compression tools with dies",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 94,
+        "quote": "Splice-cum-insulation remover for control cable 1 No",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "spare parts list duration",
+      "operator": "present",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "list of recommended spare parts for three (3) years trouble free operation",
+      "unit": "years",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 95,
+        "quote": "The bidder shall submit a list of recommended spare parts for three (3) years",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "manufacturer catalogues",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "manufacturer catalogues giving cable construction details and characteristics",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 95,
+        "quote": "Manufacture\u201fs catalogues giving cable construction details and characteristics.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "cable current rating data",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "cable current rating for different installation types including operating factors for ambient temperature and grouping",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 95,
+        "quote": "Cable current rating for different type of installation inclusive of operating factors for ambient temperature, grouping etc.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "compliance with Indian Standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "complete installation shall meet latest edition of relevant Indian Standard and I.E. Rules",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 96,
+        "quote": "The complete installation shall meet the requirements of the latest edition of the relevant Indian Standard & I.E. Rules.",
+        "verified": false
+      }
+    }
+  ]
+}

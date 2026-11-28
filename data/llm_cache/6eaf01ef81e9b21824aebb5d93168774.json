@@ -1,0 +1,118 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "other",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "power rating power factor",
+      "operator": "==",
+      "value": 0.8,
+      "value_max": null,
+      "value_text": "0.8 lagging",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "power factor (cos \u00d8) of 0.8 lagging unless otherwise stated",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "power rating units",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "expressed in kilowatts at rated frequency",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "Power ratings of generating sets shall be expressed in kilowatts at rated frequency",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "additional engine power for governing",
+      "operator": "==",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": false,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 61,
+        "quote": "This additional engine power is usually 10% of the rated power of the generating set",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "prime power average output limit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "permissible average power output during 24 h shall not exceed some percentage of prime power stated by RIC engine manufacturer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 62,
+        "quote": "The permissible average power output (P ) [See figure (ii)] during a 24 h period shall not exceed",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "limited-time running power annual hours",
+      "operator": "<=",
+      "value": 500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "h",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 62,
+        "quote": "delivering for up to 500 h per year of which a maximum of 300",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "limited-time running power maximum continuous hours",
+      "operator": "<=",
+      "value": 300.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "h",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 62,
+        "quote": "of which a maximum of 300",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "ambient temperature range",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "upper and lower ambient temperature limits to be stated by customer for generating set operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 60,
+        "quote": "The customer shall inform the manufacturer of the upper and the lower ambient temperature",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "manufacturer": "Cummins Power Generation",
+  "model_number": "C60D6C",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "standby rating 60 Hz",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "standby rating 60 Hz",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "prime rating 60 Hz",
+      "value": 54.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "prime rating 60 Hz",
+      "value": 68.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 1,
+        "quote": "C60D6C 60 75 54 68 NAD-6213-EN",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "governor regulation class",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528 Part 1 Class G3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Governor regulation class ISO 8528 Part 1 Class G3",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 1.0%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Voltage regulation, no load to full load \u00b1 1.0%",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "frequency regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Isochronous",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Frequency regulation Isochronous",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "displacement",
+      "value": 4.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "liters",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Displacement 4.5 liters (272 in3)",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "rated speed",
+      "value": 1800.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "rpm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Rated speed 1800 rpm",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "insulation system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H per NEMA MG1-1.65",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Insulation system Class H per NEMA MG1-1.65",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "standard temperature rise",
+      "value": null,
+      "value_max": null,
+      "value_text": "120 \u00baC (248 \u00b0F) standby",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "Standard temperature rise 120 \u00baC (248 \u00b0F) standby",
+        "verified": true
+      }
+    },
+    {
+      "parameter": "available voltages",
+      "value": null,
+      "value_max": null,
+      "value_text": "120/240 | 120/208 | 120/240 | 277/480 | 347/600 | 127/220",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_generator_cummins_c60d6c_60hz.pdf",
+        "page": 2,
+        "quote": "\u2022 120/240 \u2022 120/208 \u2022 120/240 \u2022 277/480 \u2022 347/600 \u2022 127/220",
+        "verified": true
+      }
+    }
+  ]
+}

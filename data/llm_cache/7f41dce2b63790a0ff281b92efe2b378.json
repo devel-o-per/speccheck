@@ -1,0 +1,284 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "three-phase",
+      "product_unit": null,
+      "reason": "Product is three-phase transformer, matching 3 phases.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Frequency of 60 Hz is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        0,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "liquid-filled, mineral oil or less flammable natural esther fluid",
+      "product_unit": null,
+      "reason": "Product is liquid-filled, but self-cooled cooling type is not stated; only mineral oil and FR3 fluid options are listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 10000.0,
+      "product_value_max": null,
+      "product_value_text": "45-10000 kVA",
+      "product_unit": "kVA",
+      "reason": "Product range goes up to 10,000 kVA, exceeding the 2500 kVA maximum for the requirement.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "4160 Grd. Y/2400 through 43,800 GY/25,300; 2400i through 46,000i",
+      "product_unit": null,
+      "reason": "Product high voltage ratings are listed as 4160 Grd. Y/2400 through 43,800 GY/25,300, which does not include 12.47GrdY/7.2 kV as printed.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEEE C57.12.00, IEEE C57.12.34, IEEE C57.12.28, IEEE C57.12.29, IEEE C57.12.70, IEEE C57.12.80, IEEE C57.12.90, IEEE C57.91, DOE 10 CFR Part 431, NEMA",
+      "product_unit": null,
+      "reason": "Product cites IEEE C57.12.00, C57.12.34, C57.12.28 and others, not the ANSI C57.12.34-2009 and ANSI C57.12.28-2014 standards required.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        166
+      ],
+      "product_value": 99.03,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Standard 65 \u00b0C product efficiency at 75 kVA is 99.03%, which meets the 99.03% minimum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "DOE 10 CFR Part 431",
+      "product_unit": null,
+      "reason": "Product lists DOE 10 CFR Part 431 among its industry standards.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Roof shape (crowned to shed water) is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cabinet roof load capacity is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "hinged, lift-off cabinet doors",
+      "product_unit": null,
+      "reason": "Cabinet doors are described as hinged, lift-off, which does not confirm side-hinged swinging open horizontally.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bolt material is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product width dimensions for the kVA ranges are not stated for this unit; only the 3000 kVA width of 76 in is given, outside the requirement's scope.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Maximum height is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        13
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "pad-mounted green [Munsell Green (#7GY3.29/1.5)]",
+      "product_unit": null,
+      "reason": "Product standard color is pad-mounted green, Munsell Green (#7GY3.29/1.5), matching the color, though the semi-gloss finish is not stated.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "externally clamped high voltage epoxy bushing wells for 200 A load-break, or 600 A non-load-break inserts",
+      "product_unit": null,
+      "reason": "High-voltage bushing wells are rated for 200 A load-break inserts on deadfront construction.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        122
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IEEE Std 386 Separable Insulated Connector Systems",
+      "product_unit": null,
+      "reason": "The product lists IEEE C57.12.34 but not IEEE 386 for the bushing wells; the 386 standard is only cited for a separate BOL-T connector.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Lead-free finish is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2\u20132-1/2% above and below normal, or 4\u20132-1/2% below normal",
+      "product_unit": null,
+      "reason": "Primary tap configuration of 2.5% is listed as HV taps of 2\u20132-1/2% above and below normal, but a 480Y/277 V unit is not specifically addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Oil standard ASTM D3487 Type II is not stated; product lists mineral oil and FR3 fluid only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "PCB content of the insulating oil is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        68,
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Flapper Bay-O-Net Assembly includes a flapper valve inside the housing, which closes when the fuse holder is removed",
+      "product_unit": null,
+      "reason": "Bay-O-Net fuse expulsion fuses are offered as an accessory, but bayonet fuseholder with oil-saving valve is not explicitly stated; a flapper valve assembly is offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "expulsion fuses, Bay-O-Net mounted with drip shield",
+      "product_unit": null,
+      "reason": "Product offers Bay-O-Net expulsion fuses but does not state they are Cooper fuses.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Silver plated fuse contacts are not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Sound level is not stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

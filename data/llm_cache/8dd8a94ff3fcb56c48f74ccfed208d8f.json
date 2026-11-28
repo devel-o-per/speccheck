@@ -1,0 +1,38 @@
+{
+  "equipment_type": "switchgear",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "inspection and witness of acceptance and routine tests as per relevant Indian Standards",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 121,
+        "quote": "Prior to dispatch of equipment the Institute reserves the right to inspect the same at the manufacturer's works",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "pre-commissioning routine tests on electrical equipment",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 122,
+        "quote": "All routine tests shall be carried out on the electrical equipment.",
+        "verified": false
+      }
+    }
+  ]
+}

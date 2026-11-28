@@ -1,0 +1,102 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "earthing bus",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "For body earthing, an earth-bus shall be provided.",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "For body earthing, an earth-bus shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "neutral grounding",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Copper plate earthing (Neutral Grounding) shall be provided for DG Sets",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "Copper plate earthing (Neutral Grounding) shall be provided for DG Sets",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "earth conductor material for DG Set of 500 KVA capacity or above",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Copper strip",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "DG Set of 500 KVA capacity or above:- Copper strip",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "generator earthing points",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "Genset should be earthed at two distinct points through a conductor strip",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "load sharing mode",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "all DG sets will operate in load sharing mode",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "all DG sets will operate in load sharing mode",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "automatic start and stop",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "DG sets will start and stop automatically depending on the pre defined load setting in the PLC",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_in_aiims.pdf",
+        "page": 49,
+        "quote": "DG sets will start and stop automatically depending on the pre defined load setting in the PLC",
+        "verified": false
+      }
+    }
+  ]
+}

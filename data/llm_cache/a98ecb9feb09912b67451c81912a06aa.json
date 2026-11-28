@@ -1,0 +1,263 @@
+{
+  "matches": [
+    {
+      "req_id": "R301",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a Buchholz relay type; product data does not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R302",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an ONAN cooling system with isolator valves; only cooling method options (AN, AN/AF, AFWF) are listed as optional checkboxes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R303",
+      "fact_ids": [
+        13,
+        79
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Up to approx. 40% increase in power possible through forced-air cooling",
+      "product_unit": null,
+      "reason": "Product data offers up to about 40% power increase through forced-air cooling as an option, but does not state ONAF provision with fans, control cabinet and accessories.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R304",
+      "fact_ids": [
+        80
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Off-load / On-load",
+      "product_unit": null,
+      "reason": "Tap changer options listed are off-load and on-load only; the externally operated lockable ON circuit type is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R305",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states alarm and trip contact rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R306",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states alarm and trip contact voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R307",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states neutral bushing current transformer ratio.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R308",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states REF current transformer knee point voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R309",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states REF current transformer magnetizing current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R310",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states REF current transformer resistance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R311",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses special tools and tackles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R312",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses manufacturer catalogues.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R313",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses cable current rating data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R314",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states compliance with Indian Standard; product data cites IEC 60076-11 only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R315",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016, on request",
+      "product_unit": null,
+      "reason": "Product paint is Two component coating RAL 7016 'on request', which does not confirm owner approval of the final coat colour.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R316",
+      "fact_ids": [
+        83
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "40/-5\u00baC or 40/-25\u00baC",
+      "product_unit": null,
+      "reason": "Product data gives a maximum ambient of 40\u00baC (or 40\u00baC option with -5/-25\u00baC min), which is below 50\u00baC, but the 50\u00baC site figure is not directly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R317",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses the IS 375-1963 switchgear bus bar standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R318",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses the IS 2516-1965 standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses the IS 4047-1967 standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses the IS 2208-1962 standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R321",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses the IS 2675-1966 standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R322",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Submitted manufacturer is Siemens, which is in the approved list, but the approval applies to LT panels/MCC panels, and this product is a transformer.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R323",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses IEC 61439 compliance for LT panels or MCC panels; product is a transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R324",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Submitted manufacturer is Siemens, which is in the approved list for air circuit breakers, but this product is a transformer, not an air circuit breaker.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Submitted manufacturer is Siemens, which is in the approved list for surge voltage protection, but this product is a transformer, not surge protection.",
+      "judgement": "unclear"
+    }
+  ]
+}

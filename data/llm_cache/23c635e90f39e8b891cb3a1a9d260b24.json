@@ -1,0 +1,166 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "rated power",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "new 60 kW, diesel-fueled generator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "fuel type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "diesel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "new 60 kW, diesel-fueled generator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "mounting type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "permanent trailer assembly",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "mounted on a permanent trailer assembly for mobile use.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "fuel tank capacity",
+      "operator": "==",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "gallon",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "100-gallon fuel tank",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "level 2 sound-attenuated, weatherproof",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "level 2 sound-attenuated, weatherproof enclosure",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "output cable conductor type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "Type DLO",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "Type DLO (Diesel Locomotive Cable) conductors",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "disconnect connector type",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Inline cam-lock (single-pole) connectors",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "Inline cam-lock (single-pole) connectors rated for the system voltage and current.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "ambient operating temperature",
+      "operator": "range",
+      "value": 0.0,
+      "value_max": 100.0,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Minimum: 0 degrees F.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "site elevation",
+      "operator": "==",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "feet",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Site Elevation: 35 feet above sea level.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "acceptable manufacturers",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bobcat PG70|Generac MDG75DF4|Cummins C60D6C|Atlas Copco QAS-70|Multiquip DCA85US",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Engine generator unit:",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "matches": [
+    {
+      "req_id": "R326",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Submitted manufacturer is Siemens, which is in the approved list for earth fault module, but the requirement concerns earth fault modules and no product fact addresses that item.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Siemens is in the approved list for protection relays, but the submitted equipment is a transformer and no product fact addresses protection relays.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Siemens is not in the approved list for C.Ts and PTs (Kappa, AE, Matrix), and no product fact addresses C.Ts or PTs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R329",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Siemens is not in the approved battery charger list, and no product fact addresses battery chargers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R330",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Siemens is not in the approved sealed maintenance free battery list, and no product fact addresses batteries.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Siemens",
+      "product_unit": null,
+      "reason": "Submitted manufacturer Siemens is not in the approved list for HT/LT transformers (ABB, Schneider, CGL), so it deviates.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Siemens is not in the approved alternator list, and no product fact addresses alternators.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R333",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Siemens is not in the approved DG set engine list, and no product fact addresses engines.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R334",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Siemens is not in the approved UPS list, and no product fact addresses UPS systems.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Siemens is in the approved AMF panel list, but no product fact addresses AMF panels, so manufacturer compliance cannot be confirmed for this equipment.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R336",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Siemens",
+      "product_unit": null,
+      "reason": "Siemens is in the approved list for HT panel 11 kV, but the submitted equipment is a transformer, not an HT panel, and no product fact addresses HT panels.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses ISI mark precedence for materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R338",
+      "fact_ids": [
+        2,
+        3,
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Climatic Class C2, Environmental Class E2/E3, Fire Classification F1",
+      "product_unit": null,
+      "reason": "The product states a climatic class C2, environmental class E2/E3 and fire classification F1, which address suitability for site environment, though the site conditions are not stated in the product data.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [
+        0,
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "comply with IEC 60076-11 or DIN/EN 60076-11",
+      "product_unit": null,
+      "reason": "Product states compliance with IEC 60076-11 standard, but no fact states that all materials are new and of good quality.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R340",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses BIS certification marks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R341",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses switchgear make or protection, metering, indicating and interlock details.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R342",
+      "fact_ids": [
+        5,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-limb core made of grain-oriented, low-loss electric sheet steel insulated on both sides; aluminum/copper strip",
+      "product_unit": null,
+      "reason": "Product gives core and winding materials (three-limb grain-oriented electric sheet steel, aluminum/copper strip) but no sheet steel or bus bar size; partial answer.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R343",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product cites IEC 60076-11 and DIN/EN 60076-11 but no BIS specification is referenced.",
+      "judgement": "missing"
+    }
+  ]
+}

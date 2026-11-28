@@ -1,0 +1,70 @@
+{
+  "equipment_type": "other",
+  "spec_style": "India",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "materials having ISI mark precedence",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "materials having ISI mark shall have precedence over the one conforming to IS Specifications",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 112,
+        "quote": "The materials having ISI mark shall have precedence over the one conforming to IS",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "materials suitable for environmental conditions at site",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All equipment and their components, and all the materials to be used in the work shall be suitable for the environmental conditions at the location of the work",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 112,
+        "quote": "All equipment and their components, and all the materials to be used in the work shall be suitable for the environmental conditions at the location of the work.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "materials conformance to relevant specifications",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All materials used in the work shall be new and of good quality, conforming to the relevant specifications as per good engineering practice",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 113,
+        "quote": "All materials used in the work shall be new and of good quality, conforming to the relevant",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "BIS certification mark on articles",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Articles bearing BIS certifications mark shall only be used unless no manufacturer has got BIS/ISI mark for the particular material",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_switchgear_in_iitk.pdf",
+        "page": 112,
+        "quote": "Articles bearing BIS certifications mark shall only be used unless no manufacturer has got",
+        "verified": false
+      }
+    }
+  ]
+}

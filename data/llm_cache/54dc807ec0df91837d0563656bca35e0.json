@@ -1,0 +1,278 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No voltage variation fact is stated in the product data; only voltage regulation (F58) is given, so this is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no overload capability statement for one hour in every 12 hours; not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No frequency variation fact is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        16,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Separately excited, PMG based brushless",
+      "product_unit": null,
+      "reason": "Product alternator is described as separately excited (F16) but also has PMG based brushless excitation (F20); the requirement is met by F16 wording.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        16,
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Self-regulated brushless alternator; PowerCommand microprocessor based genset controller",
+      "product_unit": null,
+      "reason": "Product uses a Stamford brushless alternator with self-regulation (F16), but no AVR type is stated as electronic; the controller is described as microprocessor based, which is not an AVR type statement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Single bearing, re-greasable deep groove",
+      "product_unit": null,
+      "reason": "Product has a single re-greasable deep groove bearing (F18); the requirement for anti-friction bearings with grease lubrication is partly matched.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the efficiency declaration standard IS 4889/BS 269.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states that output is delivered at actual site conditions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Space heaters, RTD/BTD (without scanner)",
+      "product_unit": null,
+      "reason": "Product includes space heaters with RTD/BTD (without scanner), matching the RTD and BTD requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [
+        16,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Stamford brushless alternator, separately excited, self-regulated; PMG based brushless excitation",
+      "product_unit": null,
+      "reason": "Product alternator is brushless, separately excited, self-regulated (F16) with PMG based brushless excitation (F20); static excitation facility is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [
+        58
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product voltage regulation is \u00b10.5%, which is within the 1% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No voltage dip fact is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No efficiency value at full load 0.8 PF is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [
+        66,
+        65
+      ],
+      "product_value": 2.0,
+      "product_value_max": null,
+      "product_value_text": "Better than 2%; linear load wave form distortion < 3 %",
+      "product_unit": "%",
+      "reason": "Product total harmonic factor is better than 2%, which is within the 3% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No short-time overload capability statement (50% for 15 seconds) is in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No space heater terminal supply voltage is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control panel sheet steel thickness is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No synchronizing panel degree of protection is stated; only an optional auto/manual synchronizing panel is listed without IP rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No synchronizing panel standard is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control wiring conductor size is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control wiring voltage grade is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No painting process is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [
+        32,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Batteries included; battery charger only offered as an option",
+      "product_unit": null,
+      "reason": "Batteries with connecting leads and terminals are included (F32) and a battery charger is only offered as an option (F25), so the included charger is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [
+        16,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Self-regulated, PMG based brushless excitation",
+      "product_unit": null,
+      "reason": "Excitation control is implied by the PMG based brushless excitation and self-regulated alternator, but no explicit voltage regulating equipment is listed as standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No low voltage monitor setting range is stated in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

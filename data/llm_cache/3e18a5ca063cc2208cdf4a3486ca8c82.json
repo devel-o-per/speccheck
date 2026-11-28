@@ -1,0 +1,118 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "emissions compliance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "USEPA NSPS 40 CFR Part 60, Subpart IIII",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "Environmental Protection Agencies (USEPA) New Source Performance Standards (NSPS), 40 CFR Part 60, Subpart IIII.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "standards",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "4. Standards: UL 2200.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "rated power",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "rated voltage",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "208/120V",
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "phase configuration",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "3-phase, 4-wire",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "rated frequency",
+      "operator": "==",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "Hz",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "5. 60kW, 208/120V, 3-phase, 4-wire, 60Hz.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "fuel supply",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "No. 2 Diesel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 4,
+        "quote": "2. Fuel supply: No. 2 Diesel.",
+        "verified": false
+      }
+    }
+  ]
+}
