@@ -1,0 +1,159 @@
+{
+  "matches": [
+    {
+      "req_id": "R133",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts describe the engine and controls but none mention multi-core copper cable for engine control interconnection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The AMF control panel is only offered as an option, and no fact states a 1.5 sq.mm control cable size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts mention optional AMF and remote panels but nothing about screened or shielded external wiring; the option-only items are not a shielding statement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give genset and engine dimensions but no maximum length for external wiring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives dimensions and weight but no foundation depth above the genset room floor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an overall acoustic enclosure noise level at 1 m; the silencer statement is qualitative only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R139",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The enclosure is IP 23 standard, but no fact states built-in anti vibration mountings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover cooling and enclosure but nothing about ventilation fans.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Exhaust piping lagging is not stated; the enclosure is IP 23 and the turbo facts only describe exhaust components.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the enclosure temperature rise for ambient above 50 C.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the enclosure temperature rise for ambient below 50 C.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [
+        20,
+        76
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Coolant capacity (engine + radiator) 621 ltrs; first fill lube oil included",
+      "product_unit": null,
+      "reason": "Coolant capacity and coolant inhibitor are stated, and first fill lube oil is included, which supports a drain and fill provision, though the provision itself is not named.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R145",
+      "fact_ids": [
+        31
+      ],
+      "product_value": 990.0,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs. free standing fuel tank",
+      "product_unit": "ltrs",
+      "reason": "Fuel tank capacity of 990 litres is stated, but no fact mentions a cleaning provision for the fuel tank.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The enclosure is stated to be designed for total air requirement at full load site conditions is not printed; the facts only describe engine and control items.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R147",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the outer sheet thickness of the acoustic enclosure.",
+      "judgement": "missing"
+    }
+  ]
+}

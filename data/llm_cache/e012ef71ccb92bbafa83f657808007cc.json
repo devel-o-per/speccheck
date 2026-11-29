@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R251",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists only an over speed shutdown among engine protections; no high/low level sensor is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R256",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel piping diameter is not stated; the fuel-related facts give filters, tank capacity and consumption, not pipe size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R259",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the electrical engineer's personnel qualification; the candidates are an LCD display and a standby power definition.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R260",
+      "fact_ids": [
+        48
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product includes coolant inhibitor, battery charging alternator and first-fill lube oil, but special tools are not stated as included; the InPower service tool is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R261",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data states VPI epoxy insulation and Class H insulation, but does not state copper wire or FRLS PVC conductor insulation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists AC protection features only; no multifunction meter with voltage, current, frequency, kWh and RS-485 is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R265",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives digital frequency synchronization and 3 phases, but no count of gensets for synchronization is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R267",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rated current of 4000 A is not stated in the product facts; only over-current shutdown is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R268",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Number of poles is not stated; the product lists a salient pole revolving field, 3 phases and 16 cylinders.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R269",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit rating in kA is not stated; only over current and short circuit shutdown is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R273",
+      "fact_ids": [
+        42,
+        44,
+        55
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a PowerCommand control panel with failure-related battery testing and smart starting, but no three-impulse failure-to-start lockout is stated; cranking lockout is listed in engine protection only.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R275",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a control panel with switches of the PowerCommand type, but no on/off control circuit switch with indicator is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R277",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Sheet thickness is not stated; only overall genset and engine dimensions are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R278",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Door and cover thickness is not stated; only overall genset and engine dimensions are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R282",
+      "fact_ids": [
+        47
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is listed as tested to UL, CSA and CE, not IEC 60439-1 & 60439-2; temperature rise standard is not stated.",
+      "judgement": "deviates"
+    }
+  ]
+}

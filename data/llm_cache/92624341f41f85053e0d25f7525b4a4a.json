@@ -1,0 +1,163 @@
+{
+  "matches": [
+    {
+      "req_id": "R258",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only list enclosure colour options and nothing about colour-coded bus-bar sleeving.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R259",
+      "fact_ids": [
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection options are listed for incoming/outgoing feeders, but no fact states bolted disconnecting links.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R260",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the number of circuit breaker poles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R261",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the circuit breaker type (air, single throw, stored energy, trip free).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe drawout construction or SERVICE, TEST and DISCONNECTED positions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R265",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not address interchangeability of circuit breakers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R267",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a spring charging motor voltage; only transformer voltage facts are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R268",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention mechanical safety interlocking against racking; the only candidate concerns winding electrical safety.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R269",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention automatic safety shutters; the only candidate concerns winding electrical safety.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R271",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists converter operation variants only on request, which does not clearly confirm a standard operation counter.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R272",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not address a mechanism charge/discharge indicator; the only candidate concerns partial discharge.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R276",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product data gives only 50/60 Hz frequency and no supply voltage matching the one-of options.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R281",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe an MCCB microprocessor release or its protection functions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state fuse interrupting capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [
+        20,
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions delta connection tubes and recyclable cast resin but does not state a cast resin current transformer with secondary terminal blocks.",
+      "judgement": "unclear"
+    }
+  ]
+}

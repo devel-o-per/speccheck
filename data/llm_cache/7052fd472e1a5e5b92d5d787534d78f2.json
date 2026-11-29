@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R471",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists rated secondary/LV and HV data but no trip/close coil auxiliary voltage; no fact addresses it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R472",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states no voltage variation tolerance for continuous operation; only converter operation variants are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R473",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": null,
+      "reason": "Product states frequency 50/60 Hz but no permitted frequency variation for continuous operation.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R474",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives frequency 50/60 Hz but no combined voltage and frequency variation value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R475",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no short-circuit withstand duration; only general winding and construction descriptions are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R477",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists epoxy-resin insulation and windings but no tank cover gasket specification.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R480",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions coating and recyclability but no eye bolt on heavy removable parts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R485",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists tap changer as off-load or on-load option but no silver plating of the mechanism.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R486",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data describes epoxy/windings but does not state insulating oil type; no oil fact is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R487",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no first filling oil excess value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R490",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists delta connection tubes with HV terminals and HV tappings, but not terminal connectors of approved type and size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R491",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product mentions delta connection tubes and HV tappings but no top-cover terminal arrangement with detachable cable end box and disconnect link.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R492",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives insulation material but does not state cable end box type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R495",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists HV tappings and core but no top cover mounted outdoor bushings for 11 kV side.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R496",
+      "fact_ids": [
+        116
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20 (optional IP00)",
+      "product_unit": null,
+      "reason": "Product lists marshalling enclosure IP20 (optional IP00) but not IPW55; the IP rating differs.",
+      "judgement": "deviates"
+    }
+  ]
+}

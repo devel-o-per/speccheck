@@ -1,0 +1,157 @@
+{
+  "matches": [
+    {
+      "req_id": "R292",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give no-load current for various transformer ratings but none states a current transformer ratio of 4000-3200/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No candidate fact states a current transformer ratio of 2500-1600/5-5; the facts are rating, weight, dimension and loss data only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No candidate fact states a current transformer ratio of 1600-1250/5-5; the facts are rating, weight, dimension and loss data only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R295",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts cover no-load current and connection position but no current transformer ratio of 800-400/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R296",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts cover no-load current and connection position but no current transformer ratio of 600-300/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R297",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts cover no-load current and connection position but no current transformer ratio of 400-200/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R298",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts cover no-load current and connection position but no current transformer ratio of 200-150/5-5.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give standards, climatic and environmental classes, but no protection accuracy class such as 5P10 is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R300",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give climatic and environmental classes only; no metering accuracy class (Class 1.0, ISF < 5) is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R301",
+      "fact_ids": [
+        6,
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers an innovative clean design, and mechanically reinforced designs are only offered as an option; no draw-out design with built-in testing is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R302",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give rated voltages and insulation levels but no relay secondary voltage rating of 110 or 220 V.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R303",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give climatic/environmental classes and impedance/no-load current values but no indicating instrument accuracy class of 2 %.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R307",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts describe winding and structure construction but do not state fuses or links for individual circuit isolation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R308",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give only the 0.4 kV secondary voltage; no secondary wiring type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R309",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give only a general statement on size and power and impedance values; no voltage circuit wire conductor size is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

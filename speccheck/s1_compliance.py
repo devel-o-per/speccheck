@@ -383,7 +383,10 @@ def _second_look(llm: LLM, spec: SpecExtraction, sub: SubmittalExtraction, match
             continue
         name = _key_words(r.parameter)
         allw = name | _key_words(r.value_text or "")
-        cands = [i for i, fw in enumerate(fact_words) if (name & fw) or len(allw & fw) >= 2][:8]
+        rd = to_base(1, r.unit) if r.unit else None
+        same_dim = {i for i, f in enumerate(sub.facts)
+                    if rd and rd[0] != "count" and (to_base(1, f.unit) or ("",))[0] == rd[0]}
+        cands = [i for i, fw in enumerate(fact_words) if (name & fw) or len(allw & fw) >= 2 or i in same_dim][:8]
         if cands:
             blocks.append(_req_line(r) + "\n" + "\n".join("    " + _fact_line(i, sub.facts[i]) for i in cands))
     if not blocks:
@@ -453,14 +456,98 @@ def _printed_units(x: float, facts: list[ProductFact]) -> dict[str, str]:
 _CAPABILITY = re.compile(r"\b(through|thru|available|offered|up\s+to|ratings?|range)\b", re.I)
 
 
-def _capability_fact(facts: list[ProductFact], dim: str) -> Optional[ProductFact]:
-    """A fact that states the range a catalog product is OFFERED in ('Ratings available are 30 through 3000 kVA')."""
+def _capability_facts(facts: list[ProductFact], dim: str) -> list[ProductFact]:
+    """Every fact that states a range a catalog product is OFFERED in ('Ratings available are 30 through 3000 kVA',
+    'secondary voltages up to 600 volts'). Structured value/value_max first, then ranges read from the printed text.
+    Each is returned as a copy with value/value_max/unit set; value 0 means 'up to' (only a maximum is printed)."""
+    out = []
     for f in facts:
         b = to_base(1, f.unit)
         if f.value is not None and f.value_max is not None and b and b[0] == dim and \
                 _CAPABILITY.search(f"{f.parameter} {f.value_text or ''} {f.citation.quote}"):
-            return f
-    return None
+            out.append(f)
+    for f in facts:
+        raw = f"{f.parameter} {f.value_text or ''} {f.citation.quote}".replace(",", "")
+        for rx, both in ((_RANGE_FULL, True), (_UP_TO, False)):
+            for mt in rx.finditer(raw):
+                unit = re.sub(r"(?i)(?<=v)(ac|dc)$", "", _norm_unit(mt.groups()[-1]))
+                b = to_base(1, unit)
+                if b and b[0] == dim and (not both or _CAPABILITY.search(raw)):
+                    lo, hi = (float(mt.group(1)), float(mt.group(2))) if both else (0.0, float(mt.group(1)))
+                    # the words just before the range say what it is ('primary voltages 2.4 through 35 kV')
+                    lead = raw[max(0, mt.start() - 40):mt.start()]
+                    out.append(f.model_copy(update={"value": lo, "value_max": hi, "unit": unit,
+                                                    "parameter": f"{lead.strip()} | {f.parameter}"}))
+    return out
+
+
+def _capability_fact(facts: list[ProductFact], dim: str) -> Optional[ProductFact]:
+    caps = _capability_facts(facts, dim)
+    return caps[0] if caps else None
+
+
+def _best_capability(req: Requirement, m, facts: list[ProductFact], dim: str) -> Optional[ProductFact]:
+    """When a data sheet prints several ranges ('primary voltages 2.4 through 35 kV ... secondary voltages up to
+    600 volts'), use the one the AI's number belongs to; else the one that names the requirement's quantity."""
+    caps = _capability_facts(facts, dim)
+    if not caps:
+        return None
+    want = set(_norm_text(req.parameter).split()) - _GENERIC
+
+    def score(c):  # how many of the requirement's words are printed just before the range ('primary voltages')
+        lead = c.parameter.split(" | ")[0] if " | " in c.parameter else c.parameter
+        return len(want & set(_norm_text(lead).split()))
+
+    def end(c):
+        return m is not None and m.product_value is not None and _is_range_end(m.product_value, m.product_unit, c)
+
+    best = max(score(c) for c in caps)
+    top = [c for c in caps if score(c) == best] if best else caps
+    return next((c for c in top if end(c)), None) or next((c for c in caps if end(c)), None) or top[0]
+
+
+_CODE_RX = [re.compile(r"\b\d+(?:\.\d+)?\s?[A-Z]{1,2}\s?\d+(?:\.\d+)?\s?/\s?\d+(?:\.\d+)?"),   # Munsell 7GY 3.29/1.5
+            re.compile(r"\b[DY][yzd]n?\s?\d{1,2}\b"),                                          # vector group Dyn11
+            re.compile(r"\bIP\s?\d{2}\b")]                                                     # IP42
+
+
+def _norm_code(t: str) -> str:
+    return re.sub(r"[\s,]+", "", (t or "").lower())
+
+
+def _codes(text: str) -> set[str]:
+    """Codes that must match exactly but may be printed with different spacing."""
+    return {_norm_code(m.group(0)) for rx in _CODE_RX for m in rx.finditer(text or "")}
+
+
+def _is_range_end(value, unit, cap: ProductFact) -> bool:
+    """Is the AI's single number one end of the offered range? Compared in base units, so 35000 V == 35 kV."""
+    if value is None:
+        return False
+    if value in (cap.value, cap.value_max):
+        return True
+    v = to_base(value, unit) if unit else None
+    if not v:
+        return False
+    for end in (cap.value, cap.value_max):
+        e = to_base(end, cap.unit) if end is not None and cap.unit else None
+        if e and e[0] == v[0] and abs(e[1] - v[1]) <= 1e-6 * max(1.0, abs(e[1])):
+            return True
+    return False
+
+
+# A product value that is only a SETTING ("30% by default", "adjustable 0-15 min") is not a product limit:
+# it can be set at commissioning, so a mismatch goes to a person instead of becoming a deviation.
+# An adjustable RANGE ("adjustable 0-15 min") is a capability and is still compared; only a single default value is a setting.
+_SETTING = re.compile(r"\bby default\b|\bdefault\b|factory[- ]?set|preset|configurable|programmable|"
+                      r"field[- ]?settable|user[- ]?settable|user[- ]?selectable", re.I)
+
+
+def _maximum_only_mv(lo, hi, unit) -> bool:
+    """'High voltages up to 34.5 kV': a catalog MAXIMUM on medium voltage does not prove that a specific
+    winding (e.g. 14,400 V Delta) is offered -> a person asks. 'Up to 600 V' on low voltage does cover it."""
+    b = to_base(hi, unit) if hi is not None else None
+    return lo == 0 and b is not None and b[0] == "voltage_v" and b[1] > 1000
 
 
 _RANGE_TAIL = re.compile(r"\s*(?:to|through|thru|-|–|—)\s*\+?(-?\d+(?:\.\d+)?)\s*([°º]\s*[cf]\b|%|[a-z]+)?", re.I)
@@ -477,9 +564,19 @@ def _norm_unit(unit: str) -> str:
 _SHORT_CIRCUIT = re.compile(r"short[- ]?circuit|fault level|withstand|interrupting|breaking|rupturing", re.I)
 
 
+# Quantities that are ALWAYS an upper limit (the product may be lower) or a lower limit (the product may be higher),
+# whatever operator the AI picked. Matched on the requirement's parameter name only, never on the quote.
+_ALWAYS_MAX = re.compile(r"temperature\s+rise|\brise\b|sound|noise|voltage\s+dip|\bdip\b|harmonic|distortion|\bthd\b|"
+                         r"\btif\b|telephone\s+influence|\blosses\b|(?:no[- ]?load|load|core|copper|total)\s+loss\b|"
+                         r"partial\s+discharge", re.I)
+_ALWAYS_MIN = re.compile(r"efficiency|\bbil\b|basic\s+(?:lightning\s+)?impulse|insulation\s+resistance", re.I)
+
+
 def _effective_rule(req: Requirement, prod_unit):
     """Domain rules that change HOW a spec number is compared (all by code):
     - '±1%' / '+/- 1%' stated as '== 1' means 'at most 1' (compare the size of the product's deviation);
+    - temperature rise, sound level, voltage dip, harmonic distortion, losses are always 'at most';
+      efficiency, BIL, insulation resistance are always 'at least' (whatever operator the AI picked);
     - a short-circuit / withstand / interrupting rating means 'at least';
     - a fault level in MVA 'at 415 V' becomes kA, so it can be compared with a kA rating.
     Returns (operator, value, value_max, unit, use_abs, note)."""
@@ -487,6 +584,11 @@ def _effective_rule(req: Requirement, prod_unit):
     text = f"{req.citation.quote} {req.value_text or ''}"
     if op == "==" and v is not None and re.search(rf"(±|\+\s*/\s*-|plus or minus)\s*{v:g}", text.replace(" .", ".")):
         op, use_abs, note = "<=", True, f"'±{v:g}' read as 'at most {v:g}'"
+    if v is not None and vmax is None and op in ("==", "<=", ">="):
+        if _ALWAYS_MAX.search(req.parameter) and op != "<=":
+            op, note = "<=", f"a {req.parameter.lower()} is always a maximum: read as 'at most {v:g}'"
+        elif _ALWAYS_MIN.search(req.parameter) and op != ">=":
+            op, note = ">=", f"a {req.parameter.lower()} is always a minimum: read as 'at least {v:g}'"
     if _SHORT_CIRCUIT.search(req.parameter) or _SHORT_CIRCUIT.search(req.citation.quote):
         if op == "==":
             op, note = ">=", "a short-circuit rating means 'at least'"
@@ -587,7 +689,8 @@ def _number_from_facts(req: Requirement, facts: list[ProductFact]):
             fd = to_base(1, f.unit)
             if fd and fd[0] == rd[0] and (fd[0] != "count" or _same_count(req, f.unit)):
                 return f.value, f.value_max, f.unit, "fact"
-    cands = []
+    cands, named = [], []
+    want = set(_norm_text(req.parameter).split()) - _GENERIC
     for f in facts:
         raw = f"{f.parameter} {f.value_text or ''} {f.citation.quote}".replace(",", "")
         for rx, both in ((_RANGE_FULL, True), (_UP_TO, False)):
@@ -597,6 +700,10 @@ def _number_from_facts(req: Requirement, facts: list[ProductFact]):
                 if b and b[0] == rd[0] and b[0] != "count":
                     lo, hi = (float(mt.group(1)), float(mt.group(2))) if both else (0.0, float(mt.group(1)))
                     cands.append((lo, hi, unit, "text"))
+                    # 'primary voltages 2.4 through 35 kV' vs 'secondary voltages up to 600 volts' for 'primary voltage'
+                    score = len(want & set(_norm_text(raw[max(0, mt.start() - 40):mt.start()]).split()))
+                    if score:
+                        named.append((score, len(named), cands[-1]))
         text = split_unit_lists(fractions_to_decimals(
             f"{f.parameter} {f.value_text or ''} {f.citation.quote}".replace(",", "")))
         for mt in _NUM_UNIT.finditer(text):
@@ -622,7 +729,7 @@ def _number_from_facts(req: Requirement, facts: list[ProductFact]):
         for c in cands:
             if compare("==", req.value, None, req.unit, c[0], c[1], c[2]):
                 return c
-    return cands[0]
+    return max(named, key=lambda t: (t[0], -t[1]))[2] if named else cands[0]
 
 
 def _evidence_fact(m: _Match, facts: list[ProductFact]) -> ProductFact | None:
@@ -783,6 +890,9 @@ def _decide_model_list(req: Requirement, model_fact: ProductFact | None, spec_pa
 def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             spec_pages: list[Page], sub_pages: list[Page]) -> Finding:
     reasons: list[str] = []
+    if m is not None and m.product_value is not None and m.product_value_max is not None and \
+            abs(m.product_value_max - m.product_value) < 1e-9:
+        m = m.model_copy(update={"product_value_max": None})   # "35 to 35 kV" is one number, not a range
 
     # --- Evidence Gate part 1: citations -----------------------------------
     cite_ok = verify_citation(req.citation, spec_pages).verified
@@ -826,8 +936,9 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                     reasons.append("AI's number had the wrong unit; code read the right one from the fact text")
                     printed_units, ai_dim = {}, to_base(1, got[2])
             rdim = to_base(1, req.unit)
-            cap = _capability_fact(facts, rdim[0]) if rdim else None
-            if cap is not None and m.product_value_max is None and m.product_value in (cap.value, cap.value_max):
+            cap = _best_capability(req, m, facts, rdim[0]) if rdim else None
+            if cap is not None and m.product_value_max is None and _is_range_end(m.product_value, m.product_unit, cap) \
+                    and req.operator in ("==", "<=", ">=") and not _is_site_condition(req):
                 # AI gave one end of an offered range ("2.4 through 35 kV"): use the whole range
                 m = m.model_copy(update={"product_value": cap.value, "product_value_max": cap.value_max,
                                          "product_unit": cap.unit})
@@ -856,7 +967,9 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                 site_max = req.value_max if req.value_max is not None else req.value
                 limit = m.product_value_max if m.product_value_max is not None else m.product_value
                 ok = upper_limit_covers(site_max, req.unit, limit, m.product_unit)
-                if ok is None:
+                if ok is None and verdict == "needs_review":
+                    reasons.append("numeric check by code")
+                elif ok is None:
                     reasons.append("units could not be compared by code; AI judgement used")
                     conf = 0.6
                 elif not ok:
@@ -884,7 +997,13 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                     op_note = "at or above"
                 else:
                     op_note = None
-                if capability and op_note:   # offered range vs a limit: is some offered rating on the right side?
+                if capability and _maximum_only_mv(pv, pmax, m.product_unit):
+                    ok = None
+                    verdict, conf = "needs_review", 0.5
+                    expl = (f"The data sheet only states a maximum ({pmax:g} {m.product_unit or ''}); it does not show "
+                            f"that {rv:g} {runit or ''} is an offered rating. Ask the supplier to confirm.")
+                    note = "catalog maximum only on medium voltage: a person confirms"
+                elif capability and op_note:   # offered range vs a limit: is some offered rating on the right side?
                     ok = compare(op, rv, None, runit, min(pv, pmax) if op == "<=" else max(pv, pmax), None, m.product_unit)
                     note = (f"the product is offered from {pv:g} to {pmax:g} {m.product_unit or ''}; it "
                             + ("can" if ok else "cannot") + f" be supplied {op_note} {rv:g} {runit or ''}"
@@ -898,7 +1017,9 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                     ok = compare(op, rv, rmax, runit, pv, pmax, m.product_unit)
                 if note:
                     reasons.append(f"rule: {note}")
-                if ok is None:
+                if ok is None and verdict == "needs_review":
+                    reasons.append("numeric check by code")
+                elif ok is None:
                     reasons.append("units could not be compared by code; AI judgement used")
                     conf = 0.6
                 else:
@@ -932,14 +1053,34 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                 reasons.append("voltage options checked by code")
             if verdict != "complies":
                 cap = _voltage_capability(facts)
+                if cap is not None and _maximum_only_mv(cap[0], cap[1], "V"):
+                    verdict, conf = "needs_review", 0.5
+                    reasons.append(f"catalog maximum only ({cap[1]:g} V) on medium voltage: a person confirms")
+                    cap = None
                 if cap is not None:
                     inside = max(need) <= cap[1] * 1.0001 and min(need) >= cap[0] * 0.9999
                     verdict, conf = ("complies", 0.85) if inside else ("deviates", 0.85)
                     reasons.append(f"voltage capability {cap[0]:g}-{cap[1]:g} V checked by code"
                                    + ("; confirm the rating on the order" if inside else ""))
+        rb = to_base(req.value, req.unit) if numeric else None
+        if rb and rb[0] == "voltage_v" and req.operator == "==" and verdict in (None, "deviates", "needs_review") \
+                and m.judgement != "deviates":
+            for f in facts:
+                if any(any(abs(n - rb[1]) < 0.5 or abs(n * 1000 - rb[1]) < 0.5 for n in o)
+                       for o in voltage_options(f"{f.value_text or ''} {f.citation.quote}") if len(o) >= 2):
+                    verdict, conf = "complies", 0.85
+                    reasons.append(f"required {req.value:g} {req.unit} is printed as part of the voltage rating "
+                                   f"'{(f.value_text or f.citation.quote)[:40]}' (checked by code)")
+                    break
         if verdict is None and numeric:  # code could not check the number: the AI may not decide it
             verdict, conf = "needs_review", 0.4
             reasons.append("number requirement not checked by code (no comparable product number)")
+        if verdict is None and m.judgement in ("unclear", "complies") and facts:
+            codes = _codes(f"{req.value_text or ''} {req.parameter}")
+            have = _norm_code(" ".join(f"{f.value_text or ''} {f.citation.quote}" for f in facts))
+            if codes and all(c in have for c in codes):
+                verdict, conf = "complies", 0.85
+                reasons.append(f"code(s) {', '.join(sorted(codes))} printed on the data sheet (checked by code)")
         if verdict is None:  # text requirement: AI judgement
             verdict = {"complies": "complies", "deviates": "deviates"}.get(m.judgement, "needs_review")
             conf = 0.8 if verdict != "needs_review" else 0.4
@@ -974,6 +1115,23 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             conf = min(conf, 0.6)
             expl = (expl + " " if expl else "") + "Only offered as an option: confirm it is included in the order."
             reasons.append("met only by an optional feature")
+
+    # When code overrules the AI, the explanation must say what code checked (not the AI's contrary sentence).
+    _AI_SAYS = {"complies": "complies", "deviates": "deviates", "missing": "missing", "unclear": "needs_review"}
+    if m is not None and m.reason and expl == m.reason and verdict in ("complies", "deviates") and \
+            _AI_SAYS.get(m.judgement) != verdict:
+        code = [x for x in reasons if x.startswith("rule:")] or \
+               [x for x in reasons if "by code" in x and x != "numeric check by code"][::-1]   # most specific last
+        if code:
+            expl = f"Checked by code: {code[0].removeprefix('rule: ')}. (AI note, overruled: {m.reason})"
+
+    ev = _evidence_fact(m, facts) if m is not None else None
+    if verdict == "deviates" and ev is not None and ev.value_max is None and \
+            _SETTING.search(f"{ev.parameter} {ev.value_text or ''} {ev.citation.quote}"):
+        verdict, conf = "needs_review", 0.5
+        expl = (f"The data sheet value is only a default setting ('{ev.citation.quote[:80]}'); it can usually be set "
+                f"to the required value at commissioning. Ask the supplier to confirm.")
+        reasons.append("product value is a default setting, not a product limit (checked by code)")
 
     # --- Evidence Gate part 2: confidence ------------------------------------
     if not cite_ok:

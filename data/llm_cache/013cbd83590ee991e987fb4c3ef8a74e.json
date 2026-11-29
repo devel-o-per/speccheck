@@ -1,0 +1,154 @@
+{
+  "matches": [
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine start attempts of 3 is not stated in any candidate fact; the candidates only describe engine cylinders, cycle, speed and optional AMF panel.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidates mention only optional fault annunciation and a service tool, not a PLC master trip relay action on electrical fault.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Reference total barometric pressure of 100 kPa is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Reference air temperature of 298 K is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Reference relative humidity of 30 % is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R180",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Reference cooling air temperature of 313 K or less is not stated; the candidates only mention water cooling and protection features.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R181",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Reference coolant temperature at cooler inlet of 298 K or less is not stated; the product has coolant inhibitor and plate-type lube oil cooler but no temperature value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Reference altitude of 1000 m or less is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Reference ambient temperature for switchgear ratings is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nominal ambient temperature for site conditions is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R189",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives standby rating and a standby power definition, but no continuous power (COP) rating basis.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R190",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives standby rating and a standby definition, but no prime power (PRP) rating basis.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R192",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Additional engine power for governing of 10 % is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R193",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Starting temperature is not stated; the product lists an electric starting motor and battery monitoring but no minimum starting temperature.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R195",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Minimum running hours with power delivered without replenishment is not stated; the candidates give space heaters, MLD features and a standby definition only.",
+      "judgement": "missing"
+    }
+  ]
+}

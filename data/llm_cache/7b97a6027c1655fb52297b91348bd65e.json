@@ -1,0 +1,154 @@
+{
+  "matches": [
+    {
+      "req_id": "R425",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts are transformer impedance values and a kVA table, none describe a triple pole VCB circuit breaker type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R428",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts only mention converter variants, forced-air cooling and sizing, none describe an open-close-open operation after motor power failure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R429",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a fact about foil winding electrical safety is listed, which does not address a mechanical racking interlock.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R433",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give climatic and environmental classes only; no protection CT accuracy class of 5P10 is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R434",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give climatic and environmental classes only; no metering CT accuracy class of 1.0 is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R435",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts are no-load current values; no current transformer burden of 15 VA is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R436",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a recyclability statement is listed; no voltage transformer type with cast-resin 50VA burden is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R438",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give climatic and environmental classes only; no voltage transformer accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R439",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding construction facts exist but none state current limiting fuses protecting the HV winding of the voltage transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R440",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Secondary voltage facts exist but nothing states low voltage fuses in ungrounded secondary leads.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R441",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give transformer voltage ratings only; no relay rated secondary voltage of 24 V DC is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R442",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts are climatic classes, impedance and no-load current values; no digital meter accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R445",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Delta tubes and tappings facts are listed, but none state that spare contacts are wired to terminal blocks.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R446",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts are impedance, no-load current and an optimal size statement; no control wire size of 2.5 sqmm is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R447",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts are impedance and an optimal size statement; no voltage circuit wire size of 1.5 sqmm is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R8",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data states transformers are oil-filled with a 65\u00b0C rise, but does not state an insulating materials rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Default nameplate is laser etched aluminum; no fact states the required nameplate contents (PCB statement, oil volume, DIV ID).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        41
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Laser etched aluminum (default nameplate)",
+      "product_unit": null,
+      "reason": "Bushings are externally clamped with stainless steel studs, but the nameplate fasteners material is not stated; default nameplate is laser etched aluminum.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a default nameplate and an optional stainless steel nameplate but does not state a count of two.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives H.V. bushing type and options but does not state the number of primary bushings (6).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data has no fact stating a loop feed design; only generic standards and impedance options are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives voltage range only; no primary compartment width is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a bushing well standard; ANSI/IEEE 386 is not mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Externally clamped with stainless steel studs and plated hardware.",
+      "product_unit": null,
+      "reason": "Product data describes externally clamped bushings with stainless steel studs, which partly matches the low voltage bushing attachment requirement but does not explicitly say bolted on for LV bushings.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade options (NEMA spade with jam nut) but does not state the number of holes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade options but does not state the number of holes for 500-2500 kVA units.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data states secondary voltages up to 600 volts but does not mention an insulated support for secondary bushings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a fully insulated low voltage neutral bushing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists removable covers, cabinet parts and sill, but does not mention removable ground straps.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives kVA and voltage ranges but no tap range above rated voltage.",
+      "judgement": "missing"
+    }
+  ]
+}

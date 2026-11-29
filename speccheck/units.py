@@ -20,10 +20,10 @@ def _add(dim: str, factor: float, *names: str) -> None:
         _UNITS[n] = (dim, factor)
 
 
-_add("power_kw", 1.0, "kw", "kwe", "kilowatt", "kilowatts")
+_add("power_kw", 1.0, "kw", "kwe", "ekw", "kw(e)", "kwm", "kilowatt", "kilowatts")
 _add("power_kw", 1000.0, "mw", "megawatt", "megawatts")
 _add("power_kw", 0.001, "w", "watt", "watts")
-_add("apparent_kva", 1.0, "kva", "kilovolt-ampere", "kilovolt-amperes")
+_add("apparent_kva", 1.0, "kva", "ekva", "kilovolt-ampere", "kilovolt-amperes")
 _add("apparent_kva", 1000.0, "mva")
 _add("voltage_v", 1.0, "v", "volt", "volts", "vac", "vdc", "v ac", "v dc", "volts ac", "volts dc")
 _add("voltage_v", 1000.0, "kv", "kilovolt", "kilovolts")

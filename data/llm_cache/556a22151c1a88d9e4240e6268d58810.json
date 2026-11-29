@@ -1,0 +1,24 @@
+{
+  "matches": [
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists temperature rise (65 \u00b0C) and insulation class (220 \u00b0C) but no no-load loss reference temperature of 20 \u00b0C is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists temperature rise (65 \u00b0C) and insulation class (220 \u00b0C) but no load loss reference temperature of 85 \u00b0C is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

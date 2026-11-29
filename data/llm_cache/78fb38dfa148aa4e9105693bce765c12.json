@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R2",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact F12 lists direct injection; no fact states the fuel type as No. 2 Diesel.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of generators; F99 and F156 are about cranking cycles and prime rating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a sound attenuation level; the candidate facts cover fuel level, lube oil and coolant protection, and emissions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        43
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Single Point lifting from enclosure",
+      "product_unit": null,
+      "reason": "F43 confirms single point lifting from the enclosure but no fact states a weatherproof outdoor enclosure.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the portable output cabling type (DLO conductors); the candidates cover voltage regulation, engine, and controls.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions NFPA 101; the product lists EPA Tier 3 and EN/BS emissions and immunity standards instead.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F43 covers lifting from the enclosure but no fact states compliance with NEMA 250 enclosure standard.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F157 gives set dimensions only; no fact states a site elevation of 35 feet.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover 12/24V battery operation, AMF, and control features but none states operation at rated RPM with all accessories.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "F8 says cast iron 4 cylinder block; no fact states removable wet-type cylinder liners.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the ability to run at idle or light loads for extended periods; standby and voltage facts do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [
+        44
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Fuel system with 3 way valve",
+      "product_unit": null,
+      "reason": "F44 lists a fuel system with 3 way valve, not a spring-loaded by-pass valve on the filter system.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an oil cooler; F4 only gives engine type as 4 cycle, in-line, turbocharged after-cooled.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel facts mention direct injection, spin-on filters, and a 3 way valve, but none states a built-in gear-type engine-driven fuel transfer pump.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states starter motors with positive-engagement; F124 gives cranking lockout and F99 gives cranking cycles.",
+      "judgement": "missing"
+    }
+  ]
+}

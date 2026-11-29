@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give output voltage and frequency (50Hz) but no frequency variation tolerance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        67
+      ],
+      "product_value": 2567.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "bhp",
+      "reason": "Product lists standby output rating of 2567 bhp (1950 kWm) but nothing states performance at actual site conditions.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts describe load sharing and transfer features but no voltage dip percentage for step or transient load is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts describe engine and control features but no efficiency value at full load 0.8 PF is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R92",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts show overcurrent protection but no 10% overload capability for one hour in 12 hours is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts show overcurrent protection but no 50% overload capability for 15 seconds is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Batteries with leads and terminals are listed but the number of earth terminals is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Earth terminal hole size is not stated in any product fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R97",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Space heaters are listed but no terminal box supply voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control panel is PowerCommand PC 3.3 with MLD but no IP enclosure degree of protection is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control panel is listed but its sheet steel thickness is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Synchronizing panel is listed as an option but no IP-42 enclosure rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Synchronizing panel is listed as an option but its sheet steel thickness is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give three phase voltage regulation and 3 phases but no count of pilot lamps.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists digital control and metering features, but no composite digital meter displaying these values is explicitly stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

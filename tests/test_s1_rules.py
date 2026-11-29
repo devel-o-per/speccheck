@@ -15,6 +15,9 @@ DOCS = {
     "siemens": D / "submittals/ds_transformer_siemens_geafol_50hz.pdf",
     "snopud": D / "specs/spec_transformer_us_snopud.pdf", "eaton": D / "submittals/ds_transformer_eaton_padmount.pdf",
     "cws": D / "submittals/ds_transformer_cws_750kva_60hz.pdf",
+    "vre": D / "specs/spec_generator_us_vre.pdf", "c60c": D / "submittals/ds_generator_cummins_c60d6c_60hz.pdf",
+    "c60r": D / "submittals/ds_generator_cummins_c60d6r_60hz.pdf",
+    "columbus": D / "specs/spec_transformer_us_columbus.pdf", "ermco": D / "submittals/ds_transformer_ermco_padmount.pdf",
 }
 pytestmark = pytest.mark.skipif(not all(p.exists() for p in DOCS.values()), reason="dev PDFs missing")
 _pages: dict = {}
@@ -309,3 +312,155 @@ def test_capability_fact_found_among_all_facts():
     other = ProductFact(parameter="BIL", value=150, unit="kV", citation={"doc_id": "d", "page": 3, "quote": "150 kV BIL"})
     assert _capability_fact([other, rng], "voltage_v") is rng
     assert _capability_fact([other], "voltage_v") is None
+
+
+# ---- Sat Nov 28 evening: general rules from B's held-out v2 feedback (dev only) ----
+
+def test_capability_range_read_from_printed_text():
+    """P12-03 kind: the range is printed only in the quote ('2.4 through 35 kV'), not in value/value_max."""
+    from speccheck.s1_compliance import _capability_fact
+    txt = ProductFact(parameter="primary voltage", value_text="Ratings available 2.4 through 35 kV",
+                      citation={"doc_id": "d", "page": 3, "quote": "Primary voltages available 2.4 through 35 kV"})
+    cap = _capability_fact([txt], "voltage_v")
+    assert cap is not None and cap.value == 2.4 and cap.value_max == 35 and cap.unit.lower() == "kv"
+    up = ProductFact(parameter="voltage", value_text="Up to 600VAC",
+                     citation={"doc_id": "d", "page": 1, "quote": "Voltage - Up to 600VAC"})
+    cap2 = _capability_fact([up], "voltage_v")
+    assert cap2 is not None and cap2.value == 0 and cap2.value_max == 600
+    plain = ProductFact(parameter="BIL", value=150, unit="kV", citation={"doc_id": "d", "page": 3, "quote": "150 kV BIL"})
+    assert _capability_fact([plain], "voltage_v") is None
+
+
+def test_up_to_on_medium_voltage_is_only_a_maximum():
+    """P11-03 kind (trap): 'high voltages up to 34.5 kV' does not prove 14.4 kV is offered; 'up to 600 V' on LV does."""
+    from speccheck.s1_compliance import _maximum_only_mv
+    assert _maximum_only_mv(0, 34.5, "kV")
+    assert not _maximum_only_mv(0, 600, "V")
+    assert not _maximum_only_mv(2.4, 35, "kV")      # a full range is a real statement of offered ratings
+
+
+def test_codes_match_with_different_spacing():
+    """P07-06/P08-01 kind: Munsell '7GY3.29/1.5' == '7GY 3.29/1.5'; 'Dyn 11' == 'Dyn11'; 'IP 42' == 'IP42'."""
+    from speccheck.s1_compliance import _codes, _norm_code
+    have = _norm_code("Paint: Munsell 7GY 3.29/1.5 green, vector group Dyn11, enclosure IP42")
+    for need in ("7GY3.29/1.5", "Dyn 11", "IP 42"):
+        c = _codes(need)
+        assert c and all(x in have for x in c), need
+    assert not all(x in have for x in _codes("7GY 3.29/2.0"))
+
+
+def test_single_voltage_found_in_voltage_pair():
+    """'480 V' required; data sheet prints '480Y/277 V' -> complies, checked by code."""
+    q = "2.3a Secondary Voltage 480Y/277 V Wye-N"
+    r = req("snopud", 5, TAPS, "secondary voltage", "==", 480, "V")
+    f = fact("cws", 1, q, "secondary voltage", text="480Y/277 V")
+    out = _decide(r, m(judgement="unclear"), [f], pages("snopud"), pages("cws"))
+    assert out.verdict == "complies" and any("voltage rating" in x for x in out.gate.reasons), out
+    bad = req("snopud", 5, TAPS, "secondary voltage", "==", 415, "V")
+    out2 = _decide(bad, m(judgement="unclear"), [f], pages("snopud"), pages("cws"))
+    assert out2.verdict != "complies"
+
+
+def test_ekw_is_kw():
+    from speccheck.units import to_base
+    assert to_base(2000, "ekW") == to_base(2000, "kW")
+
+
+def test_temperature_rise_is_always_a_maximum():
+    """VRE R66 (regression found by B): AI read '130 degrees C temperature rise' as '== 130'.
+    A rise is always a maximum: product 120 ºC -> complies, not deviates."""
+    r = req("vre", 6, "Stator and rotor: 130 degrees C temperature rise with minimum Class H insulated",
+            "stator and rotor temperature rise", "==", 130, "°C")
+    f = fact("c60c", 2, "120 ºC (248 °F) standby", "temperature rise", 120, "°C")
+    out = _decide(r, m(product_value=120, product_unit="°C", judgement="deviates"), [f], pages("vre"), pages("c60c"))
+    assert out.verdict != "deviates", out
+    assert any("always a maximum" in x for x in out.gate.reasons), out
+    hot = fact("c60c", 2, "120 ºC (248 °F) standby", "temperature rise", 150, "°C")
+    out2 = _decide(r, m(product_value=150, product_unit="°C", judgement="deviates"), [hot], pages("vre"), pages("c60c"))
+    assert out2.verdict == "deviates"          # a real deviation is still caught
+
+
+def test_always_max_and_min_parameters():
+    from speccheck.s1_compliance import _effective_rule
+    def op(param, o="=="):
+        r = Requirement(req_id="R", parameter=param, operator=o, value=10, unit="%",
+                        citation={"doc_id": "d", "page": 1, "quote": "q"})
+        return _effective_rule(r, "%")[0]
+    for p in ("temperature rise", "sound pressure level", "transient voltage dip", "total harmonic distortion",
+              "TIF", "no-load losses"):
+        assert op(p) == "<=", p
+        assert op(p, ">=") == "<=", p
+    for p in ("minimum efficiency", "BIL", "basic impulse level"):
+        assert op(p) == ">=", p
+    for p in ("rated voltage", "frequency", "loss of excitation protection", "fuel tank capacity"):
+        assert op(p) == "==", p
+
+
+def test_default_setting_is_not_a_deviation():
+    """VRE C60D6R: spec 'alarm at 50% of capacity', data sheet 'Threshold (30% by default)'. A default can be set at
+    commissioning -> a person confirms; not a deviation."""
+    r = req("vre", 6, "Set to alarm at 50% of capacity.", "low level warning alarm setpoint", "==", 50, "%")
+    q = "Low Fuel Level Warning - Indicates that engine fuel level reached the Low Fuel Level Warning Threshold (30% by default)."
+    f = fact("c60r", 6, q, "low fuel level warning threshold", 30, "%")
+    out = _decide(r, m(product_value=30, product_unit="%", judgement="deviates"), [f], pages("vre"), pages("c60r"))
+    assert out.verdict == "needs_review" and any("default setting" in x for x in out.gate.reasons), out
+
+
+def test_range_end_given_in_other_unit():
+    """P12-03 (real row): '<= 14400 V'; data sheet '2.4 through 35 kV' only in text; AI gave the end as 35000 V.
+    Code must still see the offered range -> not a deviation."""
+    r = req("columbus", 1, "with primary voltages of 14,400 V Delta and below", "primary voltage", "<=", 14400, "V")
+    f = ProductFact(parameter="primary voltage range", value_text="2.4 through 35 kV (150 kV BIL)",
+                    citation={"doc_id": DOCS["ermco"].name, "page": 3, "quote": "primary voltages 2.4 through 35 kV (150 kV BIL)"})
+    for pv, pu in ((35000, "V"), (35, "kV")):
+        out = _decide(r, m(product_value=pv, product_unit=pu, judgement="deviates"), [f], pages("columbus"), pages("ermco"))
+        assert out.verdict != "deviates", (pv, out)
+        assert "code used the full offered range" in out.gate.reasons, (pv, out)
+
+
+def test_two_ranges_in_one_sentence_pick_the_named_one():
+    """P12-03 (reproduced): ERMCO prints 'primary voltages 2.4 through 35 kV ... secondary voltages up to 600 volts'.
+    For a PRIMARY voltage requirement code must use the primary range, never the secondary 'up to 600 V'."""
+    E = DOCS["ermco"].name
+    prim = ProductFact(parameter="primary voltage range", value_text="2.4 through 35 kV (150 kV BIL)",
+                       citation={"doc_id": E, "page": 3, "quote": "primary voltages 2.4 through 35 kV (150 kV BIL)"})
+    sec = ProductFact(parameter="secondary voltage", value_text="up to 600 volts",
+                      citation={"doc_id": E, "page": 3, "quote": "secondary voltages up to 600 volts."})
+    r = req("columbus", 1, "with primary voltages of 14,400 V Delta and below", "primary voltage", "<=", 14400, "V")
+    for pv, pu in ((35, "kV"), (35000, "V"), (None, None)):
+        out = _decide(r, m(product_value=pv, product_unit=pu, judgement="deviates", fact_ids=[0, 1]), [sec, prim],
+                      pages("columbus"), pages("ermco"))
+        assert out.verdict != "deviates", (pv, out)
+        assert any("2.4 to 35 kV" in x for x in out.gate.reasons), (pv, out.gate.reasons)
+    from speccheck.s1_compliance import _best_capability
+    r2 = req("columbus", 1, "with primary voltages of 14,400 V Delta and below", "secondary voltage", "<=", 480, "V")
+    assert _best_capability(r2, None, [prim, sec], "voltage_v").value_max == 600   # secondary picks its own range
+
+
+def test_ai_range_from_x_to_x_is_one_number():
+    """P12-03 (real AI answer, from scripts/debug_req.py): product_value=35, product_value_max=35 kV.
+    '35 to 35 kV' is one number, so code must still use the offered range 2.4-35 kV -> not a deviation."""
+    E = DOCS["ermco"].name
+    prim = ProductFact(parameter="primary voltage range", value_text="2.4 through 35 kV (150 kV BIL)",
+                       citation={"doc_id": E, "page": 3, "quote": "primary voltages 2.4 through 35 kV (150 kV BIL)"})
+    r = req("columbus", 1, "with primary voltages of 14,400 V Delta and below", "primary voltage", "<=", 14400, "V")
+    ai = m(req_id="R6", fact_ids=[6], product_value=35.0, product_value_max=35.0, product_unit="kV", judgement="deviates",
+           reason="Product primary voltage goes up to 35 kV, which exceeds the 14400 V maximum.")
+    out = _decide(r, ai, [prim], pages("columbus"), pages("ermco"))
+    assert out.verdict != "deviates", out
+    assert "code used the full offered range" in out.gate.reasons, out
+
+
+def test_explanation_follows_code_when_code_overrules_ai():
+    """R17/R70 kind: code says complies (offered range covers it) but the AI wrote 'does not state ...':
+    the explanation must say what code checked, and keep the AI's sentence only as an overruled note."""
+    E = DOCS["ermco"].name
+    prim = ProductFact(parameter="primary voltage range", value_text="2.4 through 35 kV (150 kV BIL)",
+                       citation={"doc_id": E, "page": 3, "quote": "primary voltages 2.4 through 35 kV (150 kV BIL)"})
+    r = req("columbus", 1, "with primary voltages of 14,400 V Delta and below", "primary voltage", "==",
+            text="7200 x 14400", unit="V")
+    ai = m(req_id="R70", product_value_text="2.4 through 35 kV", judgement="unclear",
+           reason="The product data gives primary voltage 2.4 through 35 kV, which does not state the 7200 x 14400 V value.")
+    out = _decide(r, ai, [prim], pages("columbus"), pages("ermco"))
+    if out.verdict == "complies":
+        assert out.explanation.startswith("Checked by code:") and "overruled" in out.explanation, out.explanation

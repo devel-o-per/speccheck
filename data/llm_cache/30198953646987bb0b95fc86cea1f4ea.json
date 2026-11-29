@@ -1,0 +1,156 @@
+{
+  "matches": [
+    {
+      "req_id": "R449",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts are transformer ratings and tappings, not a terminal block grade, so no terminal block grade is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R450",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts mention HV terminals and tappings but do not state a maximum number of wires per terminal.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R451",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts do not state spare terminals or a percentage of spare active terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R453",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts cover power ratings and no-load losses, not power cable construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R456",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give outline and enclosure dimensions but no nameplate size for instruments or devices.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts cover impedance ratings and do not address cubicle heater or plug/socket circuit protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R459",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts show connection layout options, not an incoming supply isolating MCB.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R461",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give HV/LV voltages and insulation levels; no AC bus voltage of 240 V is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R462",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give HV/LV voltages and insulation levels; no DC control supply voltage of 24 V is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R463",
+      "fact_ids": [
+        118
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "RAL7032 | RAL7035 | Other",
+      "product_unit": null,
+      "reason": "Candidate facts list enclosure color options RAL7032, RAL7035 and Other, not light gray IS shade 631 with synthetic enamel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R466",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts mention special regulation designs and an optional coating, but no set of special tools is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R467",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give transformer ratings and impedances; no circuit breaker type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R468",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give HV voltages and insulation levels; no 12 kV circuit breaker rated voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R469",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give impedance and no-load current values; no circuit breaker rated current is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R470",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give impedance values; no circuit breaker number of poles is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

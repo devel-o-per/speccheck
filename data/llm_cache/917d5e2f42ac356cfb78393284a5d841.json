@@ -1,0 +1,167 @@
+{
+  "matches": [
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists no capacitor power frequency test voltage; the candidate facts cover primary/secondary voltages, BIL, and frequency only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives an insulation class of 220 \u00b0C, not an insulation resistance value in meg.ohms.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [
+        4,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12470 V / 480Y/277 V",
+      "product_unit": "V",
+      "reason": "Product's voltages are 12470 V primary and 480Y/277 V secondary; no 415 V medium voltage switchboard operating voltage is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R145",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product frequency is 60 Hz, which does not match the required 50 Hz.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives a capacity of 750 KVA and no short-circuit withstand rating in MVA or kA; accessories fact is unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a dead front, loop feed, fused unit, which partly matches the switchboard construction, but sheet steel cubicle, extensibility and floor mounting are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions are given but no sheet steel thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions are given but no sheet steel thickness for doors and covers is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions do not state an operating handle height.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions do not state a bottom blank space above floor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is three-phase, but no phase-to-phase clearance in mm is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is three-phase, but no phase-to-neutral clearance in mm is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions do not state a neutral-to-earth clearance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Product lists copper winding material, but bus bar material is not stated and the enclosure material is NEMA 3R, not a bus bar metal.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper winding material but gives no bus bar current density value.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "matches": [
+    {
+      "req_id": "R206",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give enclosure dimensions only, with no hinged door thickness stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R211",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a three-limb core and connection options but no angle iron pedestal covered with sheet metal.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R212",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Lifting eyes integrated into the upper core frame for simple transport",
+      "product_unit": null,
+      "reason": "Product states lifting eyes integrated into the upper core frame, but the number of lifting hooks/eyes is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R214",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016, on request",
+      "product_unit": null,
+      "reason": "Product states two-component coating RAL 7016 on request, not a red lead primer and anti-condensation paint interior system.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the distance from cable connection to the bottom of the gland plate.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R219",
+      "fact_ids": [
+        31,
+        74,
+        91
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper or Aluminum",
+      "product_unit": null,
+      "reason": "Product lists winding material as copper or aluminum, and copper is listed as an option, but bus bar material is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R220",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Insulation made of an epoxy-resin/ quartz powder mixture",
+      "product_unit": null,
+      "reason": "Product states epoxy-resin/quartz powder insulation, but no air-insulated bus bar statement is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R221",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives no-load current percentages, not bus bar current density in amps per square mm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R223",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the bus bar support material (Hylam, Permali or Formica).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R224",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention insulating phase barriers; only short-circuit impedance values are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R225",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states copper fuse base contacts are not stated; only winding material and enclosure material are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R226",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the spacing between fuse bases.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R228",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the fuse carrier material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R232",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists incoming/outgoing connection options but does not state that carriers can take solid links instead of fuses.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R234",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states a two-component coating RAL 7016 on request, not hot dip galvanizing after fabrication.",
+      "judgement": "deviates"
+    }
+  ]
+}

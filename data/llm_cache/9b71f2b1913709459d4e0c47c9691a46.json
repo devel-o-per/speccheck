@@ -1,0 +1,162 @@
+{
+  "matches": [
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give only a short-circuit current rating of 200 kA; no current transformer standard is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [
+        5
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "2.2 kV RMS",
+      "product_unit": "kV",
+      "reason": "Dielectric test voltage of 2.2 kV RMS is listed, but it is not a current transformer rating of 1 kV.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts cover bus, breaker and short-circuit ratings only; no CT secondary current of 5 A is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give only physical width and ratings; no measurement accuracy class for current transformers is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kA",
+      "reason": "The product lists a 200 kA short-circuit current rating, but no statement on magnetic and thermal withstand of 31 MVA on medium voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB will offer the ability to purchase the mounting strap kits",
+      "product_unit": null,
+      "reason": "Mounting strap kits are only offered as an option; no statement on flush mounting of the meter is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state an ammeter secondary current rating of 5 A.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R114",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give operating voltages and phases but no voltmeter range of 0-500 V.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a power factor meter phase angle accuracy.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state an over current relay type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state an over current relay current setting range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state a relay secondary current rating of 5 A.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state an earth fault relay current setting range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50 Hz, 60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product lists capacitor-relevant frequency as 50 Hz and 60 Hz, which includes 50 Hz.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only mention an optional UL 891 switchboard program; nothing about capacitor enclosure construction.",
+      "judgement": "missing"
+    }
+  ]
+}

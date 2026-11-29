@@ -1,0 +1,157 @@
+{
+  "matches": [
+    {
+      "req_id": "R237",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product outline dimensions (1310\u00d7765\u00d7955 or 1830\u00d71025\u00d71405 mm) do not state a cable tray width of 600 mm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R238",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cable tray width of 300 mm is stated; only equipment outline and enclosure dimensions are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R239",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cable tray support spacing is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R240",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No weld throat thickness is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R241",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Cable tray jointing method is not addressed; the only candidate is a cooling method table.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R242",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state cable tray electrical continuity or grounding; the fact about foil winding electrical safety is unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R243",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spare space in cable tray is not addressed; the candidates are impedance and no-load current values, which are unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R244",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No main grounding rod diameter is stated; candidates are equipment dimensions only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R248",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet metal thickness is stated; the candidates describe core, winding and recyclability, and dimensions only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R250",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state separate cubicles with individual front access doors for each breaker; the candidates describe windings and structure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R252",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No working height range from floor is stated; candidates are equipment outline dimensions only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R253",
+      "fact_ids": [
+        31,
+        91
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper or aluminum winding material but does not state bus material as high conductivity aluminium alloy per IS 5082.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R254",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives PTC thermistor temperature monitoring and ambient temperatures but no maximum bus temperature of 85 \u00b0C.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R255",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus current density is stated; the candidates are no-load current percentages.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R256",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention insulating sleeves for bus bars or joints; the candidates describe windings only.",
+      "judgement": "missing"
+    }
+  ]
+}

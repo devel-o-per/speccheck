@@ -1,0 +1,174 @@
+{
+  "matches": [
+    {
+      "req_id": "R173",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Breaker plus straps plus breaker support",
+      "product_unit": null,
+      "reason": "Product lists breaker supports (breaker plus straps plus breaker support), but does not state non-breakable, non-hygroscopic insulated supports at regular intervals.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R174",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a breaker support description is given; no fault withstand rating in MVA or kA for bus bar supports is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists connection options MCB, MLO, THROUGH BUS, but nothing about brass bolts, washers and nuts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [
+        4,
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Short Circuit Current up to 200ka; Breaker plus straps plus breaker support",
+      "product_unit": null,
+      "reason": "Product lists breaker support and short circuit rating but does not state fully drawout cubicles without disconnection of wires and cables.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB will offer the ability to purchase the mounting strap kits",
+      "product_unit": null,
+      "reason": "Product only offers mounting strap kits as an option for purchase; nothing states current transformers are mounted on solid bus bars with supports.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R184",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states wire coding or labelling with approved ferrules.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives a system phase description (3 phases, 3 wires) but no control wire size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states circuit breaker cable terminations brought out to rear terminal sockets; only the short circuit rating and breaker support are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R193",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives interior height, hole spacing and width but no rubber matting thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R194",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives enclosure dimensions but no rubber matting width.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R195",
+      "fact_ids": [
+        5
+      ],
+      "product_value": 2.2,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV RMS",
+      "reason": "Product dielectric test voltage is 2.2 kV RMS, which does not match the required 15 KV rubber mat withstand voltage.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R196",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states rubber mat leakage current; short circuit rating does not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R198",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only an optional OEM UL 891 switchboard program is listed; no IP 54 enclosure protection rating is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Interrupting capacities 10 kA to 200 kA depending on model and voltage",
+      "product_unit": null,
+      "reason": "Fuse rupturing capacity is listed in kA only; the ratings range from 10 kA to 200 kA, and it is unclear which apply to fuse links at 35 MVA (about 35 kA at 480 V for T3 225A is the only near match, and it is a breaker rating).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R200",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac, 480Vac, 600Vac",
+      "product_unit": "V",
+      "reason": "Product rated operated voltages are 240, 480 and 600 Vac; 433 volts is not listed.",
+      "judgement": "deviates"
+    }
+  ]
+}

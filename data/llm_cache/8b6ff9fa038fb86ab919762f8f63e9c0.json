@@ -1,0 +1,158 @@
+{
+  "matches": [
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists dielectric test voltage of 2.2 kV RMS, not a capacitor power frequency test voltage of 2500 V AC; the candidate facts do not state the capacitor test value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R147",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only an optional OEM UL 891 switchboard program is listed; no statement of compliance with Indian Standards or Indian Electricity Rules.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB UL file extension enables OEMs to build and assemble switchboard chassis and enclosures",
+      "product_unit": null,
+      "reason": "The only related fact is an optional OEM UL 891 program for building switchboard chassis and enclosures, which is only offered as an option and does not describe the construction pattern.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet steel thickness is stated in the product facts; only interior height, hole spacing and minimum width are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet steel thickness for doors and covers is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No operating handle height is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bottom blank space above floor is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R160",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists 3 phases, 3 wires and rated horizontal bus up to 5000A, but no horizontal wire way with screwed cover is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Breaker plus straps plus breaker support",
+      "product_unit": null,
+      "reason": "Product lists breaker support with straps and breaker support, which partly addresses cable support, but no statement that cables are adequately supported.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No minimum clearance between phases is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No minimum clearance between phases and neutral is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No minimum clearance between neutral and earth is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give only the system as 3 phases, 3 wires; no bus bar cross section information is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give bus ratings and breaker interrupting capacities but no bus bar current density for copper.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give bus ratings but no bus bar current density for aluminium.",
+      "judgement": "missing"
+    }
+  ]
+}

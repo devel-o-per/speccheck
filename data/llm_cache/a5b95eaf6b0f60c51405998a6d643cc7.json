@@ -1,0 +1,174 @@
+{
+  "matches": [
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states how the stator is mounted to the engine flywheel housing; only the 2/3 pitch winding is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The control is designed for RFI/EMI and vibration resistance, but no fact addresses torsional vibration or critical speed avoidance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Voltage regulation is \u00b10.63%, but no fact states kVA load sharing unbalance, so the \u22645% requirement is not answered.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data shows single point lifting from enclosure but does not state a Level 2 sound attenuating or NEMA 3R enclosure type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        70,
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Digital genset metering (AC and DC); phase rotation A (U), B (V), C (W)",
+      "product_unit": null,
+      "reason": "The control has digital AC metering configurable for single, three or split phase, and phase rotation A (U), B (V), C (W), but no explicit AC voltmeter with phase selector switch is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R84",
+      "fact_ids": [
+        70,
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Digital genset metering (AC and DC); phase rotation A (U), B (V), C (W)",
+      "product_unit": null,
+      "reason": "Digital AC metering is provided and phase rotation is A (U), B (V), C (W), but no explicit AC ammeter with phase selector switch is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product has a PowerStart electronic control with six soft switches, but no governor control rheostat is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [
+        114,
+        76
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3 alarm inputs; maintenance due alarm",
+      "product_unit": null,
+      "reason": "The control provides a maintenance alarm and up to three configurable alarm inputs, but no common dry contact or audible alarm is explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [
+        71
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "solid state output to operate external relay to start the engine",
+      "product_unit": null,
+      "reason": "Engine starting includes a solid state output to operate an external relay, but the 24 VDC to 120 VAC interposing relay rating is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [
+        66,
+        68
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "8-16 VDC control power; 12 and 24V battery operation",
+      "product_unit": null,
+      "reason": "The control runs on 8-16 VDC and 12/24V battery operation, but no remote annunciator circuit voltage of 24 VDC is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [
+        64,
+        86
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "7 lamps; genset running, remote start, warning, shutdown indicator lamps",
+      "product_unit": null,
+      "reason": "The product has seven status LED lamps and remote start and alarm indicator lamps, but no buzzer, silencing switch or lamp test switch is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [
+        43,
+        138
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Single Point lifting from enclosure; single membrane control panel",
+      "product_unit": null,
+      "reason": "Single point lifting from the enclosure and a single membrane control panel are stated, but no sheet steel, non-walk-in enclosure construction is described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Heavy duty drag bars and a quick connector option are listed, but the number of side servicing panel locking points is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data mentions single point lifting, a sealed control panel, and an optional quick connector, but no key lockable door or panel is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Single point lifting from the enclosure is stated, but no pitched roof or silencing exhaust muffler is described.",
+      "judgement": "missing"
+    }
+  ]
+}

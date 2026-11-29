@@ -1,0 +1,156 @@
+{
+  "matches": [
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts only give short-circuit impedance values for transformers; no fact states drawout cubicle construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts state only rated power and no-load loss values; no fact addresses self-aligning or self-isolating contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts describe winding materials and construction but do not state current transformer mounting on bus bars.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts describe epoxy-resin insulation and insulation levels, not PVC insulated copper control wires for relays and meters.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a control wire size; the candidates describe winding, size and dimensions of the transformer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states circuit breaker cable terminations or rear terminal cable sockets; candidates only give impedance values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R190",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts mention core, winding, coating RAL 7016 on request, and enclosure material options, but no rust proofing process is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R193",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product outline and enclosure dimensions are given, but no rubber matting thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R194",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product outline and enclosure dimensions are given, but no rubber matting width is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R195",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product insulation levels and voltages are given, but no rubber mat withstand voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R196",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states rubber mat leakage current; the candidates give no-load current percentages only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states fuse link rupturing capacity; the candidates give a certification standard and rated power only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R200",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product voltage facts give 0.4 kV secondary, but no feeder pillar rated voltage of 433 volts is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R201",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 0.4,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Product rated secondary voltage is 0.4 kV, so it is not 440 volts.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give enclosure dimensions and painted steel material but no cubicle sheet steel thickness.",
+      "judgement": "missing"
+    }
+  ]
+}

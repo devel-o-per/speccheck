@@ -1,0 +1,163 @@
+{
+  "matches": [
+    {
+      "req_id": "R411",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB will offer the ability to purchase the mounting strap kits",
+      "product_unit": null,
+      "reason": "Only a mounting strap kit purchase option is listed; flush mounting on a door or cabinet is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R419",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a bus bar current density.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R420",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection options are listed (MCB, MLO, through bus) but antioxide greased bus connections are not mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R423",
+      "fact_ids": [
+        4,
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Short Circuit Current up to 200ka; Breaker plus straps plus breaker support",
+      "product_unit": null,
+      "reason": "Fact only gives a 200 kA short-circuit rating and breaker support straps; withstand and thermal expansion design is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R435",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a current transformer burden.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R441",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product rated operating voltages are 240-600 Vac and dielectric test is 2.2 kV RMS; no 24 V DC relay secondary voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R444",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a breaker support fact appears; per-breaker metering (volt, amp, kWh meters) is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R446",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a control and current circuit wire size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R447",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a voltage circuit wire size.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R448",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact addresses wire identification at both ends.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R449",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rated operating voltage is 240-600 Vac and dielectric test is 2.2 kV RMS; a 660 V terminal block grade is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R450",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states the maximum number of wires per terminal.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R456",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives interior height, hole spacing and minimum width, but no nameplate size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact mentions individual MCB protection for cubicle heaters or socket circuits; only a 200 kA short-circuit rating is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R459",
+      "fact_ids": [
+        19,
+        20,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "T4 250A 240V 200 kA; T4 250A 600V 100 kA; T6 600A 600V 42 kA",
+      "product_unit": null,
+      "reason": "Product lists T4 250A 3-pole MCB ratings (200 kA at 240V, 100 kA at 600V) but not a 2-pole single throw AC or 2-pole double throw DC configuration.",
+      "judgement": "unclear"
+    }
+  ]
+}

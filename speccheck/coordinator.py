@@ -125,15 +125,22 @@ def review_package(spec_path: str | Path, submittals: list, bid_paths: list, sch
             reasons.append("Ripple Check: " + _ripple(best.vendor, s2, rb, rep_of.get(best.vendor)))
             reasons.append(f"{cheapest.vendor} is {_money(cheapest.currency, best.leveled_price - cheapest.leveled_price)} "
                            f"cheaper after leveling, but its deviations ripple into the award and the delivery date.")
+        off_list = {v: [f for f in (rep.findings if rep else []) if f.verdict == "deviates"
+                        and "not on the acceptable list" in f.explanation] for v, rep in rep_of.items()}
         for r in risks:
-            reasons += [f"{r.vendor}: {a}" for a in r.actions[:1]]
-        for vendor, rep in rep_of.items():
-            off_list = [f for f in (rep.findings if rep else []) if f.verdict == "deviates"
-                        and "not on the acceptable list" in f.explanation]
-            if off_list:
-                reasons.append(f"{vendor}: {rep.model_number} is not on the spec's acceptable list "
-                               f"(spec p.{off_list[0].requirement.citation.page}): a clarification cannot fix this; "
-                               f"it needs an approved substitution or an acceptable model.")
+            for a in r.actions[:1]:
+                off = off_list.get(r.vendor) or []
+                if off and a.startswith("Resolve the "):
+                    # an off-list model cannot be fixed by an RFI: say so, and send only the other deviations to RFI
+                    rest = (rep_of[r.vendor].counts.get("deviates", 0) - len(off)) if rep_of.get(r.vendor) else 0
+                    tail = a.split(": ", 1)[1] if ": " in a else ""
+                    a = (f"{rep_of[r.vendor].model_number} is not on the spec's acceptable list "
+                         f"(spec p.{off[0].requirement.citation.page}): an RFI cannot fix this; it needs an approved "
+                         f"substitution or an acceptable model"
+                         + (f", and the other {rest} deviation(s) need an RFI or clarification before the PO" if rest > 0
+                            else " before the PO")
+                         + (f". Even then, {tail}" if tail else "."))
+                reasons.append(f"{r.vendor}: {a}")
     review = (sum(r.counts.get("needs_review", 0) for r in reports) + len(conflicts)
               + sum(len(b.unpriced_gaps) for b in s2.bids)
               + sum(1 for r in risks if r.risk_level in ("high", "unknown")))

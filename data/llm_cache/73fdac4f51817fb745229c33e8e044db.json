@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R350",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a trip/close coil auxiliary voltage of 110 V DC; the candidates are winding, insulation and voltage ratings only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R351",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states a spring charging motor voltage; candidates are transformer winding and rating data only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R354",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists incoming/outgoing connection orientation only; no incoming feeder protection relay is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R357",
+      "fact_ids": [
+        10,
+        119
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Up to approx. 40% increase in power possible through forced-air cooling",
+      "product_unit": null,
+      "reason": "Product offers forced-air cooling only as an option (up to approx. 40% power increase), and its standard cooling method is not selected, so self-cooled operation is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure material is not stated as sheet steel; the product lists only IP20 enclosure dimensions and winding materials, and the enclosure material option table (F117) is for a different item.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R367",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists indoor/outdoor installation options with no box checked; no silica-gel breather is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R369",
+      "fact_ids": [
+        74,
+        91
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper | Aluminum",
+      "product_unit": null,
+      "reason": "Product lists copper as the standard winding material with aluminum as an option; no high conductivity aluminium alloy bus conductor is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [
+        20,
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Delta connection tubes with HV terminals",
+      "product_unit": null,
+      "reason": "Product mentions delta connection tubes with HV terminals and top/bottom/side connection options, but no bolted-connection statement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [
+        20,
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Delta connection tubes with HV terminals",
+      "product_unit": null,
+      "reason": "Product mentions connection tubes and connection orientation options, but not flexible connections between bus sections and equipment terminations.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product does not state connection hardware material or corrosion resistance; only connection tubes and orientation are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R381",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives outline and enclosure dimensions for 200 kVA copper units but no minimum clearance between disconnected bus sections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R382",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "All metal parts as well as the cast resin can be recycled in an environmentally friendly way.",
+      "product_unit": null,
+      "reason": "Product recyclability statement mentions cast resin and metal parts but does not state the bus support insulator type (fine glazed porcelain or cast resin).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has no statement on insulator mounting plate design for cantilever loading; only general design and short-circuit impedance data appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R384",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives outline and enclosure dimensions but no misalignment allowance at equipment terminations.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R385",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product does not state bi-metallic connectors; it only lists winding materials (copper or aluminum) and enclosure material options.",
+      "judgement": "missing"
+    }
+  ]
+}

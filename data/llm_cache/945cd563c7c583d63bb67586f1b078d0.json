@@ -1,0 +1,27 @@
+{
+  "matches": [
+    {
+      "req_id": "R104",
+      "fact_ids": [
+        1,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "55-68 kW (kVA) prime rating",
+      "product_unit": "kW",
+      "reason": "Product lists a prime rating of 55-68 kW but does not state a single-step 100 percent load pickup at rated power factor.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product cooling system is a 50-50 glycol-type antifreeze? No: the facts only state radiator ambient rating and set-mounted radiator, with no antifreeze mixture or freezing temperature stated.",
+      "judgement": "missing"
+    }
+  ]
+}

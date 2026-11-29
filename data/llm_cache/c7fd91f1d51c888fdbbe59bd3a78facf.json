@@ -1,0 +1,173 @@
+{
+  "matches": [
+    {
+      "req_id": "R148",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives only an IP 23 enclosure rating and no inner cover thickness, so the 0.6 mm requirement is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R151",
+      "fact_ids": [
+        83
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "The product's standard enclosure is listed as IP 23, and the printed text does not state a powder coated finish.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs. free standing fuel tank",
+      "product_unit": "liters",
+      "reason": "The fuel tank is listed as 990 litres free standing, but no calibrated fuel level gauge is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "990 ltrs. free standing fuel tank",
+      "product_unit": "liters",
+      "reason": "The fuel tank is described as 990 litres free standing, but no lockable fuel cap is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R154",
+      "fact_ids": [
+        32
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Batteries with connecting leads and terminals",
+      "product_unit": null,
+      "reason": "The product lists batteries with connecting leads and terminals, but does not state a battery rack inside the enclosure.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R155",
+      "fact_ids": [
+        55,
+        78
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Over speed shutdown; exhaust temperature 460 oC",
+      "product_unit": null,
+      "reason": "The product lists over speed shutdown and a 460 oC exhaust temperature, but no high enclosure temperature safety device is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [
+        83
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "The product's standard enclosure is IP 23, and modular construction is not mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Forced ventilation auto stop delay is not stated; the facts only list optional control panels and accessories.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R159",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists a turbocharger and IP 23 enclosure, but nothing on cable or bus-trunking connection suitability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Luminaire switch rating is not stated; the only facts are optional heater and air starter items.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product lists VPI alternator insulation and Class H insulation, but nothing about acoustic lining material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [
+        83
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP 23",
+      "product_unit": null,
+      "reason": "The product's standard enclosure is IP 23, but hinged access doors are not described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Forced ventilation fans are not described; only optional AMF, charger and remote start panel items are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [
+        42,
+        44,
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PowerCommand PC 3.3 with MLD",
+      "product_unit": null,
+      "reason": "The product has a PowerCommand PC 3.3 control panel with PLC-type control and control wiring is not explicitly stated; the feature list does not confirm auxiliary relays or timers.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control wiring conductor size is not stated in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

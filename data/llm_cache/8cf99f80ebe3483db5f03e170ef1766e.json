@@ -1,0 +1,175 @@
+{
+  "matches": [
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not address space heater plug socket circuit switch fuse; candidates are only transformer impedance data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F123 only shows incoming/outgoing connection orientation, not a two-feeder single-phase 240V auto-changeover supply.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R334",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give transformer insulation levels and voltages, none about a 110 V control DC supply rectifier.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate F123 shows only incoming/outgoing connection orientation; no isolating switch fuse unit pole configuration is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [
+        37,
+        38,
+        41,
+        46,
+        47,
+        48,
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "no-load loss 0.4 kW (100 kVA); on-load loss 1.57 kW (100 kVA)",
+      "product_unit": null,
+      "reason": "Product facts give transformer no-load losses and currents for some ratings, with no statement on balanced three-phase loading; partial support only.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [
+        26,
+        27
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Product offers two-component coating RAL 7016 on steel parts, but no phosphate pretreatment or two-coat prime and stove system is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R340",
+      "fact_ids": [
+        118
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "RAL7032 | RAL7035 | Other",
+      "product_unit": null,
+      "reason": "Enclosure color options are RAL7032, RAL7035 or Other; light gray IS 631 is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R341",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016",
+      "product_unit": null,
+      "reason": "Product states two-component coating RAL 7016, not two coats of synthetic enamel paint.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R342",
+      "fact_ids": [
+        26
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Two component coating, RAL 7016, on request",
+      "product_unit": null,
+      "reason": "Product mentions RAL 7016 coating 'on request' only; no touch-up paint quantity is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R343",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts mention only national regulation design and coating options, not special tools such as a charging handle and trolley.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R344",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts are transformer ratings and impedances; no air circuit breaker with microprocessor release is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R345",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": null,
+      "reason": "Product frequency is printed as 50/60 Hz, which includes 50 Hz, but this is a transformer frequency rather than a circuit breaker rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R346",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give transformer impedances only; no ultimate short-circuit breaking capacity in kA is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R347",
+      "fact_ids": [
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "100 | 125 | 160 | 200 | 250 | 315 | 400 | 500 | 630 | 800 | 1000 | 1250 | 1600 | 2000 | 2500 | 3150 kVA",
+      "product_unit": null,
+      "reason": "Product rated power options include 2500 kVA and 1600 kVA ratings, but not rated current in A for outgoings.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R348",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts give transformer impedances and connection orientation; no outgoing breaking capacity in kA is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "matches": [
+    {
+      "req_id": "R65",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Broad selection of design efficiencies to meet specific customer applications and the new DOE efficiency requirements",
+      "product_unit": null,
+      "reason": "Only the optional design efficiency range is listed; no NEMA TP-1 minimum efficiency table values are stated for the product.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data lists standard primary voltage ratings with BIL, but 14400 V primary is not among the standard ratings shown and 75 kVA secondary 208Y/120 V is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Standard primary ratings listed (2400, 4160, 12470, 34500GrdY/19920 V) do not include 7200 x 14400 V, and no 75 kVA 208Y/120 V secondary is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives BIL and maximum high voltage of 34.5 kV, but no 7200 x 14400 V primary voltage rating is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

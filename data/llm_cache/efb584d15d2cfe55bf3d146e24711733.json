@@ -1,0 +1,166 @@
+{
+  "matches": [
+    {
+      "req_id": "R83",
+      "fact_ids": [
+        92,
+        116
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Line-to-line and Line-to-neutral AC volts",
+      "product_unit": null,
+      "reason": "AC voltmeter reading is available as line-to-line and line-to-neutral AC volts in standard alternator data, but the phase selector is not stated and AC analog meters are only an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R84",
+      "fact_ids": [
+        92,
+        116
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "3-phase AC current",
+      "product_unit": null,
+      "reason": "AC ammeter reading is listed as 3-phase AC current in standard alternator data, but no phase selector is stated and AC analog meters are only an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R85",
+      "fact_ids": [
+        92,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "frequency; \u00b1 0.50%",
+      "product_unit": "%",
+      "reason": "Frequency is shown in standard alternator data, and the product lists a frequency regulation of isochronous and a \u00b10.50% random frequency variation with FCC compliance.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [
+        9,
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PowerCommand 2.3 electronic control is standard equipment",
+      "product_unit": null,
+      "reason": "The governor control rheostat is not named, but the PowerCommand 2.3 electronic control is standard equipment and provides an integrated control system with an operator display.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "precise frequency and voltage regulation",
+      "product_unit": null,
+      "reason": "The voltage level adjustment rheostat is not named, but precise voltage regulation is listed as a standard control feature; the operator display and cooling options do not address it.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [
+        111,
+        115
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Auxiliary output relays (2)",
+      "product_unit": null,
+      "reason": "Interposing relays are not stated; only auxiliary output relays (2) and configurable relay outputs are offered as options.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [
+        112
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Remote annunciator with (3) configurable inputs and (4) configurable outputs",
+      "product_unit": null,
+      "reason": "The product lists a remote annunciator with configurable inputs and outputs as an option, but no 24 VDC remote annunciator circuit voltage is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Side servicing panel locking points are not stated; only the operator panel LED lamps and remote operator panel option are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [
+        12,
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Aluminum material plus durable powder coat paint; hinged doors",
+      "product_unit": null,
+      "reason": "The enclosure is aluminum with hinged doors for service access, but key lockable doors are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [
+        54,
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Exhaust muffler mounted",
+      "product_unit": null,
+      "reason": "A weather protective enclosure is listed with dimensions, but a pitched roof with silencing exhaust muffler is not stated; exhaust muffler mounting is only an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [
+        2,
+        3
+      ],
+      "product_value": 54.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "reason": "The prime rating is 54 kW (68 kVA) at 60 Hz, and the alternator is stated to have low waveform distortion, but the 100% one-step load pickup is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [
+        11
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "\u00b0C",
+      "reason": "Standard cooling package runs to 50 \u00b0C ambient, but the 50-50 water and ethylene glycol antifreeze mixture to minus 30 degrees F is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [
+        104
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cycle cranking",
+      "product_unit": null,
+      "reason": "Cycle cranking and fail-to-crank protections are listed, but the 75 second cranking limit is not stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

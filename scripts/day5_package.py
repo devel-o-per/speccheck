@@ -13,6 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from speccheck.coordinator import review_package  # noqa: E402
 from speccheck.llm import LLM  # noqa: E402
+from speccheck.review_queue import package_review_summary  # noqa: E402
 from speccheck.schemas import ComplianceReport  # noqa: E402
 
 VRE = dict(
@@ -63,6 +64,10 @@ def main():
     for c in rep.conflicts:
         print(f"  CONFLICT [{c.kind}] {c.description}")
     print(f"\nHuman review queue: {rep.review_queue_count} item(s)")
+    for v in package_review_summary(rep, top=5):
+        print(f"  {v['model_number']}: {v['items_to_review']} item(s) in {v['groups']} group(s) {v['by_priority']}")
+        for t in v["top"]:
+            print(f"    [{t['priority']}] {t['title']} ({t['example']['spec'][:60]})")
     out.mkdir(parents=True, exist_ok=True)
     fp = out / "package_vregen.json"
     fp.write_text(json.dumps(rep.model_dump(mode="json"), indent=2), encoding="utf-8")

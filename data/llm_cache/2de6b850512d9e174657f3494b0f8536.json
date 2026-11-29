@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R453",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts list only a 'Dead Front, Loop Feed, Fused & Non-PCB' feature; nothing on XLPE, armour, PVC sheath or aluminium conductor cable construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R454",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts list only a 'Dead Front, Loop Feed, Fused & Non-PCB' feature; nothing on control cable insulation, armour or conductor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R456",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give only enclosure dimensions; no nameplate size for instruments or devices is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R458",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give only an IP24 ingress rating; nothing on cubicle heater, motor heater or plug/socket circuit protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R461",
+      "fact_ids": [
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480Y/277 V Wye-N",
+      "product_unit": "V",
+      "reason": "Product secondary voltage is 480Y/277 V, not 240 V; the ac bus voltage requirement is not met.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R462",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give transformer voltages and BIL only; no dc control supply voltage of 24 V is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R468",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 12470.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "V",
+      "reason": "Product primary voltage is 12470 V (12.47 kV) and secondary is 480Y/277 V; the stated circuit breaker rated voltage of 12 kV is not directly printed for the breaker.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R471",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give transformer voltages and BIL only; no trip/close coil auxiliary voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R473",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product frequency is 60 Hz; no frequency variation tolerance for continuous operation is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R474",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product frequency is 60 Hz; no combined voltage and frequency variation is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R475",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product winding material is copper; no short-circuit withstand duration is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R476",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts list only a 'Dead Front, Loop Feed, Fused & Non-PCB' feature; nothing on tank welding or steel type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R480",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product enclosure is NEMA Type 3R Heavy Duty Ventilated; no eye bolt on removable parts is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R490",
+      "fact_ids": [
+        16,
+        17,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has spade terminals on primary and secondary and safe break bushings; approved connector type and size are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R491",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has spade terminals; no top-cover cable end box with disconnect link is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

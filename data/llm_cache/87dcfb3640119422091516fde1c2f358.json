@@ -1,0 +1,156 @@
+{
+  "matches": [
+    {
+      "req_id": "R312",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts show rated primary voltages of 6\u201311 kV, 20\u201324 kV and HV tappings but no terminal block voltage grade of 660 V is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R313",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions delta connection tubes with HV terminals and HV tappings, but nothing about a box-clamp terminal block type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R314",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state any provision for shorting CT secondary terminals; candidates only cover HV terminals, tappings and secondary voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R315",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state any spare terminal percentage; the candidate impedance and no-load current facts do not address spare terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R317",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data describes winding construction and losses but does not list cable termination accessories such as gland plates, cable supports or lugs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R318",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives enclosure and outline dimensions but no gland plate thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data offers Top/Top, Bottom/Bottom and Side/Side incoming and outgoing connections as checkboxes without a selection, so top connection is not confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention matching flanges or bus duct accessories; only the connection position options are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R322",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives short-circuit impedance values but does not state that connecting bus work is braced for the listed short-circuit current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R323",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no-load current values but does not address ground bus fault current rating or ground bus extent.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists enclosure material options but does not state a nameplate material of lamicoid or an equal.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R326",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives enclosure dimensions but no nameplate thickness.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data says only 'Optimal combination between size and power' with no nameplate panel size stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data says only 'Optimal combination between size and power' with no nameplate size for instrument devices stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R329",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data covers recyclability of metal parts and cast resin but says nothing about a caution notice plate on vertical panels.",
+      "judgement": "missing"
+    }
+  ]
+}

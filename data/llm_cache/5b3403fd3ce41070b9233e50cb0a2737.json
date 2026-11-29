@@ -1,0 +1,169 @@
+{
+  "matches": [
+    {
+      "req_id": "R351",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac, 480Vac, 600Vac",
+      "product_unit": "V",
+      "reason": "Spring charging motor voltage is not stated; only rated operated voltages of 240Vac, 480Vac, 600Vac are listed, which does not confirm a 240 V AC spring charging motor.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R355",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not describe enclosure type; the only enclosure mention is an optional OEM UL program.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bus duct enclosure material is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R370",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus support insulator material is not stated; the breaker support fact does not name porcelain.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Connection options list MCB, MLO and through bus, but do not state bolted connections throughout the run.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Connection options are listed, but flexible connections between bus sections and at terminations are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection hardware material and corrosion resistance are not stated; connection options only list types.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R381",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No minimum clearance between disconnected bus sections is stated; the interior height, hole spacing and width facts do not give it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R382",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Breaker plus straps plus breaker support",
+      "product_unit": null,
+      "reason": "Support is listed as breaker plus straps plus breaker support, with no insulator type stated as fine glazed porcelain or cast resin.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R383",
+      "fact_ids": [
+        4,
+        22
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": "Short Circuit Current up to 200ka",
+      "product_unit": "kA",
+      "reason": "Short circuit current of 200 kA is stated, but no cantilever-loaded insulator mounting plate design is described; mounting strap kits are only an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R384",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No misalignment allowance at equipment terminations is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R389",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No support tolerance is stated; the dimension and breaker support facts do not give a tolerance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R404",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ABB UL file extension enables OEMs to build and assemble switchboard chassis and enclosures",
+      "product_unit": null,
+      "reason": "Only an optional OEM UL 891 program is mentioned; extension capability at either end is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R405",
+      "fact_ids": [
+        0
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The optional OEM UL program does not state an IP degree of protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R406",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No sheet steel thickness for front doors and partitions is stated in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

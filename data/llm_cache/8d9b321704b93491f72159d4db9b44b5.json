@@ -1,0 +1,157 @@
+{
+  "matches": [
+    {
+      "req_id": "R285",
+      "fact_ids": [
+        43,
+        54
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "integral AmpSentry protection; over current and short circuit shutdown",
+      "product_unit": null,
+      "reason": "Product has integral AmpSentry alternator protection and over current/short circuit shutdown, but no ABB PR121 release is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R286",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives compression ratio 14.5:1 only; no metering CT ratio is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R287",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No metering CT accuracy class is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No control MCB breaking capacity is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R289",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No cranking relay rating is stated; engine protection lists only shutdown features.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No emergency stop push button type is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R293",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No on delay timer range is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R294",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No voltage monitoring relay rating is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product power factor is 0.8 (lag), not a load factor of 0.85; no load factor is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R303",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states engine conforms to ISO 3046/IS 13018 and Cummins engine features, but no BS 5514 standard is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R304",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states engine conforms to ISO 3046/IS 13018, but no BS 649 standard is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R305",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states engine conforms to ISO 3046/IS 13018, but no IS 10000 standard is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R306",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives AC over current and short circuit shutdown, but no engine overload capability of 10% for one hour is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R308",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no altitude rating; only engine and genset dimensions are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R311",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is a Stamford brushless alternator with VPI insulation, but continuous duty rating is not printed.",
+      "judgement": "missing"
+    }
+  ]
+}

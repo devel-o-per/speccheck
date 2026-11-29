@@ -1,0 +1,169 @@
+{
+  "matches": [
+    {
+      "req_id": "R319",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Product lists connection options MCB, MLO, THROUGH BUS, but no fact states a connection position of top.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [
+        9
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "MCB, MLO, THROUGH BUS",
+      "product_unit": null,
+      "reason": "Connection options for bus duct are listed, but matching flange and accessories are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R322",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kA",
+      "reason": "Product is rated for short circuit current up to 200 kA, but bracing for connecting bus work is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R323",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 200.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kA",
+      "reason": "Product is rated for short circuit current up to 200 kA, but ground bus rating and full-length extension are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R326",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate thickness is not stated in any product fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate size for panels is not stated; only interior height, hole spacing and width are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Nameplate size for instrument devices is not stated in any product fact.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R330",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No plug socket fact is stated; only short circuit, bus and breaker ratings appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R331",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Space heater switch fuse units are not stated; only short circuit rating is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R332",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Auto changeover incoming supply is not stated; only a T4 250A breaker interrupting capacity is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R334",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac, 480Vac, 600Vac",
+      "product_unit": null,
+      "reason": "Product rated operating voltages are 240, 480 and 600 Vac, with no 110 V DC control supply stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R335",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Isolating switch fuse unit pole configuration is not stated; only interrupting capacities of T4 and T6 breakers appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Balanced three-phase loading is not stated; only distribution bus current ratings are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R344",
+      "fact_ids": [
+        4,
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Breaker plus straps plus breaker support",
+      "product_unit": null,
+      "reason": "Product is a Tmax Link with 200 kA short circuit rating and breaker support, but microprocessor release air circuit breaker type is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R350",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "240Vac, 480Vac, 600Vac",
+      "product_unit": null,
+      "reason": "Rated operated voltages are 240, 480 and 600 Vac; no 110 V DC trip/close coil voltage is stated.",
+      "judgement": "deviates"
+    }
+  ]
+}

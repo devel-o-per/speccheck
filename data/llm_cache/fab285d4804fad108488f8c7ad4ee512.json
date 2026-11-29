@@ -1,0 +1,170 @@
+{
+  "matches": [
+    {
+      "req_id": "R134",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product lists 50/60 Hz frequency, which covers 50 Hz but is not a 50 Hz-only rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Optimal combination between size and power",
+      "product_unit": null,
+      "reason": "Product mentions only optimal combination of size and power; no unit sizes in the listed set are stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states capacitor voltage overload for continuous operation; the listed facts are impedance, no-load current and converter variants, not overload.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [
+        45,
+        117
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP20; Painted steel",
+      "product_unit": null,
+      "reason": "Product offers a sheet steel/enclosure with IP20 rating and painted steel material, but no statement of hermetic sealing in corrosion-proof sheet steel containers.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes a capacitor discharge device or residual voltage reduction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [
+        7,
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states low loss but gives no loss factor value for capacitors; only transformer losses are listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No power frequency test voltage of 2500 V AC is stated; insulation levels given are in kV.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists epoxy-resin insulation and HV insulation levels, but no insulation resistance value in megohms.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [
+        35
+      ],
+      "product_value": 0.4,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kV",
+      "reason": "Product lists 0.4 kV secondary voltage; no 415 V switchboard operating voltage is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R145",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "50/60 Hz",
+      "product_unit": "Hz",
+      "reason": "Product lists 50/60 Hz frequency, covering 50 Hz but not a 50 Hz-only rating.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists short-circuit impedances (4 % to 8 %) but no short-circuit withstand level in MVA.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R148",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists no spare space percentage; only impedance and no-load current values are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states a three-limb core and individual components but not the metal-enclosed, dead-front cubicle switchboard construction.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives enclosure dimensions and structure details but no sheet steel thickness value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives enclosure material and paint but no sheet steel thickness for doors and covers.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "matches": [
+    {
+      "req_id": "R155",
+      "fact_ids": [
+        114
+      ],
+      "product_value": 1405.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "mm",
+      "reason": "Outline height of the 200 kVA unit is 1405 mm (or 955 mm / 1500 mm / 1800 mm for other dimension sets), all within 2300 mm limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an operating handle height, so this is not addressed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the bottom blank space above the floor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R158",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data only describes a core material; no hinged lockable door information is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [
+        123
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection options are listed as unchecked choices (Top/Top, Bottom/Bottom, Side/Side) with no statement of separate cable compartments.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the minimum clearance between phases.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the minimum clearance between phases and neutral.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the minimum clearance between neutral and earth.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [
+        31,
+        91
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper or Aluminum",
+      "product_unit": null,
+      "reason": "Winding material is listed as Copper or Aluminum, which matches one of electrolytic copper or electrolytic aluminium but the electrolytic grade is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states bus bar cross-section shape or current rating; only no-load current values are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a bus bar current density value.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a bus bar current density value for aluminium.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [
+        22
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Epoxy-resin/quartz powder mixture",
+      "product_unit": null,
+      "reason": "Bus bar insulation is an epoxy-resin/quartz powder mixture, not insulation tape or fibre glass.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the bus bar connection bolt type or material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states solid copper strip interconnections or their insulation.",
+      "judgement": "missing"
+    }
+  ]
+}

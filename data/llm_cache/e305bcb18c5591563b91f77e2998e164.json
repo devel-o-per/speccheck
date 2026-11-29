@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R312",
+      "fact_ids": [
+        4,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12470 V / 480Y/277 V",
+      "product_unit": "V",
+      "reason": "Product secondary voltage is 480Y/277 V and primary is 12470 V, but no terminal block voltage grade of 660 V is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R313",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists Spade Terminals as standard, but no box-clamp Elemex type or marking strips are stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R314",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give spade terminals and Wye-N secondary but do not mention CT secondary shorting provision.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R315",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give terminal type only; no spare terminal percentage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R317",
+      "fact_ids": [
+        16,
+        17,
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Drian Valve and Oil Level Gauge",
+      "product_unit": null,
+      "reason": "Product lists spade terminals and a drain valve/oil level gauge, but not the required gland plates, cable supports, lugs, or compression glands.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R318",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure dimensions are given but no gland plate thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R319",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Primary connection is Delta and secondary is Wye-N; bus duct connection position (top) is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R320",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts list connection types and a drain valve/oil level gauge but no matching flange or bus duct accessories.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R325",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product enclosure is NEMA 3R and winding is copper, but nameplate material is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R326",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure dimensions are given but nameplate thickness is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R327",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure dimensions are given but nameplate size for panels is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R328",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure dimensions are given but nameplate size for instrument devices is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R334",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give primary and secondary voltages and BIL but no 110 V control DC supply rectifier is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R337",
+      "fact_ids": [
+        2
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Three-Phase Units",
+      "product_unit": null,
+      "reason": "Product is three-phase units, which supports balanced three-phase loading, though balancing itself is not explicitly stated.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R341",
+      "fact_ids": [
+        20
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+      "product_unit": null,
+      "reason": "Product finish is Munsell 7.0 GY 3.29/1.5 Bell Green; no synthetic enamel paint with two coats is stated.",
+      "judgement": "unclear"
+    }
+  ]
+}

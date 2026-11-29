@@ -1,0 +1,156 @@
+{
+  "matches": [
+    {
+      "req_id": "R252",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions are 72 in high, which does not state a working height range from floor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R253",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper winding material and NEMA 3R enclosure material; no bus material is stated, and the spec requires aluminium alloy bus.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R254",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product temperature rise is 65 \u00b0C and insulation class is 220 \u00b0C, but maximum bus temperature is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R263",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a dead front, loop feed, fused, non-PCB construction feature, but no drawout breaker with service, test and disconnected positions is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R267",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product voltages and BIL are listed, but no spring charging motor voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R276",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product frequency is 60 Hz, which is not one of the allowed options (240 V single phase or 415 V 3-phase 50 Hz); no MCCB supply voltage is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R283",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product trip and close push button count is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R288",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product capacity is 750 KVA; no fuse interrupting capacity is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R291",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has Wye-N secondary connection and spade terminals, but no cast resin current transformer type is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R299",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product insulation class and IP24 rating are listed, but no protection accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R300",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product insulation class is 220 \u00b0C; no metering accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R302",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product secondary voltage is 480Y/277 V and connection is Wye-N; no relay secondary voltage rating of 110 or 220 V is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R303",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product insulation class is 220 \u00b0C; no indicating instrument accuracy class is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R308",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists secondary voltage, connection, BIL and spade terminals, but no secondary wiring type (FRLS PVC switchboard wire) is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R311",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists spade terminals for primary and secondary, but crimping connectors with insulating sleeves are not stated.",
+      "judgement": "missing"
+    }
+  ]
+}

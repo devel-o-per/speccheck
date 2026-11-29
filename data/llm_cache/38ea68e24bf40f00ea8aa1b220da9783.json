@@ -1,0 +1,166 @@
+{
+  "matches": [
+    {
+      "req_id": "R388",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Structure made of individual components",
+      "product_unit": null,
+      "reason": "Product structure is made of individual components, which partly addresses supporting structures but does not state furnishing of all hanging/supporting parts.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R389",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only outline and enclosure dimensions are listed; no support tolerance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R390",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists winding and enclosure materials (painted steel, stainless steel, aluminum alloy) but no hardware material or weather-resistant finish.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R393",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No nameplate material or lettering information is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R396",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions a two-component coating on steel parts, but nothing about touch-up paint quantities furnished.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R406",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Sheet steel thickness for doors and partitions is not stated; only core and winding details and enclosure material options are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R412",
+      "fact_ids": [
+        31,
+        91,
+        74
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper or Aluminum",
+      "product_unit": null,
+      "reason": "Product lists winding materials copper or aluminum, but the main bus material is not specified as aluminium.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R413",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Main bus current rating of 1250 A is not stated; only no-load current figures appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R414",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Maximum bus temperature of 85 \u00b0C is not stated; only temperature monitoring and ambient temperature data are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R415",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus temperature rise of 35 \u00b0C is not stated; only ambient temperature and monitoring data appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R416",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists ambient temperature options (40/-5\u00b0C, 20\u00b0C, 30\u00b0C) but none is 50 \u00b0C for bus rating basis.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R419",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bus bar current density is not stated; only no-load current figures are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R420",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists delta connection tubes with HV terminals, but nothing about antioxide grease on bus connections.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R422",
+      "fact_ids": [
+        22,
+        32,
+        75,
+        78,
+        90
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Insulation made of an epoxy-resin/ quartz powder mixture",
+      "product_unit": null,
+      "reason": "Product states epoxy-resin/quartz powder insulation and HV/LV insulation levels, which partly address insulation but not full insulation for working voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R423",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only short-circuit impedance values are listed; nothing states bracing designed for short circuit stress and thermal expansion.",
+      "judgement": "missing"
+    }
+  ]
+}

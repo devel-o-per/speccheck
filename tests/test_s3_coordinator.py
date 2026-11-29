@@ -68,3 +68,33 @@ def test_review_package_ripple_check(files):
     assert ripple and "5 deviation(s) on C60D6R" in ripple[0] and "high risk" in ripple[0]
     assert any(c.kind == "bid_claims_compliance_but_deviations_found" for c in rep.conflicts)
     assert rep.review_queue_count >= 1 and len(rep.risks) == 2 and rep.meta.seconds >= 0
+
+
+def test_off_list_model_is_not_sent_to_rfi(files):
+    """An off-list model cannot be fixed by an RFI: one action line says so; only the other deviations go to RFI."""
+    b = s1_report("C60D6R", 4)
+    b.findings[0].explanation = "C60D6R is not on the acceptable list of the spec (Cummins C60D6C)."
+    rep = review_package(SPEC, [], [BID_A, BID_B], files[0], files[1], llm=FakeLLM(),
+                         compliance=[s1_report("C60D6C", 0), b])
+    lines = [r for r in rep.recommendation_reasons if r.startswith("Vendor B (synthetic): ")]
+    assert len(lines) == 1, lines
+    assert "an RFI cannot fix this" in lines[0] and "the other 3 deviation(s) need an RFI" in lines[0]
+    assert "(RFI or clarification):" not in lines[0]
+
+
+@pytest.mark.parametrize("devs_a,devs_b,weeks_b,winner", [
+    (0, 0, None, "Vendor A"),         # no deviations: B's unpriced gap (training) ranks before price
+    (0, 2, "3-6 weeks", "Vendor A"),  # 1-2 deviations = 1 resubmittal cycle
+    (0, 3, "6-12 weeks", "Vendor A"), # 3+ deviations = 2 cycles
+    (2, 0, None, "Vendor B"),         # deviations on the dearer bid: the cheaper, clean bid wins
+])
+def test_what_if_s1_finds(files, devs_a, devs_b, weeks_b, winner):
+    """Whatever S1 ends up finding, S2/S3/coordinator react only to the deviation counts, the same way every time."""
+    rep = review_package(SPEC, [], [BID_A, BID_B], files[0], files[1], llm=FakeLLM(),
+                         compliance=[s1_report("C60D6C", devs_a), s1_report("C60D6R", devs_b)])
+    assert rep.recommendation.startswith(f"Award to {winner}"), rep.recommendation
+    rb = next(r for r in rep.recommendation_reasons if r.startswith("Ripple Check: Vendor B"))
+    if weeks_b:
+        assert f"resubmittal adds {weeks_b}" in rb, rb
+    else:
+        assert "resubmittal adds" not in rb, rb

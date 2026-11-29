@@ -1,0 +1,166 @@
+{
+  "matches": [
+    {
+      "req_id": "R345",
+      "fact_ids": [
+        10
+      ],
+      "product_value": 60.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Hz",
+      "reason": "Product frequency is printed as 60 Hz, not the required 50 Hz.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R346",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only capacity of 750 KVA is printed; no short-circuit breaking capacity in kA is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R348",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only capacity of 750 KVA is printed; no outgoing short-circuit breaking capacity in kA is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R350",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Trip/close coil auxiliary voltage is not stated in the candidate facts; only primary/secondary voltages and BIL ratings are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R351",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spring charging motor voltage is not stated in the candidate facts; only primary/secondary voltages and BIL ratings are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R352",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Protection unit type is not stated; only an IP24 ingress rating is printed, which does not describe a protection relay.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R354",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Incoming feeder protection relay is not described; only an IP24 ingress rating is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R357",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Mineral Oil Cooled",
+      "product_unit": null,
+      "reason": "Product is mineral oil cooled (self-cooled style), but no statement about absence of blower or forced ventilation is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R358",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA Type 3R Heavy Duty Ventilated",
+      "product_unit": null,
+      "reason": "Enclosure is NEMA Type 3R heavy duty ventilated, not sheet steel as required; material is not stated as sheet steel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R364",
+      "fact_ids": [
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "IP24 Rated",
+      "product_unit": null,
+      "reason": "IP24 rating is printed, but no statement about rain water accumulation prevention on the top sheet.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R366",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Safe Break Bushings",
+      "product_unit": null,
+      "reason": "Safe Break Bushings are listed, but seal-off bushings with wall frame and support plates are not described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R369",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Winding material is copper and enclosure is NEMA 3R; no aluminium alloy bus conductor is stated, and copper differs from required high conductivity aluminium alloy.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R371",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Bolted connections are not stated; only primary and secondary connection configurations (Delta, Wye-N) are printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R372",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Flexible connections are not stated; only primary and secondary connection configurations are printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R374",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Connection hardware material and corrosion resistance are not stated; only connection configurations are printed.",
+      "judgement": "missing"
+    }
+  ]
+}

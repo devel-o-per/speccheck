@@ -1,0 +1,170 @@
+{
+  "matches": [
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Candidate facts only describe a radiator for cooling, with no mention of a site glass at the top of the unit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a low water level cutoff switch; candidates cover fuel filters, radiator ambient rating, and other controls only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product fact covers the control panel membrane, not an exhaust adapter, so no exhaust adapter is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [
+        114
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "3 inputs",
+      "product_unit": "alarm inputs",
+      "reason": "Product offers a maximum of three configurable alarm inputs, but auxiliary contacts count of 3 is not explicitly stated as auxiliary contacts; the AMF breaker outputs are continuous or pulsed type, not a count.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [
+        52
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "12hrs. dual wall fuel tank",
+      "product_unit": null,
+      "reason": "Product data offers optional fuel tanks with dual wall construction, but the standard steel day tank construction is not described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        91,
+        120
+      ],
+      "product_value": 30.0,
+      "product_value_max": null,
+      "product_value_text": "Low Fuel Level Warning Threshold (30% by default)",
+      "product_unit": "percent",
+      "reason": "Fuel level sensing and a low fuel level warning are provided, but no critical low level shutoff with remote alarm contacts is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product offers maintenance and configurable alarm inputs, but no leak detection alarm is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists a 65 AH battery capacity and battery isolator but does not state the battery type as lead acid.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        50
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battery charger",
+      "product_unit": null,
+      "reason": "Product data lists a battery charger as optional but does not describe automatic switching between float and equalize modes.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        50
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battery charger",
+      "product_unit": null,
+      "reason": "Product lists an optional battery charger, but solid state rectifiers, DC meters, and 115 VAC input are not described.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [
+        51
+      ],
+      "product_value": 4.0,
+      "product_value_max": null,
+      "product_value_text": "Circuit breaker (4 Pole)",
+      "product_unit": "poles",
+      "reason": "Product offers an optional 4 pole circuit breaker, so 4 poles is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no non-linear load capability percentage; only waveform distortion and alternator design facts are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no minimum efficiency percentage; only undervoltage and fuel level facts are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives voltage regulation and alternator design but no instantaneous voltage dip value at full load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        26,
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H",
+      "product_unit": null,
+      "reason": "Product states Class H insulation and 2/3 pitch windings, but not 100 percent epoxy impregnation and overcoat.",
+      "judgement": "unclear"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "matches": [
+    {
+      "req_id": "R337",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists the flywheel housing and flywheel only as suited to a single bearing alternator; no housing earth (G.I. housing earth) is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R339",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fact F54 covers only over-current and short-circuit shutdown protection, not a busbar current rating of 5000 A.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R340",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The candidate facts describe load sharing, transfer and monitoring features, and fuel/air data, but none states a load trial duration.",
+      "judgement": "missing"
+    }
+  ]
+}

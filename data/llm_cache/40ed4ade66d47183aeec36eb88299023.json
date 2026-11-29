@@ -1,0 +1,167 @@
+{
+  "matches": [
+    {
+      "req_id": "R500",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists only delta connection tubes, HV tappings and incoming/outgoing connection options; no terminal blocks for owner cable connection in a marshalling box are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R501",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a terminal block size of 10 mm\u00b2; only general 'optimal combination' wording is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R502",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a spare terminal percentage; the listed facts are impedance, no-load current and rating data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R503",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives winding materials as 'Copper or Aluminum' but no minimum copper wire size for wiring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R506",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention ground terminals on the marshalling box; only delta tubes and HV tappings appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R507",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention CT secondary terminals or provision for shorting; only delta tubes, HV tappings and secondary voltage appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R509",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data states the steel parts are finished with two component coating RAL 7016, but nothing about touch-up paint being furnished.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R511",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives a two component coating RAL 7016 but no tropical heat or rain resistance test statement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R512",
+      "fact_ids": [
+        37,
+        38,
+        46,
+        47,
+        48,
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives loss figures for the 100 kVA and 200\u2013400 kVA units, but guaranteed loss figures under penalty are not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R513",
+      "fact_ids": [
+        37,
+        38,
+        41
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives loss and current values at rated voltage but does not state measurement at 90%, 100% and 110% of rated voltage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R514",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no system fault level in kA; only insulation levels and noise data are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R515",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives no-load and short-circuit values but no over-fluxing capability figure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R520",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a magnetic oil level gauge or its dial and alarm contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R526",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists lifting eyes in the upper core frame but does not mention jacking pads or handling lugs.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R530",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe a weather proof marshalling box for control equipment and terminal connections; only delta tubes are listed.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "matches": [
+    {
+      "req_id": "R495",
+      "fact_ids": [
+        16,
+        17,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Safe Break Bushings",
+      "product_unit": null,
+      "reason": "Submitted product lists spade terminals and Safe Break Bushings, but no fact states top cover mounted outdoor 11 kV bushings, so this is only partly addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R496",
+      "fact_ids": [
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA Type 3R Heavy Duty Ventilated",
+      "product_unit": null,
+      "reason": "Marshalling box enclosure is stated as NEMA Type 3R Heavy Duty Ventilated, which is a NEMA type rather than an IP55 rating, so it cannot be confirmed as IPW55.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R500",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Spade terminals are listed as the standard termination for primary and secondary, but no fact states terminal blocks for owner cable connection in the marshalling box.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R501",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists spade terminals but gives no terminal block size, so 10 mm\u00b2 cannot be confirmed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R502",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists spade terminals but gives no count or percentage of spare terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R503",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Winding material is copper, but no wire size for wiring is stated, so the 2.5 mm\u00b2 minimum cannot be confirmed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R506",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spade terminals are listed, but no fact states ground terminals on the marshalling box.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R507",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has Wye-N secondary with spade terminals, but no fact states provision for shorting CT secondary terminals.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R513",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list includes a drain valve and oil level gauge, but no fact gives excitation loss or current measurement at 90%, 100% and 110% voltage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R514",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list is a drain valve and oil level gauge, and no fact states a 25 kA system fault level.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R517",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list includes a drain valve and oil level gauge, but no fact mentions a silica gel breather, connecting pipe or oil vent.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R518",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list includes a drain valve and oil level gauge, but no fact mentions air release plugs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R521",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Winding material is copper and temperature rise is 65 \u00b0C, but no fact describes a 150mm winding temperature indicator with contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R524",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list includes a drain valve, but no fact mentions a filter valve or threaded adopter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R525",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessories list includes a drain valve and oil level gauge, but no fact mentions a sampling valve.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "matches": [
+    {
+      "req_id": "R171",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "220 \u00b0C",
+      "product_unit": "\u00b0C",
+      "reason": "Product lists insulation class 220 \u00b0C but does not state bus bar insulation tape or fiber glass; the fact is about a general insulation class, so it is only partial.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives primary and secondary connection configurations (Delta, Wye-N) but no information on connection bolt material (brass).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [
+        1
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pad-Mounted",
+      "product_unit": null,
+      "reason": "Product states mounting type Pad-Mounted, but nothing about mounting on solid copper/aluminum bus bars with supports.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "220 \u00b0C",
+      "product_unit": "\u00b0C",
+      "reason": "Product gives insulation class 220 \u00b0C, but does not state PVC insulation for relay and meter wiring.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists copper winding material, but no control wire size is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Spade Terminals",
+      "product_unit": null,
+      "reason": "Product lists spade terminals for primary and secondary, not terminal cable sockets at the rear of the panel.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R193",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions are given in inches (48.00 inch depth/height/width), with no rubber matting thickness stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R194",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions are listed but no rubber matting width is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R195",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists voltage and BIL ratings, but no rubber mat withstand voltage is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R199",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product is rated 750 KVA capacity; no certified rupturing capacity of fuse links is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R205",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions are listed but no cubicle sheet steel thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R206",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions are listed but no hinged door thickness is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R209",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists Dead Front, Loop Feed, Fused & Non-PCB construction, but nothing about a roof sloped to prevent water collection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R218",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product dimensions and connection types are listed but no spacing from cable connection to gland plate is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R219",
+      "fact_ids": [
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Copper",
+      "product_unit": null,
+      "reason": "Product lists copper winding material but enclosure is NEMA 3R; no bus bar material is stated explicitly.",
+      "judgement": "unclear"
+    }
+  ]
+}
