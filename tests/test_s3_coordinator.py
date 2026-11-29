@@ -76,14 +76,14 @@ def test_off_list_model_is_not_sent_to_rfi(files):
     b.findings[0].explanation = "C60D6R is not on the acceptable list of the spec (Cummins C60D6C)."
     rep = review_package(SPEC, [], [BID_A, BID_B], files[0], files[1], llm=FakeLLM(),
                          compliance=[s1_report("C60D6C", 0), b])
-    lines = [r for r in rep.recommendation_reasons if r.startswith("Vendor B (synthetic): ")]
+    lines = [r for r in rep.recommendation_reasons if r.startswith("Vendor B (synthetic): ") and "RFI" in r]
     assert len(lines) == 1, lines
     assert "an RFI cannot fix this" in lines[0] and "the other 3 deviation(s) need an RFI" in lines[0]
     assert "(RFI or clarification):" not in lines[0]
 
 
 @pytest.mark.parametrize("devs_a,devs_b,weeks_b,winner", [
-    (0, 0, None, "Vendor A"),         # no deviations: B's unpriced gap (training) ranks before price
+    (0, 0, None, "Vendor B"),         # no deviations, no real gaps (a missing option is only a question): price wins
     (0, 2, "3-6 weeks", "Vendor A"),  # 1-2 deviations = 1 resubmittal cycle
     (0, 3, "6-12 weeks", "Vendor A"), # 3+ deviations = 2 cycles
     (2, 0, None, "Vendor B"),         # deviations on the dearer bid: the cheaper, clean bid wins
@@ -98,3 +98,12 @@ def test_what_if_s1_finds(files, devs_a, devs_b, weeks_b, winner):
         assert f"resubmittal adds {weeks_b}" in rb, rb
     else:
         assert "resubmittal adds" not in rb, rb
+
+
+
+def test_slack_words():
+    from speccheck.coordinator import _slack_words
+    assert _slack_words(21, 49) == "21 to 49 days of slack"
+    assert _slack_words(-63, 7) == "between 63 days late and 7 days early"
+    assert _slack_words(-126, -42) == "42 to 126 days late"      # both late: no "-42 days early"
+    assert _slack_words(-42, 0) == "up to 42 days late"

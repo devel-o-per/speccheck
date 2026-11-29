@@ -132,7 +132,8 @@ def test_plugs_match_expected(report):
 
 def test_option_gap_and_not_gaps(report):
     a, b = report.bids
-    assert any("extended warranty" in g for g in b.unpriced_gaps) and not a.unpriced_gaps
+    assert any("extended warranty" in g for g in report.clarifications.get(b.vendor, [])) and not a.unpriced_gaps
+    assert not b.unpriced_gaps          # a missing OPTION is a question for the bidder, not an unpriced gap
     assert all("transfer switch" not in p["scope"] and "tax" not in p["scope"] for p in a.plugs + b.plugs)
 
 
@@ -171,3 +172,44 @@ def test_unverified_price_is_never_a_plug():
             return super().extract(prompt, schema)
     rep = level_bids_report(SPEC, [BID_A, BID_B], llm=L())
     assert not rep.bids[0].plugs and any("load bank" in g for g in rep.bids[0].unpriced_gaps)
+
+
+def test_s2_rules_from_b_key_vregen_4bids():
+    """Rules from B's frozen key eval/s2s3_keys/vregen_4bids.json, on a small made-up 3-bid case (code only):
+    - a required item a bid EXCLUDES and nobody prices = unpriced gap (counts in ranking);
+    - a required item a bid does NOT MENTION and nobody prices = a question for the bidder, not a gap;
+    - an item not in the spec that one bid excludes but every other bid prices (freight) = plug (common scope);
+    - printed total != line items: flagged, leveled from the larger amount, recommendation made conditional."""
+    from speccheck.s2_bids import _level, _recommend, _ScopePlan, _ScopeRow, _ScopeRef
+    from speccheck.schemas import BidExclusion, BidExtraction, BidLineItem, Citation
+
+    def c(q):
+        return Citation(doc_id="x", page=1, quote=q, verified=True)
+
+    def bid(v, total, items, excl=()):
+        return BidExtraction(vendor=v, currency="USD", total_price=total,
+                             line_items=[BidLineItem(description=d, amount=a, citation=c(d)) for d, a in items],
+                             exclusions=[BidExclusion(description=d, citation=c(d)) for d in excl])
+    p = bid("P", 1000, [("genset", 900), ("freight", 100)])
+    q = bid("Q", 1150, [("genset", 1000), ("freight", 150)])
+    r = bid("R", 950, [("genset", 950)], excl=["freight", "air permit"])
+    spec = c("air permit by the contractor")
+    plan = _ScopePlan(rows=[
+        _ScopeRow(scope="genset", spec_status="required", spec_citation=spec,
+                  per_bid=[_ScopeRef(bid=0, refs=["L0"]), _ScopeRef(bid=1, refs=["L0"]), _ScopeRef(bid=2, refs=["L0"])]),
+        _ScopeRow(scope="freight", spec_status="not_in_spec",
+                  per_bid=[_ScopeRef(bid=0, refs=["L1"]), _ScopeRef(bid=1, refs=["L1"]), _ScopeRef(bid=2, refs=["X0"])]),
+        _ScopeRow(scope="air permit", spec_status="required", spec_citation=spec,
+                  per_bid=[_ScopeRef(bid=0, refs=[]), _ScopeRef(bid=1, refs=[]), _ScopeRef(bid=2, refs=["X1"])]),
+    ])
+    bids, _, clar = _level(plan, [p, q, r])
+    bp, bq, br = bids
+    assert [(x["scope"], x["amount"]) for x in br.plugs] == [("freight", 150)]       # highest other price
+    assert br.leveled_price == 1100 and len(br.unpriced_gaps) == 1 and "excludes" in br.unpriced_gaps[0]
+    assert not bp.unpriced_gaps and any("confirm it is included" in a for a in clar["P"])   # silent -> ask
+    # total mismatch: P prints 990 but its line items add up to 1,000
+    p2 = bid("P", 990, [("genset", 900), ("freight", 100)])
+    bids2, _, _ = _level(plan, [p2, q, r])
+    assert bids2[0].leveled_price == 1000                                           # the larger amount
+    rec, *_ = _recommend(bids2, [p2, q, r], [[], [], []], [])
+    assert rec.startswith("P") and "confirm P's total" in rec, rec

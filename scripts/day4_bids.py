@@ -67,6 +67,8 @@ def main():
                   f"(p.{p['citation']['page']}: \"{p['citation']['quote'][:60]}\")")
         for g in b.unpriced_gaps:
             print(f"      ! gap: {g}")
+        for c in rep.clarifications.get(b.vendor, []):
+            print(f"      ? ask: {c}")
 
     print(f"\nRECOMMENDATION: {rep.recommendation}")
     for r in rep.recommendation_reasons:

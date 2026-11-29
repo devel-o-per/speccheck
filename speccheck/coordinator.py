@@ -19,6 +19,7 @@ Person A owns this file.
 """
 from __future__ import annotations
 
+import re
 import time
 from datetime import date
 from pathlib import Path
@@ -63,6 +64,17 @@ def _spec_conflicts(reports: list[ComplianceReport]) -> list[Conflict]:
     return out
 
 
+def _slack_words(lo: int, hi: int) -> str:
+    """Slack range in plain words: positive = early, negative = late."""
+    if lo >= 0:
+        return f"{lo} to {hi} days of slack"
+    if hi < 0:
+        return f"{-hi} to {-lo} days late"
+    if hi == 0:
+        return f"up to {-lo} days late"
+    return f"between {-lo} days late and {hi} days early"
+
+
 def _ripple(vendor: str, s2: S2Report, risk: Optional[RiskItem], rep: Optional[ComplianceReport]) -> str:
     """One sentence per link of the chain, every number from code, every fact cited by page."""
     lb = next(b for b in s2.bids if b.vendor == vendor)
@@ -78,8 +90,7 @@ def _ripple(vendor: str, s2: S2Report, risk: Optional[RiskItem], rep: Optional[C
         a = risk.assumptions[0]
         parts.append(f"resubmittal adds {a.value_min:g}-{a.value_max:g} weeks (assumption)")
     if risk and risk.expected_delivery_earliest:
-        slack = (f"{risk.slack_days_min} to {risk.slack_days_max} days of slack" if risk.slack_days_min >= 0 else
-                 f"between {-risk.slack_days_min} days late and {risk.slack_days_max} days early")
+        slack = _slack_words(risk.slack_days_min, risk.slack_days_max)
         parts.append(f"delivery {_fmt(risk.expected_delivery_earliest)} - {_fmt(risk.expected_delivery_latest)} "
                      f"vs need-by {_fmt(risk.need_by)}: {slack} ({risk.risk_level} risk)")
     return " -> ".join(parts) + "."
@@ -119,12 +130,17 @@ def review_package(spec_path: str | Path, submittals: list, bid_paths: list, sch
         if best.deviations:
             rec += f", conditional on resolving its {best.deviations} deviation(s) before the PO"
         rec += "."
+        mt = re.search(rf"Conditional: confirm {re.escape(best.vendor)}'s total[^.]*\.", s2.recommendation or "")
+        if mt:
+            rec += " " + mt.group(0)   # S2 found the printed total and the line items disagree
         reasons.append("Ripple Check: " + _ripple(cheapest.vendor, s2, risk_of.get(cheapest.vendor),
                                                  rep_of.get(cheapest.vendor)))
         if best is not cheapest:
             reasons.append("Ripple Check: " + _ripple(best.vendor, s2, rb, rep_of.get(best.vendor)))
             reasons.append(f"{cheapest.vendor} is {_money(cheapest.currency, best.leveled_price - cheapest.leveled_price)} "
                            f"cheaper after leveling, but its deviations ripple into the award and the delivery date.")
+        for vendor, asks in (s2.clarifications or {}).items():
+            reasons.append(f"{vendor}: ask before award: " + "; ".join(a.rstrip(". ") for a in asks[:3]) + ".")
         off_list = {v: [f for f in (rep.findings if rep else []) if f.verdict == "deviates"
                         and "not on the acceptable list" in f.explanation] for v, rep in rep_of.items()}
         for r in risks:

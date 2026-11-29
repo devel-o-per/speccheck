@@ -5,6 +5,7 @@ Usage (VRE generator package, defaults):
     python scripts/day5_package.py
     python scripts/day5_package.py --s1 out/haiku      reuse S1 reports already made (no S1 calls, faster)
     python scripts/day5_package.py --out out/haiku      where the PackageReport JSON is saved (default: out)
+    python scripts/day5_package.py --four               same package with B's 4 bids -> out/package_vregen_4bids.json
 """
 import json
 import sys
@@ -27,6 +28,12 @@ VRE = dict(
 )
 
 
+# --four: the same package with B's 4 bids (answer key eval/s2s3_keys/vregen_4bids.json)
+VRE4 = dict(VRE, package_name="VRE standby generator, 4 bids (synthetic)",
+            bid_paths=VRE["bid_paths"] + ["data/bids/bid_vregen_vendorc_synthetic.pdf",
+                                          "data/bids/bid_vregen_vendord_synthetic.pdf"])
+
+
 def take(args, flag):
     if flag in args:
         i = args.index(flag)
@@ -38,16 +45,20 @@ def take(args, flag):
 
 def main():
     args = sys.argv[1:]
+    four = "--four" in args
+    if four:
+        args.remove("--four")
+    pkg = VRE4 if four else VRE
     s1_dir, out = take(args, "--s1"), take(args, "--out") or Path("out")
     reports = None
     if s1_dir:
-        want = {Path(p).name for p, _ in VRE["submittals"]}
+        want = {Path(p).name for p, _ in pkg["submittals"]}
         reports = [ComplianceReport.model_validate_json(fp.read_text(encoding="utf-8"))
                    for fp in sorted(s1_dir.glob("*.compliance.json"))]
-        reports = [r for r in reports if r.spec_doc == Path(VRE["spec_path"]).name and r.submittal_doc in want]
+        reports = [r for r in reports if r.spec_doc == Path(pkg["spec_path"]).name and r.submittal_doc in want]
         print(f"Reusing S1 reports: {[r.model_number for r in reports]}")
 
-    rep = review_package(**VRE, llm=LLM(), compliance=reports)
+    rep = review_package(**pkg, llm=LLM(), compliance=reports)
 
     print(f"\n=== {rep.package_name} ===")
     for c in rep.compliance:
@@ -69,7 +80,7 @@ def main():
         for t in v["top"]:
             print(f"    [{t['priority']}] {t['title']} ({t['example']['spec'][:60]})")
     out.mkdir(parents=True, exist_ok=True)
-    fp = out / "package_vregen.json"
+    fp = out / ("package_vregen_4bids.json" if four else "package_vregen.json")
     fp.write_text(json.dumps(rep.model_dump(mode="json"), indent=2), encoding="utf-8")
     m = rep.meta
     print(f"Saved {fp}\nModel {m.model} | calls {m.llm_calls} | tokens {m.input_tokens}/{m.output_tokens} | "
