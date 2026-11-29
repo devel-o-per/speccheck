@@ -304,6 +304,74 @@ def _bom_confirms(req, sub_pages) -> Optional[str]:
     return None
 
 
+def _rule_bom_number(req, finding, sub_pages, spec_pages, doc_id):
+    """A number on a selected BOM line about the same quantity ('E074-2 Engine Cooling-Radiator, 50C Ambient')
+    decides a numeric requirement the catalog pages left open (the catalog's standard 40 C radiator is not the offer)."""
+    from speccheck.s1_compliance import _is_site_condition, _quantity_words
+    if finding.verdict == "complies" or req.value is None or not req.unit:
+        return None
+    rd = to_base(1, req.unit)
+    if not rd:
+        return None
+    want = _quantity_words(req.parameter)
+    best = None
+    for page, desc, line in bom_lines(sub_pages):
+        share = len(want & _quantity_words(desc))
+        if share < 2:
+            continue
+        for n in _NUMU.finditer(desc):
+            b = to_base(1, n.group(2))
+            if b and b[0] == rd[0] and (best is None or share > best[0]):
+                best = (share, float(n.group(1)), n.group(2), page, desc, line)
+    if best is None:
+        return None
+    _, v, unit, page, desc, line = best
+    op = ">=" if _is_site_condition(req) else req.operator
+    ok = compare(op, req.value, req.value_max, req.unit, v, None, unit)
+    if ok is None:
+        return None
+    fact = ProductFact(parameter="selected option (bill of materials)", value=v, unit=unit, value_text=desc,
+                       citation=_cite(doc_id, page, line))
+    return _finding(req, fact, "complies" if ok else "deviates", 0.85,
+                    f"The bill of materials selects '{desc}' for this order: {v:g} {unit} "
+                    f"{'meets' if ok else 'does not meet'} {req.value:g} {req.unit}"
+                    + (" (site condition: the product's rating must cover it)" if op != req.operator else "") + ".",
+                    ["selected in the bill of materials (checked by code)"], spec_pages, sub_pages)
+
+
+_AGENCY = re.compile(r"\b(DOE|EPA|CARB|FCC|OSHA|NFPA|NEMA|UL|CSA|IEEE|ANSI)\b")
+_REG_REF = re.compile(r"\b\d+\s*CFR\s*(?:Part\s*)?\d+(?:\.\d+)?|\bsubpart\s+\w+", re.I)
+
+
+def _rule_agency_compliant(req, finding, facts_r, spec_pages, sub_pages):
+    """'Meet the efficiency requirements of the U.S. Department of Energy (DOE 10 CFR Part 431)' vs a sheet line
+    '2016 DOE Compliant': the agency's compliance is stated. The regulation reference itself (10 CFR 431) need not be
+    printed, but every other qualifier the spec names (e.g. 'Tier 2') must be."""
+    if finding.verdict != "needs_review" or "text requirement judged by AI" not in finding.gate.reasons:
+        return None
+    rtext = f"{req.citation.quote} {req.value_text or ''}"
+    agencies = set(_AGENCY.findall(rtext))
+    if "Department of Energy" in rtext:
+        agencies.add("DOE")
+    if not agencies:
+        return None
+    quals = set(re.findall(r"\b\d+[A-Za-z]?\b", _REG_REF.sub(" ", rtext)))
+    for f in facts_r:
+        t = f"{f.parameter} {f.value_text or ''} {f.citation.quote}"
+        if f.parameter.lower().startswith("optional"):
+            continue
+        for a in agencies:
+            if re.search(rf"\b{a}\b[^.\n]{{0,25}}\b(compliant|compliance|certified|approved)\b|"
+                         rf"\b(complies with|meets|certified to)\b[^.\n]{{0,25}}\b{a}\b", t, re.I) and \
+                    quals <= set(re.findall(r"\b\d+[A-Za-z]?\b", t)) | set(re.findall(r"\b\d{4}\b", t)):
+                return _finding(req, f, "complies", 0.85,
+                                f"The data sheet states {a} compliance ('{f.citation.quote[:70]}'); the regulation "
+                                f"reference itself is not printed.",
+                                finding.gate.reasons + [f"{a} compliance stated on the data sheet (checked by code)"],
+                                spec_pages, sub_pages)
+    return None
+
+
 # ---------------------------------------------------------------------------
 # 4. warranty durations
 # ---------------------------------------------------------------------------
@@ -333,6 +401,16 @@ def _rule_warranty(req, finding, sub_facts, sub_pages, spec_pages, doc_id):
                 offered = (to_base(float(m.group(1)), m.group(2))[1], f"{m.group(1)} {m.group(2)}", f.citation)
                 break
     if offered is None:
+        if finding.verdict != "missing":
+            return None
+        for pg in sub_pages:   # warranty terms printed only in an options list -> a person asks which is offered
+            for mt in re.finditer(r"(\d+)\s*(?:-\s*)?years?\b[^\n]{0,60}(?:\n[^\n]{0,40})?warrant", pg.text, re.I):
+                line = pg.text[mt.start():mt.end()].split("\n")[0].strip()
+                fact = ProductFact(parameter="warranty options", value_text=line, citation=_cite(doc_id, pg.page, line))
+                return _finding(req, fact, "needs_review", 0.5,
+                                f"Warranty terms appear only as options ('{line[:60]}'); none is confirmed for this "
+                                f"order. Ask the supplier which warranty is offered.",
+                                ["warranty listed only as options (checked by code)"], spec_pages, sub_pages)
         return None
     fact = ProductFact(parameter="warranty (selected / base)", value_text=offered[1], citation=offered[2])
     years_req = f"{y.group(1)} {y.group(2)}"
@@ -376,7 +454,7 @@ def _rule_exclusive_excitation(req, finding, sub_pages, spec_pages, doc_id):
 def _rule_standard_vs_option(req, finding, facts_r, sub_facts, sub_pages, spec_pages):
     if finding.verdict != "complies" or req.value is not None or "checked by code" in " ".join(finding.gate.reasons):
         return None
-    want = _stems(req.parameter)
+    want = _stems(req.parameter) | _stems(req.value_text or "")   # the subject AND what is required of it
     if not want:
         return None
     linked = {id(f) for f in facts_r}
@@ -386,8 +464,8 @@ def _rule_standard_vs_option(req, finding, facts_r, sub_facts, sub_pages, spec_p
             continue
         if std is not None and f.citation.page == std.page:
             continue   # a 'Default | Available' table on one page: the default is the standard offer
-        share = want & _stems(f"{f.parameter} {f.value_text or ''}")
-        if len(share) >= 2 or (len(want) == 1 and share):
+        share = want & (_stems(f"{f.parameter} {f.value_text or ''}") - {"option"})
+        if len(share) >= 2:   # 'sill' alone is not enough: the option must be about the same thing (not its colour)
             if _bom_confirms(req, sub_pages):
                 return None
             return _finding(req, f, "needs_review", 0.5,
@@ -460,7 +538,9 @@ def apply_doc_rules(req: Requirement, finding: Finding, facts_r: list[ProductFac
                  lambda: _rule_warranty(req, finding, sub_facts, sub_pages, spec_pages, doc_id),
                  lambda: _rule_exclusive_excitation(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_bom_listing(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_bom_number(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_dual_unit(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_agency_compliant(req, finding, facts_r, spec_pages, sub_pages),
                  lambda: _rule_standard_vs_option(req, finding, facts_r, sub_facts, sub_pages, spec_pages)):
         out = rule()
         if out is not None:
