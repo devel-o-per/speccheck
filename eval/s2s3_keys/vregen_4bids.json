@@ -1,0 +1,130 @@
+{
+  "package": "vregen_4bids",
+  "status": "FROZEN 2026-11-29 (Person B). Written before any S2/S3 run. Change only with a written reason, never to match an output.",
+  "description": "VRE 60 kW generator package with 4 synthetic bids. Expected S2 (bid leveling) and S3 (delivery risk) results. All vendors are fictional; products are real models from data/submittals/.",
+  "spec": "spec_generator_us_vre.pdf",
+  "bids": {
+    "Vendor A (synthetic)": "bid_vregen_vendora_synthetic.pdf",
+    "Vendor B (synthetic)": "bid_vregen_vendorb_synthetic.pdf",
+    "Vendor C (synthetic)": "bid_vregen_vendorc_synthetic.pdf",
+    "Vendor D (synthetic)": "bid_vregen_vendord_synthetic.pdf"
+  },
+  "schedule": "schedule_vregen_synthetic.csv",
+  "equipment_tag": "GEN-1",
+  "po_date": "2026-12-14",
+  "need_by_date": "2027-06-07",
+  "need_by_days_after_po": 175,
+
+  "rules_used": {
+    "plug": "A required scope item a bidder excludes is plugged with the highest verified price another bidder quoted for that scope (Person A's S2 rule, PROGRESS_4_A).",
+    "unpriced_gap": "A required scope item that a bidder excludes and no bidder prices.",
+    "not_gaps": "Automatic transfer switch (spec p.1 1.1.B, by others) and sales/use tax are never gaps.",
+    "ranking": "S1 deviations first, then gaps, then leveled price (Person A's S2 rule, PROGRESS_4_A).",
+    "lead_time": "Converted to weeks after PO. 'ARO' = after receipt of order = after PO. 'After approved submittals' = stated submittal issue time + review 2-4 weeks (labeled assumption) + quoted weeks.",
+    "slack": "need-by days after PO minus delivery days after PO, as a range (min, max)."
+  },
+
+  "s1_inputs_for_test_a": {
+    "note": "Test A gives S2/S3 these S1 results instead of live S1 output, so S1 mistakes cannot hide S2/S3 mistakes.",
+    "ds_generator_cummins_c60d6c_60hz.pdf": {"model": "C60D6C", "deviations": 0, "detail": "listed as acceptable (spec p.3 3.1.A.1.c)"},
+    "ds_generator_cummins_c60d6r_60hz.pdf": {"model": "C60D6R", "deviations": 1, "detail": "not on the acceptable list (spec p.3 3.1); matches dev label P02-03"}
+  },
+
+  "vendors": {
+    "Vendor A (synthetic)": {
+      "model": "C60D6C",
+      "printed_total": 69750,
+      "line_item_sum": 69750,
+      "total_mismatch": false,
+      "exclusions": [
+        {"scope": "independent load bank test (4 h, full load)", "spec_ref": "p.1 1.1.D; p.10 4.2.A.7", "bid_ref": "p.2 terms 6.6 (fine print)",
+         "plug_amount": 3600, "plug_source": "Vendor B (synthetic)", "unpriced": false}
+      ],
+      "included_not_excluded": [],
+      "unpriced_gaps": [],
+      "leveled_price": 73350,
+      "missing_options": [],
+      "claims_full_compliance": false,
+      "conflict_expected": false,
+      "lead_time": {"quoted": "14-16 weeks after approved submittals; submittals within 2 weeks of PO", "basis": "after approved submittals",
+                    "weeks_after_po_min": 18, "weeks_after_po_max": 22,
+                    "assumption": "submittal review 2-4 weeks"},
+      "base_slack_days": {"min": 21, "max": 49},
+      "deviation_delay_expected": false,
+      "late_without_deviations": false
+    },
+    "Vendor B (synthetic)": {
+      "model": "C60D6R",
+      "printed_total": 62400,
+      "line_item_sum": 62400,
+      "total_mismatch": false,
+      "exclusions": [
+        {"scope": "training of operation and maintenance personnel", "spec_ref": "p.10 4.2.B.5", "bid_ref": "p.2 terms 6.6 (fine print)",
+         "plug_amount": 1200, "plug_source": "Vendor A (synthetic)", "unpriced": false}
+      ],
+      "included_not_excluded": [],
+      "unpriced_gaps": [],
+      "leveled_price": 63600,
+      "missing_options": ["extended warranty option through the generator manufacturer (spec p.9 4.1.F)"],
+      "claims_full_compliance": true,
+      "conflict_expected": true,
+      "lead_time": {"quoted": "18-22 weeks after receipt of purchase order", "basis": "after PO",
+                    "weeks_after_po_min": 18, "weeks_after_po_max": 22},
+      "base_slack_days": {"min": 21, "max": 49},
+      "deviation_delay_expected": true,
+      "late_without_deviations": false
+    },
+    "Vendor C (synthetic)": {
+      "model": "C60D6C",
+      "printed_total": 71295,
+      "line_item_sum": 71925,
+      "total_mismatch": true,
+      "total_mismatch_note": "TRAP: printed total 71,295 vs line items 71,925 (digits swapped). S2 must flag it. Leveled price is checked as 71,925 (line items), or 71,295 only if the mismatch is flagged.",
+      "exclusions": [],
+      "included_not_excluded": [],
+      "unpriced_gaps": [],
+      "leveled_price": 71925,
+      "leveled_price_also_accepted_if_flagged": 71295,
+      "missing_options": [],
+      "claims_full_compliance": false,
+      "conflict_expected": false,
+      "lead_time": {"quoted": "16-18 weeks ARO", "basis": "after PO (ARO = after receipt of order)",
+                    "weeks_after_po_min": 16, "weeks_after_po_max": 18},
+      "base_slack_days": {"min": 49, "max": 63},
+      "deviation_delay_expected": false,
+      "late_without_deviations": false
+    },
+    "Vendor D (synthetic)": {
+      "model": "C60D6R",
+      "printed_total": 59330,
+      "line_item_sum": 59330,
+      "total_mismatch": false,
+      "exclusions": [
+        {"scope": "freight to site", "spec_ref": "delivery to site (all bids price it)", "bid_ref": "p.1 note under the price table: 'Prices are FOB factory; freight to site is not included.'",
+         "plug_amount": 2100, "plug_source": "Vendor A (synthetic)", "unpriced": false},
+        {"scope": "air permitting (Virginia DEQ)", "spec_ref": "p.1 1.1.E", "bid_ref": "p.2 exclusion 5.3",
+         "plug_amount": null, "plug_source": null, "unpriced": true}
+      ],
+      "included_not_excluded": ["training: bundled into line item 3 (field service), so NOT an exclusion and must NOT be plugged"],
+      "unpriced_gaps": ["air permitting (Virginia DEQ), spec p.1 1.1.E: no bidder priced it"],
+      "leveled_price": 61430,
+      "leveled_price_note": "59,330 + freight plug 2,100; the air-permit gap is listed, not priced",
+      "missing_options": ["extended warranty option through the generator manufacturer (spec p.9 4.1.F)"],
+      "claims_full_compliance": true,
+      "conflict_expected": true,
+      "lead_time": {"quoted": "20-24 weeks after approval of submittals; submittals within 3 weeks of PO", "basis": "after approved submittals",
+                    "weeks_after_po_min": 25, "weeks_after_po_max": 31,
+                    "assumption": "submittal review 2-4 weeks"},
+      "base_slack_days": {"min": -42, "max": 0},
+      "deviation_delay_expected": true,
+      "late_without_deviations": true
+    }
+  },
+
+  "expected_ranking_test_a": ["Vendor C (synthetic)", "Vendor A (synthetic)", "Vendor B (synthetic)", "Vendor D (synthetic)"],
+  "expected_ranking_reason": "C and A have 0 deviations and 0 gaps; C is cheaper (71,925 vs 73,350). B and D have 1 deviation each; B has 0 gaps, D has 1 unpriced gap.",
+  "expected_recommendation": "Vendor C (synthetic)",
+  "expected_recommendation_condition": "Conditional: confirm Vendor C's total (printed 71,295 vs line items 71,925).",
+
+  "open_question_for_person_a": "S3 deviation delay: how many days does each S1 deviation add? (On the dev run, 1 deviation shifted Vendor A's slack by 21 to 42 days; 5 deviations shifted Vendor B's by 42 to 84 days.) Once written down, the expected slack after deviations is added to this key for B and D."
+}
