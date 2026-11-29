@@ -1,0 +1,6 @@
+# Keep these files byte-for-byte identical on every computer.
+# Without this, Git on Windows may change line endings inside generated PDFs and corrupt them.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.xlsx binary
