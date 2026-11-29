@@ -188,3 +188,109 @@ def test_tier4_alternate_section_heading():
     """R184 'achieve EPA Tier IV Certified emissions' sits under '2.17 ... (ALTERNATE BID ONLY)': never a deviation."""
     r = R("emissions standard", "present", "Provide all equipment required to achieve EPA Tier IV Certified emissions.", 87)
     assert D.is_alternate_only(r, pg("spec"))
+
+
+# ---- cautious dev rows (from scripts/debug_rows.py, Sun Nov 29 21:55) ----
+D2 = Path("data")
+
+
+def _pp(rel):
+    k = "x_" + rel
+    if k not in _pages:
+        _pages[k] = read_pdf(D2 / rel)
+    return _pages[k]
+
+
+def test_short_circuit_mva_vs_printed_ka():
+    """P05-04: 31 MVA at 415 V = 43.1 kA; sheet '200kA up to 480V, 100kA up to 600V' -> lowest kA (100) >= 43.1.
+    Never the continuous amps ('2000A to 12,000A')."""
+    r = Requirement(req_id="R146", parameter="short circuit withstand level", operator=">=", value=31, unit="MVA",
+                    citation={"doc_id": "spec_switchgear_in_iitk.pdf", "page": 49,
+                              "quote": "short circuit level withstand of 31 MVA at 415 volts"})
+    doc = "ds_switchboard_iem_ul891.pdf"
+    f2 = ProductFact(parameter="switchboard rating", value_text="Through 12,000A, 200kA up to 480V, 100kA up to 600V",
+                     citation={"doc_id": doc, "page": 1, "quote": "Switchboard ratings through 12,000A, 200kA up to 480V, 100kA up to 600V"})
+    f30 = ProductFact(parameter="UL 100kA rating at 600V", value_text="100kA at 600V from 2000A to 12,000A ratings",
+                      citation={"doc_id": doc, "page": 2, "quote": "UL 100kA at 600V from 2000A to 12,000A"})
+    m = _Match(req_id="R146", fact_ids=[2, 30], judgement="unclear", reason="r", product_unit="kA")
+    out = _decide(r, m, [f2, f30], _pp("specs/spec_switchgear_in_iitk.pdf"), _pp("submittals/" + doc))
+    assert out.verdict == "complies", out
+
+
+def test_munsell_written_with_decimal():
+    """P07-06: '7.0 GY 3.29/1.5' is the same Munsell colour as '7GY3.29/1.5'."""
+    r = Requirement(req_id="R39", parameter="top coat color", operator="==",
+                    value_text="semi-gloss Munsell 7GY3.29/1.5, pad-mount green",
+                    citation={"doc_id": "spec_transformer_us_snopud.pdf", "page": 3,
+                              "quote": "The top coat color of paint shall be semi-gloss Munsell Number 7GY3.29/1.5, pad-mount green."})
+    doc = "ds_transformer_cws_750kva_60hz.pdf"
+    f = ProductFact(parameter="finish", value_text="Munsell 7.0 GY 3.29/1.5 Bell Green",
+                    citation={"doc_id": doc, "page": 1, "quote": "3.4 Finish Munsell 7.0 GY 3.29/1.5 Bell Green"})
+    m = _Match(req_id="R39", fact_ids=[20], judgement="unclear", reason="gloss level not stated")
+    out = _decide(r, m, [f], _pp("specs/spec_transformer_us_snopud.pdf"), _pp("submittals/" + doc))
+    assert out.verdict == "complies", out
+
+
+def test_option_about_another_property_is_not_a_conflict():
+    """P12-12: 'Sill: Removable (five bolts)' (p.4) vs an Available-column sill option about COLOUR (p.5): no conflict."""
+    r = Requirement(req_id="R41", parameter="sill", operator="present",
+                    value_text="removable to permit sliding of the transformer unit on or off the pad",
+                    citation={"doc_id": "spec_transformer_us_columbus.pdf", "page": 4,
+                              "quote": "The sill shall be removable to permit sliding of the transformer unit on or off the pad"})
+    std = ProductFact(parameter="sill", value_text="Removable (five bolts).",
+                      citation={"doc_id": "e", "page": 4, "quote": "Removable (five bolts)."})
+    opt = ProductFact(parameter="optional sill", value_text="Gray or Tan color, hybrid (stainless",
+                      citation={"doc_id": "e", "page": 5, "quote": "Gray or Tan color, hybrid (stainless"})
+    assert D._rule_standard_vs_option(r, F("complies", std), [std], [std, opt], [], []) is None
+
+
+def test_ai_reads_end_of_offered_range_code_wins():
+    """P12-03: '<= 14400 V'; ERMCO offers 2.4 through 35 kV; the AI said deviates because '35 kV exceeds'.
+    Code compares the whole offered range: complies (confirm the rating on the order)."""
+    E = "ds_transformer_ermco_padmount.pdf"
+    prim = ProductFact(parameter="primary voltage range", value_text="2.4 through 35 kV (150 kV BIL)",
+                       citation={"doc_id": E, "page": 3, "quote": "primary voltages 2.4 through 35 kV (150 kV BIL)"})
+    r = Requirement(req_id="R6", parameter="primary voltage", operator="<=", value=14400, unit="V",
+                    citation={"doc_id": "spec_transformer_us_columbus.pdf", "page": 1,
+                              "quote": "with primary voltages of 14,400 V Delta and below"})
+    m = _Match(req_id="R6", fact_ids=[6], judgement="deviates", reason="35 kV exceeds", product_value=35.0,
+               product_value_max=35.0, product_unit="kV")
+    out = _decide(r, m, [prim], _pp("specs/spec_transformer_us_columbus.pdf"), _pp("submittals/" + E))
+    assert out.verdict == "complies" and out.gate.passed, out
+
+
+def test_bom_number_selects_the_radiator():
+    """P13-18: BOM 'E074-2 Engine Cooling-Radiator, 50C Ambient' (122 F) covers the 105 F site ambient; the catalog's
+    standard 40 C radiator is not the offer. S-1582 / Cat have no BOM: no change."""
+    r = R("ambient temperature for radiator cooling capability", "==",
+          "at 105°F outside ambient air with 50% ethylene glycol coolant", 81, 105, "degrees F")
+    assert D._rule_bom_number(r, F("needs_review"), pg("dfek"), pg("spec"), P["dfek"].name).verdict == "complies"
+    assert D._rule_bom_number(r, F("needs_review"), pg("cat"), pg("spec"), P["cat"].name) is None
+
+
+def test_warranty_only_as_options_is_review():
+    """P14-14: S-1582 lists '2 year standby ... warranty', '10 year major components warranty' as options -> review.
+    P15-15: Cat prints no warranty term -> stays missing."""
+    w = R("warranty period", ">=", "shall in no event be for a period of less than ten (10) years or two thousand "
+          "(2000) hours of operation", 74, 10, "years")
+    assert D._rule_warranty(w, F("missing"), [], pg("s1582"), pg("spec"), P["s1582"].name).verdict == "needs_review"
+    assert D._rule_warranty(w, F("missing"), [], pg("cat"), pg("spec"), P["cat"].name) is None
+
+
+def test_agency_compliance_stated():
+    """P07-03: '2016 DOE Compliant' meets 'the efficiency requirements of the U.S. Department of Energy'.
+    Guard: 'EPA Tier 4 compliant' never meets 'EPA Tier 2'."""
+    r = Requirement(req_id="R9", parameter="efficiency", operator="present",
+                    value_text="meets DOE efficiency requirements (10 CFR Part 431)",
+                    citation={"doc_id": "spec_transformer_us_snopud.pdf", "page": 2,
+                              "quote": "Transformers shall meet the efficiency requirements of the U.S. Department of Energy"})
+    doc = "ds_transformer_cws_750kva_60hz.pdf"
+    f = ProductFact(parameter="efficiency", value_text="2016 DOE Compliant",
+                    citation={"doc_id": doc, "page": 1, "quote": "2.7 Efficiency 2016 DOE Compliant"})
+    out = D._rule_agency_compliant(r, F("needs_review", f, ["text requirement judged by AI"]), [f],
+                                   _pp("specs/spec_transformer_us_snopud.pdf"), _pp("submittals/" + doc))
+    assert out.verdict == "complies"
+    e = R("emissions", "present", "being EPA Tier 2 Emissions Compliant", 68, text="EPA Tier 2 Emissions Compliant")
+    f4 = ProductFact(parameter="emissions", value_text="EPA Tier 4 Final compliant",
+                     citation={"doc_id": "d", "page": 1, "quote": "EPA Tier 4 Final compliant"})
+    assert D._rule_agency_compliant(e, F("needs_review", f4, ["text requirement judged by AI"]), [f4], [], []) is None

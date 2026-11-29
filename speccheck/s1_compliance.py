@@ -552,7 +552,8 @@ _CODE_RX = [re.compile(r"\b\d+(?:\.\d+)?\s?[A-Z]{1,2}\s?\d+(?:\.\d+)?\s?/\s?\d+(
 
 
 def _norm_code(t: str) -> str:
-    return re.sub(r"[\s,]+", "", (t or "").lower())
+    t = re.sub(r"(?<![\d.])(\d+)\.0(?![\d])", r"\1", (t or "").lower())   # Munsell '7.0 GY' = '7GY'
+    return re.sub(r"[\s,]+", "", t)
 
 
 def _codes(text: str) -> set[str]:
@@ -725,6 +726,9 @@ def _number_from_facts(req: Requirement, facts: list[ProductFact]):
     rd = to_base(1, req.unit)
     if rd is None:
         return None
+    short_circuit = rd[0] == "apparent_kva" and bool(_SHORT_CIRCUIT.search(f"{req.parameter} {req.citation.quote}"))
+    if short_circuit:   # '31 MVA at 415 V' is compared in kA (converted later): read the sheet's kA ratings
+        rd = to_base(1, "kA")
     for f in facts:
         if f.value is not None:
             fd = to_base(1, f.unit)
@@ -766,6 +770,9 @@ def _number_from_facts(req: Requirement, facts: list[ProductFact]):
                 cands.append((float(mt.group(1)), None, req.unit, "text"))
     if not cands:
         return None
+    if short_circuit:   # only kA ratings (never continuous amps like '2000A to 12,000A'); the lowest, to be safe
+        ka = [c for c in cands if c[2].lower().startswith("ka")]
+        return min(ka, key=lambda c: to_base(c[0], c[2])[1]) if ka else None
     if req.operator == "==" and req.value is not None:  # "50 Hz or 60 Hz": take the option that matches
         for c in cands:
             if compare("==", req.value, None, req.unit, c[0], c[1], c[2]):
@@ -1132,6 +1139,9 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             verdict = {"complies": "complies", "deviates": "deviates"}.get(m.judgement, "needs_review")
             conf = 0.8 if verdict != "needs_review" else 0.4
             reasons.append("text requirement judged by AI")
+        elif verdict == "complies" and m.judgement == "deviates" and "code used the full offered range" in reasons:
+            conf = min(conf, 0.85)   # the AI judged one END of an offered range ('up to 35 kV') as the rating itself
+            reasons.append("AI read one end of the offered range as the rating; code compares the whole offered range")
         elif m.judgement in ("complies", "deviates") and verdict in ("complies", "deviates") and m.judgement != verdict:
             conf = min(conf, 0.5)
             reasons.append(f"code says {verdict} but AI said {m.judgement}")
@@ -1163,9 +1173,12 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             expl = (expl + " " if expl else "") + "Only offered as an option: confirm it is included in the order."
             reasons.append("met only by an optional feature")
 
-    if verdict == "complies" and m is not None and m.judgement in ("unclear", "missing") and facts:
+    if verdict == "complies" and m is not None and m.judgement in ("unclear", "missing") and facts and \
+            req.value is not None:   # numbers only: an exact code printed on the sheet (Munsell, Dyn11) is its own proof
         ev0 = _evidence_fact(m, facts)
-        if ev0 is not None and not (_quantity_words(req.parameter) & _quantity_words(ev0.parameter)):
+        ka_rating = bool(_SHORT_CIRCUIT.search(f"{req.parameter} {req.citation.quote}")) and ev0 is not None and \
+            bool(re.search(r"\d\s*kA\b", f"{ev0.value_text or ''} {ev0.citation.quote}"))   # a kA rating IS one
+        if ev0 is not None and not ka_rating and not (_quantity_words(req.parameter) & _quantity_words(ev0.parameter)):
             verdict, conf = "needs_review", 0.5
             reasons.append(f"code's number came from '{ev0.parameter}', which is not the same quantity as "
                            f"'{req.parameter}': a person confirms")
