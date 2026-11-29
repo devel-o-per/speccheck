@@ -122,6 +122,7 @@ class S2Report(BaseModel):
     conflicts: list[Conflict] = []
     assumptions: list[Assumption] = []
     notes: list[str] = []
+    clarifications: dict[str, list[str]] = {}   # vendor -> questions that are NOT unpriced gaps (ranking ignores them)
 
 
 # ---------------------------------------------------------------------------
@@ -225,7 +226,8 @@ def _sum_check(bid: BidExtraction) -> Optional[str]:
     if abs(s - bid.total_price) <= 0.5:
         return f"{bid.vendor}: line items add up to the total ({bid.currency} {bid.total_price:,.2f}), checked by code."
     return (f"{bid.vendor}: line items add up to {bid.currency} {s:,.2f} but the total says "
-            f"{bid.total_price:,.2f}. Check the bid.")
+            f"{bid.total_price:,.2f}. Check the bid. Leveled from the larger amount ({bid.currency} "
+            f"{max(s, bid.total_price):,.2f}) to be safe.")
 
 
 def _level(plan: _ScopePlan, bids: list[BidExtraction]) -> tuple[list[LeveledBid], list[ScopeLine]]:
@@ -235,19 +237,26 @@ def _level(plan: _ScopePlan, bids: list[BidExtraction]) -> tuple[list[LeveledBid
         scope_lines.append(ScopeLine(scope=row.scope, spec_status=row.spec_status,
                                      spec_citation=row.spec_citation, status_by_vendor=st))
 
-    out = []
+    out, clar = [], {}
     for b, bid in enumerate(bids):
-        plugs, gaps = [], []
+        plugs, gaps, asks = [], [], []
         for row, sl in zip(plan.rows, scope_lines):
             status = sl.status_by_vendor[bid.vendor]
             if row.spec_status == "option":
                 if status not in ("option", "priced", "included"):
-                    gaps.append(f"Option not offered: {row.scope} (spec asks for it as an option).")
+                    asks.append(f"Option not offered: {row.scope} (spec asks for it as an option).")
                 continue
-            if row.spec_status != "required" or status in ("priced", "included"):
+            if status in ("priced", "included"):
+                continue
+            others = [sl.status_by_vendor[o.vendor] for ob, o in enumerate(bids) if ob != b]
+            common = (row.spec_status == "not_in_spec" and status == "excluded" and others
+                      and all(x == "priced" for x in others))
+            if row.spec_status != "required" and not common:
                 continue
             how = "excludes" if status == "excluded" else "does not mention"
-            if not (row.spec_citation and row.spec_citation.verified):
+            if common:
+                pass   # not in the spec, but every other bidder prices it (e.g. freight to site): same basis needed
+            elif not (row.spec_citation and row.spec_citation.verified):
                 gaps.append(f"{row.scope}: {bid.vendor} {how} it, but the spec line requiring it could not be "
                             f"verified. Human review.")
                 continue
@@ -263,21 +272,29 @@ def _level(plan: _ScopePlan, bids: list[BidExtraction]) -> tuple[list[LeveledBid
                 amount, src, cite = max(prices, key=lambda p: p[0])  # conservative: highest other price
                 plugs.append({"scope": row.scope, "amount": amount, "source_vendor": src,
                               "citation": cite.model_dump(mode="json"),
-                              "why": f"{bid.vendor} {how} it; the spec requires it",
-                              "spec_citation": row.spec_citation.model_dump(mode="json"),
+                              "why": (f"{bid.vendor} {how} it; every other bidder prices it (common scope)" if common
+                                      else f"{bid.vendor} {how} it; the spec requires it"),
+                              "spec_citation": row.spec_citation.model_dump(mode="json") if row.spec_citation else None,
                               "rule": "highest price quoted for this scope by another bidder"})
-            else:
-                gaps.append(f"{row.scope}: {bid.vendor} {how} it and no other bid prices it separately. "
+            elif status == "excluded":
+                gaps.append(f"{row.scope}: {bid.vendor} excludes it and no other bid prices it separately. "
                             f"Ask {bid.vendor} for a price.")
+            else:   # silent and nobody prices it: a question for the bidder, not a priced gap
+                asks.append(f"{row.scope}: {bid.vendor} does not mention it and no bid prices it separately. "
+                            f"Ask {bid.vendor} to confirm it is included.")
         leveled = None
         if bid.total_price is not None:
-            leveled = round(bid.total_price + sum(p["amount"] for p in plugs), 2)
+            items = sum(li.amount for li in bid.line_items if li.amount is not None and not _is_option(li.description))
+            base = max(bid.total_price, items) if bid.line_items else bid.total_price   # mismatch: the larger, to be safe
+            leveled = round(base + sum(p["amount"] for p in plugs), 2)
+        if asks:
+            clar[bid.vendor] = asks
         cites = [c for c in _all_citations(bid) if c.verified]
         out.append(LeveledBid(vendor=bid.vendor, currency=bid.currency, quoted_price=bid.total_price,
                               plugs=plugs, unpriced_gaps=gaps, leveled_price=leveled,
                               lead_time_weeks_min=bid.lead_time_weeks_min,
                               lead_time_weeks_max=bid.lead_time_weeks_max, citations=cites))
-    return out, scope_lines
+    return out, scope_lines, clar
 
 
 # ---------------------------------------------------------------------------
@@ -387,6 +404,11 @@ def _recommend(bids: list[LeveledBid], extracted: list[BidExtraction], pages: li
                        f"the low price does not buy the specified product.")
     if best.deviations:
         rec += f" Conditional: resolve its {best.deviations} deviation(s) before award."
+    bx = next((x for x in extracted if x.vendor == best.vendor), None)
+    if bx and (msg := _sum_check(bx)) and "but the total says" in msg:
+        items = sum(li.amount for li in bx.line_items if li.amount is not None and not _is_option(li.description))
+        rec += (f" Conditional: confirm {best.vendor}'s total (printed {_money(cur, bx.total_price)} vs line items "
+                f"{_money(cur, items)}).")
     if conflicts:
         reasons.append(f"{len(conflicts)} conflict(s) sent to human review.")
     return rec, reasons, conflicts, assumptions, notes
@@ -404,7 +426,7 @@ def level_bids_report(spec_path: str | Path, bid_paths: list, compliance: list[C
     read = [_read_bid(p, llm) for p in bid_paths]
     extracted, pages = [r[0] for r in read], [r[1] for r in read]
     plan = _align(spec_pages, extracted, llm)
-    bids, scope = _level(plan, extracted)
+    bids, scope, clar = _level(plan, extracted)
     rec, reasons, conflicts, assumptions, notes = _recommend(bids, extracted, pages, compliance or [])
     lead_times = []
     for bid, pg in zip(extracted, pages):
@@ -416,7 +438,8 @@ def level_bids_report(spec_path: str | Path, bid_paths: list, compliance: list[C
                                    citation=bid.lead_time_citation if bid.lead_time_citation and
                                    bid.lead_time_citation.verified else None))
     return S2Report(bids=bids, lead_times=lead_times, scope=scope, recommendation=rec,
-                    recommendation_reasons=reasons, conflicts=conflicts, assumptions=assumptions, notes=notes)
+                    recommendation_reasons=reasons, conflicts=conflicts, assumptions=assumptions, notes=notes,
+                    clarifications=clar)
 
 
 def level_bids(spec_path: str | Path, bid_paths: list, compliance: list[ComplianceReport] | None = None,
