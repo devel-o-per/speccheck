@@ -4,8 +4,9 @@ Tools (more are added as the agents are built):
     check_submittal(spec_path, submittal_path, model=None) -> ComplianceReport JSON   (S1)
     level_bids(spec_path, bid_paths)                       -> S2 report JSON          (S2)
     assess_delivery_risk(spec_path, bid_paths, schedule_path, ...) -> risks JSON      (S3)
-    review_package(spec_path, submittals, bid_paths, schedule_path, ...)
-                                                           -> PackageReport JSON     (all)
+    review_package(spec_path, submittals, bid_paths, schedule_path, ..., detail="summary")
+                                                           -> short summary (default) or
+                                                              the full PackageReport JSON (all)
     list_documents()                                       -> available documents
 
 Run (stdio, as Claude Desktop starts it):
@@ -73,6 +74,65 @@ server = _Server(
         "Use list_documents to see which files are available. File names alone are accepted."
     ),
 )
+
+REVIEW_TOP = 10  # review_package summary: how many review-queue groups to show per product
+
+
+def _money(x):
+    return None if x is None else round(float(x), 2)
+
+
+def package_summary(result: dict, top: int = REVIEW_TOP, saved_to: str | None = None) -> dict:
+    """Short view of a full PackageReport (as JSON) for Amber: the award, the Ripple Check,
+    each bid and delivery risk in one line, conflicts, and the review queue ranked and
+    grouped (top groups only). Changes no verdict and no number; the full report is saved
+    to disk and is also returned with detail="full"."""
+    from speccheck.review_queue import package_review_summary  # Person A's review queue
+    from speccheck.schemas import PackageReport
+
+    pkg = PackageReport.model_validate(result)
+    review = package_review_summary(pkg, top=top)
+    bids = [{
+        "vendor": b.get("vendor"),
+        "quoted_price": _money(b.get("quoted_price")),
+        "leveled_price": _money(b.get("leveled_price")),
+        "currency": b.get("currency"),
+        "plugs": [f"{p.get('scope')}: +{_money(p.get('amount'))} (from {p.get('source_vendor')})"
+                  for p in b.get("plugs") or []],
+        "unpriced_gaps": b.get("unpriced_gaps") or [],
+        "deviations": b.get("deviations"),
+        "lead_time_weeks": [b.get("lead_time_weeks_min"), b.get("lead_time_weeks_max")],
+    } for b in result.get("bids") or []]
+    risks = [{
+        "vendor": r.get("vendor"),
+        "risk_level": r.get("risk_level"),
+        "delivery": [r.get("expected_delivery_earliest"), r.get("expected_delivery_latest")],
+        "need_by": r.get("need_by"),
+        "slack_days": [r.get("slack_days_min"), r.get("slack_days_max")],
+        "actions": r.get("actions") or [],
+    } for r in result.get("risks") or []]
+    return {
+        "view": "summary",
+        "package_name": result.get("package_name"),
+        "recommendation": result.get("recommendation"),
+        "recommendation_reasons": result.get("recommendation_reasons") or [],
+        "bids": bids,
+        "delivery_risks": risks,
+        "conflicts": [{"vendor": c.get("vendor"), "kind": c.get("kind"), "description": c.get("description")}
+                      for c in result.get("conflicts") or []],
+        "compliance": [{
+            "vendor": c.get("vendor"), "model_number": c.get("model_number"),
+            "submittal_doc": c.get("submittal_doc"), "counts": c.get("counts"),
+        } for c in result.get("compliance") or []],
+        "review_queue_total": result.get("review_queue_count"),
+        "review_queue": review,
+        "meta": result.get("meta"),
+        "full_report_saved_to": saved_to,
+        "note": (f"Review queue: the {top} most important groups per product are shown, possible "
+                 "deviations first; similar items are grouped. Every finding, with page-cited quotes, "
+                 "is in the full report (call again with detail='full', or open the saved file)."),
+    }
+
 
 # One agent call at a time: protects the free AI quota and keeps stdout redirection safe.
 _agent_lock = threading.Lock()
@@ -264,7 +324,8 @@ class SubmittalInput(BaseModel):
 @server.tool()
 async def review_package(spec_path: str, submittals: list[SubmittalInput], bid_paths: list[str],
                          schedule_path: str, submittal_log_path: str | None = None,
-                         equipment_tag: str | None = None, package_name: str | None = None) -> dict:
+                         equipment_tag: str | None = None, package_name: str | None = None,
+                         detail: str = "summary") -> dict:
     """Full review of one procurement package: compliance -> bid leveling -> delivery risk.
 
     Args:
@@ -275,20 +336,27 @@ async def review_package(spec_path: str, submittals: list[SubmittalInput], bid_p
         submittal_log_path: the submittal log CSV (optional).
         equipment_tag: the schedule's equipment tag, e.g. 'GEN-1' (optional).
         package_name: a short name for the package, e.g. 'vregen' (optional).
+        detail: "summary" (default) returns a short view: the award and the Ripple Check, one
+            line per bid and delivery risk, conflicts, and the review queue ranked and grouped
+            (top 10 groups per product). "full" returns every finding (can be very long).
 
     Reuses saved check_submittal results when every offered product has one; otherwise
     runs S1 first (uses the AI). Returns the PackageReport: compliance per product,
     leveled bids, delivery risks, conflicts, the recommendation with reasons (the Ripple
-    Check), the review queue count and run cost/time. Also saved to out/package_<name>.json.
+    Check), the review queue count and run cost/time. The full report is always saved to
+    out/package_<name>.json.
     """
     tool = "review_package"
     inputs = {"spec_path": spec_path, "submittals": [s.model_dump() if hasattr(s, "model_dump") else s
                                                      for s in submittals],
               "bid_paths": bid_paths, "schedule_path": schedule_path,
               "submittal_log_path": submittal_log_path, "equipment_tag": equipment_tag,
-              "package_name": package_name}
+              "package_name": package_name, "detail": detail}
     start = time.perf_counter()
     try:
+        detail = (detail or "summary").strip().lower()
+        if detail not in ("summary", "full"):
+            raise ToolInputError("detail must be 'summary' or 'full'")
         spec = resolve_doc(spec_path, "spec_path")
         if not submittals:
             raise ToolInputError("submittals is empty: give at least one data sheet")
@@ -317,15 +385,23 @@ async def review_package(spec_path: str, submittals: list[SubmittalInput], bid_p
     except Exception as e:  # always answer with JSON, never crash the server
         return _error(tool, inputs, e, start)
 
+    saved_to = None
     try:  # keep the full result for the UI and the demo
         stem = name or spec.stem
         out = ROOT / "out" / f"package_{stem}.json"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+        saved_to = str(out.relative_to(ROOT))
     except OSError as e:
         print(f"[mcp_server] could not save package report: {e}", file=sys.stderr)
     log_call(tool, inputs, result, seconds=time.perf_counter() - start, meta=getattr(report, "meta", None))
-    return result
+    if detail == "full":
+        return result
+    try:
+        return package_summary(result, saved_to=saved_to)
+    except Exception as e:  # a summary problem must never hide the review itself
+        print(f"[mcp_server] summary failed, returning the full report: {e}", file=sys.stderr)
+        return result
 
 
 @server.tool()
