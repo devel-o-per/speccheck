@@ -1,0 +1,800 @@
+{
+  "manufacturer": "Caterpillar",
+  "model_number": "D500 GC",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "engine model",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cat C15 In-line 6, 4-cycle diesel",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Engine Model Cat\u00ae C15 In-line 6, 4-cycle diesel",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bore x stroke",
+      "value": null,
+      "value_max": null,
+      "value_text": "137mm x 171mm (5.4in x 6.8in)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Bore x Stroke 137mm x 171mm (5.4in x 6.8in)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "displacement",
+      "value": 15.2,
+      "value_max": null,
+      "value_text": "15.2 L (928 in\u00b3)",
+      "unit": "L",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Displacement 15.2 L (928 in\u00b3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "compression ratio",
+      "value": null,
+      "value_max": null,
+      "value_text": "16.1:1",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Compression Ratio 16.1:1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "aspiration",
+      "value": null,
+      "value_max": null,
+      "value_text": "Turbocharged Air-to-Air Aftercooled",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Aspiration Turbocharged Air-to-Air Aftercooled",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel injection system",
+      "value": null,
+      "value_max": null,
+      "value_text": "MEUI",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Fuel Injection System MEUI",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "governor",
+      "value": null,
+      "value_max": null,
+      "value_text": "Electronic ADEM A4",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Governor Electronic ADEM\u2122 A4",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 Hz (genset power rating)",
+      "value": 625.0,
+      "value_max": null,
+      "value_text": "625 kVA",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Genset Power Rating 625 kVA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 Hz (genset power rating with fan @ 0.8 power factor)",
+      "value": 500.0,
+      "value_max": null,
+      "value_text": "500 ekW",
+      "unit": "ekW",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Gen set power rating with fan @ 0.8 power factor 500 ekW",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "frequency",
+      "value": 60.0,
+      "value_max": null,
+      "value_text": "60 Hz",
+      "unit": "Hz",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Frequency 60 Hz",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "performance type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Standby",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Performance Standby",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "480V | 600V",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Voltages 480V 600V",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emissions certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "EPA TIER 2; EPA Certified for Stationary Emergency Application",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "EPA Certified for Stationary Emergency Application",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "performance number",
+      "value": null,
+      "value_max": null,
+      "value_text": "DM8155",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Performance Number DM8155",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel consumption 100% load with fan",
+      "value": 135.2,
+      "value_max": null,
+      "value_text": "135.2 L/hr 35.7 gal/hr",
+      "unit": "L/hr",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "100% load with fan 135.2 L/hr 35.7 gal/hr",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel consumption 75% load with fan",
+      "value": 109.1,
+      "value_max": null,
+      "value_text": "109.1 L/hr 28.8 gal/hr",
+      "unit": "L/hr",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "75% load with fan 109.1 L/hr 28.8 gal/hr",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel consumption 50% load with fan",
+      "value": 70.4,
+      "value_max": null,
+      "value_text": "70.4 L/hr 18.6 gal/hr",
+      "unit": "L/hr",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "50% load with fan 70.4 L/hr 18.6 gal/hr",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel consumption 25% load with fan",
+      "value": 41.3,
+      "value_max": null,
+      "value_text": "41.3 L/hr 10.9 gal/hr",
+      "unit": "L/hr",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "25% load with fan 41.3 L/hr 10.9 gal/hr",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "radiator air flow restriction (system)",
+      "value": 0.12,
+      "value_max": null,
+      "value_text": "0.12 kPa 0.48 in. Water",
+      "unit": "kPa",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Radiator air flow restriction (system) 0.12 kPa 0.48 in. Water",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "radiator air flow",
+      "value": 720.0,
+      "value_max": null,
+      "value_text": "720 m\u00b3/min 25426 cfm",
+      "unit": "m\u00b3/min",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Radiator air flow 720 m\u00b3/min 25426 cfm",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine coolant capacity",
+      "value": 20.8,
+      "value_max": null,
+      "value_text": "20.8 L 5.5 gal",
+      "unit": "L",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Engine coolant capacity 20.8 L 5.5 gal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "radiator coolant capacity",
+      "value": 54.0,
+      "value_max": null,
+      "value_text": "54 L 14 gal",
+      "unit": "L",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Radiator coolant capacity 54 L 14 gal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "total coolant capacity",
+      "value": 75.0,
+      "value_max": null,
+      "value_text": "75 L 20 gal",
+      "unit": "L",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Total coolant capacity 75 L 20 gal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "combustion air inlet flow rate",
+      "value": 38.2,
+      "value_max": null,
+      "value_text": "38.2 m\u00b3/min 1347.7 cfm",
+      "unit": "m\u00b3/min",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Combustion air inlet flow rate 38.2 m\u00b3/min 1347.7 cfm",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum allowable combustion air inlet temperature",
+      "value": 49.0,
+      "value_max": null,
+      "value_text": "49\u00b0C 120\u00b0 F",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Maximum allowable combustion air inlet temperature 49\u00b0C 120\u00b0 F",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exhaust stack gas temperature",
+      "value": 531.1,
+      "value_max": null,
+      "value_text": "531.1\u00b0 C 988.0 \u00b0 F",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Exhaust stack gas temperature 531.1\u00b0 C 988.0 \u00b0 F",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exhaust gas flow rate",
+      "value": 102.1,
+      "value_max": null,
+      "value_text": "102.1 m\u00b3/min 3605.5 cfm",
+      "unit": "m\u00b3/min",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Exhaust gas flow rate 102.1 m\u00b3/min 3605.5 cfm",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exhaust system backpressure (maximum allowable)",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": "10.0 kPa 40.0 in. water",
+      "unit": "kPa",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Exhaust system backpressure (maximum allowable) 10.0 kPa 40.0 in. water",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "heat rejection to jacket water",
+      "value": 182.0,
+      "value_max": null,
+      "value_text": "182 kW 10375 Btu/min",
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Heat rejection to jacket water 182 kW 10375 Btu/min",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "heat rejection to exhaust (total)",
+      "value": 493.0,
+      "value_max": null,
+      "value_text": "493 kW 28039 Btu/min",
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Heat rejection to exhaust (total) 493 kW 28039 Btu/min",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "heat rejection to aftercooler",
+      "value": 121.0,
+      "value_max": null,
+      "value_text": "121 kW 6860 Btu/min",
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Heat rejection to aftercooler 121 kW 6860 Btu/min",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "heat rejection to atmosphere from engine",
+      "value": 91.0,
+      "value_max": null,
+      "value_text": "91 kW 5182 Btu/min",
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Heat rejection to atmosphere from engine 91 kW 5182 Btu/min",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "heat rejection from alternator",
+      "value": 29.0,
+      "value_max": null,
+      "value_text": "29 kW 1655 Btu/min",
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 1,
+        "quote": "Heat rejection from alternator 29 kW 1655 Btu/min",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "nox emissions (nominal) standby",
+      "value": 4.6,
+      "value_max": null,
+      "value_text": "2129.1 mg/Nm\u00b3 4.6 g/hp-hr",
+      "unit": "g/hp-hr",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "NOx 2129.1 mg/Nm\u00b3 4.6 g/hp-hr",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "co emissions (nominal) standby",
+      "value": 0.6,
+      "value_max": null,
+      "value_text": "301.5 mg/Nm\u00b3 0.6 g/hp-hr",
+      "unit": "g/hp-hr",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "CO 301.5 mg/Nm\u00b3 0.6 g/hp-hr",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "hc emissions (nominal) standby",
+      "value": 0.03,
+      "value_max": null,
+      "value_text": "8.8 mg/Nm\u00b3 0.03 g/hp-hr",
+      "unit": "g/hp-hr",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "HC 8.8 mg/Nm\u00b3 0.03 g/hp-hr",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "pm emissions (nominal) standby",
+      "value": 0.03,
+      "value_max": null,
+      "value_text": "9.5 mg/Nm\u00b3 0.03 g/hp-hr",
+      "unit": "g/hp-hr",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "PM 9.5 mg/Nm\u00b3 0.03 g/hp-hr",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator motor starting capability @ 30% voltage dip 480V",
+      "value": 1019.0,
+      "value_max": null,
+      "value_text": "1019",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Motor starting capability @ 30% voltage dip 1019 1103",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator motor starting capability @ 30% voltage dip 600V",
+      "value": 1103.0,
+      "value_max": null,
+      "value_text": "1103",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Motor starting capability @ 30% voltage dip 1019 1103",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator current 480V",
+      "value": 751.8,
+      "value_max": null,
+      "value_text": "751.8",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Current 751.8 601.4",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator current 600V",
+      "value": 601.4,
+      "value_max": null,
+      "value_text": "601.4",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Current 751.8 601.4",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator frame size 480V",
+      "value": null,
+      "value_max": null,
+      "value_text": "M3154L4",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Frame size M3154L4 M3136L4",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator frame size 600V",
+      "value": null,
+      "value_max": null,
+      "value_text": "M3136L4",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Frame size M3154L4 M3136L4",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator excitation 480V",
+      "value": null,
+      "value_max": null,
+      "value_text": "S.E",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Excitation S.E AREP",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator excitation 600V",
+      "value": null,
+      "value_max": null,
+      "value_text": "AREP",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Excitation S.E AREP",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator temperature rise 480V",
+      "value": 105.0,
+      "value_max": null,
+      "value_text": "105\u00b0C",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Temperature rise 105\u00b0C 130\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator temperature rise 600V",
+      "value": 130.0,
+      "value_max": null,
+      "value_text": "130\u00b0C",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Temperature rise 105\u00b0C 130\u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "integral fuel tank total capacity",
+      "value": 3671.0,
+      "value_max": null,
+      "value_text": "3671 Litre 969.7 Gallon",
+      "unit": "Litre",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Integral | 3671 | 969.7 | 3323 | 877.8",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "integral fuel tank useable capacity",
+      "value": 3323.0,
+      "value_max": null,
+      "value_text": "3323 Litre 877.8 Gallon",
+      "unit": "Litre",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Integral | 3671 | 969.7 | 3323 | 877.8",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "skid (wide base) dim A",
+      "value": 4815.0,
+      "value_max": null,
+      "value_text": "4815 (189.6)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Skid (Wide Base) | 4815 (189.6) | 1630 (64.2) | 2034 (80.1) | 3756 (8280.6)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "skid (wide base) dim B",
+      "value": 1630.0,
+      "value_max": null,
+      "value_text": "1630 (64.2)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Skid (Wide Base) | 4815 (189.6) | 1630 (64.2) | 2034 (80.1) | 3756 (8280.6)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "skid (wide base) dim C",
+      "value": 2034.0,
+      "value_max": null,
+      "value_text": "2034 (80.1)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Skid (Wide Base) | 4815 (189.6) | 1630 (64.2) | 2034 (80.1) | 3756 (8280.6)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "skid (wide base) generator set weight",
+      "value": 3756.0,
+      "value_max": null,
+      "value_text": "3756 (8280.6)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Skid (Wide Base) | 4815 (189.6) | 1630 (64.2) | 2034 (80.1) | 3756 (8280.6)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "integral tank base dim A",
+      "value": 4815.0,
+      "value_max": null,
+      "value_text": "4815 (189.6)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Integral Tank Base 4815 (189.6) 1630 (64.2) 2584 (101.7) 4693 (10346.3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "integral tank base dim B",
+      "value": 1630.0,
+      "value_max": null,
+      "value_text": "1630 (64.2)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Integral Tank Base 4815 (189.6) 1630 (64.2) 2584 (101.7) 4693 (10346.3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "integral tank base dim C",
+      "value": 2584.0,
+      "value_max": null,
+      "value_text": "2584 (101.7)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Integral Tank Base 4815 (189.6) 1630 (64.2) 2584 (101.7) 4693 (10346.3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "integral tank base generator set weight",
+      "value": 4693.0,
+      "value_max": null,
+      "value_text": "4693 (10346.3)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Integral Tank Base 4815 (189.6) 1630 (64.2) 2584 (101.7) 4693 (10346.3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "applicable codes and standards",
+      "value": null,
+      "value_max": null,
+      "value_text": "AS1359, CSA C22.2 No100-04, UL142, UL489, UL869, UL2200, NFPA37, NFPA70, NFPA99, NFPA110, IBC, IEC60034-1, ISO3046, ISO8528, NEMA MG1-22, NEMA MG1-33, 2006/95/EC, 2006/42/EC, 2004/108/EC",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "APPLICABLE CODES AND STANDARDS: AS1359, CSA C22.2 No100-04, UL142, UL489, UL869, UL2200",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional UL 2200 listed package",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200 Listed packages may have oversized generators with a different temperature rise and motor starting characteristics",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "UL 2200 Listed packages may have oversized generators with a different temperature rise and motor starting characteristics.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel type",
+      "value": null,
+      "value_max": null,
+      "value_text": "number 2 diesel fuel with 35\u00b0 API",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "number 2 diesel fuel with 35\u00b0 API and LHV of 18,390 BTU /lb",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "generator temperature rise basis",
+      "value": null,
+      "value_max": null,
+      "value_text": "40\u00b0 C ambient per NEMA MG1-32",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cat_d500gc_60hz.pdf",
+        "page": 2,
+        "quote": "Generator temperature rise is based on a 40\u00b0 C ambient per NEMA MG1-32.",
+        "verified": false
+      }
+    }
+  ]
+}

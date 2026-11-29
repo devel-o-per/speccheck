@@ -1,0 +1,277 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [
+        28
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "< 5% no load to full linear load, < 3% for any single harmonic",
+      "product_unit": "%",
+      "reason": "Product data gives no waveform deviation figure; only THDV < 5% is stated, which is related but not the same quantity.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state voltage dip on one-step load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state frequency dip on one-step load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state recovery time after a full load step.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state voltage overshoot on load rejection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state recovery time after a full to no load step.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Emergency Standby Power (ESP) is in accordance with ISO 8528.",
+      "product_unit": null,
+      "reason": "Product states ESP rating is in accordance with ISO 8528, matching the required standard.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [
+        29
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": "< 50% per NEMA MG1-22.43",
+      "product_unit": "%",
+      "reason": "Telephone influence factor is below 50%, which meets the limit of 50 TIF.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        55,
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic voltage regulator; 3-phase Line-to-Line sensing",
+      "product_unit": null,
+      "reason": "Product states an integrated digital electronic voltage regulator, but does not state the adjustable, solid-state, three-phase RMS sensing, volts/hertz type; only 3-phase line-to-line sensing is given.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [
+        4
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 0.5%",
+      "product_unit": "%",
+      "reason": "Voltage regulation no load to full load is \u00b10.5%, which is within the 0.25% limit only if tighter; \u00b10.5% exceeds 0.25%.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state a voltage adjustment range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state the voltage regulator location.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention an alternator strip heater; only an anti-condensation heater option for another item is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe the generator output circuit breaker enclosure type; only UL 489 and UL 869A listings are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a terminal strip.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [
+        34,
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "automatic remote starting/stopping; Remote emergency stop",
+      "product_unit": null,
+      "reason": "Product data mentions a remote emergency stop and remote starting/stopping, but not a dry contact remote start input specifically.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cycle cranking",
+      "product_unit": null,
+      "reason": "Product data does not state the number of crank cycles; only cycle cranking is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives a battery capacity of 1400 Amps at 0 \u00b0C but no starting voltage operation percentage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state industrial rated control type elements.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not describe speed sensing for starter engagement protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [
+        33
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PowerCommand electronic control is standard equipment",
+      "product_unit": null,
+      "reason": "Product data states a PowerCommand electronic control but does not state a microprocessor-based panel with LCD display.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention paralleling or load sharing controls or Woodward compatibility.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a Run-Off-Auto switch or pushbuttons.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [
+        49
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Remote emergency stop",
+      "product_unit": null,
+      "reason": "Product lists a remote emergency stop but does not describe a large red emergency stop pushbutton on the front panel.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [
+        74,
+        46
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "RS485 Modbus interface; PCCNet interface",
+      "product_unit": null,
+      "reason": "Product offers RS485 Modbus interface and PCCNet, not Ethernet/IP; Modbus RTU is not explicitly stated, so the one-of list is not confirmed.",
+      "judgement": "unclear"
+    }
+  ]
+}

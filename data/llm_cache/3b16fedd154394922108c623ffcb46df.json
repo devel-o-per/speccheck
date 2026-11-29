@@ -1,0 +1,256 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states waveform deviation from a true sine wave.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives voltage dip on one-step load; only motor starting capability at 30% voltage dip is listed, which is a different measure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives frequency dip on one-step load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives recovery time for voltage and frequency after a full load step.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives voltage overshoot on load rejection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives recovery time after a full to no load step.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO8528",
+      "product_unit": null,
+      "reason": "No fact states a transient response performance standard such as ISO 8528; ISO8528 appears only in the general codes list.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives telephone influence factor.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes the voltage regulator type (adjustable, solid-state, RMS sensing, volts/hertz).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives voltage regulation percentage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives voltage adjustment range.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives voltage regulator location.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses an alternator strip heater.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses the generator output circuit breaker enclosure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses a terminal strip.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses a remote start input.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives the number of crank cycles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives starting battery voltage operation capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses industrial rated automatic engine starting control elements.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses speed sensing for starter engagement protection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes the control panel type; the Governor fact (ADEM A4) is an engine governor, not the control panel.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses paralleling and load sharing controls.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses an engine control mode switch.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses an emergency stop pushbutton.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a communication port protocol.",
+      "judgement": "missing"
+    }
+  ]
+}

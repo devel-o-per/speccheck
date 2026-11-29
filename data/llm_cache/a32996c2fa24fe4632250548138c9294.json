@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R129",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a pre-low fuel alarm run time of 6 hours; the fuel tank and warning facts do not state a remaining run time.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a fill valve shutoff level of 95 %; the candidate facts are warnings and control features without a fill level.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of spare top ports on the fuel tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a fuel tank refill time to full capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a fuel refill start level of 16 hours.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a fuel return pump; the fuel system facts do not mention return to bulk storage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "850 gallon",
+      "product_unit": "gallon",
+      "reason": "Fuel tank is 850 gallon, but no fact states run time at full load for 48 hours; the 850 gallon tank size alone does not confirm the runtime.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [
+        8,
+        106
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "850 gallon sub-base tank (standard); 3218 L (850 gal) optional sub-base tank",
+      "product_unit": null,
+      "reason": "Standard fuel tank is a single 850 gallon sub-base tank, but no fact explicitly states a bulk fuel storage tank for remaining on-site storage.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Doors are recessed and lockable on two sides, but no fact states the number of door latch-bearing points.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [
+        107
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "battery",
+      "product_unit": null,
+      "reason": "Battery is offered as an optional generator set item, and no fact states batteries are located inside the enclosure alongside the engine.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R151",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a drain line valve located near the fluid source.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Dimensions are given but no walk-around access clearance of 2 feet is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Overall dimension A is 3864 mm and dimension B is 1524 mm, but no fact gives interior height from sub-base floor to ceiling.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R154",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Dimension C of 1812 mm is given, but no fact states door height; the door height is not printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R155",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Doors are recessed and lockable on two sides, but no fact states panic hardware.",
+      "judgement": "missing"
+    }
+  ]
+}

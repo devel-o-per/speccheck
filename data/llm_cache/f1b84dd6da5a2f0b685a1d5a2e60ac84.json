@@ -1,0 +1,657 @@
+{
+  "manufacturer": "Cummins Inc.",
+  "model_number": "DFEK",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "frequency",
+      "value": null,
+      "value_max": null,
+      "value_text": "60 Hz",
+      "unit": "Hz",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Frequency: 60 Hz",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Diesel",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Fuel type: Diesel",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 Hz",
+      "value": 500.0,
+      "value_max": null,
+      "value_text": "500 (625) kW (kVA)",
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "kW rating: 500 Standby",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 Hz kVA",
+      "value": 625.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Ratings 500 (625) 455 (569)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 Hz",
+      "value": 455.0,
+      "value_max": null,
+      "value_text": "455 (569) kW (kVA)",
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "kW rating: 500 Standby 455 Prime",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 Hz kVA",
+      "value": 569.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Ratings 500 (625) 455 (569)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emissions level",
+      "value": null,
+      "value_max": null,
+      "value_text": "EPA NSPS Stationary Emergency Tier 2",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Emissions level: EPA NSPS Stationary Emergency Tier 2",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel consumption standby 100% load",
+      "value": 34.4,
+      "value_max": null,
+      "value_text": "34.4 US gph / 130 L/hr",
+      "unit": "US gph",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Load 1/4 1/2 3/4 Full 1/4 1/2 3/4 Full Full US gph 11.6 18.8 25.7 34.4",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel consumption prime 100% load",
+      "value": 30.4,
+      "value_max": null,
+      "value_text": "30.4 US gph / 115 L/hr",
+      "unit": "US gph",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "US gph 11.6 18.8 25.7 34.4 10.9 17.6 23.7 30.4",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine manufacturer",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cummins Inc.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Engine manufacturer Cummins Inc.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine model",
+      "value": null,
+      "value_max": null,
+      "value_text": "QSX15-G9",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Engine model QSX15-G9",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine configuration",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cast iron with replaceable wet cylinder liners, in-line 6 cylinder",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Cast iron with replaceable wet cylinder liners, in-line 6 cylinder",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "aspiration",
+      "value": null,
+      "value_max": null,
+      "value_text": "Turbocharged with air-to-air charge air-cooling",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Turbocharged with air-to-air charge air-cooling",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "gross engine power output standby",
+      "value": 563.0,
+      "value_max": null,
+      "value_text": "563.0 (755.0) kWm (bhp)",
+      "unit": "kWm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Gross engine power output, kWm (bhp) 563.0 (755.0) 507.3 (680.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "gross engine power output prime",
+      "value": 507.3,
+      "value_max": null,
+      "value_text": "507.3 (680.0) kWm (bhp)",
+      "unit": "kWm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Gross engine power output, kWm (bhp) 563.0 (755.0) 507.3 (680.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "bore",
+      "value": null,
+      "value_max": null,
+      "value_text": "136.9 (5.39)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Bore, mm (in.) 136.9 (5.39)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "stroke",
+      "value": null,
+      "value_max": null,
+      "value_text": "168.9 (6.65)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Stroke, mm (in.) 168.9 (6.65)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "rated speed",
+      "value": 1800.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "rpm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Rated speed, rpm 1800",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "compression ratio",
+      "value": null,
+      "value_max": null,
+      "value_text": "17.0:1",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Compression ratio 17.0:1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "lube oil capacity",
+      "value": null,
+      "value_max": null,
+      "value_text": "83.3 (88.0)",
+      "unit": "L (qt)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Lube oil capacity, L (qt) 83.3 (88.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "overspeed limit",
+      "value": null,
+      "value_max": null,
+      "value_text": "2150 \u00b1 50",
+      "unit": "rpm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Overspeed limit, rpm 2150 \u00b1 50",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "regenerative power",
+      "value": 52.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 10,
+        "quote": "Regenerative power, kW 52.00",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum fuel flow",
+      "value": null,
+      "value_max": null,
+      "value_text": "423.9 (112.0)",
+      "unit": "L/hr (US gph)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Maximum fuel flow, L/hr (US gph) 423.9 (112.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum inlet restriction",
+      "value": null,
+      "value_max": null,
+      "value_text": "127.0 (5.0)",
+      "unit": "mm Hg (in Hg)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Maximum inlet restriction, mm Hg (in Hg) 127.0 (5.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum return restriction",
+      "value": null,
+      "value_max": null,
+      "value_text": "165.1 (6.5)",
+      "unit": "mm Hg (in Hg)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Maximum return restriction, mm Hg (in Hg) 165.1 (6.5)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "combustion air standby",
+      "value": null,
+      "value_max": null,
+      "value_text": "41.6 (1470.0)",
+      "unit": "m3/min (scfm)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Combustion air, m3/min (scfm) 41.6 (1470.0) 38.8 (1370.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "combustion air prime",
+      "value": null,
+      "value_max": null,
+      "value_text": "38.8 (1370.0)",
+      "unit": "m3/min (scfm)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Combustion air, m3/min (scfm) 41.6 (1470.0) 38.8 (1370.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum air cleaner restriction",
+      "value": null,
+      "value_max": null,
+      "value_text": "6.2 (25.0)",
+      "unit": "kPa (in H2O)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Maximum air cleaner restriction, kPa (in H2O) 6.2 (25.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator cooling air",
+      "value": null,
+      "value_max": null,
+      "value_text": "62.0 (1290.0)",
+      "unit": "m3/min (scfm)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Alternator cooling air, m3/min (scfm) 62.0 (1290.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exhaust flow standby",
+      "value": null,
+      "value_max": null,
+      "value_text": "102.6 (3625.0)",
+      "unit": "m3/min (cfm)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Exhaust flow at set rated load, m3/min (cfm) 102.6 (3625.0) 88.7 (3135.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exhaust flow prime",
+      "value": null,
+      "value_max": null,
+      "value_text": "88.7 (3135.0)",
+      "unit": "m3/min (cfm)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Exhaust flow at set rated load, m3/min (cfm) 102.6 (3625.0) 88.7 (3135.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exhaust temperature standby",
+      "value": null,
+      "value_max": null,
+      "value_text": "482.8 (901.0)",
+      "unit": "\u00b0C (\u00b0F)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Exhaust temperature, \u00b0C (\u00b0F) 482.8 (901.0) 466.7 (872.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exhaust temperature prime",
+      "value": null,
+      "value_max": null,
+      "value_text": "466.7 (872.0)",
+      "unit": "\u00b0C (\u00b0F)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Exhaust temperature, \u00b0C (\u00b0F) 482.8 (901.0) 466.7 (872.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum back pressure",
+      "value": null,
+      "value_max": null,
+      "value_text": "10.2 (41.0)",
+      "unit": "kPa (in H2O)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Maximum back pressure, kPa (in H2O) 10.2 (41.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard set-mounted radiator ambient design",
+      "value": null,
+      "value_max": null,
+      "value_text": "40 (104)",
+      "unit": "\u00b0C (\u00b0F)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Ambient design, \u00b0C (\u00b0F) 40 (104)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard set-mounted radiator fan load",
+      "value": null,
+      "value_max": null,
+      "value_text": "19 (25.5)",
+      "unit": "kWm (HP)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Fan load, kWm (HP) 19 (25.5)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard set-mounted radiator coolant capacity",
+      "value": null,
+      "value_max": null,
+      "value_text": "57.9 (15.3)",
+      "unit": "L (US gal)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Coolant capacity (with radiator), L (US gal) 57.9 (15.3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard set-mounted radiator cooling system air flow",
+      "value": null,
+      "value_max": null,
+      "value_text": "707.5 (25000.0)",
+      "unit": "m3/min (scfm)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Cooling system air flow, m3/min (scfm) 707.5 (25000.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard set-mounted radiator total heat rejection standby",
+      "value": null,
+      "value_max": null,
+      "value_text": "19.6 (18485.0)",
+      "unit": "MJ/min (Btu/min)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Total heat rejection, MJ/min (Btu/min) 19.6 (18485.0) 17.7 (16680.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard set-mounted radiator total heat rejection prime",
+      "value": null,
+      "value_max": null,
+      "value_text": "17.7 (16680.0)",
+      "unit": "MJ/min (Btu/min)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Total heat rejection, MJ/min (Btu/min) 19.6 (18485.0) 17.7 (16680.0)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard set-mounted radiator maximum cooling air flow static restriction",
+      "value": null,
+      "value_max": null,
+      "value_text": "0.12 (0.5)",
+      "unit": "kPa (in H2O)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Maximum cooling air flow static restriction, kPa (in H2O) 0.12 (0.5)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional set-mounted radiator ambient design",
+      "value": null,
+      "value_max": null,
+      "value_text": "50 (122)",
+      "unit": "\u00b0C (\u00b0F)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 11,
+        "quote": "Optional set-mounted radiator cooling Ambient design, \u00b0C (\u00b0F) 50 (122)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional codes UL 2200 listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stationary Engine Generator Assemblies for all 60 Hz low voltage models",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 9,
+        "quote": "The generator set is available listed to UL 2200",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Listed to UL 508 - Category NITW7 for U.S. and Canadian usage",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 9,
+        "quote": "Listed to UL 508 - Category NITW7 for U.S. and Canadian usage",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "circuit breaker assemblies listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 489 Listed for 100% continuous operation and also UL 869A Listed Service Equipment",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 9,
+        "quote": "Circuit breaker assemblies are UL 489 Listed for 100% continuous operation and also UL 869A Listed Service Equipment.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine emissions certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Certified to Stationary Emergency U.S. EPA New Source Performance Standards, 40 CFR 60 subpart IIII Tier 2 exhaust emission levels",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 9,
+        "quote": "Engine certified to Stationary Emergency U.S. EPA New Source Performance Standards, 40 CFR 60 subpart IIII Tier 2 exhaust emission levels.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prototype test support",
+      "value": null,
+      "value_max": null,
+      "value_text": "PTS program verifies the performance integrity of the generator set design; meets prototype test requirements of NFPA 110 for Level 1 systems",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 9,
+        "quote": "The Prototype Test Support (PTS) program verifies the performance integrity of the generator set design.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "manufacturing facilities",
+      "value": null,
+      "value_max": null,
+      "value_text": "Designed in facilities certified to ISO 9001 and manufactured in facilities certified to ISO 9001 or ISO 9002",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 9,
+        "quote": "This generator set is designed in facilities certified to ISO 9001 and manufactured in facilities certified to ISO 9001 or ISO 9002.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional seismic certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Generator set package available certified for seismic application in accordance with IBC2000, IBC2003, IBC2006, IBC2009 and IBC2012",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 9,
+        "quote": "The generator set package is available certified for seismic application in accordance with the following International Building Code: IBC2000, IBC2003, IBC2006, IBC2009 and IBC2012.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "CSA certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "All low voltage models are CSA certified to product class 4215-01",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 9,
+        "quote": "All low voltage models are CSA certified to product class 4215-01.",
+        "verified": false
+      }
+    }
+  ]
+}

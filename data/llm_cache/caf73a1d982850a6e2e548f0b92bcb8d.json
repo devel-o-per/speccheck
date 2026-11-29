@@ -1,0 +1,156 @@
+{
+  "matches": [
+    {
+      "req_id": "R129",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a pre-low fuel alarm or remaining run time; the candidates describe fuel system, filters, controls and options only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Analog remote fuel level indication is not stated; the only fuel-level-related candidate is a dual wall sub-base tank option, which does not describe remote indication.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a fuel level gauge; the Tier 2 emissions fact does not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a fill valve shutoff level of 95 %.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R133",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses a vent line or fill whistle; the candidates cover cylinder block, voltages and voltage sensing only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the number of spare top ports on the fuel tank; the sub-base tank options do not specify ports.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a fuel tank refill time to full capacity.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a fuel refill start level of 16 hours.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a fuel return pump; the candidates do not address fuel return.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give ESP standard and fuel tank options but no on-site fuel run time at full load of 48 hours.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R139",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes a duplex refill pumping system; the candidates do not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a dual wall sub-base fuel tank option is mentioned; no single bulk fuel storage tank is stated, so this is unclear as an optional item.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Lifting eyes are not mentioned; the only enclosure fact is an optional weather protective enclosure, which does not address lifting eyes.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Enclosure material is not stated; the only enclosure fact is an optional weather protective and sound attenuated enclosure with no material specified.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Hinged personnel access doors are not mentioned; the optional enclosure fact does not describe doors.",
+      "judgement": "missing"
+    }
+  ]
+}

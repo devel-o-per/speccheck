@@ -1,0 +1,748 @@
+{
+  "manufacturer": null,
+  "model_number": "DFEK",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "genset model 60 Hz fuel tank usable operating hours at 500 kW (DFEK) fuel consumption",
+      "value": null,
+      "value_max": null,
+      "value_text": "500 DFEK 34 8 9 11 15 18 19 25 50 74",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "500 DFEK 34 8 9 11 15 18 19 25 50 74",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure package sound pressure level at 7 m weather protective enclosure QuietSite level 1 attenuated (DFEK)",
+      "value": 89.0,
+      "value_max": null,
+      "value_text": "89 at 7 m, QuietSite level 1 attenuated enclosure (F201, F204)",
+      "unit": "dB(A)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 38,
+        "quote": "500 DFEK 89 87 73",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure package sound pressure level at 7 m weather protective enclosure QuietSite level 2 attenuated (DFEK)",
+      "value": 87.0,
+      "value_max": null,
+      "value_text": "87 at 7 m, QuietSite level 2 attenuated enclosure (F202, F205)",
+      "unit": "dB(A)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 38,
+        "quote": "500 DFEK 89 87 73",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure package sound pressure level at 7 m weather protective enclosure level 3 (DFEK)",
+      "value": 73.0,
+      "value_max": null,
+      "value_text": "73 at 7 m",
+      "unit": "dB(A)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 38,
+        "quote": "500 DFEK 89 87 73",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure standard feature",
+      "value": null,
+      "value_max": null,
+      "value_text": "14-gauge steel construction (panels)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "14-gauge steel construction (panels)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure standard feature",
+      "value": null,
+      "value_max": null,
+      "value_text": "Stainless steel hardware",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Stainless steel hardware",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure paint standard feature",
+      "value": null,
+      "value_max": null,
+      "value_text": "Zinc phosphate pretreatment, e-coat primer and super durable powder topcoat paint minimize corrosion and color fade",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Zinc phosphate pretreatment, e-coat primer and super durable powder topcoat paint minimize corrosion and color fade",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Package listed to UL 2200",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Package listed to UL 2200",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "installation design",
+      "value": null,
+      "value_max": null,
+      "value_text": "Designed to satisfy national electrical code installation requirements",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Designed to satisfy national electrical code installation requirements",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel and electrical stub-up area",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuel and electrical stub-up area within enclosure perimeter",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Fuel and electrical stub-up area within enclosure perimeter",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "louvers",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fixed louvers",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Fixed louvers",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "roof",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cambered roof prevents water accumulation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Cambered roof prevents water accumulation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "doors",
+      "value": null,
+      "value_max": null,
+      "value_text": "Recessed, lockable doors in two sides",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Recessed, lockable doors in two sides",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "door retainers",
+      "value": null,
+      "value_max": null,
+      "value_text": "Retainers hold doors open for easy access",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Retainers hold doors open for easy access",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exhaust silencer",
+      "value": null,
+      "value_max": null,
+      "value_text": "Enclosed exhaust silencer ensures safety and protects against rust",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Enclosed exhaust silencer ensures safety and protects against rust",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "rain cap",
+      "value": null,
+      "value_max": null,
+      "value_text": "Rain cap",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Rain cap",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exterior oil and coolant drains",
+      "value": null,
+      "value_max": null,
+      "value_text": "Exterior oil and coolant drains with interior valves for ease of service",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Exterior oil and coolant drains with interior valves for ease of service",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "inlet protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Rodent barriers on inlet",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Rodent barriers on inlet",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sound attenuating material",
+      "value": null,
+      "value_max": null,
+      "value_text": "Non-hydroscopic sound attenuating material",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Non-hydroscopic sound attenuating material",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "controls and circuit breakers location",
+      "value": null,
+      "value_max": null,
+      "value_text": "Side mounted controls and circuit breakers",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Side mounted controls and circuit breakers",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "lifting points",
+      "value": null,
+      "value_max": null,
+      "value_text": "Easy access lifting points for spreader bars",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Easy access lifting points for spreader bars",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "vibration isolation system (250-500 kW)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dual vibration isolation system (250-500 kW)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Dual vibration isolation system (250-500 kW)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure mounting (250-500 kW)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Enclosure mounts to lifting base or fuel tank (250-500 kW)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Enclosure mounts to lifting base or fuel tank (250-500 kW)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "assembly",
+      "value": null,
+      "value_max": null,
+      "value_text": "Factory pre-assembled package",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Factory pre-assembled package",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "use",
+      "value": null,
+      "value_max": null,
+      "value_text": "Designed for outdoor use only",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Designed for outdoor use only",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "externally mounted emergency stop button (optional on 250-500 kW)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Externally mounted emergency stop button for operator safety (optional on 250-500 kW)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Externally mounted emergency stop button for operator safety (optional on 250-500 kW)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional three levels of sound attenuation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Three levels of sound attenuation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Three levels of sound attenuation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional motorized louvers",
+      "value": null,
+      "value_max": null,
+      "value_text": "Motorized louvers to protect from ice and snow accumulation (available on air inlet for all models and on air outlet on level II, 250-500 kW enclosures only)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Motorized louvers to protect from ice and snow accumulation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional horizontal air discharge (sound level 2, 250-500 kW)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Horizontal air discharge, sound level 2 only (250-500 kW)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Horizontal air discharge, sound level 2 only",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional aluminium construction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Aluminium construction with roll-coated polymer paint",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Aluminium construction with roll-coated polymer paint",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional wind rating",
+      "value": null,
+      "value_max": null,
+      "value_text": "Wind rated to 150 mph",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Wind rated to 150 mph",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional paint color",
+      "value": null,
+      "value_max": null,
+      "value_text": "Neutral sandstone paint color",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Neutral sandstone paint color",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional factory mounted battery charger",
+      "value": null,
+      "value_max": null,
+      "value_text": "Factory mounted battery charger",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Factory mounted battery charger",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional external 120 VAC service outlet",
+      "value": null,
+      "value_max": null,
+      "value_text": "External 120 VAC service outlet",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "External 120 VAC service outlet",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional rain hoods for air inlet (250-500 kW)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Rain hoods for air inlet (250-500 kW)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Rain hoods for air inlet (250-500 kW)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional lifting base in lieu of sub-base tank (250-500 kW)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Lifting base in lieu of a sub-base tank (250-500 kW)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Lifting base in lieu of a sub-base tank (250-500 kW)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional pre-wired AC distribution package",
+      "value": null,
+      "value_max": null,
+      "value_text": "Pre-wired AC distribution package",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Pre-wired AC distribution package",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional GFCI protected internal 120 VAC service receptacle",
+      "value": null,
+      "value_max": null,
+      "value_text": "GFCI protected internal 120 VAC service receptacle",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "GFCI protected internal 120 VAC service receptacle",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional GFCI protected weather proof external 120 volt service receptacle",
+      "value": null,
+      "value_max": null,
+      "value_text": "GFCI protected weather proof external 120 volt service receptacle",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "GFCI protected weather proof external 120 volt service receptacle",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional seismic isolators (600-1000 kW)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Seismic isolators available (600-1000 kW)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 36,
+        "quote": "Seismic isolators available (600-1000 kW)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard sub-base tank listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 142 Listed",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "UL 142 Listed",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard sub-base tank listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "ULC-S601-07 Listed",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "ULC-S601-07 Listed",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard sub-base tank compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "NFPA37 compliant",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "NFPA37 compliant",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sub-base tank construction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dual walled, steel construction",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Dual walled, steel construction",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emergency tank and rupture basin vents",
+      "value": null,
+      "value_max": null,
+      "value_text": "Emergency tank and rupture basin vents",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Emergency tank and rupture basin vents",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tank gauge",
+      "value": null,
+      "value_max": null,
+      "value_text": "Tank mounted mechanical fuel gauge",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Tank mounted mechanical fuel gauge",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel supply and return",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuel supply and return tubes",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Fuel supply and return tubes",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "leak detection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Top mounted leak detection float switch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Top mounted leak detection float switch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel level switches",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low and high level fuel switches",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Low and high level fuel switches",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "mounting brackets (250-500 kW)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Mounting brackets for optional pump and control (250-500 kW)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Mounting brackets for optional pump and control",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "tank lifting",
+      "value": null,
+      "value_max": null,
+      "value_text": "Integral lifting points",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Integral lifting points",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional pre-wired fuel pump and control",
+      "value": null,
+      "value_max": null,
+      "value_text": "Pre-wired fuel pump and control",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Pre-wired fuel pump and control",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional fuel overfill alarm",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuel overfill alarm \u2013 internal or external",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Fuel overfill alarm \u2013 internal or external",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional overflow and tank fill plugs",
+      "value": null,
+      "value_max": null,
+      "value_text": "Overflow and tank fill plugs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Overflow and tank fill plugs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional spill fill box",
+      "value": null,
+      "value_max": null,
+      "value_text": "Five gallon spill fill box \u2013 internal or external",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Five gallon spill fill box \u2013 internal or external",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional fill pipe extender",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fill pipe extender",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Fill pipe extender",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional local code approvals",
+      "value": null,
+      "value_max": null,
+      "value_text": "Local code approvals available",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 37,
+        "quote": "Local code approvals available",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "warranty period",
+      "operator": ">=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "years",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 74,
+        "quote": "shall in no event be for a period of less than ten (10) years or two thousand (2000) hours of operation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "warranty hours of operation",
+      "operator": ">=",
+      "value": 2000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 74,
+        "quote": "two thousand (2000) hours of operation, whichever comes first",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "battery warranty",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "two (2) year full replacement guarantee, and a 24-month pro-rated replacement schedule thereafter",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 74,
+        "quote": "Batteries shall be provided with two (2) year full replacement guarantee",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "oil sampling kit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sample extraction gun, ten (10) bottles, ten (10) postage-paid mailers, written instructions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 74,
+        "quote": "All equipment needed to take oil samples shall be provided in a kit and shall include the following",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "preventive maintenance agreement",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "10-year factory trained service agreement",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 75,
+        "quote": "shall provide a preventive maintenance agreement",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "spare parts dealer inventory availability",
+      "operator": ">=",
+      "value": 90.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 74,
+        "quote": "over-the-counter availability of at least 90% of any required part",
+        "verified": false
+      }
+    }
+  ]
+}

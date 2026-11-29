@@ -1,0 +1,345 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "other",
+  "facts": [
+    {
+      "parameter": "output nominal voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "12VDC* or 24VDC (field selectable jumper)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Field selectable jumper 12VDC* or 24VDC",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "float voltage 12VDC batteries",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.87, 13.08, 13.31, 13.50*, 13.62, 14.30",
+      "unit": "VDC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Float voltage \u2013 12VDC batteries 12.87, 13.08, 13.31, 13.50*, 13.62, 14.30",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "float voltage 24VDC batteries",
+      "value": null,
+      "value_max": null,
+      "value_text": "25.74, 26.16, 26.62, 27.00*, 27.24, 28.60",
+      "unit": "VDC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Float voltage \u2013 24VDC batteries 25.74, 26.16, 26.62, 27.00*, 27.24, 28.60",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "equalize voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "6.5% above float voltage sensing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Equalize-voltage 6.5% above float voltage sensing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "output voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b10.5% (1/2%) line and load regulation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Output voltage regulation \u00b10.5% (1/2%) line and load regulation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum output current",
+      "value": null,
+      "value_max": null,
+      "value_text": "10 or 20 amps nominal",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Maximum output current 10 or 20 amps nominal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "equalize charging",
+      "value": null,
+      "value_max": null,
+      "value_text": "Battery interactive auto-boost",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Equalize charging Battery interactive auto-boost",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "input voltage AC",
+      "value": null,
+      "value_max": null,
+      "value_text": "120, 208, 240 (\u00b110%)",
+      "unit": "VAC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Input: Voltage AC 120, 208, 240 \u00b110%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "input frequency",
+      "value": null,
+      "value_max": null,
+      "value_text": "60/50 Hz +5%",
+      "unit": "Hz",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Frequency 60/50 Hz +5%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "approximate net weight 10A",
+      "value": 25.0,
+      "value_max": null,
+      "value_text": "25 lbs. (11.36 Kg)",
+      "unit": "lbs",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "10A: 25 lbs. (11.36 Kg)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "approximate net weight 20A",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": "50 lbs. (22.68 Kg)",
+      "unit": "lbs",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "20A: 50 lbs. (22.68 Kg)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "approximate dimensions 10A (height x width x depth)",
+      "value": null,
+      "value_max": null,
+      "value_text": "12.50\" x 7.66\" x 6.50\" (318x195x165 mm)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "10A: 12.50\" x 7.66\" x 6.50\"(318x195x165 mm)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "approximate dimensions 20A (height x width x depth)",
+      "value": null,
+      "value_max": null,
+      "value_text": "13.06\" x 13.95\" x 6.83\" (332x354x173 mm)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "20A: 13.06\" x 13.95\" x 6.83\"(332x354x173 mm)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ambient temperature operation at full rated output",
+      "value": null,
+      "value_max": null,
+      "value_text": "-4\u00b0F to 104\u00b0F (-20\u00b0C to 45\u00b0C)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "4(cid:177)F to 104 (cid:177)F (-20 (cid:177)C to 45 (cid:177)C)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charger default settings",
+      "value": null,
+      "value_max": null,
+      "value_text": "12VDC and 13.50/27.00VDC float voltage",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Battery charger comes with default settings of 12VDC and 13.50/27.00VDC float voltage",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charger usage restriction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Use this charger for charging LEAD-ACID or LIQUID ELECTROLYTE NICKEL-CADMIUM batteries only.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Use this charger for charging LEAD-ACID or LIQUID ELECTROLYTE NICKEL-CADMIUM batteries only.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charger parallel operation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Do not parallel these battery chargers with any other charging system.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Do not parallel these battery chargers with any other charging system.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "10A battery charger application",
+      "value": null,
+      "value_max": null,
+      "value_text": "recommended for genset applications with 1 or 2 factory provided batteries",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "10Amp battery charger is recommended for genset applications with 1 or 2 factory provided batteries.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "20A battery charger application",
+      "value": null,
+      "value_max": null,
+      "value_text": "recommended for Cummins Genset applications with 3 or 4 factory provided batteries",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "20Amp battery charger is recommended for Cummins Genset applications with 3 or 4 factory provided batteries.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "higher input voltage option",
+      "value": null,
+      "value_max": null,
+      "value_text": "480VAC or 600VAC can be applied if a transformer with a 120VAC-240VAC output is installed",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 45,
+        "quote": "Higher input voltages (i.e. 480VAC or 600VAC) can be applied if a transformer with a 120VAC-240VAC output is installed.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "performance warranty rating COP",
+      "value": null,
+      "value_max": null,
+      "value_text": "12 months, unlimited hours",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 47,
+        "quote": "COP | 12 | Unlimited",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "performance warranty rating PRP",
+      "value": null,
+      "value_max": null,
+      "value_text": "12 months, unlimited hours",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 47,
+        "quote": "PRP | 12 | Unlimited",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "performance warranty rating LTP",
+      "value": null,
+      "value_max": null,
+      "value_text": "12 months, 500 hrs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 47,
+        "quote": "LTP | 12 | 500 hrs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "performance warranty rating ESP",
+      "value": null,
+      "value_max": null,
+      "value_text": "24 months, 1000 hrs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 47,
+        "quote": "ESP | 24 | 1000 hrs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "performance warranty rating EPA-SE",
+      "value": null,
+      "value_max": null,
+      "value_text": "24 months, unlimited hours",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 47,
+        "quote": "EPA-SE | 24 | Unlimited",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "performance warranty rating DCC",
+      "value": null,
+      "value_max": null,
+      "value_text": "24 months, unlimited hours",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 47,
+        "quote": "DCC | 24 | Unlimited",
+        "verified": false
+      }
+    }
+  ]
+}

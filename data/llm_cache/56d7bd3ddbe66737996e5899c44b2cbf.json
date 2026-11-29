@@ -1,0 +1,449 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": null,
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "control model",
+      "value": null,
+      "value_max": null,
+      "value_text": "PCC 2300",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "PowerCommand Digital Genset Control PCC 2300",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control application",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable for use on a wide range of generator sets in non-paralleling applications",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "suitable for use on a wide range of generator sets in non-paralleling applications",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "excitation compatibility",
+      "value": null,
+      "value_max": null,
+      "value_text": "shunt or PMG excitation style",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "compatible with shunt or PMG excitation style",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "generator type compatibility",
+      "value": null,
+      "value_max": null,
+      "value_text": "reconnectable or non-reconnectable generators",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "suitable for use with reconnectable or non-reconnectable generators",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable voltage range",
+      "value": 120.0,
+      "value_max": 600.0,
+      "value_text": "120-600 VAC Line-to-Line",
+      "unit": "VAC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "from 120-600 VAC Line-to-Line",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control power source",
+      "value": null,
+      "value_max": null,
+      "value_text": "generator set starting batteries",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Power for this control system is derived from the generator set starting batteries.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control operating voltage range",
+      "value": 8.0,
+      "value_max": 30.0,
+      "value_text": "8 VDC to 30 VDC",
+      "unit": "VDC",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "The control functions over a voltage range from 8 VDC to 30 VDC.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery operation",
+      "value": null,
+      "value_max": null,
+      "value_text": "12 and 24 VDC battery operation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "12 and 24 VDC battery operation.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Three phase full wave FET type regulator compatible with either shunt or PMG systems. Sensing is three phase.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Three phase full wave FET type regulator compatible with either shunt or PMG systems.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine communications",
+      "value": null,
+      "value_max": null,
+      "value_text": "Full authority engine communications (where applicable) - Provides communication and control with the Engine Control Module (ECM).",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Full authority engine communications (where applicable)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "overcurrent protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "AmpSentry protection provides industry-leading alternator overcurrent protection; time-based generator protection applicable to both line-to-line and line-to-neutral",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "AmpSentry\u201d protection provides industry-leading alternator overcurrent protection",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "arc flash risk reduction",
+      "value": null,
+      "value_max": null,
+      "value_text": "Reduces the risk of Arc Flash overload or electrical faults by inverse time protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Reduces the risk of Arc Flash overload or electrical faults by inverse time protection",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "common harnessing",
+      "value": null,
+      "value_max": null,
+      "value_text": "with higher feature Cummins controls. Allows for easy field upgrades.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Common harnessing - with higher feature Cummins controls. Allows for easy field upgrades.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "generator set monitoring",
+      "value": null,
+      "value_max": null,
+      "value_text": "Monitors status of all critical engine and alternator functions.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Monitors status of all critical engine and alternator functions.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital genset metering",
+      "value": null,
+      "value_max": null,
+      "value_text": "AC and DC",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Digital genset metering (AC and DC).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "genset battery monitoring",
+      "value": null,
+      "value_max": null,
+      "value_text": "Senses and warns against a weak battery condition",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Genset battery monitoring system to sense and warn against a weak battery condition.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AC metering",
+      "value": null,
+      "value_max": null,
+      "value_text": "Configurable for single or three phase AC metering.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Configurable for single or three phase AC metering.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine starting",
+      "value": null,
+      "value_max": null,
+      "value_text": "Includes relay drivers for starter, Fuel Shut Off (FSO), glow plug/spark ignition power and switch B+ applications.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Includes relay drivers for starter, Fuel Shut Off (FSO), glow plug/spark ignition power and switch B+ applications.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "generator set protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Protects engine and alternator.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Generator set protection \u2013 Protects engine and alternator.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "real time clock",
+      "value": null,
+      "value_max": null,
+      "value_text": "For fault and event time stamping.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Real time clock for fault and event time stamping.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exerciser clock",
+      "value": null,
+      "value_max": null,
+      "value_text": "Exerciser clock and time of day start/stop.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Exerciser clock and time of day start/stop.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "serviceability software",
+      "value": null,
+      "value_max": null,
+      "value_text": "InPower PC-based software service tool",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "using InPower\u2122, a PC-based software service tool.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "environmental protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Designed for reliable operation in harsh environments. The main control board is a fully encapsulated module that is protected from the elements.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "The main control board is a fully encapsulated module that is protected from the elements.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "communications interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "Modbus interface for interconnecting to customer equipment",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Modbus interface for interconnecting to customer equipment.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable inputs and outputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "Four discrete inputs and four dry contact relay outputs.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Four discrete inputs and four dry contact relay outputs.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "warranty and service",
+      "value": null,
+      "value_max": null,
+      "value_text": "Backed by a comprehensive warranty and worldwide distributor service network.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Backed by a comprehensive warranty and worldwide distributor service network.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "certifications",
+      "value": null,
+      "value_max": null,
+      "value_text": "Suitable for use on generator sets designed, manufactured, tested and certified to relevant UL, NFPA, ISO, IEC, Mil Std., CE and CSA standards.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "designed, manufactured, tested and certified to relevant UL, NFPA, ISO, IEC, Mil Std., CE and CSA standards",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "hmi operator adjustments",
+      "value": null,
+      "value_max": null,
+      "value_text": "HMI includes provisions for many set up and adjustment functions.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Operator adjustments - The HMI includes provisions for many set up and adjustment functions.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "generator set hardware data",
+      "value": null,
+      "value_max": null,
+      "value_text": "Access to the control and software part number, generator set rating in kVA and generator set model number is provided from the HMI or InPower.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Access to the control and software part number, generator set rating in kVA and generator set model number is provided from the HMI or InPower.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "data logs",
+      "value": null,
+      "value_max": null,
+      "value_text": "Engine run time, controller on time, number of start attempts, total kWh, and load profile (operating hours at percent of rated kW load, in 5% increments).",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Data logs - Includes engine run time, controller on time, number of start attempts, total kWh, and load profile",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fault history",
+      "value": null,
+      "value_max": null,
+      "value_text": "Record of the most recent fault conditions with control date and time stamp. Up to 32 events are stored in the control non-volatile memory.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Up to 32 events are stored in the control non-volatile memory.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator data",
+      "value": null,
+      "value_max": null,
+      "value_text": "Voltage, current, kW, kVar, power factor, kVA, frequency (single or three phase)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Alternator data - Voltage (single or three phase Line-to-Line and Line-to-Neutral)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ampsentry current regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "3x current regulation for downstream tripping/motor inrush management. Thermal damage curve (3-phase short) or fixed timer (2 sec for 1-Phase Short or 5 sec for 2-Phase short).",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "AmpSentry: 3x current regulation for downstream tripping/motor inrush management.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine data",
+      "value": null,
+      "value_max": null,
+      "value_text": "Starting battery voltage, engine speed, engine temperature, engine oil pressure, engine oil temperature, intake manifold temperature, comprehensive Full Authority Engine (FAE) data (where applicable)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 16,
+        "quote": "Engine starting battery voltage",
+        "verified": false
+      }
+    }
+  ]
+}

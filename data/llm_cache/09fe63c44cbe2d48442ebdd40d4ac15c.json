@@ -1,0 +1,215 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "DFEK",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "enclosure package weight, weather protective, 250-500 kW, 270 gal tank",
+      "value": 4991.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "lbs",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 39,
+        "quote": "270 188 188 222 82 106 4991 5471 6711",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "lifting base package weight, weather protective, 250-500 kW",
+      "value": 4335.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "lbs",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 39,
+        "quote": "Lifting base 188 188 222 82 100 4335 4760 5678",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "The generator set is CSA certified to product class 4215-01.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 39,
+        "quote": "CSA - The generator set is CSA certified to product class 4215-01.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional UL 2200 listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "The generator set is available listed to UL 2200, stationary engine generator assemblies.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 39,
+        "quote": "The generator set is available listed to UL 2200, stationary engine generator assemblies.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "The PowerCommand control is listed to UL 508 - Category NITW7 for U.S. and Canadian usage.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 39,
+        "quote": "The PowerCommand control is listed to UL 508 - Category NITW7 for U.S. and Canadian usage.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charger model",
+      "value": null,
+      "value_max": null,
+      "value_text": "A048G602 10A 50/60 Hz | A051H785 20A 50/60 Hz",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "A048G602 10A 50/60 Hz A051H785 20A 50/60 Hz",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charger charging method",
+      "value": null,
+      "value_max": null,
+      "value_text": "fully automatic constant voltage/constant current charger with 4-stage charging algorithm",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "constant voltage/constant current chargers incorporating a 4-stage charging algorithm",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional battery temperature sensor",
+      "value": null,
+      "value_max": null,
+      "value_text": "A043D534",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "An optional temperature sensor (A043D534) may be used to adjust charging voltage based on temperature of the battery.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charger output voltage selection",
+      "value": null,
+      "value_max": null,
+      "value_text": "12 or 24 VDC battery systems at 50/60 Hz operation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "Battery chargers are field-configurable for charging either 12 or 24 VDC battery systems at 50/60 Hz operation.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "surge protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Surge protected to IEEE and EN standards. All models include single pole cartridge type fuses mounted on the printed circuit board to protect against input or output overcurrent.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "Surge protected to IEEE and EN standards.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA-1 (IP20) corrosion resistant aluminum enclosure designed for wall mounting",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "NEMA-1 (IP20) corrosion resistant aluminum enclosure designed for wall mounting.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fault alarm contacts",
+      "value": null,
+      "value_max": null,
+      "value_text": "Includes an individual 30 volt/2 amp isolated contact for each alarm",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "Includes an individual 30 volt/2 amp isolated contact for each alarm.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "vibration resistance",
+      "value": null,
+      "value_max": null,
+      "value_text": "complies with UL991 class B vibration resistance requirements",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "complies with UL991 class B vibration resistance requirements.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charger listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "C-UL listed to UL 1236 CSA standard 22.2 No 107.2-M89",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "C-UL listed to UL 1236 CSA standard 22.2 No 107.2-M89.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charger user display",
+      "value": null,
+      "value_max": null,
+      "value_text": "Output voltage and current, fault information and status are indicated on the front panel. Includes precision ammeter and voltmeter.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "Includes precision ammeter and voltmeter.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "5 year CPG warranty",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 44,
+        "quote": "Warranty \u2013 5 year CPG warranty.",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data only mentions a stub-up area and a right-side breaker/terminal box; no fact states an accessible terminal strip with identified wires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        43,
+        41
+      ],
+      "product_value": 24.0,
+      "product_value_max": null,
+      "product_value_text": "24 volt, negative ground",
+      "product_unit": "V",
+      "reason": "Battery capacity and starting voltage are listed, but no fact states the starting battery voltage operation capability as a percentage (50 %).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R76",
+      "fact_ids": [
+        250,
+        196
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": "Control includes (4) relay output contacts (3 A, 30 VDC)",
+      "product_unit": "A",
+      "reason": "Product offers four dry contact relay outputs rated 3 A, 30 VDC, but the spec requires alarm and status dry contacts rated 5 A.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [
+        250,
+        80
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Configurable relay outputs: Control includes (4) relay output contacts (3 A, 30 VDC)",
+      "product_unit": null,
+      "reason": "Control has configurable relay outputs and alarm inputs with a generator system failure-type warnings, but no fact states NC contacts wired in series for a common Generator System Failure alarm.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives an 800 A breaker and AmpSentry protection but no interrupting rating or short-circuit current value to compare against 110 %.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [
+        16,
+        78
+      ],
+      "product_value": 800.0,
+      "product_value_max": null,
+      "product_value_text": "KC62-2 Circuit Breaker-800A, Right Circuit Breaker on Right side, 3-Pole",
+      "product_unit": "A",
+      "reason": "Product lists an 800 A 3-pole breaker and AmpSentry protective relay, but no fact states an adjustable electronic trip unit with long-time, short-time, ground fault and instantaneous settings.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a heavy-duty engine with a combination full-flow and bypass fuel filter, but no fact states a heavy-duty lubricating oil filter of bypass type with replaceable absorbent elements.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R86",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a heavy-duty engine and normal duty air cleaner but no fact states a heavy-duty crankcase vapor coalescer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R87",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists engine and generator specifications but no fact describes a coupling between engine and generator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a standard 40 \u00b0C ambient radiator and a cooling system, but no fact states a radiator core coating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists radiator ambient and fan data but no fact states the radiator material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a standard coolant capacity of 57.9 L for the radiator system, but no fact states a coolant expansion tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R92",
+      "fact_ids": [
+        54
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Direct drive centrifugal blower fan",
+      "product_unit": null,
+      "reason": "Product lists a direct drive centrifugal blower fan for alternator cooling, which matches a blower type fan; low noise drive is not stated.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not state fan and rotating member guarding or OSHA compliance; only cranking lockout is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a standard coolant capacity but no fact states the coolant mixture of 50% ethylene glycol.",
+      "judgement": "missing"
+    }
+  ]
+}

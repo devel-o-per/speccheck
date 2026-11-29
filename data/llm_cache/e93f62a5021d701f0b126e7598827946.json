@@ -1,0 +1,371 @@
+{
+  "manufacturer": "Cummins Inc.",
+  "model_number": "DFEK",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "maximum surge power",
+      "value": 516.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Maximum surge power: 516 kW",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum motor starting",
+      "value": 2429.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Maximum motor starting: 2429 kVA",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "motor starting minimum voltage recovery",
+      "value": 90.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "% rated voltage",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "the generator set recovered to a minimum of 90% rated voltage",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "torsional stress limit",
+      "value": 5000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "psi",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "not subjected to harmful torsional stresses in excess of 5000 psi",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cooling system tested ambient temperature",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Cooling system: 50 \u00b0C ambient",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cooling system static restriction",
+      "value": 0.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "in. H2O",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "0.50 in. H O restriction",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 0.5%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Voltage regulation: \u00b1 0.5%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "random voltage variation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 0.3%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Random voltage variation: \u00b1 0.3%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "frequency regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Isochronous",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Frequency regulation: Isochronous",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "random frequency variation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 0.25%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Random frequency variation: \u00b1 0.25%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full load acceptance voltage dip",
+      "value": 30.1,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Voltage dip: 30.1%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full load acceptance voltage recovery time",
+      "value": 3.6,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Recovery time: 3.6 seconds",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full load acceptance frequency dip",
+      "value": 9.9,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Frequency dip: 9.9%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full load acceptance frequency recovery time",
+      "value": 3.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Frequency dip: 9.9%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full load rejection voltage rise",
+      "value": 12.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Voltage rise: 12.8%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full load rejection voltage recovery time",
+      "value": 3.8,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Recovery time: 3.8 seconds",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full load rejection frequency rise",
+      "value": 3.2,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Frequency rise: 3.2%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full load rejection frequency recovery time",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Recovery time: 1.5 seconds",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "durability endurance test",
+      "value": null,
+      "value_max": null,
+      "value_text": "minimum 500 hour endurance test operating at variable load up to the Standby rating based upon MIL-STD-705",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "minimum 500 hour endurance test operating at variable load up to the Standby",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "harmonic analysis standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "MIL-STD-705B, method 601.4",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "(per MIL-STD-705B, method 601.4)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "harmonic content line to line no load 5th harmonic",
+      "value": 0.3,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "5 0.3 1.2 0.3 1.1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "harmonic content line to line full load 5th harmonic",
+      "value": 1.2,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "5 0.3 1.2 0.3 1.1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "harmonic content line to neutral full load 5th harmonic",
+      "value": 1.1,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "5 0.3 1.2 0.3 1.1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "harmonic content line to line full load 7th harmonic",
+      "value": 1.1,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "7 0.4 1.1 0.4 1.0",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "harmonic content line to line full load 11th harmonic",
+      "value": 0.9,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "11 0.7 0.9 0.6 0.8",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fault withstand capability",
+      "value": null,
+      "value_max": null,
+      "value_text": "The generator set was capable of producing full rated output at the conclusion of the testing.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "The generator set was capable of producing full rated output",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine model",
+      "value": null,
+      "value_max": null,
+      "value_text": "QSX15-G9",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Engine: QSX15-G9",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator model",
+      "value": null,
+      "value_max": null,
+      "value_text": "HC5F",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 24,
+        "quote": "Alternator: HC5F",
+        "verified": false
+      }
+    }
+  ]
+}

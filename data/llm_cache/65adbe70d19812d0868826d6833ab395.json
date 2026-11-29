@@ -1,0 +1,566 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "enclosure lifting eyes",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Lifting eyes shall be provided",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Lifting eyes shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "enclosure construction material",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "12-gauge (minimum) aluminum|14 gauge (minimum) galvanized steel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "constructed of 12-gauge (minimum) aluminum or 14 gauge (minimum) galvanized steel",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "enclosure access doors",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "hinged personnel access doors",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "The housing shall have hinged personnel access doors.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "door latch-bearing points",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Each door shall have at least two latch-bearing points.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "enclosure doors lockable",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All doors shall be lockable",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "All doors shall be lockable.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "steel sheet metal finish",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "primed for corrosion protection and finish painted",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "All steel sheet metal shall be primed for corrosion protection and finish painted",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "roof shape",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "peaked to allow drainage of rain water",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Roof shall be peaked to allow drainage of rain water.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "animal guards",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "sufficient guards to prevent entrance by small animals",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Unit shall have sufficient guards to prevent entrance by small animals.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "battery location",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "batteries inside enclosure alongside the engine",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Batteries shall fit inside enclosure and alongside the engine",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "engine coolant and oil drains piped outside unit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "engine coolant and oil drains piped to outside the unit",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Unit shall have engine coolant and oil drains piped to outside the unit",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "drain line valve",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "valve located near the fluid source on each drain line",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Each drain line shall have a valve located near the fluid source.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "walk-around access clearance",
+      "operator": ">=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "feet",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Access shall be two feet (minimum) measured from the outermost engine generator component",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "interior height sub-base floor to ceiling",
+      "operator": ">=",
+      "value": 84.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "inches",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Interior height from the sub-base floor to the ceiling shall be 84\u201d minimum.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "door height",
+      "operator": ">=",
+      "value": 72.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "inches",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Doors shall have panic hardware and height shall be 72\u201d, minimum.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "doors panic hardware",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "panic hardware",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Doors shall have panic hardware",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "sound level at 7 meters",
+      "operator": "<=",
+      "value": 85.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "dB(A)",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "reduce source noise to 85 dB(A) as measured at seven (7) meters from the enclosure.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "enclosure panelboard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "panelboard furnished with each enclosure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Each enclosure shall be furnished with a panelboard.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "panelboard local disconnecting means",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "local disconnecting means",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "shall be provided with a local disconnecting means.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "stainless steel exterior hardware",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "stainless steel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "All hardware (nuts, bolts, screws, washers, etc.) that is installed on the exterior of the generator enclosure shall be stainless steel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "aluminum stairs or platform with handrail at each door",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "aluminum stairs or aluminum platform with aluminum handrail",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Aluminum stairs or an aluminum platform, both complete with an aluminum handrail shall be furnished at each door.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "interior illumination at floor level",
+      "operator": ">=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "foot-candles",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "sufficient quantity to maintain 20 foot-candles of illumination at floor level",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "interior lighting type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "linear LED lighting suitable for cold weather operation",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Linear LED lighting shall be provided",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "emergency lighting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "DC emergency lighting powered by engine starting batteries",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "DC emergency lighting shall be provided within the enclosure, powered by the engine starting batteries.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "convenience receptacles at each personnel door",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "125V, 20A, UL 943 Listed, GFCI, two-pole, three wire grounded type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "Receptacles shall be 125V, 20A, UL 943 Listed, GFCI, two-pole, three wire grounded type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "receptacle voltage",
+      "operator": "==",
+      "value": 125.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "Receptacles shall be 125V, 20A, UL 943 Listed, GFCI",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "receptacle current",
+      "operator": "==",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "Receptacles shall be 125V, 20A, UL 943 Listed, GFCI",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "receptacle listing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 943",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "Receptacles shall be 125V, 20A, UL 943 Listed, GFCI",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "fuel polishing system filter stages",
+      "operator": ">=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "stages",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "The filtration system shall consist of no less than five (5) stages.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "fuel polishing system filter elements",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "easily replaceable filter elements",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "The fuel polishing system(s) shall have easily replaceable filter elements",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "fuel polishing transfer valve and hose connection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "valve and connection point for a hose to transfer fuel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "have a valve and connection point for a hose to transfer fuel from the base mounted tank to another container.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "fuel polishing controller",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "integral controller; UL Listed; PLC, touch screen interface, motor starter, terminal",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "The controller shall be UL Listed and shall be comprised of a programmable logic controller (PLC), touch screen interface, motor starter, terminal",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "fuel polishing tank polishing time",
+      "operator": "<=",
+      "value": 36.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "allows the entire base mounted tank to be polished within 36 hours.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "emergency lighting activation on accessory power loss",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "illuminates if accessory power supply detects loss in power supply",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "Emergency lighting shall illuminate if the accessory power supply for the enclosure detects a loss in its power supply.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "air intake louvers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "rain guards or designed to eliminate water intrusion at full load",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 86,
+        "quote": "All air intake louvers shall be furnished with rain guards or designed to eliminate water intrusion",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R35",
+      "parameter": "engine-generator vibration isolators",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "seismically-rated spring type isolators",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 85,
+        "quote": "Fasten to the underside of the skids seismically-rated spring type isolators.",
+        "verified": false
+      }
+    }
+  ]
+}

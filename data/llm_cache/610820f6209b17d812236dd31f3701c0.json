@@ -1,0 +1,163 @@
+{
+  "matches": [
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 450.0,
+      "product_value_max": null,
+      "product_value_text": "450 (563) kW (kVA) standby",
+      "product_unit": "kW (kVA)",
+      "reason": "Standby rating is 450 kW, which is below the required 3000 kW total generation capacity for this single unit.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 450.0,
+      "product_value_max": null,
+      "product_value_text": "450 (563) kW (kVA) standby",
+      "product_unit": "kW (kVA)",
+      "reason": "Standby rating is 450 kW per set, which is below the required 2500 kW with one set out of service.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The sheet only names UL 142 in the requirement text; the control features fact mentions NFPA 110 but no UL 142 compliance statement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states compliance with UL 1236; the control features fact does not address it.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give regulation, alternator design and THD but no alternator efficiency data at 50%, 75% or 100% load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover EMS immunity levels and engine protection, but no guaranteed noise levels are printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        65,
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "120/240 V, 100 W anti-condensation heater (optional)",
+      "product_unit": null,
+      "reason": "Jacket coolant heater is not listed; the only heater is an optional 120/240 V anti-condensation heater, which is offered only as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel level device is stated; the fuel system and filter facts do not describe local and remote pre-low and low fuel level indication.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel polishing interface is stated; only fuel system, filter and optional tank facts appear, none addressing fuel polishing.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        80
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins U.S EPA 40 CFR 60 subpart IIII Tier 2 exhaust emission levels",
+      "product_unit": null,
+      "reason": "Engine is certified to Cummins U.S EPA 40 CFR 60 subpart IIII Tier 2 exhaust emission levels, but no certificate of conformity is explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare filter set quantity is stated; only the filter type is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Warranty hours of operation are not stated; only the operating temperature range and general data facts appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery capacity and alternator charging figures are given, but no battery warranty terms are printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine operating speed of 1800 RPM is not stated; only bore, stroke and displacement are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists full authority electronic fuel system and filters, but does not state fuel type ASTM D-975 No. 2D S15 diesel.",
+      "judgement": "missing"
+    }
+  ]
+}

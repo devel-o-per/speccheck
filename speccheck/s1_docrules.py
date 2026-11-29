@@ -1,0 +1,468 @@
+"""S1 document rules: code reads the submittal DOCUMENT itself where the AI's facts are not enough.
+
+Owner: Person A. All rules are general (no document names). They run after the normal S1 decision and
+can only use what is printed on the pages, always with a verified citation of the exact line.
+
+  1. alternate bid:      a requirement that applies only to the ALTERNATE bid is never a deviation of the base offer
+  2. rating table:       multi-model table 'DFEJ 450 (563) 410 (513)': the submitted model's row, the column of
+                         the rating basis the spec names (standby / prime / continuous); 'X (Y)' = kW (kVA)
+  3. either / or:        'Class F <= 105 C or Class H <= 125 C': complies if a branch is met; the condition
+                         (insulation class) picks the branch; condition not stated and values disagree -> review
+  4. warranty:           durations compared in one unit; the selected (bill of materials / base) warranty counts
+  5. exclusive types:    spec requires PMG excitation; the sheet states only other types (S.E, AREP, shunt) -> deviates
+  6. bill of materials:  in a submittal package the selected options are the offer: a standard / listing on a BOM
+                         line confirms it (overrides generic 'available' text); numbers on a BOM line count
+  7. standard vs option: a feature stated as standard here and offered as an option elsewhere in the same
+                         document, not confirmed by the BOM -> review
+  8. dual-unit rows:     'BMEP at set rated load, kPa (psi) 2433.9 (353.0)': the value in the spec's unit
+
+  apply_doc_rules(req, finding, match, facts_r, sub_facts, sub_pages, spec_pages, model) -> Finding
+"""
+from __future__ import annotations
+
+import re
+from typing import Optional
+
+from speccheck.citations import verify_citation
+from speccheck.pdf_reader import Page
+from speccheck.schemas import Citation, Finding, GateResult, ProductFact, Requirement
+from speccheck.units import compare, to_base
+
+THRESHOLD = 0.7
+_WORD = re.compile(r"[a-z0-9]+")
+_GENERIC = {"shall", "provided", "provide", "required", "equipment", "generator", "generators", "set", "sets",
+            "engine", "unit", "units", "rated", "rating", "type", "standard", "system", "with", "from", "than",
+            "each", "both", "have", "minimum", "maximum", "least", "more", "less", "there", "this", "that",
+            "support", "supply", "all", "the", "and", "for", "not", "any", "per", "its"}
+
+
+def _stems(text: str, n: int = 6) -> set[str]:
+    return {w[:n] for w in _WORD.findall((text or "").lower()) if len(w) >= 3 and w not in _GENERIC}
+
+
+def _lines(pages: list[Page]):
+    for pg in pages:
+        for ln in pg.text.split("\n"):
+            s = ln.strip()
+            if s:
+                yield pg.page, s
+
+
+def _cite(doc_id: str, page: int, quote: str) -> Citation:
+    return Citation(doc_id=doc_id, page=page, quote=quote[:300])
+
+
+def _finding(req: Requirement, fact: Optional[ProductFact], verdict: str, conf: float, expl: str,
+             reasons: list[str], spec_pages: list[Page], sub_pages: list[Page]) -> Finding:
+    cite_ok = verify_citation(req.citation, spec_pages).verified
+    if fact is not None:
+        cite_ok = verify_citation(fact.citation, sub_pages).verified and cite_ok
+    if not cite_ok:
+        conf = min(conf, 0.3)
+        reasons = reasons + ["a quote was not found on its page"]
+    passed = cite_ok and conf >= THRESHOLD and verdict != "needs_review"
+    if not passed and verdict in ("complies", "deviates", "missing"):
+        expl, verdict = f"Proposed: {verdict}. {expl}", "needs_review"
+    return Finding(requirement=req, product_fact=fact, verdict=verdict, explanation=expl,
+                   gate=GateResult(citations_verified=cite_ok, confidence=round(conf, 2), passed=passed, reasons=reasons))
+
+
+# ---------------------------------------------------------------------------
+# 1. alternate bid
+# ---------------------------------------------------------------------------
+
+def is_alternate_only(req: Requirement, spec_pages: list[Page]) -> bool:
+    """The spec text just before the quote says the requirement is for the ALTERNATE bid."""
+    q = re.sub(r"\s+", " ", req.citation.quote or "").strip()[:40]
+    for pg in spec_pages:
+        t = re.sub(r"\s+", " ", pg.text)
+        i = t.find(q) if q else -1
+        if i >= 0:
+            before = t[max(0, i - 300):i].lower()
+            a, b = before.rfind("alternate bid"), before.rfind("base bid")
+            a = max(a, before.rfind("alternative bid"))
+            return a >= 0 and a > b
+    return False
+
+
+# ---------------------------------------------------------------------------
+# 2. multi-model rating table
+# ---------------------------------------------------------------------------
+
+_PAIR = re.compile(r"(\d[\d,]*(?:\.\d+)?)\s*\((\d[\d,]*(?:\.\d+)?)\)")
+_BASIS = re.compile(r"\b(standby|prime|continuous)\s+(?:power\s+)?rating", re.I)
+
+
+def rating_row(model: Optional[str], pages: list[Page], doc_id: str):
+    """{basis: (kW, kVA)} and the cited row, from a table like
+       'Standby rating Prime rating ... Model kW (kVA) kW (kVA) ... / DFEJ 450 (563) 410 (513) D-3400'."""
+    if not model:
+        return None
+    rx = re.compile(rf"^\s*{re.escape(model)}\s+(.*)$")
+    for pg in pages:
+        lines = pg.text.split("\n")
+        for i, ln in enumerate(lines):
+            mt = rx.match(ln)
+            if not mt:
+                continue
+            pairs = _PAIR.findall(mt.group(1))
+            if not pairs:
+                continue
+            before = "\n".join(lines[max(0, i - 60):i])
+            if len(re.findall(r"kW\s*\(kVA\)", before, re.I)) < len(pairs):
+                continue
+            order = []
+            for b in _BASIS.findall(before):
+                b = b.lower()
+                if b not in order:
+                    order.append(b)
+            if len(order) < len(pairs):
+                continue
+            vals = {order[k]: (float(a.replace(",", "")), float(v.replace(",", ""))) for k, (a, v) in enumerate(pairs)}
+            return vals, _cite(doc_id, pg.page, ln.strip())
+    return None
+
+
+def _rule_rating_table(req, model, sub_pages, spec_pages, doc_id):
+    rd = to_base(1, req.unit) if req.unit else None
+    if not rd or rd[0] not in ("power_kw", "apparent_kva") or req.value is None or req.operator not in (">=", "==", "<="):
+        return None
+    text = f"{req.parameter} {req.citation.quote} {req.value_text or ''}".lower()
+    basis = next((b for b in ("standby", "prime", "continuous") if b in text), None)
+    got = rating_row(model, sub_pages, doc_id) if basis else None
+    if not got or basis not in got[0]:
+        return None
+    kw, kva = got[0][basis]
+    pv, pu = (kw, "kW") if rd[0] == "power_kw" else (kva, "kVA")
+    ok = compare(req.operator, req.value, req.value_max, req.unit, pv, None, pu)
+    if ok is None:
+        return None
+    fact = ProductFact(parameter=f"{model} {basis} rating", value=pv, unit=pu, citation=got[1])
+    verdict = "complies" if ok else "deviates"
+    expl = (f"Code read the {model} row of the rating table: {basis} {pv:g} {pu} "
+            f"{'meets' if ok else 'does not meet'} the required {req.operator} {req.value:g} {req.unit}.")
+    return _finding(req, fact, verdict, 0.9, expl, ["rating table row and column read by code"], spec_pages, sub_pages)
+
+
+# ---------------------------------------------------------------------------
+# 3. either / or requirements
+# ---------------------------------------------------------------------------
+
+_COND = re.compile(r"\b(class|type|grade|level)\s+([A-Z0-9]{1,3})\b", re.I)
+_NUMU = re.compile(r"(\d+(?:\.\d+)?)\s*(?:degrees?\s*|°\s*|º\s*)?(c|f|%|kw|kva|v|hz|db\(?a\)?)\b", re.I)
+_MAXW = re.compile(r"no more than|not (?:to )?exceed|maximum|at most|or less|below", re.I)
+_MINW = re.compile(r"no less than|at least|minimum|or more|not less", re.I)
+
+
+def branches(req: Requirement):
+    """'Class F with a rise of no more than 105 degrees C or Class H with a rise of no more than 125 degrees C'
+    -> [('class', 'F', '<=', 105, 'C'), ('class', 'H', '<=', 125, 'C')] or None."""
+    text = f"{req.citation.quote} {req.value_text or ''}"
+    parts = re.split(r"\s+or\s+", text)
+    out = []
+    for part in parts:
+        c, n = _COND.search(part), _NUMU.search(part)
+        if not c or not n:
+            continue
+        op = "<=" if _MAXW.search(part) else (">=" if _MINW.search(part) else
+                                                (req.operator if req.operator in ("<=", ">=") else "<="))
+        out.append((c.group(1).lower(), c.group(2).upper(), op, float(n.group(1)), n.group(2)))
+    keys = {(b[0], b[1]) for b in out}
+    dims = {(to_base(1, b[4]) or ("?",))[0] for b in out}
+    return out if len(out) >= 2 and len(keys) == len(out) and len(dims) == 1 else None
+
+
+def _subject_words(req: Requirement) -> set[str]:
+    return _stems(req.parameter) - {"class", "temper", "degree", "rise"}
+
+
+def _rule_either_or(req, finding, sub_facts, sub_pages, spec_pages, doc_id):
+    br = branches(req)
+    if not br:
+        return None
+    word, dim_unit = br[0][0], br[0][4]
+    dim = to_base(1, dim_unit)[0]
+    measured = (_stems(req.parameter) & {"rise", "temper"}) or {"rise"}
+    # the condition stated in the document (e.g. 'Insulation system ... Class H'): one token of the branches
+    toks = {b[1] for b in br}
+    found = {}
+    for pg in sub_pages:
+        for mt in re.finditer(rf"\b{word}\s+([A-Z0-9]{{1,3}})\b", pg.text, re.I):
+            tok = mt.group(1).upper()
+            if tok in toks:
+                ctx = pg.text[max(0, mt.start() - 80):mt.start()].lower()
+                found.setdefault(tok, []).append(("insulat" in ctx, pg.page, pg.text[mt.start():mt.end()]))
+    if len(found) > 1:   # both classes printed: keep only those printed next to 'insulation'
+        found = {k: v for k, v in found.items() if any(x[0] for x in v)}
+    conds = set(found) if len(found) == 1 else set()
+    cond_cite = _cite(doc_id, found[next(iter(conds))][0][1], found[next(iter(conds))][0][2]) if conds else None
+    # the offered value(s): selected BOM line, '<n> °C standby', a 'Temperature rise <n>°C <n>°C' line,
+    # non-optional facts. Option lists ('• 105 °C rise') and rating tables ('150 °C Rise ratings') are not offers.
+    vals, val_cite = set(), None
+    for page, desc, line in bom_lines(sub_pages):
+        if re.search(r"alternator|rise", desc, re.I):
+            for n in re.finditer(r"(\d{2,3})\s*[°º]?\s*C\b", desc):
+                vals.add(float(n.group(1)))
+                val_cite = val_cite or _cite(doc_id, page, line)
+    if not vals:
+        for pg in sub_pages:
+            for ln in pg.text.split("\n"):
+                if re.search(r"option|available", ln, re.I) or ln.strip().startswith("•"):
+                    continue
+                hit = re.search(r"temperature\s+rise\b(.*)$", ln, re.I)
+                seg = hit.group(1) if hit else ""
+                std = re.match(r"\s*(\d{2,3})\s*[°º]\s*C\s+(?:standby|prime|continuous)\b", ln, re.I)
+                nums = [float(n.group(1)) for n in re.finditer(r"(\d{2,3})\s*[°º]\s*C\b(?!\s*ambient)", seg)]
+                if std:
+                    nums.append(float(std.group(1)))
+                if nums:
+                    vals.update(nums)
+                    val_cite = val_cite or _cite(doc_id, pg.page, ln.strip())
+    if not vals:
+        for f in sub_facts:
+            b = to_base(1, f.unit) if f.unit else None
+            if f.value is not None and b and b[0] == dim and (_stems(f.parameter) & measured) and not \
+                    f.parameter.lower().startswith("optional"):
+                vals.add(f.value)
+                val_cite = val_cite or f.citation
+    if not vals:
+        if finding.verdict == "deviates":   # never judge an either/or requirement on one branch
+            return _finding(req, finding.product_fact, "needs_review", 0.5,
+                            "The spec allows alternatives; the data sheet value for the alternatives is not clear.",
+                            finding.gate.reasons + ["either/or requirement: one branch is not enough to deviate"],
+                            spec_pages, [])
+        return None
+    use = [b for b in br if b[1] in conds] if len(conds) == 1 else br
+    res = {compare(b[2], b[3], None, b[4], v, None, dim_unit) for b in use for v in vals}
+    shown = ", ".join(f"{v:g} {dim_unit}" for v in sorted(vals))
+    alts = " or ".join(f"{b[0]} {b[1]} {b[2]} {b[3]:g} {b[4]}" for b in br)
+    cond_txt = f"{word} {next(iter(conds))} stated" if len(conds) == 1 else f"{word} not stated"
+    fact = ProductFact(parameter="measured value (either/or check)", value=min(vals), unit=dim_unit,
+                       citation=val_cite) if val_cite else finding.product_fact
+    if res == {True}:
+        return _finding(req, fact, "complies", 0.85, f"Code checked the alternatives ({alts}): {shown}, {cond_txt}: met.",
+                        ["either/or requirement checked by code"], spec_pages, sub_pages)
+    if res == {False}:
+        return _finding(req, fact, "deviates", 0.85, f"Code checked the alternatives ({alts}): {shown}, {cond_txt}: "
+                        f"no alternative is met.", ["either/or requirement checked by code"], spec_pages, sub_pages)
+    return _finding(req, fact, "needs_review", 0.5,
+                    f"The spec allows {alts}. The data sheet gives {shown} and {cond_txt}: whether it complies "
+                    f"depends on the configuration. Ask the supplier.",
+                    ["either/or requirement: condition or configuration decides (checked by code)"], spec_pages, sub_pages)
+
+
+# ---------------------------------------------------------------------------
+# 6. bill of materials (selected options)
+# ---------------------------------------------------------------------------
+
+_BOM_LINE = re.compile(r"^(\S{2,12})\s+(.+?)\s+(\d{1,3})$")
+
+
+def bom_lines(pages: list[Page]) -> list[tuple[int, str, str]]:
+    """(page, description, line) for each line of a 'Bill of Materials' with feature codes and quantities."""
+    out = []
+    for pg in pages:
+        if not re.search(r"bill of materials", pg.text, re.I) or not re.search(r"feature\s+code", pg.text, re.I):
+            continue
+        for ln in pg.text.split("\n"):
+            mt = _BOM_LINE.match(ln.strip())
+            if mt and not re.match(r"feature", mt.group(1), re.I):
+                out.append((pg.page, mt.group(2), ln.strip()))
+    return out
+
+
+_STD_ID = re.compile(r"\b(UL|CSA|NFPA|IEEE|ANSI|IEC|NEMA|ULC)[\s\-]?([A-Z]?\d[\w.\-]*)", re.I)
+
+
+def _ids(text: str) -> set[str]:
+    return {f"{a.upper()}{b.upper()}" for a, b in _STD_ID.findall(text or "")}
+
+
+def _rule_bom_listing(req, finding, sub_pages, spec_pages, doc_id):
+    """A standard / listing the spec names that is a selected BOM line -> complies."""
+    if finding.verdict == "complies":
+        return None
+    need = _ids(f"{req.parameter} {req.citation.quote} {req.value_text or ''}")
+    if not need:
+        return None
+    for page, desc, line in bom_lines(sub_pages):
+        if need & _ids(desc):
+            fact = ProductFact(parameter="selected option (bill of materials)", value_text=desc,
+                               citation=_cite(doc_id, page, line))
+            return _finding(req, fact, "complies", 0.85,
+                            f"The bill of materials selects it for this order: '{desc}'. The selected options "
+                            f"override generic 'available' text in the same package.",
+                            ["selected in the bill of materials (checked by code)"], spec_pages, sub_pages)
+    return None
+
+
+def _bom_confirms(req, sub_pages) -> Optional[str]:
+    want = _stems(req.parameter) | _stems(req.value_text or "")
+    for _, desc, _ in bom_lines(sub_pages):
+        if len(want & _stems(desc)) >= 2 or (_ids(req.citation.quote) & _ids(desc)):
+            return desc
+    return None
+
+
+# ---------------------------------------------------------------------------
+# 4. warranty durations
+# ---------------------------------------------------------------------------
+
+_YEARS = re.compile(r"\(?(\d+)\)?\s*(years?|yrs?|months?)\b", re.I)
+_HOURS = re.compile(r"\(?(\d[\d,]*)\)?\s*(?:hours|hrs)\b(?:\s+of\s+operation)?", re.I)
+
+
+def _rule_warranty(req, finding, sub_facts, sub_pages, spec_pages, doc_id):
+    text = f"{req.parameter} {req.citation.quote}"
+    if "warrant" not in text.lower():
+        return None
+    y = _YEARS.search(req.citation.quote)
+    if not y:
+        return None
+    need = to_base(float(y.group(1)), y.group(2))[1]
+    offered = None
+    for page, desc, line in bom_lines(sub_pages):        # the selected warranty
+        if "warrant" in desc.lower() and (m := _YEARS.search(desc)):
+            offered = (to_base(float(m.group(1)), m.group(2))[1], f"{m.group(1)} {m.group(2)}", _cite(doc_id, page, line))
+            break
+    if offered is None:
+        for f in sub_facts:                              # a base / standard warranty fact (never an option)
+            t = f"{f.parameter} {f.value_text or ''}"
+            if "warrant" in t.lower() and re.search(r"\b(base|standard)\b", t, re.I) and not \
+                    re.search(r"option|extended|available", t, re.I) and (m := _YEARS.search(t)):
+                offered = (to_base(float(m.group(1)), m.group(2))[1], f"{m.group(1)} {m.group(2)}", f.citation)
+                break
+    if offered is None:
+        return None
+    fact = ProductFact(parameter="warranty (selected / base)", value_text=offered[1], citation=offered[2])
+    years_req = f"{y.group(1)} {y.group(2)}"
+    if offered[0] + 1 < need:
+        return _finding(req, fact, "deviates", 0.85,
+                        f"The offered warranty is {offered[1]}, shorter than the required {years_req}.",
+                        ["warranty duration compared by code"], spec_pages, sub_pages)
+    return None
+
+
+# ---------------------------------------------------------------------------
+# 5. exclusive types (excitation)
+# ---------------------------------------------------------------------------
+
+_PMG = re.compile(r"\bPMG\b|permanent\s+magnet", re.I)
+_OTHER_EXC = re.compile(r"excit\w*\s*(?:type|system|style)?\s*[:\-]?\s*((?:S\.?E\.?|self[- ]excited|shunt|AREP|"
+                        r"EBS|excitation boost\w*)(?:[\s,/&]+(?:S\.?E\.?|self[- ]excited|shunt|AREP|EBS))*)", re.I)
+
+
+def _rule_exclusive_excitation(req, finding, sub_pages, spec_pages, doc_id):
+    if not _PMG.search(f"{req.parameter} {req.citation.quote}") or finding.verdict == "deviates":
+        return None
+    if any(_PMG.search(pg.text) for pg in sub_pages):
+        return None                                       # PMG is mentioned somewhere: standard / option -> not code's call
+    for pg in sub_pages:
+        mt = _OTHER_EXC.search(pg.text)
+        if mt:
+            fact = ProductFact(parameter="excitation", value_text=mt.group(1),
+                               citation=_cite(doc_id, pg.page, pg.text[mt.start():mt.end()].strip()))
+            return _finding(req, fact, "deviates", 0.85,
+                            f"The data sheet states the excitation as '{mt.group(1).strip()}' and does not mention a "
+                            f"permanent magnet generator (PMG) anywhere; these excitation types are different systems.",
+                            ["exclusive excitation types compared by code"], spec_pages, sub_pages)
+    return None
+
+
+# ---------------------------------------------------------------------------
+# 7. standard here, optional there
+# ---------------------------------------------------------------------------
+
+def _rule_standard_vs_option(req, finding, facts_r, sub_facts, sub_pages, spec_pages):
+    if finding.verdict != "complies" or req.value is not None or "checked by code" in " ".join(finding.gate.reasons):
+        return None
+    want = _stems(req.parameter)
+    if not want:
+        return None
+    linked = {id(f) for f in facts_r}
+    std = finding.product_fact.citation if finding.product_fact else None
+    for f in sub_facts:
+        if id(f) in linked or not f.parameter.lower().startswith("optional"):
+            continue
+        if std is not None and f.citation.page == std.page:
+            continue   # a 'Default | Available' table on one page: the default is the standard offer
+        share = want & _stems(f"{f.parameter} {f.value_text or ''}")
+        if len(share) >= 2 or (len(want) == 1 and share):
+            if _bom_confirms(req, sub_pages):
+                return None
+            return _finding(req, f, "needs_review", 0.5,
+                            f"The document states it as standard"
+                            + (f" (p.{std.page}: '{std.quote[:60]}')" if std else "")
+                            + f" but also offers it as an option (p.{f.citation.page}: '{f.citation.quote[:60]}'), "
+                              f"and no selected configuration confirms it. Ask the supplier.",
+                            finding.gate.reasons + ["standard in one place, optional in another (checked by code)"],
+                            spec_pages, sub_pages)
+    return None
+
+
+# ---------------------------------------------------------------------------
+# 8. dual-unit rows ('kPa (psi) 2433.9 (353.0)')
+# ---------------------------------------------------------------------------
+
+_DUAL = re.compile(r"([A-Za-z°º/]+)\s*\(([A-Za-z°º/]+)\)\s+(-?\d[\d,]*(?:\.\d+)?)\s*\((-?\d[\d,]*(?:\.\d+)?)\)")
+_ACRO = re.compile(r"\b([A-Z]{3,6})\b")
+
+
+def _rule_dual_unit(req, finding, sub_pages, spec_pages, doc_id):
+    if finding.verdict not in ("missing", "needs_review") or req.value is None or not req.unit:
+        return None
+    if finding.product_fact is not None and finding.product_fact.value is not None:
+        return None
+    rd = to_base(1, req.unit)
+    acros = set(_ACRO.findall(f"{req.parameter} {req.citation.quote}")) - {"EPA", "NFPA", "UL", "IEEE", "ANSI", "NEMA"}
+    if not rd or not acros:
+        return None
+    for pg in sub_pages:
+        for ln in pg.text.split("\n"):
+            if not any(re.search(rf"\b{a}\b", ln) for a in acros):
+                continue
+            mt = _DUAL.search(ln)
+            if not mt:
+                continue
+            u1, u2 = mt.group(1), mt.group(2)
+            for unit, val in ((u2, mt.group(4)), (u1, mt.group(3))):
+                b = to_base(1, unit)
+                if b and b[0] == rd[0]:
+                    v = float(val.replace(",", ""))
+                    ok = compare(req.operator, req.value, req.value_max, req.unit, v, None, unit)
+                    if ok is None:
+                        continue
+                    fact = ProductFact(parameter=ln.split(",")[0][:60], value=v, unit=unit,
+                                       citation=_cite(doc_id, pg.page, ln.strip()))
+                    return _finding(req, fact, "complies" if ok else "deviates", 0.85,
+                                    f"Code read '{ln.strip()[:80]}': {v:g} {unit} "
+                                    f"{'meets' if ok else 'does not meet'} {req.operator} {req.value:g} {req.unit} "
+                                    f"(first column = rated load).",
+                                    ["dual-unit row read by code"], spec_pages, sub_pages)
+    return None
+
+
+# ---------------------------------------------------------------------------
+# entry point
+# ---------------------------------------------------------------------------
+
+def apply_doc_rules(req: Requirement, finding: Finding, facts_r: list[ProductFact], sub_facts: list[ProductFact],
+                    sub_pages: list[Page], spec_pages: list[Page], model: Optional[str], doc_id: str) -> Finding:
+    if is_alternate_only(req, spec_pages):
+        if finding.verdict in ("deviates", "complies"):
+            finding.explanation = (f"This requirement applies to the ALTERNATE bid only; the submittal is checked "
+                                   f"against the base bid. Proposed: {finding.verdict}. {finding.explanation}")
+            finding.verdict, finding.gate.passed = "needs_review", False
+            finding.gate.reasons.append("alternate-bid requirement (checked by code)")
+        return finding
+    for rule in (lambda: _rule_rating_table(req, model, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_either_or(req, finding, sub_facts, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_warranty(req, finding, sub_facts, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_exclusive_excitation(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_bom_listing(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_dual_unit(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_standard_vs_option(req, finding, facts_r, sub_facts, sub_pages, spec_pages)):
+        out = rule()
+        if out is not None:
+            return out
+    return finding

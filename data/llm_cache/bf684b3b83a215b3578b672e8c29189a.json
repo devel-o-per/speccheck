@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no starting battery arrangement; only motor starting capability and an optional UL 2200 note are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no starting battery type; only motor starting capability and an optional UL 2200 note are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no starting battery voltage; only motor starting capability and an optional UL 2200 note are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no starting battery rack; only motor starting capability and an optional UL 2200 note are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no starting battery cables; only motor starting capability and an optional UL 2200 note are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no starting battery charger connection lugs; only motor starting capability and an optional UL 2200 note are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no starting battery cranking capacity or cranking cycle test; only engine, coolant, fuel and motor starting figures are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R108",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator output currents are not battery charger outputs, so the charger current limit cannot be confirmed from the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R110",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives no battery charger line voltage variation; only the engine model is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R114",
+      "fact_ids": [
+        0,
+        32,
+        36,
+        37,
+        38,
+        39
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data lists the engine model and alternator ratings, which indicates a charging alternator is part of the set, but no engine battery charging alternator is named explicitly.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R115",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives exhaust temperature, flow, backpressure and heat rejection but does not state the silencer type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state the silencer material; only exhaust operating figures are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state the exhaust system material; only exhaust operating figures are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state a flexible exhaust pipe material; only exhaust operating figures are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R119",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not describe the tail pipe or rain cap; only exhaust operating figures are listed.",
+      "judgement": "missing"
+    }
+  ]
+}

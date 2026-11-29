@@ -1,0 +1,159 @@
+{
+  "matches": [
+    {
+      "req_id": "R157",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Steel Weather Protective Enclosure, with Exhaust System",
+      "product_unit": null,
+      "reason": "Steel weather protective enclosure is standard, and the enclosure is listed as standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R158",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Local disconnecting means is not addressed; the only local item is a genset-mounted emergency stop switch input, not a panelboard disconnect.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R159",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts describe recessed lockable doors and retainers but not aluminum stairs or platform with handrail.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R160",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives interior illumination levels in foot-candles.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give ambient operating ranges but nothing about linear LED interior lighting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states DC emergency lighting powered by starting batteries; only the control power source is the starting batteries, which is not the lighting.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives receptacle current rating of 20 A; the listed values are breakers, chargers and other unrelated ratings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel polishing filter stage count is not stated; only a single spin-on fuel filter is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel polishing filter elements are not described; only a single spin-on combination fuel filter is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes a fuel polishing transfer valve or hose connection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A PowerCommand 2.3 controller is listed, but no fuel polishing controller is described as integral, UL Listed, or with PLC/touch screen.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R170",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives a fuel polishing time.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts cover AmpSentry shutdowns and ratings, but not emergency lighting activation on accessory power loss.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R174",
+      "fact_ids": [
+        6,
+        64
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Steel Weather Protective Enclosure, with Exhaust System",
+      "product_unit": null,
+      "reason": "Enclosure is steel weather protective, not NEMA 3R; the NEMA 3R controller enclosure type is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R175",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a coolant heater and a standard radiator are listed; no thermostatically controlled strip heater for the fuel polishing controller is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

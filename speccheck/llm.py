@@ -35,7 +35,19 @@ NVIDIA_BASE_URL = os.getenv("NVIDIA_BASE_URL", "https://integrate.api.nvidia.com
 MODEL = os.getenv("LLM_MODEL", "gemini-3.8-flash")
 # Used automatically if the main model stays busy (503) or out of quota (429) after retries
 FALLBACK_MODEL = os.getenv("LLM_FALLBACK_MODEL", "gemini-3.5-flash")
+def _is_network_error(e: Exception) -> bool:
+    """A dropped connection or timeout (not an HTTP answer): safe to retry, the request may simply not have arrived."""
+    if isinstance(e, _HTTPError):   # the server answered: handled by its HTTP code instead
+        return False
+    if isinstance(e, (urllib.error.URLError, ConnectionError, TimeoutError)):
+        return True
+    t = str(e)
+    return any(x in t for x in ("10054", "10060", "Connection reset", "forcibly closed", "timed out",
+                                "RemoteDisconnected", "IncompleteRead"))
+
+
 RETRY_WAITS = [3, 8, 20]        # seconds between retries when the model is busy (503)
+NETWORK_WAITS = [5, 15, 30, 60, 90]   # dropped connection (e.g. WinError 10054): wait longer, it is usually the line
 QUOTA_WAITS = [20, 40, 65]
 # Free tier allows only a few requests per minute: space calls out so we never hit the per-minute limit.
 MAX_RPM = int(os.getenv("LLM_MAX_RPM", "0"))  # 0 = no limit (paid tier); e.g. 5 or 15 on the Free tier      # longer waits for quota errors (429): per-minute limits reset after ~60 s
@@ -155,10 +167,12 @@ class LLM:
     def _call_gemini(self, prompt: str, schema: Type[BaseModel]):
         """Call Gemini. Busy (503): short waits. Over quota (429): longer waits (per-minute limits).
         Then try the fallback model. Records which model actually answered."""
-        models = [MODEL] + ([FALLBACK_MODEL] if FALLBACK_MODEL and FALLBACK_MODEL != MODEL else [])
+        # a fallback model only makes sense on the same provider (a Gemini name sent to Claude can only fail)
+        same_provider = FALLBACK_MODEL and (("claude" in FALLBACK_MODEL) == (PROVIDER == "anthropic"))
+        models = [MODEL] + ([FALLBACK_MODEL] if same_provider and FALLBACK_MODEL != MODEL else [])
         last = None
         for model in models:
-            busy_left, quota_left = list(RETRY_WAITS), list(QUOTA_WAITS)
+            busy_left, quota_left, net_left = list(RETRY_WAITS), list(QUOTA_WAITS), list(NETWORK_WAITS)
             while True:
                 try:
                     out = self._call_gemini_once(prompt, schema, model)
@@ -173,6 +187,8 @@ class LLM:
                         waits, kind = quota_left, "over quota"
                     elif code in (500, 503, 504) or "UNAVAILABLE" in text:
                         waits, kind = busy_left, "busy"
+                    elif _is_network_error(e):
+                        waits, kind = net_left, "network error"   # e.g. WinError 10054 connection reset
                     else:
                         raise  # real error (bad key, bad request): stop immediately
                     last = e

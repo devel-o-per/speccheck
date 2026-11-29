@@ -1,0 +1,269 @@
+{
+  "matches": [
+    {
+      "req_id": "R151",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact describes drain line valves located near the fluid source.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No walk-around access clearance is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No interior height from sub-base floor to ceiling is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R154",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No door height is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R155",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions panic hardware on the doors.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R156",
+      "fact_ids": [
+        351,
+        352,
+        353
+      ],
+      "product_value": 89.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "dB(A)",
+      "reason": "Enclosure package sound level at 7 m for the weather protective enclosure QuietSite level 1 attenuated is 89 dB(A), which exceeds the 85 dB(A) limit; level 2 (87 dB(A)) also exceeds it, while level 3 (73 dB(A)) meets it, so the product does not clearly comply.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R157",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a panelboard is furnished with the enclosure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R158",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a panelboard local disconnecting means.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R159",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No aluminum stairs, platform, or handrail is mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R160",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No interior illumination level at floor level is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R161",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No interior lighting type is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No emergency lighting is mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R163",
+      "fact_ids": [
+        386,
+        387
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "GFCI protected 120 VAC receptacles (optional)",
+      "product_unit": null,
+      "reason": "No convenience receptacles at personnel doors are stated; only optional internal and external 120 VAC receptacles are listed as options.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R164",
+      "fact_ids": [
+        386,
+        387
+      ],
+      "product_value": 120.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "VAC",
+      "reason": "Optional GFCI receptacles are listed at 120 VAC, not 125 V, and only as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No receptacle current rating is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel polishing system is mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel polishing filter elements are mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel polishing transfer valve or hose connection is mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel polishing controller is mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R170",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel polishing tank polishing time is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No emergency lighting activation on accessory power loss is mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R172",
+      "fact_ids": [
+        359
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Fixed louvers",
+      "product_unit": null,
+      "reason": "Fixed louvers are listed, but no fact states they eliminate water intrusion at full load airflow.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R173",
+      "fact_ids": [
+        370,
+        107
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dual vibration isolation system",
+      "product_unit": null,
+      "reason": "Only a dual vibration isolation system (250-500 kW) is listed; seismically-rated spring type isolators are not confirmed, and spring isolators appear only as an optional item.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R174",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel polishing controller enclosure type is stated in the product data; only a NEMA-1 enclosure for a battery charger is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R175",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel polishing controller strip heater is mentioned in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

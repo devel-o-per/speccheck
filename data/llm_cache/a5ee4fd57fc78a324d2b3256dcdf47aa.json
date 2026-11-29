@@ -1,0 +1,163 @@
+{
+  "matches": [
+    {
+      "req_id": "R113",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts list a battery, alternator and control features but no low battery alarm contact is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R115",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The engine emissions fact cites Tier 2 emission levels only; no exhaust silencer type (critical) is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the exterior exhaust silencer material; the emissions fact does not address materials.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the exhaust system material; the emissions fact only cites Tier 2 emission levels.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a flexible exhaust pipe material; the alternator bearing fact is unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R119",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the exhaust tail pipe design or rain cap.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states exhaust moisture or condensation protection for the silencer; control and protection facts are unrelated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an exhaust insulation blanket; the Class H insulation system is for the generator insulation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [
+        23
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Insulation system Class H",
+      "product_unit": null,
+      "reason": "Product insulation is Class H, but no continuous temperature capability of 1200 \u00b0F is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states Class H insulation and set weights but no insulation blanket weight in psf.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R124",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states exhaust insulation compliance to MIL-1-16411D Type II.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dual wall sub-base fuel tanks are also available.",
+      "product_unit": null,
+      "reason": "No fact states a U.L.-142 listed base mounted fuel tank; only dual wall sub-base tanks are offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R126",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states base tank run time at full load; sub-base tank sizes are only listed as an option.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dual wall sub-base fuel tanks are also available.",
+      "product_unit": null,
+      "reason": "Dual wall sub-base fuel tanks are offered only as an option; steel construction with rupture basin and leak detection is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [
+        49,
+        66
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Remote emergency stop; Remote annunciator with (3) configurable inputs and (4) configurable outputs",
+      "product_unit": null,
+      "reason": "Remote emergency stop is listed, but no remote fuel leak contact is stated; a remote annunciator is only an option.",
+      "judgement": "unclear"
+    }
+  ]
+}

@@ -187,11 +187,51 @@ def _run_chunks(llm: LLM, instructions: str, doc_id: str, chunks: list[list[Page
 
 SPEC_CHUNK_CHARS = 6000  # smaller parts -> the AI misses fewer short "shall be provided" lines
 
+# Long tenders hold several CSI sections ("SECTION 26 32 13 / ENGINE GENERATORS", "SECTION 26 23 00 / LOW VOLTAGE
+# SWITCHGEAR" ...). S1 reads only the section(s) for the submitted equipment.
+_SECTION_HEAD = re.compile(r"^\s*SECTION\s+(\d{2}\s\d{2}\s\d{2}(?:\.\d+)?)\s*\n\s*([A-Z][A-Z ,&/\-–]{3,80})", re.M)
+_EQUIPMENT_WORDS = {"generator": r"generators?|gen-?sets?",
+                    "transformer": r"transformers?",
+                    "switchgear": r"switchgear|switchboards?|panelboards?"}
 
-def extract_spec(path: str | Path, llm: LLM | None = None) -> SpecExtraction:
-    """Read a whole spec PDF and return one de-duplicated, numbered list of requirements."""
+
+def equipment_of(pages: list[Page]) -> Optional[str]:
+    """The equipment a data sheet is about: the kind named clearly more often than any other."""
+    text = " ".join(p.text for p in pages).lower()
+    n = {k: len(re.findall(rf"\b(?:{w})\b", text)) for k, w in _EQUIPMENT_WORDS.items()}
+    best = max(n, key=n.get)
+    others = max(v for k, v in n.items() if k != best)
+    return best if n[best] >= 3 and n[best] >= 2 * others else None
+
+
+def scope_pages(pages: list[Page], equipment: Optional[str]) -> tuple[list[Page], Optional[str]]:
+    """Only the CSI section(s) whose title names the equipment, when the spec holds several sections.
+    Specs without section headings, with one section, or with no matching title are read in full."""
+    if not equipment:
+        return pages, None
+    heads = [(i, m.group(1), m.group(2).strip()) for i, pg in enumerate(pages) for m in _SECTION_HEAD.finditer(pg.text)]
+    if len(heads) < 2:
+        return pages, None
+    word = re.compile(rf"\b(?:{_EQUIPMENT_WORDS[equipment]})\b", re.I)
+    keep, names = set(), []
+    for k, (i, num, title) in enumerate(heads):
+        if word.search(title):
+            end = heads[k + 1][0] if k + 1 < len(heads) else len(pages)
+            keep.update(range(i, max(end, i + 1)))
+            names.append(f"{num} {title}")
+    if not keep:
+        return pages, None
+    return [pg for i, pg in enumerate(pages) if i in keep], "; ".join(names)
+
+
+def extract_spec(path: str | Path, llm: LLM | None = None, equipment: Optional[str] = None) -> SpecExtraction:
+    """Read a spec PDF and return one de-duplicated, numbered list of requirements.
+    equipment ('generator', 'transformer', 'switchgear'): on long tenders with several CSI sections,
+    read only the section(s) for that equipment."""
     llm = llm or LLM()
-    pages = _load(path)
+    pages, scoped = scope_pages(_load(path), equipment)
+    if scoped:
+        print(f"  [S1] {Path(path).name}: reading only section {scoped} ({len(pages)} pages)")
     doc_id = Path(path).name
     parts = _run_chunks(llm, SPEC_INSTRUCTIONS, doc_id, chunk_pages(pages, max_chars=SPEC_CHUNK_CHARS), SpecExtraction)
 
@@ -604,7 +644,8 @@ def _effective_rule(req: Requirement, prod_unit):
 
 _SAME_KIND = [{"regulation", "variation", "accuracy", "tolerance", "deviation", "band"},
               {"rating", "power", "output", "capacity", "kw", "kva"},
-              {"voltage", "volts"}, {"frequency", "hz"}, {"temperature", "rise"}]
+              {"voltage", "volts"}, {"frequency", "hz"}, {"temperature", "rise"},
+              {"overshoot", "rise", "surge"}, {"dip", "drop", "sag"}]   # "voltage overshoot" = "voltage rise" on test sheets
 _GENERIC = {"rated", "maximum", "minimum", "max", "min", "standard", "nominal", "value", "level", "total", "at",
             "full", "load", "steady", "state", "random", "percent", "type"} | _FILLER
 
@@ -1047,10 +1088,16 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                 reasons.append(f"{len(vals) - len(inside)} listed rating(s) outside the offered range")
         elif "volt" in req.parameter.lower() and req.value_text and len(numbers_in(req.value_text)) >= 2:
             need = frozenset(numbers_in(req.value_text))
+            # "480VAC or 600VAC" = alternatives; "208Y/120" = one system (a pair)
+            alts = (voltage_options(req.value_text) if req.operator == "one_of" or "|" in req.value_text
+                    else [need])
             offered = [o for f in facts for o in voltage_options(f"{f.value_text or ''} {f.value or ''}")]
             if offered:
-                verdict, conf = ("complies" if need in offered else "deviates"), 0.9
-                reasons.append("voltage options checked by code")
+                hit = next((ro for ro in alts for o in offered if ro == o or (len(ro) == 1 and ro <= o)), None)
+                verdict, conf = ("complies" if hit is not None else "deviates"), 0.9
+                reasons.append("voltage options checked by code" + (
+                    f"; {'/'.join(f'{x:g}' for x in sorted(hit))} V is an offered configuration (confirm on the order)"
+                    if hit is not None and len(alts) > 1 else ""))
             if verdict != "complies":
                 cap = _voltage_capability(facts)
                 if cap is not None and _maximum_only_mv(cap[0], cap[1], "V"):
@@ -1058,7 +1105,7 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                     reasons.append(f"catalog maximum only ({cap[1]:g} V) on medium voltage: a person confirms")
                     cap = None
                 if cap is not None:
-                    inside = max(need) <= cap[1] * 1.0001 and min(need) >= cap[0] * 0.9999
+                    inside = any(max(ro) <= cap[1] * 1.0001 and min(ro) >= cap[0] * 0.9999 for ro in alts)
                     verdict, conf = ("complies", 0.85) if inside else ("deviates", 0.85)
                     reasons.append(f"voltage capability {cap[0]:g}-{cap[1]:g} V checked by code"
                                    + ("; confirm the rating on the order" if inside else ""))
@@ -1116,6 +1163,15 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             expl = (expl + " " if expl else "") + "Only offered as an option: confirm it is included in the order."
             reasons.append("met only by an optional feature")
 
+    if verdict == "complies" and m is not None and m.judgement in ("unclear", "missing") and facts:
+        ev0 = _evidence_fact(m, facts)
+        if ev0 is not None and not (_quantity_words(req.parameter) & _quantity_words(ev0.parameter)):
+            verdict, conf = "needs_review", 0.5
+            reasons.append(f"code's number came from '{ev0.parameter}', which is not the same quantity as "
+                           f"'{req.parameter}': a person confirms")
+            expl = (f"The only number found is '{ev0.parameter}' ({ev0.citation.quote[:60]}), a different quantity. "
+                    f"{m.reason}")
+
     # When code overrules the AI, the explanation must say what code checked (not the AI's contrary sentence).
     _AI_SAYS = {"complies": "complies", "deviates": "deviates", "missing": "missing", "unclear": "needs_review"}
     if m is not None and m.reason and expl == m.reason and verdict in ("complies", "deviates") and \
@@ -1149,6 +1205,37 @@ def _val(r: Requirement) -> str:
     return (r.value_text or "") if r.value is None else f"{r.value:g} {r.unit or ''}".strip()
 
 
+# Dimensionless indices: the sheet may write "TIF < 50%" for "TIF shall be less than 50"; it is the same number.
+_INDEX = re.compile(r"\bTIF\b|telephone influence|\bTHF\b|telephone harmonic|\bTHD\b|harmonic (?:distortion|factor)|"
+                    r"\bpower factor\b", re.I)
+
+
+_QTY_SKIP = {"temper", "rated", "rating", "maximu", "minimu", "allowa", "value", "level", "nomina", "capaci",
+             "capabi", "for", "the", "and", "with", "per", "unit", "system", "standa"}
+
+
+def _quantity_words(text: str) -> set[str]:
+    """Distinctive word stems that say WHICH quantity ('radiator', 'ambient' vs 'combustion', 'inlet')."""
+    words = [w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w
+             for w in re.findall(r"[a-z]+", (text or "").lower())]          # 'taps' = 'tap'
+    return {w[:6] for w in words if len(w) >= 3} - _QTY_SKIP
+
+
+def _same_index_units(r: Requirement, m, facts: list[ProductFact]):
+    """Drop a stray '%' on one side of a dimensionless index so code can compare the numbers."""
+    def clean(u):   # an index name used as its own unit ('TIF') is no unit
+        u = (u or "").strip()
+        return "" if u.upper() in ("TIF", "THF", "THD", "PF", "INDEX") else u
+    units = {clean(x) for x in [r.unit, getattr(m, "product_unit", None)] + [f.unit for f in facts]}
+    if not units <= {"", "%"}:
+        return r, m, facts
+    r = r.model_copy(update={"unit": "%"})
+    if m is not None:
+        m = m.model_copy(update={"product_unit": "%" if m.product_value is not None else m.product_unit})
+    facts = [f.model_copy(update={"unit": "%"}) if f.value is not None else f for f in facts]
+    return r, m, facts
+
+
 def _spec_contradictions(reqs: list[Requirement]) -> dict[str, Requirement]:
     """Two '==' requirements with the same parameter but different values (e.g. '1 x' vs '2 x 2250 kVA
     DG sets'): the spec contradicts itself, so neither can be checked without a person."""
@@ -1167,9 +1254,9 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
                     llm: LLM | None = None) -> ComplianceReport:
     """S1 end to end: extract both documents, match, decide, gate."""
     llm = llm or LLM()
-    spec = extract_spec(spec_path, llm)
-    sub = extract_submittal(submittal_path, llm, model)
     spec_pages, sub_pages = read_pdf(spec_path), read_pdf(submittal_path)
+    spec = extract_spec(spec_path, llm, equipment_of(sub_pages))
+    sub = extract_submittal(submittal_path, llm, model)
     matches = _second_look(llm, spec, sub, _match(llm, spec, sub))
 
     extra = _find_model_list(spec_path, spec_pages, llm, spec.requirements)
@@ -1179,21 +1266,43 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
     maker_fact = _model_fact(_maker_word(sub.manufacturer), sub_pages)
     if maker_fact:
         maker_fact.parameter, maker_fact.value_text = "manufacturer", sub.manufacturer
-    contradictions = _spec_contradictions(spec.requirements)
+    from speccheck.s1_docrules import apply_doc_rules, is_alternate_only
+    alternate = {r.req_id for r in spec.requirements if is_alternate_only(r, spec_pages)}
+    contradictions = _spec_contradictions([r for r in spec.requirements if r.req_id not in alternate])
+    basis_only = {r.req_id for r in spec.requirements
+                  if r.value is None and re.fullmatch(r"\s*(standby|prime|continuous)(\s+(power|rating))?\s*",
+                                                      r.value_text or "", re.I)
+                  and any(o.req_id != r.req_id and o.citation.quote == r.citation.quote and o.value is not None
+                          and (to_base(1, o.unit) or ("",))[0] in ("power_kw", "apparent_kva")
+                          for o in spec.requirements)}
     findings = []
     for r in spec.requirements:
+        if r.req_id in basis_only:   # 'standby' basis is checked inside the kW rating requirement of the same sentence
+            continue
         if _is_model_list(r):
             findings.append(_decide_model_list(r, model_fact, spec_pages, sub_pages, maker_fact))
             continue
         m = matches.get(r.req_id)
         ids = [i for i in (m.fact_ids if m else []) if 0 <= i < len(sub.facts)]
         facts_r = [sub.facts[i] for i in ids]
+        set_aside = 0
+        if len(facts_r) > 1:   # one unverifiable extra quote should not block a row that a verified quote supports
+            ok = [x for x in facts_r if verify_citation(x.citation, sub_pages).verified]
+            if ok and len(ok) < len(facts_r):
+                set_aside, facts_r = len(facts_r) - len(ok), ok
+                m = m.model_copy(update={"fact_ids": [i for i in ids if sub.facts[i] in ok]})
         rdim = to_base(1, r.unit) if r.unit else None
         if rdim and r.value_max is None and _capability_fact(facts_r, rdim[0]) is None:
             cap_all = _capability_fact(sub.facts, rdim[0])
             if cap_all is not None and _same_quantity(r.parameter, cap_all.parameter):
                 facts_r = facts_r + [cap_all]   # an offered range applies to every requirement of that kind
+        if _INDEX.search(f"{r.parameter} {r.citation.quote}"):
+            r, m, facts_r = _same_index_units(r, m, facts_r)
         f = _decide(r, m, facts_r, spec_pages, sub_pages)
+        f = apply_doc_rules(r, f, facts_r, sub.facts, sub_pages, spec_pages, model or sub.model_number,
+                            Path(submittal_path).name)
+        if set_aside:
+            f.gate.reasons.append(f"{set_aside} linked quote(s) not found on the page were set aside")
         if f.verdict == "deviates" and "numeric check by code" not in f.gate.reasons and \
                 (opt := _optional_evidence(r, sub.facts)) is not None:
             f.verdict = "needs_review"

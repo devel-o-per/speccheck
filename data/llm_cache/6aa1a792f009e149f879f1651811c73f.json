@@ -1,0 +1,254 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "DFEK",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "battery operation",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand will operate either on 12 VDC or 24 VDC batteries",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "12 VDC/24 VDC battery operations - PowerCommand will operate either on 12 VDC or 24 VDC batteries.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine control interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "SAE-J1939 CAN interface to full authority ECMs (where applicable). Provides data swapping between genset and engine controller for control, metering and diagnostics.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "SAE-J1939 CAN interface to full authority ECMs (where applicable).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "temperature dependent governing dynamics",
+      "value": null,
+      "value_max": null,
+      "value_text": "Modifies the engine governing control parameters as a function of engine temperature; more responsive when warm and more stable at lower temperatures (with electronic governing)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "Temperature dependent governing dynamics (with electronic governing) - modifies the engine governing control parameters as a function of engine temperature.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "isochronous governing",
+      "value": 0.25,
+      "value_max": null,
+      "value_text": "Controls engine speed within +/-0.25% for any steady state load from no load to full load (where applicable); frequency drift will not exceed +/-0.5% for a 33 \u00b0C (60 \u00b0F) change in ambient temperature over an 8 hour period",
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "Capable of controlling engine speed within +/-0.25% for any steady state load from no load to full load.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "droop electronic speed governing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Adjustable droop from 0 to 10% from no load to full load",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "Control can be adjusted to droop from 0 to 10% from no load to full load.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "remote start mode",
+      "value": null,
+      "value_max": null,
+      "value_text": "Accepts a ground signal from remote devices to automatically start the generator set and immediately accelerate to rated speed and voltage; wakes control from sleep mode; time delay start and stop can be incorporated",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "It accepts a ground signal from remote devices to automatically start the generator set",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "remote and local emergency stop",
+      "value": null,
+      "value_max": null,
+      "value_text": "Accepts a ground signal from a local (genset mounted) or remote (facility mounted) emergency stop switch to immediately shut down the generator set; genset cannot run or crank with switch engaged; activation wakes control from sleep mode",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "The control accepts a ground signal from a local (genset mounted) or remote (facility mounted) emergency stop switch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "sleep mode",
+      "value": null,
+      "value_max": null,
+      "value_text": "Configurable low current draw state to minimize starting battery current draw when genset is not operating; can also be configured to go into low current state in auto for prime applications or applications without a battery charger",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "The control includes a configurable low current draw state to minimize starting battery current draw",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine starting",
+      "value": null,
+      "value_max": null,
+      "value_text": "Automatic engine starting; primary and backup start disconnects by magnetic pickup or main alternator output frequency; configurable glow plug control where applicable",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "Primary and backup start disconnects are achieved by one of two methods: magnetic pickup or main alternator output frequency.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cycle cranking",
+      "value": 1.0,
+      "value_max": 7.0,
+      "value_text": "Configurable for 1 to 7 starting cycles and duration of crank and rest periods; includes starter protection algorithms",
+      "unit": "cycles",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "Cycle cranking - Is configurable for the number of starting cycles (1 to 7) and duration of crank and rest periods.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "time delay start and stop (cooldown)",
+      "value": 0.0,
+      "value_max": 600.0,
+      "value_text": "Configurable time delay of 0-300 seconds before starting after remote start signal and 0-600 seconds before shut down after stop signal; default 0 seconds for both",
+      "unit": "seconds",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "Configurable for time delay of 0-300 seconds prior to starting after receiving a remote start signal",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator voltage regulation system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Integrated three phase line-to-line sensing; compatible with shunt or PMG excitation; three phase full wave rectified with FET output for motor starting capability",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "The control includes an integrated three phase Line-to-Line sensing voltage regulation system that is compatible with shunt or PMG excitation systems.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital output voltage regulation",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": "Regulates output voltage within +/-1.0% for any load between no load and full load; drift not exceeding +/-1.5% for a 40 \u00baC (104 \u00baF) change in temperature over eight hours; maximum 5% overshoot on engine starting or sudden load acceptance; AVR can be disabled to use an external regulator",
+      "unit": "%",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "Capable of regulating output voltage to within +/-1.0% for any loads between no load and full load.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "droop voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Adjustable droop from 0-10% from no load to full load",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "Control can be adjusted to droop from 0-10% from no load to full load.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "torque-matched V/Hz overload control",
+      "value": null,
+      "value_max": null,
+      "value_text": "Voltage roll-off set point and rate of decay (slope of V/Hz curve) adjustable in the control",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "The voltage roll-off set point and rate of decay (i.e. the slope of the V/Hz curve) is adjustable in the control.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fault current regulation",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": "Regulates output current on any phase to a maximum of three times rated current under fault conditions for single phase and three phase faults; with PMG provides three times rated current on all phases for motor starting and short circuit coordination",
+      "unit": "x rated current",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "PowerCommand will regulate the output current on any phase to a maximum of three times rated current under fault conditions",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battle short mode",
+      "value": null,
+      "value_max": null,
+      "value_text": "When enabled and switch active, some shutdown faults are bypassed (annunciated, followed by fail to shutdown fault); emergency stop and critical shutdowns are not bypassed",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "When enabled and the battle short switch is active, the control will allow some shutdown faults to be bypassed.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fault indication",
+      "value": null,
+      "value_max": null,
+      "value_text": "Protective function operation illuminates the appropriate status LED on the HMI and displays fault code and description on the LCD; nature of fault and time of occurrence are logged",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "the control will indicate a fault by illuminating the appropriate status LED on the HMI, as well as display the fault code and fault description on the LCD.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "service adjustments",
+      "value": null,
+      "value_max": null,
+      "value_text": "Engine speed governor adjustments; voltage regulation adjustments; cycle cranking; configurable fault set up; configurable output set up; meter calibration; display language and units of measurement",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 17,
+        "quote": "Engine speed governor adjustments",
+        "verified": false
+      }
+    }
+  ]
+}

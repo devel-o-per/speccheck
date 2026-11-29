@@ -1,0 +1,1281 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "DFEK",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "operator interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand HMI320 operator interface panel with LED backlit LCD display",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "This control system includes an intuitive operator interface panel",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "genset status LED lamps",
+      "value": null,
+      "value_max": null,
+      "value_text": "five genset status LED lamps with internationally accepted symbols and English text",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "The interface includes five genset status LED lamps",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "LED indicating lamps",
+      "value": null,
+      "value_max": null,
+      "value_text": "Genset running; Remote start; Not in auto; Shutdown; Warning; Auto; Manual and stop",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "LED indicating lamps: Genset running Remote start Not in auto Shutdown Warning Auto Manual and stop",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "LCD display",
+      "value": null,
+      "value_max": null,
+      "value_text": "320 x 240 pixels graphic LED backlight LCD",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "320 x 240 pixels graphic LED backlight LCD.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "LCD defined operation switches",
+      "value": null,
+      "value_max": null,
+      "value_text": "Four tactile feel membrane switches for LCD defined operation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "Four tactile feel membrane switches for LCD defined operation.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "screen navigation switches",
+      "value": null,
+      "value_max": null,
+      "value_text": "Seven tactile feel membrane switches dedicated screen navigation buttons for up, down, left, right, ok, home and cancel",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "Seven tactile feel membrane switches dedicated screen navigation buttons",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control switches",
+      "value": null,
+      "value_max": null,
+      "value_text": "Six tactile feel membrane switches dedicated to control for auto, stop, manual, manual start, fault reset and lamp test/panel lamps",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "Six tactile feel membrane switches dedicated to control for auto, stop, manual, manual start, fault reset and lamp test/panel lamps.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "circuit breaker control switches",
+      "value": null,
+      "value_max": null,
+      "value_text": "Two tactile feel membrane switches dedicated to control of circuit breaker (where applicable)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "Two tactile feel membrane switches dedicated to control of circuit breaker (where applicable).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "PC tool interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "RS-485 communication port allows the HMI to communicate with a personal computer running InPower",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "This RS-485 communication port allows the HMI to communicate with a personal computer running InPower.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "main control board communication",
+      "value": null,
+      "value_max": null,
+      "value_text": "RS-485 communication port allows the HMI to communicate with the main control board",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "This RS-485 communication port allows the HMI to communicate with the main control board.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "LCD languages supported",
+      "value": null,
+      "value_max": null,
+      "value_text": "English, Spanish, French, German, Italian, Greek, Dutch, Portuguese, Finnish, Norwegian, Danish, Russian and Chinese Characters",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "LCD languages supported: English, Spanish, French, German, Italian, Greek, Dutch, Portuguese, Finnish, Norwegian, Danish, Russian and Chinese Characters.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control operating ambient temperature",
+      "value": null,
+      "value_max": null,
+      "value_text": "-40 \u00baC to +70\u00ba C (-40 \u00baF to 158 \u00baF)",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "designed for proper operation without recalibration in ambient temperatures from -40 \u00baC to +70\u00ba C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control storage temperature",
+      "value": null,
+      "value_max": null,
+      "value_text": "-55 \u00baC to +80 \u00baC (-67 \u00baF to 176 \u00baF)",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "for storage from -55 \u00baC to +80 \u00baC (-67",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control humidity tolerance",
+      "value": null,
+      "value_max": null,
+      "value_text": "up to 95%, non-condensing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "Control will operate with humidity up to 95%, non-condensing.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "HMI operating ambient temperature",
+      "value": null,
+      "value_max": null,
+      "value_text": "-20 \u00baC to +70 \u00baC (-4 \u00baF to 158 \u00baF)",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "The HMI is designed for proper operation in ambient temperatures from -20 \u00baC to +70 \u00baC",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "HMI storage temperature",
+      "value": null,
+      "value_max": null,
+      "value_text": "-30 \u00baC to +80 \u00baC (-22 \u00baF to 176 \u00baF)",
+      "unit": "\u00b0C",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "for storage from -30 \u00baC to +80 \u00baC (-22 \u00baF to 176 \u00baF).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control board encapsulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "fully encapsulated to provide superior resistance to dust and moisture",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "The control board is fully encapsulated to provide superior resistance to dust and moisture.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "display panel",
+      "value": null,
+      "value_max": null,
+      "value_text": "single membrane surface, impervious to effects of dust, moisture, oil and exhaust fumes",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "Display panel has a single membrane surface, which is impervious to effects of dust, moisture, oil and exhaust fumes.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "transient voltage surge suppression",
+      "value": null,
+      "value_max": null,
+      "value_text": "included to provide compliance to referenced standards",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "The control includes transient voltage surge suppression to provide compliance to referenced standards.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "software",
+      "value": null,
+      "value_max": null,
+      "value_text": "InPower (beyond 6.5 version) PC-based service tool for PowerCommand generator sets and transfer switches",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 20,
+        "quote": "InPower (beyond 6.5 version) is a PC-based software service tool",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "NFPA standard compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "NFPA 110 for level 1 and 2 systems",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "NFPA 110 for level 1 and 2 systems.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ISO 8528-4 compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528-4:2005 compliance, controls and switchgear (second edition)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "ISO 8528-4:2005 compliance, controls and switchgear",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "CE marking",
+      "value": null,
+      "value_max": null,
+      "value_text": "control system is suitable for use on generator sets to be CE-marked",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "CE marking: The control system is suitable for use on generator sets to be CE-marked.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "EMC emissions standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "EN50081-1,2 residential/light industrial emissions or industrial emissions",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "EN50081-1,2 residential/light industrial emissions or industrial emissions.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "EMC susceptibility standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "EN50082-1,2 residential/light industrial or industrial susceptibility",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "EN50082-1,2 residential/light industrial or industrial susceptibility.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "surge voltage test",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 7637-2, level 2; DC supply surge voltage test",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "ISO 7637-2, level 2; DC supply surge voltage test.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "salt fog test",
+      "value": null,
+      "value_max": null,
+      "value_text": "Mil Std 202C, Method 101 and ASTM B117: Salt fog test",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "Mil Std 202C, Method 101 and ASTM B117: Salt fog test.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "UL listing recognition",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 6200 recognized and suitable for use on UL 2200 Listed generator sets",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "UL 6200 recognized and suitable for use on UL 2200 Listed generator sets.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "CSA compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "CSA C282-M1999 compliance",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "CSA C282-M1999 compliance",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "CSA industrial controls",
+      "value": null,
+      "value_max": null,
+      "value_text": "CSA 22.2 No. 14 M91 industrial controls",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "CSA 22.2 No. 14 M91 industrial controls.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "manufacturing quality",
+      "value": null,
+      "value_max": null,
+      "value_text": "designed and manufactured in ISO 9001 certified facilities",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "designed and manufactured in ISO 9001 certified",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "express limited one year warranty covering all components and subsystems",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "All components and subsystems are covered by an express limited one year warranty.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional extended factory warranties",
+      "value": null,
+      "value_max": null,
+      "value_text": "Other optional and extended factory warranties and local distributor maintenance agreements are available",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 21,
+        "quote": "Other optional and extended factory warranties and local distributor maintenance agreements are available.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator frame size",
+      "value": null,
+      "value_max": null,
+      "value_text": "HC5D",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "Frame size: HC5D",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator weight wound stator assembly",
+      "value": 650.0,
+      "value_max": null,
+      "value_text": "1433 lb 650 kg",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "Wound stator assembly: 1433 lb 650 kg",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator weight rotor assembly",
+      "value": 536.0,
+      "value_max": null,
+      "value_text": "1190 lb 536 kg",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "Rotor assembly: 1190 lb 536 kg",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator weight complete assembly",
+      "value": 1392.0,
+      "value_max": null,
+      "value_text": "3090 lb 1392 kg",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "Complete assembly: 3090 lb 1392 kg",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "maximum speed",
+      "value": 2250.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "rpm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "Maximum speed: 2250 rpm",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "excitation current full load",
+      "value": 1.72,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "Excitation current: Full load: 1.72 Amps",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "excitation current no load",
+      "value": 0.4,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "No load: 0.40 Amps",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "insulation system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H throughout",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "Insulation system: Class H throughout",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "single phase power availability",
+      "value": null,
+      "value_max": null,
+      "value_text": "Single phase power can be taken up to 40% of 3 phase-ratings",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "Single phase power can be taken up to 40% of 3 phase-ratings",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 60 Hz 110/190 (311/312) kW",
+      "value": 428.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "150 \u00b0C Rise ratings kW 428 470 540 540 412 412 412",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 60 Hz 120/208 kW",
+      "value": 470.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "150 \u00b0C Rise ratings kW 428 470 540 540 412 412 412",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 60 Hz 139/240 kW",
+      "value": 540.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "150 \u00b0C Rise ratings kW 428 470 540 540 412 412 412",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 60 Hz 347/600 kW",
+      "value": 540.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "150 \u00b0C Rise ratings kW 428 470 540 540 412 412 412",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 50 Hz 220/380 kW",
+      "value": 412.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "150 \u00b0C Rise ratings kW 428 470 540 540 412 412 412",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 50 Hz 240/415 kW",
+      "value": 412.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "150 \u00b0C Rise ratings kW 428 470 540 540 412 412 412",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 50 Hz 254/440 kW",
+      "value": 412.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "150 \u00b0C Rise ratings kW 428 470 540 540 412 412 412",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 60 Hz 110/190 (311/312) kVA",
+      "value": 535.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 535 588 675 515 515 515 515",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 60 Hz 120/208 kVA",
+      "value": 588.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 535 588 675 515 515 515 515",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 60 Hz 139/240 kVA",
+      "value": 675.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 535 588 675 515 515 515 515",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 60 Hz 347/600 kVA",
+      "value": 515.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 535 588 675 515 515 515 515",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 50 Hz 220/380 kVA",
+      "value": 515.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 535 588 675 515 515 515 515",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 50 Hz 240/415 kVA",
+      "value": 515.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 535 588 675 515 515 515 515",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "150 \u00b0C rise rating 50 Hz 254/440 kVA",
+      "value": 515.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 535 588 675 515 515 515 515",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 60 Hz 110/190 (311/312) kW",
+      "value": 420.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "125 \u00b0C Rise ratings kW 420 460 515 515 400 400 400",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 60 Hz 120/208 kW",
+      "value": 460.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "125 \u00b0C Rise ratings kW 420 460 515 515 400 400 400",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 60 Hz 139/240 kW",
+      "value": 515.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "125 \u00b0C Rise ratings kW 420 460 515 515 400 400 400",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 60 Hz 347/600 kW",
+      "value": 515.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "125 \u00b0C Rise ratings kW 420 460 515 515 400 400 400",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 50 Hz 220/380 kW",
+      "value": 400.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "125 \u00b0C Rise ratings kW 420 460 515 515 400 400 400",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 50 Hz 240/415 kW",
+      "value": 400.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "125 \u00b0C Rise ratings kW 420 460 515 515 400 400 400",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 50 Hz 254/440 kW",
+      "value": 400.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "125 \u00b0C Rise ratings kW 420 460 515 515 400 400 400",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 60 Hz 110/190 (311/312) kVA",
+      "value": 525.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 525 775 644 644 500 500 500",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 60 Hz 120/208 kVA",
+      "value": 775.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 525 775 644 644 500 500 500",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 60 Hz 139/240 kVA",
+      "value": 644.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 525 775 644 644 500 500 500",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 60 Hz 347/600 kVA",
+      "value": 644.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 525 775 644 644 500 500 500",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 50 Hz 220/380 kVA",
+      "value": 500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 525 775 644 644 500 500 500",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 50 Hz 240/415 kVA",
+      "value": 500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 525 775 644 644 500 500 500",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "125 \u00b0C rise rating 50 Hz 254/440 kVA",
+      "value": 500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 525 775 644 644 500 500 500",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 60 Hz 110/190 (311/312) kW",
+      "value": 376.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "105 \u00b0C Rise ratings kW 376 415 470 470 360 360 360",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 60 Hz 120/208 kW",
+      "value": 415.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "105 \u00b0C Rise ratings kW 376 415 470 470 360 360 360",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 60 Hz 139/240 kW",
+      "value": 470.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "105 \u00b0C Rise ratings kW 376 415 470 470 360 360 360",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 60 Hz 347/600 kW",
+      "value": 470.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "105 \u00b0C Rise ratings kW 376 415 470 470 360 360 360",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 50 Hz 220/380 kW",
+      "value": 360.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "105 \u00b0C Rise ratings kW 376 415 470 470 360 360 360",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 50 Hz 240/415 kW",
+      "value": 360.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "105 \u00b0C Rise ratings kW 376 415 470 470 360 360 360",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 50 Hz 254/440 kW",
+      "value": 360.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "105 \u00b0C Rise ratings kW 376 415 470 470 360 360 360",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 60 Hz 110/190 (311/312) kVA",
+      "value": 470.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 470 519 588 588 450 450 450",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 60 Hz 120/208 kVA",
+      "value": 519.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 470 519 588 588 450 450 450",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 60 Hz 139/240 kVA",
+      "value": 588.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 470 519 588 588 450 450 450",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 60 Hz 347/600 kVA",
+      "value": 588.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 470 519 588 588 450 450 450",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 50 Hz 220/380 kVA",
+      "value": 450.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 470 519 588 588 450 450 450",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 50 Hz 240/415 kVA",
+      "value": 450.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 470 519 588 588 450 450 450",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "105 \u00b0C rise rating 50 Hz 254/440 kVA",
+      "value": 450.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 470 519 588 588 450 450 450",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 60 Hz 110/190 (311/312) kW",
+      "value": 328.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "80 \u00b0C Rise ratings kW 328 360 412 412 312 312 312",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 60 Hz 120/208 kW",
+      "value": 360.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "80 \u00b0C Rise ratings kW 328 360 412 412 312 312 312",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 60 Hz 139/240 kW",
+      "value": 412.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "80 \u00b0C Rise ratings kW 328 360 412 412 312 312 312",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 60 Hz 347/600 kW",
+      "value": 412.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "80 \u00b0C Rise ratings kW 328 360 412 412 312 312 312",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 50 Hz 220/380 kW",
+      "value": 312.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "80 \u00b0C Rise ratings kW 328 360 412 412 312 312 312",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 50 Hz 240/415 kW",
+      "value": 312.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "80 \u00b0C Rise ratings kW 328 360 412 412 312 312 312",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 50 Hz 254/440 kW",
+      "value": 312.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "80 \u00b0C Rise ratings kW 328 360 412 412 312 312 312",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 60 Hz 110/190 (311/312) kVA",
+      "value": 410.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 410 450 515 515 390 390 390",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 60 Hz 120/208 kVA",
+      "value": 450.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 410 450 515 515 390 390 390",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 60 Hz 139/240 kVA",
+      "value": 515.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 410 450 515 515 390 390 390",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 60 Hz 347/600 kVA",
+      "value": 515.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 410 450 515 515 390 390 390",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 50 Hz 220/380 kVA",
+      "value": 390.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 410 450 515 515 390 390 390",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 50 Hz 240/415 kVA",
+      "value": 390.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 410 450 515 515 390 390 390",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "80 \u00b0C rise rating 50 Hz 254/440 kVA",
+      "value": 390.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 22,
+        "quote": "kVA 410 450 515 515 390 390 390",
+        "verified": false
+      }
+    }
+  ]
+}

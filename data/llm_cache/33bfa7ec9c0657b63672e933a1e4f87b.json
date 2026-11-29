@@ -1,0 +1,422 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "engine-generator set manufacturer",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Power Secure|Cummins|Caterpillar",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 76,
+        "quote": "The engine-generator set manufacturers shall be Power Secure, Cummins, or Caterpillar.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "engine type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "diesel, 4 cycle, radiator cooled, turbocharged",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 76,
+        "quote": "The engine shall be diesel, 4 cycle, radiator cooled, and shall be turbocharged",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "engine operating speed",
+      "operator": "==",
+      "value": 1800.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "RPM",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 76,
+        "quote": "having an operating speed of 1800 RPM",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "fuel type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "ASTM D-975 Grade No. 2D S15 ultra-low sulfur diesel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 76,
+        "quote": "Engine shall operate on ASTM D-975 Grade No. 2D S15 ultra-low sulfur diesel fuel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "brake mean effective pressure at rated load",
+      "operator": "<=",
+      "value": 375.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "psi",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 76,
+        "quote": "Brake mean effective pressure (BMEP) shall not exceed 375 psi at rated load.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "engine speed regulation",
+      "operator": "<=",
+      "value": 0.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "at less than 0.5 percent regulation, from no load to full load generator output.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "governor type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "electronic isochronous",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "Engine speeds shall be governed by an electronic isochronous governor",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "rating basis",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "standby",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "The specified standby kW rating shall be for continuous electrical service",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "alternator standard compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA; IEEE",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "The alternator shall conform to NEMA and IEEE standards.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "UL listing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "The alternator shall have a UL 2200 Listing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "alternator construction",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "brushless, salient pole, 2/3 pole pitch, synchronous",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "The alternator shall be brushless, salient pole, 2/3 pole pitch and synchronous.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "combined alternator capacity with largest unit out of service",
+      "operator": ">=",
+      "value": 6500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "SkVA",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "shall deliver a combined 6,500 SkVA (minimum)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "instantaneous voltage dip",
+      "operator": "<=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "at an instantaneous voltage dip of no more than 20% voltage drop.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "insulation class",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class F with temperature rise no more than 105 degrees C|Class H with temperature rise no more than 125 degrees C",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "Insulation shall be Class F with a temperature rise of no more than 105 degrees C or Class H with a temperature rise of no more than 125 degrees C",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "rotor balancing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "dynamically balanced rotor with amortisseur windings",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "The rotor shall be dynamically balanced and include amortisseur windings",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "radio interference suppression",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "both directions, per NEMA and IEEE standards",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "Radio interference suppression (both directions) shall be provided in accordance with NEMA and IEEE Standards.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "excitation system",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "brushless, permanent magnet generator (PMG) excitation support system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "The alternator shall have a brushless, permanent magnet generator (PMG) excitation support system",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "short-circuit current support",
+      "operator": ">=",
+      "value": 300.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "% of rated current",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "to support 300% of rated current for 10 seconds to allow fault clearing.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "waveform deviation from true sine wave",
+      "operator": "<=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "Waveform deviation shall not exceed 5% from true sine wave.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "voltage dip on one-step load from no load to full load",
+      "operator": "<=",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "shall not exceed a voltage dip of 35%, a frequency dip of 20%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "frequency dip on one-step load from no load to full load",
+      "operator": "<=",
+      "value": 20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "a frequency dip of 20%, and shall recover to complete steady state performance within 12 seconds",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "recovery time for voltage and frequency after full load step",
+      "operator": "<=",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "shall recover to complete steady state performance within 12 seconds for both voltage and frequency.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "voltage overshoot on one-step load rejection",
+      "operator": "<=",
+      "value": 7.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "shall not exceed a voltage overshoot of 7%",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "recovery time after full to no load step",
+      "operator": "<=",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "seconds",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "shall recover to steady state performance within 3 seconds.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "transient response performance standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "Transient performance shall be in accordance with ISO 8528.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "telephone influence factor",
+      "operator": "<=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "TIF",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 77,
+        "quote": "The Telephone Influence Factor (TIF) shall be less than 50.",
+        "verified": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses fuel polishing controller settings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R177",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses a general alarm status dry contact output.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses motor overload monitoring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses low flow monitoring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R180",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses system pressure monitoring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R181",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses water level monitoring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R182",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses filter replacement monitoring per filtration stage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R183",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses strainer vacuum monitoring.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R184",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "EPA TIER 2; EPA Certified for Stationary Emergency Application",
+      "product_unit": null,
+      "reason": "Product data shows EPA TIER 2 certification, not Tier IV, so it deviates from the required standard.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses diesel exhaust fluid tank run time.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R186",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "number 2 diesel fuel with 35\u00b0 API",
+      "product_unit": null,
+      "reason": "Product fuel is number 2 diesel with 35\u00b0 API; the sheet does not state ultra-low sulfur diesel Grade No. 2D S15 or ASTM D-975, so this is only partly addressed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R187",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses pipe connections, valves, or plumbing appurtenances.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R188",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses accessory power for emissions controls.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R189",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses closed transition transfer load.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R190",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses closed transition transfers.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R191",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses minimum time on source between transfers.",
+      "judgement": "missing"
+    }
+  ]
+}

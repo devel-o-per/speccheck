@@ -1,0 +1,282 @@
+{
+  "matches": [
+    {
+      "req_id": "R101",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a dedicated engine starting battery bank per set; only battery capacity and voltage are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the starting battery type (sealed lead-acid).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R103",
+      "fact_ids": [
+        43
+      ],
+      "product_value": 24.0,
+      "product_value_max": null,
+      "product_value_text": "24 volt, negative ground",
+      "product_unit": "V",
+      "reason": "Product starting voltage is 24 V, while the requirement is 12 V.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a starting battery rack.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states starting battery cables with lugs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states starting battery charger connection lugs.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R107",
+      "fact_ids": [
+        41
+      ],
+      "product_value": 1400.0,
+      "product_value_max": null,
+      "product_value_text": "1400 Amps minimum at ambient temperature 0 \u00b0C (32 \u00b0F)",
+      "product_unit": "A",
+      "reason": "Battery capacity of 1400 A is stated, but no fact covers the five 10-second cranking cycles requirement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R108",
+      "fact_ids": [
+        27
+      ],
+      "product_value": 10.0,
+      "product_value_max": null,
+      "product_value_text": "10 Amp",
+      "product_unit": "A",
+      "reason": "Battery charger output is 10 A, which meets the minimum of 10 A.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R109",
+      "fact_ids": [
+        424
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": "\u00b10.5% (1/2%) line and load regulation",
+      "product_unit": "%",
+      "reason": "No fact states battery charger voltage regulation; the listed \u00b10.5% is line and load regulation, which meets the \u22642% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R110",
+      "fact_ids": [
+        427
+      ],
+      "product_value": 10.0,
+      "product_value_max": null,
+      "product_value_text": "120, 208, 240 (\u00b110%) VAC",
+      "product_unit": "%",
+      "reason": "No fact states battery charger line voltage variation tolerance; only input voltage \u00b110% is listed, which is not a variation tolerance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [
+        410,
+        426
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "fully automatic constant voltage/constant current charger with 4-stage charging algorithm",
+      "product_unit": null,
+      "reason": "Charger uses a 4-stage constant voltage/constant current algorithm with equalize charging, which addresses automatic float and equalizing.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R112",
+      "fact_ids": [
+        418
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Includes precision ammeter and voltmeter.",
+      "product_unit": null,
+      "reason": "Charger includes a precision ammeter and voltmeter on the front panel.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R113",
+      "fact_ids": [
+        415
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Includes an individual 30 volt/2 amp isolated contact for each alarm",
+      "product_unit": null,
+      "reason": "Fault alarm contacts are 30 volt/2 amp isolated contacts, but no fact states Form C unpowered (dry) low battery alarm contact.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R114",
+      "fact_ids": [
+        42
+      ],
+      "product_value": 35.0,
+      "product_value_max": null,
+      "product_value_text": "35 Amps",
+      "product_unit": "A",
+      "reason": "Battery charging alternator of 35 A is listed.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R115",
+      "fact_ids": [
+        105
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Critical grade exhaust silencer | Industrial grade exhaust silencer | Residential grade exhaust silencer",
+      "product_unit": null,
+      "reason": "Product offers critical grade exhaust silencer only as an option; standard silencer type not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R116",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states exterior exhaust silencer material as 316 stainless steel.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R117",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the exhaust system material is 316 stainless steel.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R118",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the exhaust flexible pipe material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R119",
+      "fact_ids": [
+        364
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Rain cap",
+      "product_unit": null,
+      "reason": "No fact states a taper-cut tail pipe with rain cap; only a rain cap is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R120",
+      "fact_ids": [
+        363
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Enclosed exhaust silencer ensures safety and protects against rust",
+      "product_unit": null,
+      "reason": "Fact states an enclosed exhaust silencer protects against rust, but no fact states moisture and condensation protection for the silencer.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states an exhaust insulation blanket.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states insulation continuous temperature capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states average insulation blanket weight.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R124",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states exhaust insulation compliance with MIL-I-16411D.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R125",
+      "fact_ids": [
+        389,
+        8
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "UL 142 Listed",
+      "product_unit": null,
+      "reason": "Sub-base tank is listed to UL 142 (and ULC-S601-07), matching the U.L.-142 listed base mounted tank requirement.",
+      "judgement": "complies"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "output voltage",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "480VAC|600VAC",
+      "unit": "VAC",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 68,
+        "quote": "The engine-generator sets shall have a 480VAC or 600VAC output",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "rating basis",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "standby",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 68,
+        "quote": "rated no less than 500kW (standby rating) each",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "generator set rating per unit",
+      "operator": ">=",
+      "value": 500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 68,
+        "quote": "rated no less than 500kW (standby rating) each",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "total generation capacity (standby)",
+      "operator": ">=",
+      "value": 3000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 68,
+        "quote": "The total generation capacity (standby ratings)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "generation capacity with any single set out of service (standby)",
+      "operator": ">=",
+      "value": 2500.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 68,
+        "quote": "shall not be less than 2500kW",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "emissions compliance (base bid)",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "EPA Tier 2 Emissions Compliant",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 68,
+        "quote": "being EPA Tier 2 Emissions Compliant",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "emissions compliance (alternate bid)",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "EPA Tier 4 Certified",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 68,
+        "quote": "being EPA Tier 4 Certified",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "listing (UL inspection labels)",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Underwriter's Laboratories inspection label",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 68,
+        "quote": "All materials used shall bear the inspection labels of the Underwriter's Laboratories",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "compliance with NEMA MG1",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA MG1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 69,
+        "quote": "NEMA MG1 \u2013 Motors and Generators.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "compliance with NEMA MG2",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA MG2",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 69,
+        "quote": "NEMA MG2 \u2013 Safety Standard for Construction and Guide for Selection,",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "compliance with ISO 8528",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO STD 8528",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 69,
+        "quote": "ISO STD 8528 \u2013 Reciprocating Internal Combustion Engines.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "compliance with ISO 3046",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO STD 3046",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 69,
+        "quote": "ISO STD 3046 \u2013 Performance Standard for Reciprocating Internal Combustion",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "compliance with NFPA 110",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NFPA 110",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 69,
+        "quote": "NFPA 110 \u2013 Standard for Emergency and Standby Power Systems.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "compliance with UL 508A",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 508A",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 69,
+        "quote": "UL 508A \u2013 Industrial Control Panels.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "compliance with UL 2200",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 69,
+        "quote": "UL 2200 \u2013 Stationary Engine Generator Assemblies",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "compliance with UL 142",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 142",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 69,
+        "quote": "UL 142 \u2013 Steel Aboveground Tanks for Flammable and Combustible Liquids.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "compliance with UL 1236",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 1236",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 69,
+        "quote": "UL 1236 \u2013 Standard for Battery Chargers for Charging Engine Starter Batteries.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "alternator efficiency at 50%, 75%, and 100% load",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "alternator efficiency data",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 70,
+        "quote": "Alternator efficiency at 50%, 75%, and 100% load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "guaranteed noise levels",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "guaranteed noise levels",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 70,
+        "quote": "Guaranteed noise levels",
+        "verified": false
+      }
+    }
+  ]
+}

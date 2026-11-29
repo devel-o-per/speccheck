@@ -1,0 +1,170 @@
+{
+  "matches": [
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        28
+      ],
+      "product_value": 500.0,
+      "product_value_max": 625.0,
+      "product_value_text": "500-625 kW standby (60 Hz)",
+      "product_unit": "kW",
+      "reason": "Standby rating is 500-625 kW per unit, so a single set cannot reach 3000 kW total; the product data does not show a multi-unit total.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        28
+      ],
+      "product_value": 500.0,
+      "product_value_max": 625.0,
+      "product_value_text": "500-625 kW standby (60 Hz)",
+      "product_unit": "kW",
+      "reason": "Standby rating per set is 500-625 kW; the product data does not state capacity with one set out of service, so it cannot be confirmed as 2500 kW.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator efficiency data at 50%, 75%, and 100% load is not stated; only alternator description facts are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator strip heater is not mentioned; only a coolant heater is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [
+        10,
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel polishing interface hardware is not stated; the product lists a fuel water separator and filters, which do not confirm a polishing interface.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Spare filter sets are not stated; the product lists fuel water separator and fuel filter but no spare set count.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [
+        22,
+        108
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a 2-year genset warranty and a 2-year standby warranty, but no battery-specific full replacement or pro-rated schedule.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [
+        285
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product only mentions optional extended factory warranties and maintenance agreements are available; no 10-year factory trained service agreement is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Brake mean effective pressure is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data describes alternator design but does not state NEMA or IEEE standard compliance for the alternator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Combined alternator capacity in kVA with largest unit out of service is not stated; only a single alternator model is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [
+        288
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives rotor assembly weight only; dynamic balancing with amortisseur windings is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [
+        273
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product states transient voltage surge suppression for compliance to referenced standards, but radio interference suppression in both directions per NEMA and IEEE is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Voltage adjustment range is not stated as a percentage; the product data gives display and voltage range facts only.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a steel weather protective enclosure and circuit breaker, but no NEMA 1 gasketed dust-tight enclosure for the output breaker is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

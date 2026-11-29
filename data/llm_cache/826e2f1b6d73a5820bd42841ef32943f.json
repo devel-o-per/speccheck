@@ -1,0 +1,161 @@
+{
+  "matches": [
+    {
+      "req_id": "R81",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists only radiator air flow restriction, with no air filter restriction indicator mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R84",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel oil filter type and element construction are not stated; only fuel system, consumption, tank and fuel type facts appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R85",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel/water separator is mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R87",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine model and heat rejection facts exist but no statement of engine-to-generator coupling type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No radiator core coating is stated; only airflow, restriction and coolant capacity appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Radiator material is not stated; only airflow, restriction and coolant capacity appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists coolant capacities and integral fuel tank dimensions but no coolant expansion tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [
+        24,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives radiator and alternator facts but does not state a 105 degrees F ambient cooling capability; the printed maximum combustion air inlet temperature is 49 \u00b0C (120 \u00b0F), which is a different parameter.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [
+        24,
+        25,
+        59
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Max combustion air inlet temperature of 49 \u00b0C (120 \u00b0F) is printed, but no explicit 105\u00b0F ambient capability statement is given, so proof is partial.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Coolant capacities are given but the coolant mix (50% ethylene glycol) is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Coolant capacities are given but no anti-corrosion treatment in the initial fill is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R97",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists engine model and heat rejection but no engine coolant heater.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No coolant heater is listed, so no coolant heater ambient temperature basis is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a coolant heater or thermostatic control.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data does not mention a coolant heater or its contactor.",
+      "judgement": "missing"
+    }
+  ]
+}

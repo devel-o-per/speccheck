@@ -1,0 +1,618 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "DFEK",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "set weight dry (DFEK)",
+      "value": 4325.0,
+      "value_max": null,
+      "value_text": "4325 (9535) kg (lbs)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "DFEK 3864 (152.1) 1524 (60.0) 1812 (71.3) 4325 (9535) 4461 (9835)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "set weight wet (DFEK)",
+      "value": 4461.0,
+      "value_max": null,
+      "value_text": "4461 (9835) kg (lbs)",
+      "unit": "kg",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "DFEK 3864 (152.1) 1524 (60.0) 1812 (71.3) 4325 (9535) 4461 (9835)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dim A (DFEK)",
+      "value": 3864.0,
+      "value_max": null,
+      "value_text": "3864 (152.1)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "DFEK 3864 (152.1) 1524 (60.0) 1812 (71.3) 4325 (9535) 4461 (9835)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dim B (DFEK)",
+      "value": 1524.0,
+      "value_max": null,
+      "value_text": "1524 (60.0)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "DFEK 3864 (152.1) 1524 (60.0) 1812 (71.3) 4325 (9535) 4461 (9835)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dim C (DFEK)",
+      "value": 1812.0,
+      "value_max": null,
+      "value_text": "1812 (71.3)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "DFEK 3864 (152.1) 1524 (60.0) 1812 (71.3) 4325 (9535) 4461 (9835)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control system",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand 2.3 - An integrated generator set control system providing voltage regulation, engine protection, generator protection, operator interface and isochronous governing (optional)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "The PowerCommand 2.3 control system - An integrated generator set control system providing voltage regulation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "network interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "PCCNet RS485 \u2013 Network interface (standard) to devices such as remote annunciator for NFPA 110 applications",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "PCCNet RS485 \u2013 Network interface (standard) to devices",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control boards",
+      "value": null,
+      "value_max": null,
+      "value_text": "Potted for environmental protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Control boards \u2013 Potted for environmental protection.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ambient operation (control)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Suitable for operation in ambient temperatures from -40 \u00b0C to +70 \u00b0C and altitudes to feet (5000 meters). Prototype tested - UL, CSA and compliant.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Suitable for operation in ambient temperatures from -40 \u00b0C to +70 \u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "operator/display panel ambient operation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Suitable for operation in ambient temperatures from -20 \u00baC to +70 \u00baC",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Suitable for operation in ambient temperatures from",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "operator display",
+      "value": null,
+      "value_max": null,
+      "value_text": "128 x 128 Alpha-numeric display with push button access for viewing engine and alternator data and providing setup, controls and adjustments (English or international symbols)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "128 x 128 Alpha-numeric display with push button",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "LED indicators",
+      "value": null,
+      "value_max": null,
+      "value_text": "LED lamps indicating genset running, not in auto, common warning, common shutdown, manual run mode and remote start",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "LED lamps indicating genset running, not in auto,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AC protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "AmpSentry protective relay with over current warning and shutdown, over and under voltage shutdown, over and under frequency shutdown, over excitation (loss of sensing) fault, field overload, overload warning, reverse kW shutdown, reverse Var shutdown, short circuit protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "AmpSentry protective relay",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Overspeed shutdown; low oil pressure warning and shutdown; high coolant temperature warning and shutdown; low coolant level warning or shutdown; low coolant temperature warning",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Overspeed shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery and fault warnings",
+      "value": null,
+      "value_max": null,
+      "value_text": "High, low and weak battery voltage warning; fail to start (overcrank) shutdown; fail to crank shutdown; redundant start disconnect; cranking lockout; sensor failure indication; low fuel level warning or shutdown; fuel-in-rupture-basin warning or shutdown",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "High, low and weak battery voltage warning",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "operator/display panel manual off switch",
+      "value": null,
+      "value_max": null,
+      "value_text": "Manual off switch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Manual off switch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emergency standby power (ESP) rating basis",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power to varying electrical load for the duration of power interruption of a reliable utility source. In accordance with ISO 8528.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "Emergency Standby Power (ESP): Applicable for supplying power to varying electrical load for the duration of power interruption of a reliable utility source.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "limited-time running power (LTP) rating basis",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power to a constant electrical load for limited hours. In accordance with ISO 8528.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "Applicable for supplying power to a constant electrical load for limited hours.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime power (PRP) rating basis",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power to varying electrical load for unlimited hours. In accordance with ISO 8528. Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "Prime Power (PRP): Applicable for supplying power to varying electrical load for unlimited hours.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "base load (continuous) power (COP) rating basis",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power continuously to a constant electrical load for unlimited hours. In accordance with ISO 8528, ISO 3046, AS 2789, DIN 6271 and BS 5514.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "Applicable for supplying power continuously to a constant electrical load for unlimited hours.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional digital governing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Integrated digital electronic isochronous governor; temperature dynamic governing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "Digital governing (optional)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Integrated digital electronic voltage regulator; 3-phase Line-to-Line sensing; configurable torque matching; fault current regulation under single or three phase conditions",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "Integrated digital electronic voltage regulator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control functions",
+      "value": null,
+      "value_max": null,
+      "value_text": "Time delay start and cool down; glow plug control (some models); cycle cranking; PCCNet interface; (4) configurable inputs; (4) configurable outputs; remote emergency stop; battle short mode; load shed; real time clock with exerciser; derate",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "Time delay start and cool down",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "other data",
+      "value": null,
+      "value_max": null,
+      "value_text": "Genset model data; start attempts, starts, running hours; fault history; RS485 Modbus interface; data logging and fault simulation (requires InPower service tool); total kilowatt hours; load profile",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "Start attempts, starts, running hours",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional 120/240 V 100 W anti-condensation heater",
+      "value": null,
+      "value_max": null,
+      "value_text": "120/240 V, 100 W anti-condensation heater",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "120/240 V, 100 W anti-condensation heater",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional auxiliary output relays",
+      "value": null,
+      "value_max": null,
+      "value_text": "Auxiliary output relays (2)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "Auxiliary output relays (2)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional remote annunciator",
+      "value": null,
+      "value_max": null,
+      "value_text": "Remote annunciator with (3) configurable inputs and (4) configurable outputs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "Remote annunciator with (3) configurable inputs and (4) configurable outputs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional PMG alternator excitation",
+      "value": null,
+      "value_max": null,
+      "value_text": "PMG alternator excitation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "PMG alternator excitation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional PowerCommand for Windows remote monitoring software",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand for Windows remote monitoring software (direct connect)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "PowerCommand for Windows\u00ae remote monitoring",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional AC output analogue meters",
+      "value": null,
+      "value_max": null,
+      "value_text": "AC output analogue meters",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "AC output analogue meters",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional control",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand 2.3 and 3.3 control with AmpSentry protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 8,
+        "quote": "PowerCommand 2.3 and 3.3 control with AmpSentry protection",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional 120/240 V 100 W control anti-condensation heater",
+      "value": null,
+      "value_max": null,
+      "value_text": "120/240 V 100 W control anti-condensation heater",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "120/240 V 100 W control anti-condensation heater",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional ground fault indication",
+      "value": null,
+      "value_max": null,
+      "value_text": "Ground fault indication",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Ground fault indication",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional remote fault signal package",
+      "value": null,
+      "value_max": null,
+      "value_text": "Remote fault signal package",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Remote fault signal package",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional run relay package",
+      "value": null,
+      "value_max": null,
+      "value_text": "Run relay package",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Run relay package",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional PC 3.3 control",
+      "value": null,
+      "value_max": null,
+      "value_text": "PC 3.3; PC 3.3 with MLD",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "PC 3.3 with MLD",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional high ambient 50 \u00b0C radiator",
+      "value": null,
+      "value_max": null,
+      "value_text": "High ambient 50 \u00b0C radiator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "High ambient 50 \u00b0C radiator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional enclosure",
+      "value": null,
+      "value_max": null,
+      "value_text": "Enclosure: aluminium, steel, weather protective or sound attenuated",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Enclosure: aluminium,",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional alternator temperature rise",
+      "value": null,
+      "value_max": null,
+      "value_text": "80 \u00b0C rise | 105 \u00b0C rise | 125 \u00b0C rise",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "80 \u00b0C rise",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional engine coolant heater",
+      "value": null,
+      "value_max": null,
+      "value_text": "208/240/480 V thermostatically controlled coolant heater for ambient above 4.5 \u00b0C (40\u00b0F) | 208/240/480 V thermostatically controlled coolant heater for ambient below 4.5 \u00b0C (40\u00b0F)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "208/240/480 V thermostatically",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional engine lube oil heater",
+      "value": null,
+      "value_max": null,
+      "value_text": "120 V 300 W lube oil heater",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "120 V 300 W lube oil heater",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional air cleaner",
+      "value": null,
+      "value_max": null,
+      "value_text": "Heavy duty air cleaner with safety element",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Heavy duty air cleaner with safety",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional exhaust silencer",
+      "value": null,
+      "value_max": null,
+      "value_text": "Critical grade exhaust silencer | Industrial grade exhaust silencer | Residential grade exhaust silencer",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "Critical grade",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional sub-base fuel tank",
+      "value": null,
+      "value_max": null,
+      "value_text": "1022 L (270 gal) | 1136 L (300 gal) | 1514 L (400 gal) | 1893 L (500 gal) | 2271 L (600 gal) | 2498 L (660 gal) | 3218 L (850 gal) | 6435 L (1700 gal) | 9558 L (2525 gal)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "1022 L (270 gal) sub-base tank",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional generator set items",
+      "value": null,
+      "value_max": null,
+      "value_text": "AC entrance box; battery; battery charger; export box packaging; main line circuit breaker; paralleling accessories; remote annunciator panel; spring isolators",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "AC entrance box",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "UL 2200 listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200 Listed",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "UL 2200 Listed",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "2 year standby power warranty; 2 year prime power warranty; 5 year basic power warranty; 10 year major components warranty",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 7,
+        "quote": "2 year standby power",
+        "verified": false
+      }
+    }
+  ]
+}

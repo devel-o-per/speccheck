@@ -1,0 +1,274 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions an EPA certificate of conformity document; only Tier 2 emission compliance is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [
+        37
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dual wall sub-base fuel tanks are also available.",
+      "product_unit": null,
+      "reason": "No fact mentions a base-mounted fuel tank with leak detection; only optional dual wall sub-base fuel tanks are listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        36
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "weather protective and sound attenuated enclosures",
+      "product_unit": null,
+      "reason": "Only an optional weather protective enclosure is offered, which is an option not standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a number of spare filter sets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a warranty period in years as standard; warranty lengths appear only as optional items with no specific period for this model.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states warranty hours of operation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No battery warranty terms are stated; only battery capacity and starting voltage are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact lists an oil sampling kit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a preventive maintenance or service agreement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins",
+      "product_unit": null,
+      "reason": "Manufacturer is Cummins, which is in the acceptable list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        9,
+        13,
+        35
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Turbocharged with air-to-air charge air-cooling; radiator system",
+      "product_unit": null,
+      "reason": "Engine is turbocharged with air-to-air charge cooling and in-line 6 cylinder, but diesel, 4 cycle and radiator cooling are not explicitly stated together; partial match.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states the engine operating speed in RPM.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel type specification is not stated; only fuel system and filter details are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states brake mean effective pressure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Random frequency variation is \u00b10.25%, but engine speed regulation is not stated; frequency regulation is isochronous, which is not a percentage.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        53,
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Isochronous; Integrated digital electronic isochronous governor",
+      "product_unit": null,
+      "reason": "Governor is isochronous, but digital electronic isochronous governing is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states compliance with NEMA or IEEE standards for the alternator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        20,
+        21
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Brushless, 4 pole, drip-proof revolving field; 2/3 pitch",
+      "product_unit": null,
+      "reason": "Alternator is brushless with 4 poles and 2/3 pitch, but it is a revolving field design, not salient pole, and synchronous is not stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states combined alternator capacity with the largest unit out of service.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states instantaneous voltage dip; only steady voltage regulation and random variation are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        23,
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H; 125 \u00b0C standby at 40 \u00b0C ambient",
+      "product_unit": null,
+      "reason": "Product insulation is Class H with 125 \u00b0C standby temperature rise, matching the second acceptable option.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states rotor balancing or amortisseur windings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states radio interference suppression; only EMS immunity levels are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        20,
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Brushless; PMG (Permanent Magnet Generator)",
+      "product_unit": null,
+      "reason": "Product uses brushless alternator with PMG exciter as standard, which matches the excitation requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states short-circuit current as a percentage of rated current; only fault current regulation is described.",
+      "judgement": "missing"
+    }
+  ]
+}

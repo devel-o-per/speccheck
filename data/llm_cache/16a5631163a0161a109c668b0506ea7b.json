@@ -1,0 +1,157 @@
+{
+  "matches": [
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        38,
+        39
+      ],
+      "product_value": 751.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "A",
+      "reason": "Alternator current ratings of 751.8 A at 480V and 601.4 A at 600V are listed, but no short-circuit current value as a percent of rated current is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel consumption tables are listed, but no voltage dip on one-step load is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only frequency (60 Hz) and fuel consumption data are given; no frequency dip on one-step load is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No recovery time for voltage and frequency after a full load step is stated in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Heat rejection and fuel consumption data are listed, but no voltage overshoot on load rejection is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No recovery time after a full to no load step is stated in the candidate facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only a standby genset power rating of 500 ekW is given; no telephone influence factor is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator heat rejection, motor starting, current, frame and excitation data are listed, but no strip heater is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine model Cat C15 is listed, but the number of crank cycles is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Motor starting capability at 30% voltage dip is listed, but no starting battery voltage operation capability is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine model and coolant capacity are listed, but no automatic engine starting control elements are described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel consumption data is listed; no paralleling or load sharing control is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine model, coolant capacity and heat rejection are listed, but no engine control mode switch is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only EPA emissions certification is listed; no emergency stop pushbutton is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R76",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator current ratings are listed, but no alarm and status dry contacts are stated.",
+      "judgement": "missing"
+    }
+  ]
+}

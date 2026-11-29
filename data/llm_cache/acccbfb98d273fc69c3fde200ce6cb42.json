@@ -1,0 +1,168 @@
+{
+  "matches": [
+    {
+      "req_id": "R96",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only candidate facts are an optional anti-condensation heater and a generic options list; no anti-corrosion coolant treatment is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R97",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine data (bore, stroke, displacement, turbocharged) is given but no unit-mounted coolant heater with recirculation pump is described; the only heater is an optional anti-condensation heater.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [
+        19,
+        40,
+        24
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product cooling data is stated for 40 \u00b0C ambient and a -40 \u00b0C to +70 \u00b0C operating range, but no coolant heater basis of -20 \u00b0F is printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No thermostatic control for a coolant heater is described; only general control features and an optional anti-condensation heater are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No coolant heater contactor that disconnects the heater on engine start is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R101",
+      "fact_ids": [
+        14,
+        16
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a 24 volt starting system with a 1400 Amp battery capacity, but no statement of a dedicated battery bank per set.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R102",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery capacity and 24 volt negative ground starting are stated, but the battery type (sealed lead-acid) is not printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R104",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery capacity and voltage are given but no battery rack is described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R105",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery capacity and voltage are given but no starting battery cables with lugs are described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R106",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery capacity and voltage are given but no starting battery charger connection lugs are described.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R108",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "A battery charging alternator of 35 Amps is listed, but no current-limited battery charger output is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R109",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Generator voltage regulation is \u00b10.5% no load to full load, but this is not the battery charger voltage regulation requirement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R110",
+      "fact_ids": [
+        5,
+        7
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Random voltage variation is \u00b10.5% and random frequency variation \u00b10.25%, but no battery charger line voltage variation tolerance is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R111",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No battery charger automatic float/equalizing system is described in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R112",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No battery charger DC voltmeter or DC ammeter is described; only the battery capacity and alternator rating are listed.",
+      "judgement": "missing"
+    }
+  ]
+}

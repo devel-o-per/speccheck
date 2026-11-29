@@ -1,0 +1,267 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "DFEK",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "derating note emergency standby power",
+      "value": null,
+      "value_max": null,
+      "value_text": "Genset may be operated at up to 1400 m (4593 ft) and 40\u00b0C (104\u00b0F) without power deration. For sustained operation above these conditions, derate by 3.1% per 305 m (1000 ft), and 9% per 10\u00b0C (9% per 18\u00b0F).",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 13,
+        "quote": "Genset may be operated at up to 1400 m (4593 ft) and 40\u00b0C (104\u00b0F) without power deration.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator voltage ranges three phase 105 \u00b0C temperature rise feature code B262",
+      "value": null,
+      "value_max": null,
+      "value_text": "110/190 thru 139/240 | 220/380 thru 277/480",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 14,
+        "quote": "Feature code B262 B301 B252 B258 B252 B414 B246 B300 B426 B413 B424 B419",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator voltage ranges 347/600",
+      "value": null,
+      "value_max": null,
+      "value_text": "347/600 V (feature code B301)",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 14,
+        "quote": "Voltage ranges 347/600 277/480 347/600 277/480 347/600",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator surge kVA motor starting at 90% sustained voltage, feature code B262",
+      "value": null,
+      "value_max": null,
+      "value_text": "514",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 14,
+        "quote": "Surge kW 514 517 514 514 514 516 515 515 512 514 512 515",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator shunt PMG motor starting kVA (at 90% sustained voltage)",
+      "value": null,
+      "value_max": null,
+      "value_text": "2429 | 2208 | 2208 | 2429 | 2208 | 2429 | 1896 | 1896 | 2208 | 2208 | 1749 | 1896",
+      "unit": "kVA",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 14,
+        "quote": "Motor starting kVA (at 90% sustained voltage) Shunt PMG 2429 2208 2208 2429 2208 2429 1896 1896 2208 2208 1749 1896",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full load current at standby rating 110/190 V",
+      "value": 1901.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 14,
+        "quote": "Full load current - amps at Standby rating 110/190 120/208 110/220 115/230 139/240 220/380 230/400 240/416 255/440 277/480 347/600 1901 1737 1642 1571 1505 951 903 868 821 753 602",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "single phase power from three phase generator set",
+      "value": null,
+      "value_max": null,
+      "value_text": "Single phase power can be taken from a three phase generator set at up to 40% of the generator set nameplate kW rating at unity power factor.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 14,
+        "quote": "Single phase power can be taken from a three phase generator set at up to 40% of the generator set nameplate kW rating",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "controller display",
+      "value": null,
+      "value_max": null,
+      "value_text": "320 x 240 pixels graphic LED backlight LCD",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "320 x 240 pixels graphic LED backlight LCD.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "language support",
+      "value": null,
+      "value_max": null,
+      "value_text": "Multiple language support.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "Multiple language support.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "overcurrent protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "AmpSentry protective relay - true alternator overcurrent protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "AmpSentry\u2122 protective relay - true alternator overcurrent protection.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "real time clock",
+      "value": null,
+      "value_max": null,
+      "value_text": "Real time clock for fault and event time stamping.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "Real time clock for fault and event time stamping.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exerciser clock",
+      "value": null,
+      "value_max": null,
+      "value_text": "Exerciser clock and time of day start/stop.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "Exerciser clock and time of day start/stop.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Digital voltage regulation. Three phase full wave FET type regulator compatible with either shunt or PMG systems.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "Digital voltage regulation. Three phase full wave FET type regulator compatible with either shunt or PMG systems.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "generator set monitoring and protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Generator set monitoring and protection.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "Generator set monitoring and protection.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery operation",
+      "value": null,
+      "value_max": null,
+      "value_text": "12 and 24 VDC battery operation.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "12 and 24 VDC battery operation.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "communication interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "Modbus interface for interconnecting to customer equipment.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "Modbus\u00ae interface for interconnecting to customer equipment.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "warranty and service",
+      "value": null,
+      "value_max": null,
+      "value_text": "Backed by a comprehensive warranty and worldwide distributor service network.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "Backed by a comprehensive warranty and worldwide distributor service network.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "certifications",
+      "value": null,
+      "value_max": null,
+      "value_text": "Suitable for use on generator sets that are designed, manufactured, tested and certified to relevant UL, NFPA, ISO, IEC, Mil Std., CE and CSA standards.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 15,
+        "quote": "Certifications - suitable for use on generator sets that are designed, manufactured, tested and certified to relevant UL, NFPA, ISO, IEC, Mil Std., CE and CSA standards.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "unit dry weight",
+      "value": null,
+      "value_max": null,
+      "value_text": "4325 (9535)",
+      "unit": "kgs (lbs)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 12,
+        "quote": "Unit dry weight kgs (lbs) 4325 (9535)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "unit wet weight",
+      "value": null,
+      "value_max": null,
+      "value_text": "4461 (9835)",
+      "unit": "kgs (lbs)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 12,
+        "quote": "Unit wet weight kgs (lbs) 4461 (9835)",
+        "verified": false
+      }
+    }
+  ]
+}

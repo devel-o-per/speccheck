@@ -1,0 +1,422 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "exhaust system material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "316 stainless steel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 83,
+        "quote": "All exterior components of the exhaust system shall be made of 316 stainless steel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "exhaust flexible pipe material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "high corrosion and temperature resistant stainless steel flexible convoluted exhaust pipe",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 83,
+        "quote": "with a high corrosion and temperature resistant stainless steel flexible convoluted exhaust pipe",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "exhaust tail pipe",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "taper-cut tail pipe complete with rain cap",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 83,
+        "quote": "Provide a taper-cut tail pipe complete with rain cap to exhaust the gases to the atmosphere.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "exhaust system moisture protection",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "designed to prevent moisture and condensation from corroding the silencer",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 83,
+        "quote": "The silencer system shall be designed, furnished, and installed to prevent moisture and condensation from corroding the silencer.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "exhaust insulation blanket",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "removable composite fiberglass and stainless steel insulation blanket",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 83,
+        "quote": "shall be completely covered with a removable insulation blanket",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "insulation continuous temperature capability",
+      "operator": ">=",
+      "value": 1200.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 83,
+        "quote": "capable of withstanding 1200\u00b0F continuously",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "average insulation blanket weight",
+      "operator": "<=",
+      "value": 1.5,
+      "value_max": null,
+      "value_text": null,
+      "unit": "psf",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 83,
+        "quote": "Average weight of the insulating blanket shall be 1.5 psf.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "exhaust insulation compliance",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "MIL-1-16411D, Type II",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 83,
+        "quote": "Insulation shall conform to MIL-1-16411D, Type II",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "base mounted fuel tank listing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "U.L.-142 listed base mounted fuel tank",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "The generator set shall be supplied with a U.L.-142 listed base mounted fuel tank",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "base tank fuel run time at full load",
+      "operator": ">=",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "sufficient capacity to operate the engine-generator set at full load for a minimum of 24 hours",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "base tank construction",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "steel with rupture basin and leak detection system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "shall be fabricated from steel with a rupture basin and leak detection system.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "remote fuel leak contact",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "contact for remote indication of a fuel leak condition",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 83,
+        "quote": "a contact for remote indication of a fuel leak condition shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "fuel level device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "level device providing local and remote indication of pre-low and low fuel level",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "A level device shall also be furnished and installed to provide a local (generator control panel) and remote indication",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "pre-low fuel alarm remaining run time",
+      "operator": "==",
+      "value": 6.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "The pre-low fuel level alarm shall activate when only 6 hours of fuel for full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "analog remote fuel level indication",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "analog remote indication of the fuel level in the tank",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "A separate level device shall be furnished and installed to provide an analog remote indication of the fuel level in the tank.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "fuel level gauge",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fuel level gauge",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "and a fuel level gauge.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "fill valve shutoff level",
+      "operator": "==",
+      "value": 95.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "Provide a valve that automatically closes the fuel fill inlet when the tank level reaches 95% of its capacity.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "vent line fill whistle",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "vent line piped to the outside and equipped with a fill whistle",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "The vent line shall be piped to the outside and be equipped with a fill whistle.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "spare top ports on fuel tank",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "ports",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "Four (4) spare 2-inch (minimum) ports shall be provided on top of the tank for future use",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "fuel polishing system interface",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "necessary hardware and penetrations to interface with the fuel polishing system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "Fuel tank shall be equipped with necessary hardware and penetrations to interface with the fuel polishing system specified herein.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "fuel tank refill time to full capacity",
+      "operator": "<=",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "the based mounted tank can be refilled to full capacity within 4 hours",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "fuel refill start level",
+      "operator": "==",
+      "value": 16.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "configured to begin filling the base mounted tank back up when only 16 hours of fuel remain",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "fuel return pump",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fuel return pump returning excess fuel to bulk fuel storage tank",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "Provide a fuel return pump to return any excess fuel from the base mounted tank to the bulk fuel storage tank.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "total on-site fuel storage run time at full load",
+      "operator": ">=",
+      "value": 48.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "Total on-site fuel storage capacity shall be provided to operate all of the engine-generator sets at full load for no less than 48 hours.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "fuel tank refill pumping system",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "duplex pumping system that refills the base tank automatically from the bulk fuel storage tank",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "the base mounted tank shall be provided with a duplex pumping system that refills the tank automatically from the bulk fuel storage tank.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "bulk fuel storage tank",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "single bulk fuel storage tank for remaining on-site fuel storage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 84,
+        "quote": "furnish and install a single bulk fuel storage tank to provide the remaining",
+        "verified": false
+      }
+    }
+  ]
+}

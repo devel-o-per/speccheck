@@ -1,0 +1,422 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "voltage regulator type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "adjustable, solid-state, three-phase RMS sensing, volts/hertz type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "The voltage regulator shall be an adjustable, solid-state, three-phase RMS sensing, volts/hertz type.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "voltage regulation",
+      "operator": "<=",
+      "value": 0.25,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "Voltage regulation shall be a minimum of +/-0.25% from no load to continuous rating.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "voltage adjustment range",
+      "operator": "<=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "The voltage regulator shall provide +/-10% voltage adjustment.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "voltage regulator location",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "within the engine control panel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "The voltage regulator shall be located within the engine control panel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "alternator strip heater",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "furnished and installed; energized to prevent condensation when set not running",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "An alternator mounted strip heater shall be furnished and installed as part of the system.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "control enclosure type",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 1",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 79,
+        "quote": "Engine generator monitoring and controls shall be mounted in a single NEMA 1",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "terminal strip",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "accessible terminal strip with all wires properly identified, furnished within enclosure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "A suitable accessible terminal strip having all wires properly identified shall be",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "remote start input",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "dry contact input for engine starting from remote locations",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "The control panel shall accept a dry contact input for engine starting from remote locations.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "crank cycles",
+      "operator": "==",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": "4 cycles of 10 seconds ON, 10 seconds OFF",
+      "unit": "cycles",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "Four (4) cranking cycles of 10 seconds \"ON\", 10 seconds \"OFF\" shall be provided.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "starting battery voltage operation capability",
+      "operator": ">=",
+      "value": 50.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "controls shall have the capability to operate at 50% battery voltage.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "automatic engine starting control elements",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "industrial rated control type elements throughout",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "The automatic engine starting controls shall use industrial rated control type elements throughout",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "speed sensing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "provided to protect against accidental starter engagement with moving flywheel; battery charging alternator output voltage not acceptable",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "Speed sensing shall be provided to protect against accidental starter engagement with a moving flywheel.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "generator field circuit breaker standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 489 Listed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "A UL 489 Listed generator/exciter field circuit breaker with shunt trip device shall be",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "field circuit breaker shunt trip device",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "shunt trip activated upon engine-generator fault conditions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "Shunt trip shall be activated upon engine-generator fault conditions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "control panel type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "microprocessor-based control panel with LCD display",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "Engine generator monitoring and control shall be provided using a microprocessor- based control panel complete with an LCD display.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "paralleling and load sharing controls",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "integral, not manufacturer proprietary, compatible with Woodward controls",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "Control panel shall have integral paralleling and load sharing controls that are not manufacturer proprietary, and are compatible with Woodward controls.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "engine control mode switch",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Run-Off-Auto switch or pushbuttons",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "Engine control mode switch or pushbuttons (Run-Off-Auto)",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "emergency stop pushbutton",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "large, red emergency stop pushbutton on front of control panel",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 78,
+        "quote": "Large, red emergency stop pushbutton",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "communication port protocol",
+      "operator": "one_of",
+      "value": null,
+      "value_max": null,
+      "value_text": "Ethernet/IP|Modbus RTU",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 80,
+        "quote": "via either Ethernet/IP or Modbus RTU protocol.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "alarm and status dry contacts",
+      "operator": "present",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": "Form C dry contacts rated 5A (minimum) at 120VAC/24VDC",
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 80,
+        "quote": "The generator control panel shall have Form C dry contacts rated 5A (minimum) at 120VAC/24VDC",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "generator system failure alarm",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NC contacts wired in series for common Generator System Failure alarm for remote indication",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 80,
+        "quote": "shall be wired in series to provide a common \"Generator System",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "generator output circuit breaker standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 489 Listed",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 80,
+        "quote": "Circuit breaker shall be UL 489 Listed and shall",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "generator output circuit breaker interrupting rating",
+      "operator": ">=",
+      "value": 110.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "% of maximum generator short circuit current",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 80,
+        "quote": "have an interrupting rating that is at least 10% greater than the maximum short",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "generator output circuit breaker continuous rating",
+      "operator": ">=",
+      "value": 100.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "% of generator output current",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 80,
+        "quote": "Circuit breaker shall be rated to continuously deliver 100% of the generator output current available.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "generator output circuit breaker trip unit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "adjustable electronic trip unit with adjustable long-time, short-time, ground fault, and instantaneous settings",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 80,
+        "quote": "The circuit breaker shall be provided with an adjustable electronic trip unit.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "generator output circuit breaker enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 1 (gasketed) dust-tight enclosure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 80,
+        "quote": "in a NEMA 1",
+        "verified": false
+      }
+    }
+  ]
+}

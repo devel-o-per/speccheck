@@ -1,0 +1,157 @@
+{
+  "matches": [
+    {
+      "req_id": "R137",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not describe a fuel return pump that returns excess fuel to the bulk tank; only fuel injection and consumption/tank facts appear.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [
+        14,
+        46
+      ],
+      "product_value": 3323.0,
+      "product_value_max": null,
+      "product_value_text": "Integral tank useable 3323 Litre; 100% load with fan 135.2 L/hr",
+      "product_unit": "Litre",
+      "reason": "Integral tank useable capacity is 3323 L, and fuel consumption at full load is 135.2 L/hr, giving about 24.6 hours on the base tank alone; the 48-hour total run time including bulk storage is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R139",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not mention a duplex refill pumping system that refills the base tank from a bulk tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data only lists an integral base tank; no bulk fuel storage tank is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R150",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives coolant and heat rejection capacities but does not state that coolant and oil drains are piped outside the unit.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R151",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not mention drain line valves or their location.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R152",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives skid and integral tank base dimensions but does not state any walk-around access clearance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R153",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives base dimensions and weights but does not state an interior height from sub-base floor to ceiling.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R154",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives base dimensions but does not state any door height.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R162",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data mentions EPA emissions certification for stationary emergency application but does not state DC emergency lighting powered by starting batteries.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R165",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data gives alternator output currents of 751.8 A at 480V and 601.4 A at 600V, but no receptacle current of 20 A.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R166",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state the number of fuel polishing filter stages.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R167",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not state that fuel polishing filter elements are easily replaceable.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R168",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not mention a fuel polishing transfer valve or hose connection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R169",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product data does not describe a fuel polishing controller; the only related item is an optional UL 2200 package, which is not a controller.",
+      "judgement": "missing"
+    }
+  ]
+}

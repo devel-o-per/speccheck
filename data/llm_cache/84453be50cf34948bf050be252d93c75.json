@@ -1,0 +1,137 @@
+{
+  "matches": [
+    {
+      "req_id": "R170",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel polishing time is not stated; the candidate facts only give fuel consumption, tank capacities and injection system.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R171",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Emergency lighting activation on accessory power loss is not addressed; the candidate facts only give ratings and emissions certification.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R172",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Air intake louvers water-intrusion protection is not stated; only exhaust backpressure is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R173",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Vibration isolators are not described; the facts only give engine model, coolant capacity and heat rejection.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R174",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel polishing controller enclosure type is not stated; the facts only cover fuel system data and fuel type.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R175",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel polishing controller strip heater is not stated; the facts only cover fuel system and tank data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R176",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel polishing controller duration and frequency settings are not stated; only the 60 Hz frequency and fuel data are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R178",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Motor overload monitoring is not listed; the motor starting capability facts are about alternator performance, and the UL 2200 option is only a note.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R179",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Low flow monitoring is not stated as a monitored parameter; the airflow facts (radiator, combustion air, exhaust) are only measured values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R181",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Water level monitoring is not stated; the facts give only restriction, backpressure and heat rejection values.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R185",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Diesel exhaust fluid tank run time is not stated; the candidate facts give fuel consumption at loads but no DEF tank data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R188",
+      "fact_ids": [
+        7,
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessory power for emissions controls is not explicitly stated; the product is EPA certified for stationary emergency use with a 625 kVA standby rating, but no statement on powering emissions accessories from the generator output.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R189",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Closed transition transfer load is not stated; the product standby rating is 500 ekW, which does not match the 2000 kW requirement.",
+      "judgement": "missing"
+    }
+  ]
+}

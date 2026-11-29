@@ -1,0 +1,304 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Voltage-277/480, 3 Phase, Wye, 4 Wire",
+      "product_unit": null,
+      "reason": "Product voltage is 277/480 3-phase, which matches the 480VAC option in the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        2,
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Duty Rating-Standby Power (ESP)",
+      "product_unit": null,
+      "reason": "Product is rated for Standby power, matching the standby rating basis required.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        111
+      ],
+      "product_value": 500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "kW",
+      "reason": "Standby rating is 500 kW, which meets the 500 kW minimum per unit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Total plant capacity is not stated in a single set's product data; only one set's standby rating is given, so the 3000 kW total cannot be confirmed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Capacity with one set out of service depends on the number of sets, which is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        3,
+        152
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tier 2",
+      "product_unit": null,
+      "reason": "Product is certified to EPA Tier 2 emission levels, matching the base bid requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        3,
+        152
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tier 2",
+      "product_unit": null,
+      "reason": "Product is certified to Tier 2, not the Tier 4 required for the alternate bid.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        9,
+        151
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Listing, ULC-S601-07",
+      "product_unit": null,
+      "reason": "Product data states a UL 2200 and UL listing but does not mention UL inspection labels specifically; listing ULC-S601-07 is a different standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "< 50% per NEMA MG1-22.43",
+      "product_unit": null,
+      "reason": "NEMA MG1 is only referenced for telephone influence factor testing, not as a compliance statement for the alternator.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "In accordance with ISO 8528.",
+      "product_unit": null,
+      "reason": "Product data references ISO 8528 for the power rating basis.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        82
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Ten percent overload capability is available in accordance with ISO 3046",
+      "product_unit": null,
+      "reason": "Product data references ISO 3046 for the prime power overload capability.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        62
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NFPA 110 Level 1 compliance",
+      "product_unit": null,
+      "reason": "No product fact states compliance with NFPA 110; the control description mentions NFPA 110 Level 1 compliance only in the control summary.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        150
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "UL 508 - Category NITW7",
+      "product_unit": null,
+      "reason": "Control is listed to UL 508 (Category NITW7), not UL 508A.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        25
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "available listed to UL 2200",
+      "product_unit": null,
+      "reason": "UL 2200 listing is only offered as an option, not standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        389
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "UL 142 Listed",
+      "product_unit": null,
+      "reason": "Fuel tank is UL 142 Listed as standard.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [
+        417
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "C-UL listed to UL 1236 CSA standard 22.2 No 107.2-M89",
+      "product_unit": null,
+      "reason": "Battery charger is C-UL listed to UL 1236.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator efficiency data at 50%, 75%, and 100% load is not in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [
+        351,
+        352,
+        353
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "89 dB(A) / 87 dB(A) / 73 dB(A) at 7 m",
+      "product_unit": null,
+      "reason": "Guaranteed noise levels are given as enclosure sound pressure levels at 7 m.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator strip heater is not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        388,
+        154
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Seismic isolators available (600-1000 kW)",
+      "product_unit": null,
+      "reason": "Seismic isolators are only offered as an option for 600-1000 kW; seismic certification is also optional.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        27,
+        107
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "10 A battery charger",
+      "product_unit": null,
+      "reason": "A battery charger is included as an optional item and as a 10 A charger.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [
+        102
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "208/240/480 V thermostatically controlled coolant heater",
+      "product_unit": null,
+      "reason": "Engine coolant heater is listed as an option, not standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [
+        397,
+        80
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Low and high level fuel switches",
+      "product_unit": null,
+      "reason": "Fuel level device with pre-low and low indication is not described; only a low and high level fuel switch and low fuel level warning are listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [
+        16,
+        151
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "800 A, 3-Pole",
+      "product_unit": null,
+      "reason": "Circuit breaker is an 800 A 3-pole breaker listed as standard, with a UL 489 listing.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel polishing interface hardware is not mentioned in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

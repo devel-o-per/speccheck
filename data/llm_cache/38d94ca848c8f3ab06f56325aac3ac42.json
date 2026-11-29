@@ -1,0 +1,289 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        31
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "277/480; 347/600",
+      "product_unit": "VAC",
+      "reason": "Product offers 480 V (277/480) and 600 V (347/600) voltage options, both listed among available voltages.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 450.0,
+      "product_value_max": 563.0,
+      "product_value_text": null,
+      "product_unit": "kW (kVA)",
+      "reason": "Standby rating is 450 kW (563 kVA), so the rating basis is standby.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        1
+      ],
+      "product_value": 450.0,
+      "product_value_max": 563.0,
+      "product_value_text": null,
+      "product_unit": "kW (kVA)",
+      "reason": "Standby rating of 450 kW is below the required 500 kW per unit.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Total plant capacity is not stated; only a single unit's standby rating of 450 kW is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Capacity with one set out of service is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        80
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tier 2",
+      "product_unit": null,
+      "reason": "Product is certified to U.S. EPA 40 CFR 60 subpart IIII Tier 2 exhaust emission levels.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        80
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tier 2",
+      "product_unit": null,
+      "reason": "Product data shows only Tier 2 certification; no Tier 4 certification is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        79,
+        78
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists UL 489 and UL 869A listings, but no Underwriters Laboratories inspection label is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        29
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data references NEMA MG1 only for the TIF test method, not as a compliance statement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        3,
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 8528",
+      "product_unit": null,
+      "reason": "Product is stated to meet ISO 8528 for emergency standby power and continuous power.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        60
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO 3046",
+      "product_unit": null,
+      "reason": "Product is stated to meet ISO 3046 for continuous power.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NFPA 110 Level 1 compliance",
+      "product_unit": null,
+      "reason": "No NFPA 110 compliance is stated, only a control feature reference to NFPA 110 Level 1 compliance.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [
+        78
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "UL 508 listing is stated for the PowerCommand control, but UL 508A is not mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "UL 2200 Listed appears only as an optional engine option, not as standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "UL 142 compliance is not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "UL 1236 compliance is not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator efficiency data at 50%, 75%, and 100% load is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Guaranteed noise levels are not stated; only optional sound attenuated enclosures are mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator strip heater is not mentioned; only an anti-condensation heater is offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [
+        81,
+        38
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Seismic certification is stated, but seismically rated vibration isolators are not; spring isolators are only an optional item.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [
+        15
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charging alternator of 35 Amps is listed, but a battery charger is not specifically stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Jacket coolant heater is not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel level device with pre-low and low indication is not mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [
+        79
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "UL 489 circuit breaker assemblies are listed, but an output circuit breaker and trip unit is not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel polishing system interface is not mentioned in the product data.",
+      "judgement": "missing"
+    }
+  ]
+}

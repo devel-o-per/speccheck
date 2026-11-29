@@ -213,3 +213,16 @@ def test_s2_rules_from_b_key_vregen_4bids():
     assert bids2[0].leveled_price == 1000                                           # the larger amount
     rec, *_ = _recommend(bids2, [p2, q, r], [[], [], []], [])
     assert rec.startswith("P") and "confirm P's total" in rec, rec
+
+
+def test_common_scope_plug_is_a_labeled_assumption():
+    """B's request: the freight plug (not named in the spec, every other bidder prices it) is a labeled assumption;
+    a plug for a required spec item is not an assumption."""
+    from speccheck.s2_bids import _plug_assumptions
+    from speccheck.schemas import LeveledBid
+    d = LeveledBid(vendor="D", currency="USD", total_price=59330, leveled_price=61430, plugs=[
+        {"scope": "Freight to site", "amount": 2100, "source_vendor": "Vendor A",
+         "why": "D excludes it; every other bidder prices it (common scope)"},
+        {"scope": "Training", "amount": 1200, "source_vendor": "Vendor A", "why": "D excludes it; the spec requires it"}])
+    a = _plug_assumptions([d])
+    assert len(a) == 1 and a[0].value_min == 2100 and "not named in the spec" in a[0].name and "Vendor A" in a[0].note

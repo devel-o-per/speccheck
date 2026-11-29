@@ -1,0 +1,299 @@
+{
+  "matches": [
+    {
+      "req_id": "R51",
+      "fact_ids": [
+        55
+      ],
+      "product_value": 5.0,
+      "product_value_max": null,
+      "product_value_text": "< 5% no load to full linear load, < 3% for any single harmonic",
+      "product_unit": "%",
+      "reason": "Product states waveform total harmonic distortion of less than 5% no load to full linear load, which meets the 5% maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [
+        334
+      ],
+      "product_value": 30.1,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product full load acceptance voltage dip is 30.1%, within the 35% maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [
+        336
+      ],
+      "product_value": 9.9,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product full load acceptance frequency dip is 9.9%, within the 20% maximum.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [
+        335,
+        337
+      ],
+      "product_value": 3.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "seconds",
+      "reason": "Product voltage recovery time is 3.6 s and frequency recovery time is 3.8 s after full load step, both within 12 s.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [
+        338
+      ],
+      "product_value": 12.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product full load rejection voltage rise is 12.8%, which exceeds the 7% maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [
+        339
+      ],
+      "product_value": 3.8,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "seconds",
+      "reason": "Product full load rejection voltage recovery time is 3.8 seconds, which exceeds the 3 second maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R57",
+      "fact_ids": [
+        30
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "In accordance with ISO 8528.",
+      "product_unit": null,
+      "reason": "Product data references ISO 8528 for the emergency standby power rating basis, but does not state a transient response performance standard.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R58",
+      "fact_ids": [
+        56
+      ],
+      "product_value": 50.0,
+      "product_value_max": null,
+      "product_value_text": "< 50% per NEMA MG1-22.43",
+      "product_unit": "%",
+      "reason": "Product telephone influence factor is less than 50%, which meets the 50 TIF limit; the units differ (% vs TIF) but the value is the same quantity as printed.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R59",
+      "fact_ids": [
+        84,
+        183
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic voltage regulator; Three phase full wave FET type regulator",
+      "product_unit": null,
+      "reason": "Product lists a digital voltage regulator with three phase sensing, but not stated as adjustable, solid-state, RMS sensing, volts/hertz type.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R60",
+      "fact_ids": [
+        332
+      ],
+      "product_value": 0.5,
+      "product_value_max": null,
+      "product_value_text": "\u00b1 0.5%",
+      "product_unit": "%",
+      "reason": "Product voltage regulation is stated as \u00b10.5%, which meets the 0.25% maximum only if it is not exceeded; \u00b10.5% is larger than 0.25%.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R61",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a voltage adjustment range for the product.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        368
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Side mounted controls and circuit breakers",
+      "product_unit": null,
+      "reason": "Product data states controls are side mounted, but does not state the voltage regulator is within the engine control panel.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [
+        87
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "120/240 V, 100 W anti-condensation heater",
+      "product_unit": null,
+      "reason": "Product lists no alternator strip heater; only an optional anti-condensation heater is offered, which is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists a circuit breaker and right-side placement, but no NEMA 1 gasketed dust-tight enclosure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R65",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact addresses an accessible terminal strip with identified wires.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R66",
+      "fact_ids": [
+        210
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Accepts a ground signal from remote devices to automatically start the generator set",
+      "product_unit": null,
+      "reason": "Product lists a remote start mode accepting a ground signal, not a dry contact input.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R67",
+      "fact_ids": [
+        214
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "1-7 cycles",
+      "product_unit": null,
+      "reason": "Product cycle cranking is configurable from 1 to 7 cycles, which includes 4 cycles but is not fixed at 4.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact gives starting battery voltage operating capability as a percentage; product runs on 12 or 24 VDC batteries.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [
+        213
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Automatic engine starting",
+      "product_unit": null,
+      "reason": "Product lists automatic engine starting control, but does not state industrial rated control elements.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R70",
+      "fact_ids": [
+        213
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Primary and backup start disconnects are achieved by one of two methods: magnetic pickup or main alternator output frequency.",
+      "product_unit": null,
+      "reason": "Product lists primary and backup start disconnects by magnetic pickup or alternator output frequency, which addresses accidental starter engagement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R71",
+      "fact_ids": [
+        163,
+        255
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "320 x 240 pixels graphic LED backlight LCD",
+      "product_unit": null,
+      "reason": "Product uses a PowerCommand HMI with LCD display and a microprocessor-based control is implied, but 'microprocessor-based' is not explicitly printed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [
+        177
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "suitable for use on a wide range of generator sets in non-paralleling applications",
+      "product_unit": null,
+      "reason": "No fact addresses paralleling and load sharing controls; the control is stated as suitable for non-paralleling applications.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [
+        261
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Six tactile feel membrane switches dedicated to control for auto, stop, manual, manual start, fault reset and lamp test/panel lamps",
+      "product_unit": null,
+      "reason": "Product HMI has Auto, Stop, Manual control switches, which are a mode switch with pushbuttons.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R74",
+      "fact_ids": [
+        374
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Externally mounted emergency stop button for operator safety (optional on 250-500 kW)",
+      "product_unit": null,
+      "reason": "No fact addresses a large red emergency stop pushbutton on the front of the control panel; an externally mounted emergency stop is listed without color or location.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R75",
+      "fact_ids": [
+        253
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Modbus RS-485 port",
+      "product_unit": null,
+      "reason": "Product lists Modbus RTU-type interface (Modbus RS-485), but no Ethernet/IP; the submitted product matches one of the listed protocols.",
+      "judgement": "complies"
+    }
+  ]
+}

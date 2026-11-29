@@ -1,0 +1,182 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "alternator strip heater",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "alternator strip heater product data sheet",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 71,
+        "quote": "a. Alternator strip heater",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "seismically rated vibration isolators",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "seismically rated vibration isolators",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 71,
+        "quote": "c. Seismically rated vibration isolators",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "battery charger",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "battery charger",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 71,
+        "quote": "g. Battery charger",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "jacket coolant heater",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "jacket coolant heater",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 71,
+        "quote": "i. Jacket coolant heater",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "fuel level devices",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fuel level devices",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 71,
+        "quote": "l. Fuel level devices",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "output circuit breaker and trip unit",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "output circuit breaker and trip unit",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 72,
+        "quote": "m. Output circuit breaker and trip unit",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "fuel polishing system",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "fuel polishing system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 72,
+        "quote": "s. Fuel polishing system",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "EPA certificate of conformity for exhaust emissions",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "EPA Certificate of Conformity for Exhaust Emissions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 72,
+        "quote": "11. EPA Certificate of Conformity for Exhaust Emissions",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "base-mounted fuel storage tank leak detection system",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "base-mounted fuel storage tank with accessories and leak detection system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 72,
+        "quote": "Drawings and specifications for base-mounted fuel storage tank with accessories",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "weatherproof engine-generator enclosure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "weatherproof engine-generator enclosure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 72,
+        "quote": "weatherproof, engine-generator enclosure",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "number of spare filter sets",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": "fuel oil particulate filters, air filters, lubrication oil filters, fuel/water separator filters, coolant filters",
+      "unit": "set",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 73,
+        "quote": "One (1) set of fuel oil particulate filters",
+        "verified": false
+      }
+    }
+  ]
+}

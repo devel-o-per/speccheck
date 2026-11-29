@@ -1,0 +1,891 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "DFEK",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "model",
+      "value": null,
+      "value_max": null,
+      "value_text": "DFEK Commercial Diesel Generator Set, 500kW Standby 60Hz",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "DFEK DFEK Commercial Diesel Generator Set, 500kW Standby 60Hz 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emission compliance",
+      "value": null,
+      "value_max": null,
+      "value_text": "U.S. EPA, Stationary Emergency Application",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "US-Stat U.S. EPA, Stationary Emergency Application 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "duty rating",
+      "value": null,
+      "value_max": null,
+      "value_text": "Duty Rating-Standby Power (ESP)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "A331-2 Duty Rating-Standby Power (ESP) 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emission certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Emission Certification, EPA, Tier 2, NSPS CI Stationary Emergency",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "L170-2 Emission Certification, EPA, Tier 2, NSPS CI Stationary Emergency 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "Voltage-277/480, 3 Phase, Wye, 4 Wire",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "R002-2 Voltage-277/480, 3 Phase, Wye, 4 Wire 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator",
+      "value": null,
+      "value_max": null,
+      "value_text": "Alternator-60Hz, 12 Lead, Limited Range, 125C",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "B246-2 Alternator-60Hz, 12 Lead, Limited Range, 125C 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure",
+      "value": null,
+      "value_max": null,
+      "value_text": "Steel Weather Protective Enclosure, with Exhaust System",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "F200-2 Steel Weather Protective Enclosure, with Exhaust System 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "enclosure color",
+      "value": null,
+      "value_max": null,
+      "value_text": "Green, Steel",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "P175-2 Enclosure Color-Green, Steel 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel tank",
+      "value": 850.0,
+      "value_max": null,
+      "value_text": "Fuel Tank-Sub Base, 850 Gallon, UL142 Compliant",
+      "unit": "gallon",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "C207-2 Fuel Tank-Sub Base, 850 Gallon, UL142 Compliant 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Listing, ULC-S601-07",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "L163-2 Listing, ULC-S601-07 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel water separator",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuel Water Separator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "C127-2 Fuel Water Separator 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control mounting",
+      "value": null,
+      "value_max": null,
+      "value_text": "Control Mounting-Left Facing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "H609-2 Control Mounting-Left Facing 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "controller",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand 2.3 Controller",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "H703-2 PowerCommand 2.3 Controller 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "display",
+      "value": null,
+      "value_max": null,
+      "value_text": "LCD Control Display",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "H678-2 LCD Control Display 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control display language",
+      "value": null,
+      "value_max": null,
+      "value_text": "English",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "H536-2 Control Display Language-English 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "circuit breaker or entrance box or terminal box",
+      "value": null,
+      "value_max": null,
+      "value_text": "Right Only",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "KU94-2 Circuit Breaker or Entrance Box or Terminal Box-Right Only 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "circuit breaker",
+      "value": 800.0,
+      "value_max": null,
+      "value_text": "800A, Right Circuit Breaker on Right side, 3-Pole, UL 600, IEC 690 100%",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "KC62-2 Circuit Breaker-800A, Right Circuit Breaker on Right side, 3-Pole, UL 600, IEC 690 100% 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "entry",
+      "value": null,
+      "value_max": null,
+      "value_text": "Bottom Entry, Right",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "KB72-2 Bottom Entry, Right 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine air cleaner",
+      "value": null,
+      "value_max": null,
+      "value_text": "Normal Duty",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "D041-2 Engine Air Cleaner-Normal Duty 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine cooling",
+      "value": null,
+      "value_max": null,
+      "value_text": "Radiator, 50C Ambient",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "E074-2 Engine Cooling-Radiator, 50C Ambient 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "warning",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low Coolant Level",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "H527-2 Warning-Low Coolant Level 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "coolant heater",
+      "value": null,
+      "value_max": null,
+      "value_text": "208/240/480 Volts AC, Below 40F Ambient Temperature",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "H557-2 Coolant Heater-208/240/480 Volts AC, Below 40F Ambient Temperature 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "genset warranty",
+      "value": null,
+      "value_max": null,
+      "value_text": "2 Years Base",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "L028-2 Genset Warranty-2 Years Base 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "literature",
+      "value": null,
+      "value_max": null,
+      "value_text": "English",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "L050-2 Literature-English 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "packing",
+      "value": null,
+      "value_max": null,
+      "value_text": "None, Base Mounted Housing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "A412-2 Packing-None, Base Mounted Housing 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "L090-2 Listing-UL 2200 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "wind rating",
+      "value": 150.0,
+      "value_max": null,
+      "value_text": "150 MPH, Steel Housing",
+      "unit": "MPH",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "F206-2 Wind Rating-150 MPH, Steel Housing 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charger",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": "10Amp, 120/208/240VAC, 12/24V, 50/60Hz",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 4,
+        "quote": "A048G602 Battery Charger-10Amp, 120/208/240VAC, 12/24V, 50/60Hz 1",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 Hz",
+      "value": 500.0,
+      "value_max": 625.0,
+      "value_text": "500 (625) kVA",
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 5,
+        "quote": "DFEK 500 (625) 455 (569) D-3401",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 Hz",
+      "value": 455.0,
+      "value_max": 569.0,
+      "value_text": "455 (569) kVA",
+      "unit": "kW",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 5,
+        "quote": "DFEK 500 (625) 455 (569) D-3401",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine governor regulation class",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528 part 1 Class G3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "ISO 8528 part 1 Class G3",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage regulation, no load to full load",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 5% no load to full linear load, < 3% for any single harmonic",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "< 5% no load to full linear load, < 3% for any single harmonic",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "random voltage variation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 0.5%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "\u00b1 0.5%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "frequency regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Isochronous",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Isochronous",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "random frequency variation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 0.25%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "\u00b1 0.25%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "EMS compatibility",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 61000-4-2: Level 4 Electrostatic discharge | IEC 61000-4-3: Level 3 Radiated susceptibility",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "IEC 61000-4-2: Level 4 Electrostatic discharge",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine design",
+      "value": null,
+      "value_max": null,
+      "value_text": "Turbocharged with air-to-air charge air-cooling",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Turbocharged with air-to-air charge air-cooling",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine bore",
+      "value": 136.9,
+      "value_max": null,
+      "value_text": "136.9 mm (5.39 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "136.9 mm (5.39 in.)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine stroke",
+      "value": 168.9,
+      "value_max": null,
+      "value_text": "168.9 mm (6.65 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "168.9 mm (6.65 in.)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine displacement",
+      "value": 14.9,
+      "value_max": null,
+      "value_text": "14.9 L (912.0 in3)",
+      "unit": "L",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "14.9 L (912.0 in3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cylinder block",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cast iron with replaceable wet liners, in-line 6 cylinder",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Cast iron with replaceable wet liners, in-line 6 cylinder",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery capacity",
+      "value": 1400.0,
+      "value_max": null,
+      "value_text": "1400 Amps minimum at ambient temperature 0 \u00b0C (32 \u00b0F)",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "1400 Amps minimum at ambient temperature 0 \u00b0C (32 \u00b0F)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charging alternator",
+      "value": 35.0,
+      "value_max": null,
+      "value_text": "35 Amps",
+      "unit": "A",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "35 Amps",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "starting voltage",
+      "value": 24.0,
+      "value_max": null,
+      "value_text": "24 volt, negative ground",
+      "unit": "V",
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "24 volt, negative ground",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Full authority electronic (FAE) Cummins HPI-TP",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Full authority electronic (FAE) Cummins HPI-TP",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel filter",
+      "value": null,
+      "value_max": null,
+      "value_text": "Single spin-on combination full flow and bypass filters",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Single spin-on combination full flow and bypass filters",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard cooling system",
+      "value": null,
+      "value_max": null,
+      "value_text": "40 \u00baC (104 \u00baF) ambient radiator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "40 \u00baC (104 \u00baF) ambient radiator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator design",
+      "value": null,
+      "value_max": null,
+      "value_text": "Brushless, 4 pole, drip-proof revolving field",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Brushless, 4 pole, drip-proof revolving field",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator pitch",
+      "value": null,
+      "value_max": null,
+      "value_text": "2/3 pitch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "2/3 pitch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator bearing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Single bearing, flexible discs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Single bearing, flexible discs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "insulation system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Class H",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard temperature rise",
+      "value": null,
+      "value_max": null,
+      "value_text": "125 \u00b0C standby at 40 \u00b0C ambient",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "125 \u00b0C standby at 40 \u00b0C ambient",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exciter type",
+      "value": null,
+      "value_max": null,
+      "value_text": "PMG (Permanent Magnet Generator)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "PMG (Permanent Magnet Generator)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "phase rotation",
+      "value": null,
+      "value_max": null,
+      "value_text": "A (U), B (V), C (W)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "A (U), B (V), C (W)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator cooling",
+      "value": null,
+      "value_max": null,
+      "value_text": "Direct drive centrifugal blower fan",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Direct drive centrifugal blower fan",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AC waveform total harmonic distortion (THDV)",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 5% no load to full linear load, < 3% for any single harmonic",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "< 5% no load to full linear load, < 3% for any single harmonic",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "telephone influence factor (TIF)",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 50% per NEMA MG1-22.43",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "< 50% per NEMA MG1-22.43",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "telephone harmonic factor (THF)",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 3%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "< 3%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "available voltages 60 Hz",
+      "value": null,
+      "value_max": null,
+      "value_text": "110/190 | 110/220 | 115/200 | 120/208 | 127/220 | 139/240 | 230/400 | 240/416 | 255/440 | 347/600 | 115/230 | 220/380 | 277/480",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Available voltages 60 Hz Line \u2013 Neutral/Line - Line",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional voltages note",
+      "value": null,
+      "value_max": null,
+      "value_text": "Consult factory for other voltages.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 6,
+        "quote": "Note: Consult factory for other voltages.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cummins alternator with low reactance 2/3 pitch windings, selectable motor starting capability, low waveform distortion with non-linear loads and fault clearing short-circuit capability",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 5,
+        "quote": "Alternator - Several alternator sizes offer selectable motor starting capability with low reactance 2/3 pitch windings",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "permanent magnet generator",
+      "value": null,
+      "value_max": null,
+      "value_text": "Offers enhanced motor starting and fault clearing short-circuit capability",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 5,
+        "quote": "Permanent Magnet Generator (PMG) - Offers enhanced motor starting and fault clearing short-circuit capability.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control system",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand electronic control is standard equipment; provides automatic remote starting/stopping, precise frequency and voltage regulation, alarm and status message display, AmpSentry protection, output metering, auto-shutdown at fault detection and NFPA 110 Level 1 compliance",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 5,
+        "quote": "The PowerCommand\u00ae electronic control is standard equipment",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cooling system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Standard integral set-mounted radiator system, designed and tested for rated ambient temperatures",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 5,
+        "quote": "Cooling system - Standard integral set-mounted radiator system",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional enclosures",
+      "value": null,
+      "value_max": null,
+      "value_text": "Weather protective and sound attenuated enclosures",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 5,
+        "quote": "Optional weather protective and sound attenuated enclosures are available.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional fuel tanks",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dual wall sub-base fuel tanks",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 5,
+        "quote": "Dual wall sub-base fuel tanks are also available.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "NFPA 110 load acceptance",
+      "value": null,
+      "value_max": null,
+      "value_text": "The genset accepts full rated load in a single step in accordance with NFPA 110 for Level 1 systems.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 5,
+        "quote": "The genset accepts full rated load in a single step in accordance with NFPA 110 for Level 1 systems.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine type",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cummins heavy-duty engine, rugged 4-cycle, industrial diesel",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 5,
+        "quote": "Cummins heavy-duty engine - Rugged 4-cycle, industrial diesel",
+        "verified": false
+      }
+    }
+  ]
+}

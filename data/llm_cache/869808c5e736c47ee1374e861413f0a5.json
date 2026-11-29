@@ -1,0 +1,631 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "DFEJ",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "control functions",
+      "value": null,
+      "value_max": null,
+      "value_text": "Time delay start and cool down",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Time delay start and cool down",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "glow plug control",
+      "value": null,
+      "value_max": null,
+      "value_text": "Glow plug control (some models)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Glow plug control (some models)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cycle cranking",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cycle cranking",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Cycle cranking",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "communications interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "PCCNet interface",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "PCCNet interface",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable inputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "(4) Configurable inputs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "(4) Configurable inputs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable outputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "(4) Configurable outputs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "(4) Configurable outputs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "remote emergency stop",
+      "value": null,
+      "value_max": null,
+      "value_text": "Remote emergency stop",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Remote emergency stop",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battle short mode",
+      "value": null,
+      "value_max": null,
+      "value_text": "Battle short mode",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Battle short mode",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load shed",
+      "value": null,
+      "value_max": null,
+      "value_text": "Load shed",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Load shed",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "real time clock",
+      "value": null,
+      "value_max": null,
+      "value_text": "Real time clock with exerciser",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Real time clock with exerciser",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional digital governing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Integrated digital electronic isochronous governor",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Integrated digital electronic isochronous governor",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional digital governing - temperature dynamic governing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Temperature dynamic governing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Temperature dynamic governing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "digital voltage regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Integrated digital electronic voltage regulator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Integrated digital electronic voltage regulator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage sensing",
+      "value": null,
+      "value_max": null,
+      "value_text": "3-phase Line-to-Line sensing",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "3-phase Line-to-Line sensing",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "torque matching",
+      "value": null,
+      "value_max": null,
+      "value_text": "Configurable torque matching",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Configurable torque matching",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fault current regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fault current regulation under single or three phase conditions",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Fault current regulation under single or three phase conditions",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emergency standby power (ESP) rating standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power to varying electrical load for the duration of power interruption of a reliable utility source. Emergency Standby Power (ESP) is in accordance with ISO 8528.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Emergency Standby Power (ESP) is in accordance with ISO 8528.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel stop power standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fuel Stop power in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Fuel Stop power in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "limited-time running power (LTP) standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power to a constant electrical load for limited hours. Limited Time Running Power (LTP) is in accordance with ISO 8528.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Limited Time Running Power (LTP) is in accordance with ISO 8528.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime power (PRP) standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power to varying electrical load for unlimited hours. Prime Power (PRP) is in accordance with ISO 8528.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Prime Power (PRP) is in accordance with ISO 8528.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime power overload capability",
+      "value": null,
+      "value_max": null,
+      "value_text": "Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Ten percent overload capability is available in accordance with ISO 3046, AS 2789, DIN 6271 and BS 5514.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "base load (continuous) power (COP) standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Applicable for supplying power continuously to a constant electrical load for unlimited hours. Continuous Power (COP) in accordance with ISO 8528, ISO 3046, AS 2789, DIN 6271 and BS 5514.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Continuous Power (COP) in accordance with ISO 8528, ISO 3046, AS 2789, DIN 6271 and BS 5514.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "set weight dry",
+      "value": null,
+      "value_max": null,
+      "value_text": "1812 (71.3) 4098 (9035)",
+      "unit": "kg (lbs)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "DFEJ 3864 (152.1) 1524 (60.0) 1812 (71.3) 4098 (9035) 4234 (9335)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "set weight wet",
+      "value": null,
+      "value_max": null,
+      "value_text": "4234 (9335)",
+      "unit": "kg (lbs)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "DFEJ 3864 (152.1) 1524 (60.0) 1812 (71.3) 4098 (9035) 4234 (9335)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "dimension C",
+      "value": null,
+      "value_max": null,
+      "value_text": "3864 (152.1)",
+      "unit": "mm (in.)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "DFEJ 3864 (152.1) 1524 (60.0) 1812 (71.3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional auxiliary output relays",
+      "value": null,
+      "value_max": null,
+      "value_text": "Auxiliary output relays (2)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Auxiliary output relays (2)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional anti-condensation heater",
+      "value": null,
+      "value_max": null,
+      "value_text": "120/240 V, 100 W anti-condensation heater",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "120/240 V, 100 W anti-condensation heater",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional remote annunciator",
+      "value": null,
+      "value_max": null,
+      "value_text": "Remote annunciator with (3) configurable inputs and (4) configurable outputs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Remote annunciator with (3) configurable inputs and (4) configurable outputs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional PMG alternator excitation",
+      "value": null,
+      "value_max": null,
+      "value_text": "PMG alternator excitation",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "PMG alternator excitation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional PowerCommand for Windows remote monitoring software",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand for Windows remote monitoring software (direct connect)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "PowerCommand for Windows\u00ae remote monitoring software (direct connect)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional AC output analogue meters",
+      "value": null,
+      "value_max": null,
+      "value_text": "AC output analogue meters",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "AC output analogue meters",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional control",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand 2.3 and 3.3 control with AmpSentry protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "PowerCommand 2.3 and 3.3 control with AmpSentry protection",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "other data - genset model data",
+      "value": null,
+      "value_max": null,
+      "value_text": "Genset model data",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Genset model data",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "other data - start attempts, starts, running hours",
+      "value": null,
+      "value_max": null,
+      "value_text": "Start attempts, starts, running hours",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Start attempts, starts, running hours",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "other data - fault history",
+      "value": null,
+      "value_max": null,
+      "value_text": "Fault history",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Fault history",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "communications - RS485 interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "RS485 Modbus interface",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "RS485 Modbus\u00ae interface",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "data logging and fault simulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Data logging and fault simulation (requires InPower service tool)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Data logging and fault simulation (requires InPower service tool)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "other data - total kilowatt hours",
+      "value": null,
+      "value_max": null,
+      "value_text": "Total kilowatt hours",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Total kilowatt hours",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "other data - load profile",
+      "value": null,
+      "value_max": null,
+      "value_text": "Load profile",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 4,
+        "quote": "Load profile",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "UL 2200 listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "The generator set is available listed to UL 2200, Stationary Engine Generator Assemblies for all 60 Hz low voltage models.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 5,
+        "quote": "The generator set is available listed to UL 2200, Stationary Engine Generator Assemblies for all 60 Hz low voltage models.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional UL 2200 listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Listed to UL 2200, Stationary Engine Generator Assemblies for all 60 Hz low voltage models",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 5,
+        "quote": "listed to UL 2200, Stationary Engine Generator Assemblies for all 60 Hz low voltage models.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "PowerCommand control listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Listed to UL 508 - Category NITW7 for U.S. and Canadian usage",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 5,
+        "quote": "Listed to UL 508 - Category NITW7 for U.S. and Canadian usage",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "circuit breaker assemblies listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 489 Listed for 100% continuous operation and also UL 869A Listed Service Equipment",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 5,
+        "quote": "Circuit breaker assemblies are UL 489 Listed for 100% continuous operation and also UL 869A Listed Service Equipment.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine emissions standard",
+      "value": null,
+      "value_max": null,
+      "value_text": "Certified to Stationary Emergency engine U.S. EPA New Source Performance Standards, Cummins U.S EPA 40 CFR 60 subpart IIII Tier 2 exhaust emission levels",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 5,
+        "quote": "Cummins U.S EPA 40 CFR 60 subpart IIII Tier 2 exhaust emission levels.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prototype test support (PTS) program",
+      "value": null,
+      "value_max": null,
+      "value_text": "Verifies the performance integrity of the generator set design; meets prototype test requirements of NFPA 110 for Level 1 systems",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 5,
+        "quote": "Cummins products bearing the PTS symbol meet the prototype test requirements of NFPA 110 for Level 1 systems.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "seismic certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "Available certified for seismic application in accordance with the following International Building Code: IBC2000, IBC2003, IBC2006, IBC2009 and IBC2012",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 5,
+        "quote": "The generator set package is available certified for seismic application in accordance with the following International Building Code: IBC2000, IBC2003, IBC2006, IBC2009 and IBC2012.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "CSA certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "All low voltage models are CSA certified to product class 4215-01",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 5,
+        "quote": "All low voltage models are CSA certified to product class 4215-01.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ISO 9001 manufacturing and design certification",
+      "value": null,
+      "value_max": null,
+      "value_text": "This generator set is designed in facilities certified to ISO 9001 and manufactured in facilities certified to ISO 9001 or ISO 9002.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 5,
+        "quote": "This generator set is designed in facilities certified to ISO 9001 and manufactured in facilities certified to ISO 9001 or ISO 9002.",
+        "verified": false
+      }
+    }
+  ]
+}

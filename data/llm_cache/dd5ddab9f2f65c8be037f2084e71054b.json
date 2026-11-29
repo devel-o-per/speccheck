@@ -1,0 +1,246 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "fuel polishing controller enclosure type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "NEMA 3R",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "The controller shall be provided in a NEMA 3R enclosure with integral thermostatically controlled strip heater.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "fuel polishing controller integral strip heater",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "integral thermostatically controlled strip heater",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "with integral thermostatically controlled strip heater",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "fuel polishing controller duration and frequency setting",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "allow the duration and frequency of fuel polishing activity to be set",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "The controller shall allow the duration and frequency of fuel polishing activity to be set.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "general alarm status output",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "normally open dry contact output to indicate general alarm status",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "The controller shall have a normally open dry contact output to indicate general alarm status.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "monitored parameter: motor overload",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Motor overload",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "The following parameters shall be monitored by the controller:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "monitored parameter: low flow",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Low flow",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "The following parameters shall be monitored by the controller:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "monitored parameter: system pressure",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "System pressure",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "The following parameters shall be monitored by the controller:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "monitored parameter: water level",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Water level",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "The following parameters shall be monitored by the controller:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "monitored parameter: replacement needed for each filtration stage",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Replacement needed for each filtration stage",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "The following parameters shall be monitored by the controller:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "monitored parameter: strainer vacuum",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Strainer vacuum",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "The following parameters shall be monitored by the controller:",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "emissions standard",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "EPA Tier IV Certified emissions",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "Provide all equipment required to achieve EPA Tier IV Certified emissions.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "diesel exhaust fluid tank run time at full load",
+      "operator": ">=",
+      "value": 48.0,
+      "value_max": null,
+      "value_text": "at the generator full load",
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "shall be sized to provide no less than 48 hours of run time at the generator full load.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "fuel type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "ultra-low sulfur diesel Grade No. 2D S15 in accordance with ASTM D-975",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "Fuel shall be ultra-low sulfur diesel Grade No. 2D S15 in accordance with ASTM D-975.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "pipe connections, valves and plumbing appurtenances",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "All required pipe connections, valves, piping, and other plumbing appurtenances furnished for a complete and operable system",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "All required pipe connections, valves, piping, and other plumbing appurtenances shall be furnished as required for a complete and operable system.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "accessory power for emissions controls",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Pumps, heaters or other accessories for emissions controls powered directly from the generator output",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 87,
+        "quote": "shall be powered directly from the output of the generator.",
+        "verified": false
+      }
+    }
+  ]
+}

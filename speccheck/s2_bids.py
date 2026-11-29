@@ -418,6 +418,20 @@ def _recommend(bids: list[LeveledBid], extracted: list[BidExtraction], pages: li
 # Public functions
 # ---------------------------------------------------------------------------
 
+def _plug_assumptions(bids: list[LeveledBid]) -> list[Assumption]:
+    """A common-scope plug is our assumption, not the spec's: label it (never hidden)."""
+    out = []
+    for b in bids:
+        for pl in b.plugs:
+            if "common scope" in pl.get("why", ""):
+                out.append(Assumption(
+                    name=f"{b.vendor}: {pl['scope']} plugged (not named in the spec)", value_min=pl["amount"],
+                    value_max=pl["amount"], unit=b.currency or "USD",
+                    note=f"All other bidders include it; highest other quote ({pl['source_vendor']}) used so the "
+                         f"bids are compared on the same basis."))
+    return out
+
+
 def level_bids_report(spec_path: str | Path, bid_paths: list, compliance: list[ComplianceReport] | None = None,
                       llm: LLM | None = None) -> S2Report:
     """S2 end to end: read bids, align scope, level prices, join S1, recommend."""
@@ -428,6 +442,7 @@ def level_bids_report(spec_path: str | Path, bid_paths: list, compliance: list[C
     plan = _align(spec_pages, extracted, llm)
     bids, scope, clar = _level(plan, extracted)
     rec, reasons, conflicts, assumptions, notes = _recommend(bids, extracted, pages, compliance or [])
+    assumptions += _plug_assumptions(bids)
     lead_times = []
     for bid, pg in zip(extracted, pages):
         rng, _, how = _weeks_after_po(bid, pg)

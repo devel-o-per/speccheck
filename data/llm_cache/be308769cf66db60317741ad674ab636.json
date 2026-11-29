@@ -1,0 +1,164 @@
+{
+  "matches": [
+    {
+      "req_id": "R70",
+      "fact_ids": [
+        15,
+        41,
+        56
+      ],
+      "product_value": 35.0,
+      "product_value_max": null,
+      "product_value_text": "35 Amps",
+      "product_unit": "Amps",
+      "reason": "Product has a 35 Amp battery charging alternator and AmpSentry relay with over/under voltage and frequency protection, but no fact states speed sensing to prevent starter engagement with the flywheel.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R72",
+      "fact_ids": [
+        33,
+        34
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PowerCommand electronic control is standard equipment",
+      "product_unit": null,
+      "reason": "Product data lists a PowerCommand electronic control as standard, but does not state integral paralleling/load sharing controls or Woodward compatibility.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R73",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product has a PowerCommand electronic control with automatic remote start/stop, but no fact states a Run-Off-Auto switch or pushbuttons.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Control features list alarm and status message display, but no fact states NC contacts wired in series for a common generator system failure alarm.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives circuit breaker UL listings but no interrupting rating or value compared to 110% of maximum generator short-circuit current.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives circuit breaker UL 489 listing and AmpSentry short-circuit protection, but no fact states an adjustable electronic trip unit with long-time, short-time, ground fault and instantaneous settings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data has no fact about a heavy duty air filter or restriction indicator; the only filter fact concerns the fuel filter.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists a fuel filter and cylinder block but no heavy duty bypass lubricating oil filter with absorbent elements.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R85",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data lists a fuel system and combination fuel filters, but no fuel/water separator is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R87",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives engine design and dimensions but no fact states the coupling between engine and generator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions a standard integral set-mounted radiator system but nothing about radiator core coating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions a standard integral set-mounted radiator system but does not state the radiator material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions dual wall fuel tanks and engine protection but no coolant expansion tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [
+        19,
+        40
+      ],
+      "product_value": 40.0,
+      "product_value_max": null,
+      "product_value_text": "40 \u00baC (104 \u00baF) ambient radiator",
+      "product_unit": "\u00b0C",
+      "reason": "Product has a standard 40 \u00b0C ambient radiator and states operation from -40 \u00b0C to +70 \u00b0C, but does not state proof of 105\u00b0F (40.6 \u00b0C) ambient capability; 40 \u00b0C ambient is below 105\u00b0F.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions overspeed and engine protection shutdowns but gives no coolant mixture of 50% ethylene glycol.",
+      "judgement": "missing"
+    }
+  ]
+}

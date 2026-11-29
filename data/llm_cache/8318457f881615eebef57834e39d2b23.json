@@ -1,0 +1,295 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        152,
+        3
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Certified to Stationary Emergency U.S. EPA New Source Performance Standards, 40 CFR 60 subpart IIII Tier 2 exhaust emission levels",
+      "product_unit": null,
+      "reason": "Facts state the engine is certified to the U.S. EPA stationary emergency standards (40 CFR 60 subpart IIII Tier 2), but no certificate of conformity document is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [
+        396,
+        392
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Top mounted leak detection float switch",
+      "product_unit": null,
+      "reason": "Sub-base fuel tank is dual walled steel with a top mounted leak detection float switch, which matches base-mounted tank with leak detection.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [
+        6,
+        373
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Steel Weather Protective Enclosure, with Exhaust System",
+      "product_unit": null,
+      "reason": "Product includes a steel weather protective enclosure designed for outdoor use.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No spare filter set quantity is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [
+        108
+      ],
+      "product_value": 2.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "years",
+      "reason": "Product warranty is 2 years standby power, which is less than the required 10 years; the 10-year item is a major components warranty only.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [
+        442
+      ],
+      "product_value": 1000.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "hrs",
+      "reason": "Product warranty is stated in years with hours only for ESP at 1000 hours, which is below the required 2000 hours.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data gives a battery charger warranty of 5 years CPG but no battery replacement guarantee matching the two-year full replacement and pro-rated schedule.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No oil sampling kit is mentioned in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions a warranty and service network but no 10-year factory trained service agreement.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [
+        117
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins Inc.",
+      "product_unit": null,
+      "reason": "Submitted manufacturer is Cummins, which is in the acceptable list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        66,
+        120,
+        19
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cummins heavy-duty engine, rugged 4-cycle, industrial diesel; Turbocharged with air-to-air charge air-cooling; Radiator, 50C Ambient",
+      "product_unit": null,
+      "reason": "Engine is a 4-cycle, turbocharged, industrial diesel with radiator cooling; these match the spec elements.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [
+        125
+      ],
+      "product_value": 1800.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "rpm",
+      "reason": "Rated engine speed is 1800 rpm, matching the requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [
+        110
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Diesel",
+      "product_unit": null,
+      "reason": "Product states only diesel fuel type; the ASTM D-975 Grade 2D S15 ultra-low sulfur specification is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Brake mean effective pressure at rated load is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        208
+      ],
+      "product_value": 0.25,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product states steady state speed control of \u00b10.25%, which is within the 0.5% limit.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        83,
+        33
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Isochronous; Digital governing (optional)",
+      "product_unit": null,
+      "reason": "Product uses an electronic isochronous governor (digital governing listed as optional).",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product data mentions UL, NFPA, ISO, IEC and CSA standards but not NEMA or IEEE for the alternator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [
+        47,
+        48
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Brushless, 4 pole, drip-proof revolving field; 2/3 pitch",
+      "product_unit": null,
+      "reason": "Alternator is brushless, 4 pole, with 2/3 pitch; salient pole construction is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product gives alternator motor starting kVA of 2429 but no combined capacity figure with the largest unit out of service.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [
+        334
+      ],
+      "product_value": 30.1,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "%",
+      "reason": "Product gives voltage dip for full load acceptance of 30.1%, which exceeds the 20% maximum.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        50,
+        51
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Class H throughout; 125 \u00b0C standby at 40 \u00b0C ambient",
+      "product_unit": null,
+      "reason": "Product alternator has Class H insulation with 125 \u00b0C standby temperature rise, matching the second option.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Rotor balancing and amortisseur windings are not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Radio interference suppression in both directions per NEMA and IEEE is not stated; only EMC emissions and susceptibility standards are given for the control.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        52,
+        90
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PMG (Permanent Magnet Generator); PMG alternator excitation",
+      "product_unit": null,
+      "reason": "Product uses PMG exciter type, and the PMG option is listed as optional.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        220
+      ],
+      "product_value": 3.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "x rated current",
+      "reason": "Short-circuit current support is described as 300% of rating under fault conditions in the product data, matching the requirement.",
+      "judgement": "complies"
+    }
+  ]
+}

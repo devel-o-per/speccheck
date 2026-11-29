@@ -1,0 +1,286 @@
+{
+  "matches": [
+    {
+      "req_id": "R126",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product lists an 850 gallon sub-base tank, but no fuel run time at full load is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [
+        392,
+        393,
+        396
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Dual walled, steel construction",
+      "product_unit": null,
+      "reason": "Sub-base tank is dual walled steel with leak detection and rupture basin vents, which partly matches the requirement.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [
+        396
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Top mounted leak detection float switch",
+      "product_unit": null,
+      "reason": "A top mounted leak detection float switch is listed, but no remote fuel leak contact is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No pre-low fuel alarm remaining run time is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [
+        394
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tank mounted mechanical fuel gauge",
+      "product_unit": null,
+      "reason": "Only a tank mounted mechanical fuel gauge is listed; no analog remote fuel level indication is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [
+        394
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Tank mounted mechanical fuel gauge",
+      "product_unit": null,
+      "reason": "A tank mounted mechanical fuel gauge is provided, which answers the fuel level gauge requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R132",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fill valve shutoff level is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R133",
+      "fact_ids": [
+        393,
+        402
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Emergency tank and rupture basin vents; Overflow and tank fill plugs",
+      "product_unit": null,
+      "reason": "Overflow and tank fill plugs are listed only as an option; no vent line piped outside with fill whistle is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No number of spare top ports on the fuel tank is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel tank refill time is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel refill start level is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R137",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fuel return pump to bulk storage is stated; only fuel supply and return tubes are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R138",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No total on-site fuel storage run time is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R139",
+      "fact_ids": [
+        400
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Pre-wired fuel pump and control",
+      "product_unit": null,
+      "reason": "No duplex refill pumping system is stated; only an optional pre-wired fuel pump and control is listed.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R140",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No bulk fuel storage tank is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R141",
+      "fact_ids": [
+        369
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Easy access lifting points for spreader bars",
+      "product_unit": null,
+      "reason": "Lifting points are listed for the enclosure, but lifting eyes are not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R142",
+      "fact_ids": [
+        354,
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "14-gauge steel construction (panels)",
+      "product_unit": null,
+      "reason": "Enclosure is steel, and panels are 14-gauge steel, which matches the 14 gauge minimum galvanized steel option only partly since galvanizing is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R143",
+      "fact_ids": [
+        361
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Recessed, lockable doors in two sides",
+      "product_unit": null,
+      "reason": "Recessed, lockable doors on two sides are listed, but hinged personnel access doors are not explicitly stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R144",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No number of door latch-bearing points is stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R145",
+      "fact_ids": [
+        361
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Recessed, lockable doors in two sides",
+      "product_unit": null,
+      "reason": "Doors are lockable, as stated for recessed, lockable doors in two sides.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R146",
+      "fact_ids": [
+        356
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Zinc phosphate pretreatment, e-coat primer and super durable powder topcoat paint",
+      "product_unit": null,
+      "reason": "Enclosure has zinc phosphate pretreatment, e-coat primer and powder topcoat paint, which matches primed and finish painted.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R147",
+      "fact_ids": [
+        360
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cambered roof prevents water accumulation",
+      "product_unit": null,
+      "reason": "Product has a cambered roof that prevents water accumulation, which is not stated as peaked.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R148",
+      "fact_ids": [
+        366
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Rodent barriers on inlet",
+      "product_unit": null,
+      "reason": "Rodent barriers on the inlet are listed, but not guards preventing entry by small animals generally.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R149",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Batteries are not stated as being inside the enclosure; only a battery option is listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R150",
+      "fact_ids": [
+        365
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Exterior oil and coolant drains with interior valves for ease of service",
+      "product_unit": null,
+      "reason": "Exterior oil and coolant drains with interior valves are listed, but they are not stated as piped outside the unit.",
+      "judgement": "unclear"
+    }
+  ]
+}

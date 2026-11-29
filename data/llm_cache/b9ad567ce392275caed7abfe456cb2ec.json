@@ -1,0 +1,598 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "heavy duty air filter with restriction indicator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "Heavy duty dry type air filter with restriction indicator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "heavy duty lubricating oil filter, bypass type, with replaceable absorbent-type elements",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "Heavy duty lubricating oil filter, bypass type, with replaceable absorbent-type elements",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "lubricating oil cooler",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "Lubricating oil cooler, water cooled",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "heavy duty fuel oil filter, spin-on, with non-replaceable absorbent-type elements",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "Heavy duty fuel oil filter, spin-on, with non-replaceable absorbent-type elements",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "fuel oil fuel/water separator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "Fuel oil fuel/water separator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "heavy duty crankcase vapor coalescer",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "Heavy duty crankcase vapor coalescer",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "coupling between engine and generator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "flexible, non-backlash type, all metal coupling",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "radiator core coating",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "The radiator core shall be coated with a corrosion resistant coating.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "radiator material",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "Provide a radiator manufactured of a non-corrosive material mounted on the engine.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "coolant expansion tank",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "Furnish appropriately sized coolant expansion tank for the cooling system.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R11",
+      "parameter": "ambient temperature for radiator cooling capability",
+      "operator": "==",
+      "value": 105.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "at 105\u00b0F outside ambient air with 50% ethylene glycol coolant",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R12",
+      "parameter": "fan type",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "blower type fan with low noise fan drive and controls",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "A blower type fan and low noise fan drive and controls shall be furnished.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R13",
+      "parameter": "fan and rotating members guarding",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "guarded and meet OSHA standards",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "The fan and all rotating members and drive belts shall be guarded and meet OSHA standards.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R14",
+      "parameter": "proof of 105\u00b0F ambient temperature capability",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "Proof of 105\u00b0F ambient temperature capability shall be required.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R15",
+      "parameter": "coolant",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "50% ethylene glycol",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "provide an initial fill of coolant consisting of 50% ethylene glycol",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R16",
+      "parameter": "anti-corrosion treatment in initial coolant fill",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 81,
+        "quote": "An anti-corrosion treatment shall be added during the initial fill.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R17",
+      "parameter": "engine coolant heater",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "unit mounted thermal circulation type coolant heater with coolant recirculation pump",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "Unit mounted thermal circulation type coolant heater with coolant recirculation pump shall be furnished",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R18",
+      "parameter": "coolant heater ambient temperature basis",
+      "operator": "==",
+      "value": -20.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "degrees F",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "in an ambient temperature of minus 20\u00b0F",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R19",
+      "parameter": "coolant heater thermostatic control",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "The heater shall be thermostatically controlled",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R20",
+      "parameter": "coolant heater contactor to disconnect heater when engine starts",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "Each heater shall be provided with a suitable contactor to automatically disconnect the heater when the engine is started.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R21",
+      "parameter": "starting battery arrangement",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "dedicated bank of engine starting batteries per set",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "Each engine-generator set shall be provided with its own dedicated bank of engine starting batteries.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R22",
+      "parameter": "starting battery type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "sealed, lead-acid",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "Engine starting batteries shall be sealed, lead-acid type, rated 12 volts",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R23",
+      "parameter": "starting battery voltage",
+      "operator": "==",
+      "value": 12.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "V",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "rated 12 volts, wired for 12V or 24V starting",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R24",
+      "parameter": "starting battery rack",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "suitable non-corrosive rack",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "The batteries shall be mounted on a suitable non-corrosive rack.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R25",
+      "parameter": "starting battery cables with lugs",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "Batteries shall have battery cables with lugs",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R26",
+      "parameter": "starting battery charger connection lugs",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "shall be provided with lugs for connection to the battery charger.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R27",
+      "parameter": "starting battery cranking capacity",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "five (5), ten (10) second cycles of rolling the engine without starting, then operating local generator controls",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "adequate capacity for rolling the engine for five (5), ten (10) second cycles without starting",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R28",
+      "parameter": "battery charger listing",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 1236",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "Battery charger shall be a U.L. 1236 Listed, automatic, solid-state battery charger",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R29",
+      "parameter": "battery charger current limited output",
+      "operator": ">=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "A",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "10 A (min.) current limited output",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R30",
+      "parameter": "battery charger voltage regulation",
+      "operator": "<=",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "2% voltage regulation, 10% line voltage variation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R31",
+      "parameter": "battery charger line voltage variation",
+      "operator": "<=",
+      "value": 10.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "%",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "10% line voltage variation",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R32",
+      "parameter": "battery charger automatic float equalizing system",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "automatic float equalizing system",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R33",
+      "parameter": "battery charger DC voltmeter and DC ammeter",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "DC voltmeter, and DC ammeter",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R34",
+      "parameter": "low battery alarm contact",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "Form C unpowered (dry) contact",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "Provide a Form C unpowered (dry) contact to indicate a low battery alarm condition.",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R35",
+      "parameter": "engine battery charging alternator",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": null,
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "the engine shall be provided with an engine battery charging alternator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R36",
+      "parameter": "exhaust silencer type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "critical type",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "Silencers shall be of critical type",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R37",
+      "parameter": "exterior exhaust silencer material",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "316 stainless steel construction on interior and exterior",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 82,
+        "quote": "Silencers mounted on the outside of the enclosure shall be 316 stainless steel construction on its interior and exterior.",
+        "verified": false
+      }
+    }
+  ]
+}

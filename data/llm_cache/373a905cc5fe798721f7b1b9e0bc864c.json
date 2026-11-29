@@ -1,0 +1,170 @@
+{
+  "matches": [
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No product fact states brake mean effective pressure at rated load, and the candidate facts are unrelated standards and features.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [
+        6,
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Isochronous",
+      "product_unit": null,
+      "reason": "Frequency regulation is isochronous and voltage regulation is \u00b10.5%, but no engine speed regulation value is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product alternator is brushless, 4 pole, drip-proof; no fact states NEMA or IEEE compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Only individual alternator and battery data are given; no combined alternator capacity in kVA is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [
+        50,
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Battle short mode; Fault current regulation under single or three phase conditions",
+      "product_unit": null,
+      "reason": "Product lists battle short mode and fault current regulation, but no percentage of rated current is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R52",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Voltage dip on load step is not stated; only voltage regulation \u00b10.5% and ESP/COP standards are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R53",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Frequency dip on load step is not stated; only isochronous governing and random frequency variation \u00b10.25% are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R54",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Recovery time after load step is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R55",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Voltage overshoot on load rejection is not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R56",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Recovery time after full-to-no load step is not stated; only time delay start and cool down and real time clock are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R62",
+      "fact_ids": [
+        55,
+        39
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Integrated digital electronic voltage regulator",
+      "product_unit": null,
+      "reason": "Voltage regulator is described as integrated digital electronic, but no fact states it is located within the engine control panel.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R63",
+      "fact_ids": [
+        65
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "120/240 V, 100 W anti-condensation heater",
+      "product_unit": null,
+      "reason": "Alternator strip heater is only offered as an option (120/240 V, 100 W anti-condensation heater), not as standard equipment.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R64",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Generator output breaker enclosure rating is not stated; only UL 489 listing and optional weather protective enclosures are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R68",
+      "fact_ids": [
+        16,
+        14
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "24 volt, negative ground; 1400 Amps minimum at ambient temperature 0 \u00b0C (32 \u00b0F)",
+      "product_unit": null,
+      "reason": "Battery capacity and 24 volt starting system are given, but no percentage of voltage operation capability is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R69",
+      "fact_ids": [
+        33
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "PowerCommand electronic control is standard equipment",
+      "product_unit": null,
+      "reason": "PowerCommand electronic control is standard, but no fact states industrial rated control type elements.",
+      "judgement": "unclear"
+    }
+  ]
+}

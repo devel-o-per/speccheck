@@ -1,0 +1,164 @@
+{
+  "matches": [
+    {
+      "req_id": "R4",
+      "fact_ids": [
+        7,
+        8
+      ],
+      "product_value": 500.0,
+      "product_value_max": null,
+      "product_value_text": "500 ekW standby (625 kVA)",
+      "product_unit": "ekW",
+      "reason": "Standby genset rating is 625 kVA (500 ekW with fan at 0.8 power factor), well below the 3000 kW required for a single set's share; the product alone cannot meet total capacity of 3000 kW.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "ekW",
+      "reason": "Standby rating of 500 ekW per set is below the 2500 kW required with any single set out of service.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Fuel consumption at 100/75/50/25% load with fan: 135.2/109.1/70.4/41.3 L/hr",
+      "product_unit": null,
+      "reason": "Fuel consumption is printed at 100%, 75%, 50% and 25% load, but alternator efficiency data itself is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No alternator strip heater is mentioned in the product data; the listed facts cover only heat rejection, motor starting, current, frame and excitation.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Coolant capacities are listed, but no jacket coolant heater is stated as present.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel tank capacities and fuel type are listed, but no fuel level device with pre-low and low fuel indication is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel tank data is listed, but no fuel polishing system interface is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Integral fuel tank capacities and a skid dimension are listed, but no base-mounted tank leak detection system is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine model and cooling/heat data are listed, but no weatherproof enclosure is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Performance number and fuel type are listed, but no spare filter sets are stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine model is Cat C15 and related data is listed, but no operating speed of 1800 RPM is printed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Brake mean effective pressure is not printed; only fuel consumption, radiator airflow restriction and exhaust backpressure are listed.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Engine speed regulation is not printed in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator data (frame sizes, excitation S.E, current) is listed, but the construction (brushless, salient pole, 2/3 pitch, synchronous) is not stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Motor starting kVA of 1019 (480V) and 1103 (600V) are printed, but no combined alternator capacity with largest unit out of service is stated.",
+      "judgement": "missing"
+    }
+  ]
+}

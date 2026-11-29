@@ -43,7 +43,11 @@ _add("speed_rpm", 1.0, "rpm", "r/min")
 _add("time_s", 1.0, "s", "sec", "second", "seconds")
 _add("time_s", 60.0, "min", "minute", "minutes")
 _add("time_s", 3600.0, "h", "hr", "hour", "hours")
-_add("time_s", 31_557_600.0, "year", "years", "yr")
+_add("time_s", 2_629_800.0, "month", "months", "mo")
+_add("time_s", 31_557_600.0, "year", "years", "yr", "yrs")
+_add("pressure_kpa", 1.0, "kpa")
+_add("pressure_kpa", 6.894757, "psi")
+_add("pressure_kpa", 100.0, "bar")
 _add("sound_dba", 1.0, "dba", "db(a)", "db")
 _add("speed_mph", 1.0, "mph")
 # counted things: "4 poles", "4-cycle", "3 phase", "4 wire" are plain counts
@@ -88,7 +92,7 @@ def numbers_in(text: str | None) -> list[float]:
 
 def voltage_options(text: str | None) -> list[frozenset[float]]:
     """'120/208 | 277/480' -> [{120,208}, {277,480}]: each option is a set (order does not matter)."""
-    opts = [o for o in re.split(r"[|;,]|\bor\b", text or "") if o.strip()]
+    opts = [o for o in re.split(r"[|;,•&]|\bor\b", text or "") if o.strip()]   # bullets and '&' separate offered voltages too
     return [frozenset(numbers_in(o)) for o in opts if numbers_in(o)]
 
 

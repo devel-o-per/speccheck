@@ -1,0 +1,271 @@
+{
+  "matches": [
+    {
+      "req_id": "R26",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "EPA Certified for Stationary Emergency Application",
+      "product_unit": null,
+      "reason": "Product lists EPA certification for stationary emergency application, but no certificate of conformity document is mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R27",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions a base-mounted fuel tank leak detection system; integral tank data only gives capacities and dimensions.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R28",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a weatherproof enclosure.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R29",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact mentions spare filter sets.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R30",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No warranty period is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R31",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No warranty hours of operation are stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R32",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No battery warranty is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R33",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No oil sampling kit is mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R34",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No preventive maintenance agreement is mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R35",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Caterpillar",
+      "product_unit": null,
+      "reason": "Submitted manufacturer Caterpillar is in the acceptable list.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R36",
+      "fact_ids": [
+        0,
+        4
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Cat C15 In-line 6, 4-cycle diesel; Turbocharged Air-to-Air Aftercooled",
+      "product_unit": null,
+      "reason": "Product is a 6-cylinder 4-cycle diesel with turbocharged aspiration, but radiator cooling is not explicitly stated as a radiator-cooled engine; the facts partly answer it.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R37",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the engine operating speed in RPM; only 60 Hz frequency is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R38",
+      "fact_ids": [
+        58
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "number 2 diesel fuel with 35\u00b0 API",
+      "product_unit": null,
+      "reason": "Product fuel is number 2 diesel with 35\u00b0 API, which does not state ASTM D-975 Grade 2D S15 ultra-low sulfur.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R39",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No brake mean effective pressure is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R40",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No engine speed regulation value is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R41",
+      "fact_ids": [
+        6
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Electronic ADEM A4",
+      "product_unit": null,
+      "reason": "Product has an electronic ADEM A4 governor, but isochronous operation is not stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R42",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA MG1-22, NEMA MG1-33",
+      "product_unit": null,
+      "reason": "No alternator standard compliance with NEMA or IEEE is stated; codes list includes NEMA MG1 but not IEEE.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R43",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator construction (brushless, salient pole, pitch, synchronous) is not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R44",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Combined alternator capacity with largest unit out of service is not stated; only single-unit ratings and motor starting kVA are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R45",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Instantaneous voltage dip is not stated; only motor starting capability at 30% voltage dip is given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R46",
+      "fact_ids": [
+        44,
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "105 \u00b0C (480V); 130 \u00b0C (600V)",
+      "product_unit": null,
+      "reason": "Product gives temperature rise of 105 \u00b0C at 480V and 130 \u00b0C at 600V, with no insulation class stated; partial match.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R47",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No rotor balancing information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R48",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No radio interference suppression information is stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R49",
+      "fact_ids": [
+        42,
+        43
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "S.E (480V); AREP (600V)",
+      "product_unit": null,
+      "reason": "Excitation is listed as S.E for 480V and AREP for 600V; no brushless PMG excitation is stated.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R50",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Short-circuit current support as a percentage of rated current is not stated in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}

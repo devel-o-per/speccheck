@@ -1,0 +1,277 @@
+{
+  "matches": [
+    {
+      "req_id": "R76",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention alarm and status dry contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R77",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a generator system failure alarm or NC contacts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R78",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts give no circuit breaker interrupting rating or short circuit current data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R79",
+      "fact_ids": [
+        16,
+        151
+      ],
+      "product_value": 800.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "A",
+      "reason": "The 800 A circuit breaker is rated for 100% continuous operation per the UL 489 listing, but the 800 A rating must be compared with generator output current, which is not stated, so this is unclear.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R80",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not describe a trip unit with adjustable long-time, short-time, ground fault, and instantaneous settings.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R81",
+      "fact_ids": [
+        104,
+        18
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Heavy duty air cleaner with safety element (optional); Normal Duty standard",
+      "product_unit": null,
+      "reason": "Heavy duty air cleaner is only offered as an option, so it is not standard equipment; restriction indicator is not mentioned.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R82",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts mention only a single spin-on combination full flow and bypass filter for fuel, not a lubricating oil filter with replaceable elements.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R83",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a lubricating oil cooler.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R84",
+      "fact_ids": [
+        45
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Single spin-on combination full flow and bypass filters",
+      "product_unit": null,
+      "reason": "Product has a single spin-on combination full flow and bypass fuel filter, but not stated as heavy duty with non-replaceable absorbent elements.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R85",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Fuel Water Separator",
+      "product_unit": null,
+      "reason": "A fuel water separator is listed as standard equipment.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R86",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a crankcase vapor coalescer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R87",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a coupling between engine and generator.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R88",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention radiator core coating.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R89",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the radiator material.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R90",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a coolant expansion tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R91",
+      "fact_ids": [
+        142,
+        149
+      ],
+      "product_value": 40.0,
+      "product_value_max": null,
+      "product_value_text": "40 (104) \u00b0C (\u00b0F)",
+      "product_unit": "\u00b0C",
+      "reason": "Standard radiator is designed for 40 \u00b0C (104 \u00b0F) ambient; an optional 50 \u00b0C (122 \u00b0F) radiator is available, but neither matches 105 \u00b0F.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R92",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not describe the fan type as blower type with low noise drive.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R93",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention fan guarding or OSHA compliance.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R94",
+      "fact_ids": [
+        142,
+        46
+      ],
+      "product_value": 40.0,
+      "product_value_max": null,
+      "product_value_text": "40 (104) \u00b0C (\u00b0F)",
+      "product_unit": "\u00b0C",
+      "reason": "Product rating is 40 \u00b0C ambient, not 105 \u00b0F, and no proof of 105 \u00b0F capability is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R95",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not state the coolant mix.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R96",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention anti-corrosion treatment in initial coolant fill.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R97",
+      "fact_ids": [
+        102
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "208/240/480 V thermostatically controlled coolant heater",
+      "product_unit": null,
+      "reason": "Product offers an engine coolant heater only as an option, with no stated type or recirculation pump.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R98",
+      "fact_ids": [
+        21,
+        102
+      ],
+      "product_value": 40.0,
+      "product_value_max": null,
+      "product_value_text": "Below 40F Ambient Temperature",
+      "product_unit": "F",
+      "reason": "Coolant heater is listed for ambient below 4.5 \u00b0C (40 \u00b0F), which is not the -20 \u00b0F basis; the coolant heater fact F21 is for below 40F.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R99",
+      "fact_ids": [
+        102
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "thermostatically controlled coolant heater",
+      "product_unit": null,
+      "reason": "Thermostatic control is stated for the optional coolant heater only.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R100",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Product facts do not mention a contactor that disconnects the coolant heater when the engine starts.",
+      "judgement": "missing"
+    }
+  ]
+}

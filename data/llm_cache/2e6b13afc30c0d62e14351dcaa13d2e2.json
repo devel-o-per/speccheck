@@ -1,0 +1,592 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "DFEJ",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "continuous rating 60 Hz",
+      "value": null,
+      "value_max": null,
+      "value_text": "450 (563)",
+      "unit": "kW (kVA)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 1,
+        "quote": "DFEJ 450 (563) 410 (513) D-3400",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standby rating 60 Hz",
+      "value": null,
+      "value_max": null,
+      "value_text": "450 (563)",
+      "unit": "kW (kVA)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 1,
+        "quote": "DFEJ 450 (563) 410 (513) D-3400",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prime rating 60 Hz",
+      "value": null,
+      "value_max": null,
+      "value_text": "410 (513)",
+      "unit": "kW (kVA)",
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 1,
+        "quote": "DFEJ 450 (563) 410 (513) D-3400",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "governor regulation class",
+      "value": null,
+      "value_max": null,
+      "value_text": "ISO 8528 part 1 Class G3",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "ISO 8528 part 1 Class G3",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "voltage regulation, no load to full load",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 0.5%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Voltage regulation, no load to full load \u00b1 0.5%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "random voltage variation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 0.5%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Random voltage variation \u00b1 0.5%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "frequency regulation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Isochronous",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Frequency regulation Isochronous",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "random frequency variation",
+      "value": null,
+      "value_max": null,
+      "value_text": "\u00b1 0.25%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Random frequency variation \u00b1 0.25%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "EMS compatibility",
+      "value": null,
+      "value_max": null,
+      "value_text": "IEC 61000-4-2: Level 4 Electrostatic discharge; IEC 61000-4-3: Level 3 Radiated susceptibility",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "IEC 61000-4-2: Level 4 Electrostatic discharge",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine design",
+      "value": null,
+      "value_max": null,
+      "value_text": "Turbocharged with air-to-air charge air-cooling",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Turbocharged with air-to-air charge air-cooling",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine bore",
+      "value": 136.9,
+      "value_max": null,
+      "value_text": "136.9 mm (5.39 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "136.9 mm (5.39 in.)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine stroke",
+      "value": 168.9,
+      "value_max": null,
+      "value_text": "168.9 mm (6.65 in.)",
+      "unit": "mm",
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "168.9 mm (6.65 in.)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine displacement",
+      "value": 14.9,
+      "value_max": null,
+      "value_text": "14.9 L (912.0 in3)",
+      "unit": "L",
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "14.9 L (912.0 in3)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cylinder block",
+      "value": null,
+      "value_max": null,
+      "value_text": "Cast iron with replaceable wet liners, in-line 6 cylinder",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Cast iron with replaceable wet liners, in-line 6 cylinder",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery capacity",
+      "value": null,
+      "value_max": null,
+      "value_text": "1400 Amps minimum at ambient temperature 0 \u00b0C (32 \u00b0F)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "1400 Amps minimum at ambient temperature 0 \u00b0C (32 \u00b0F)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "battery charging alternator",
+      "value": null,
+      "value_max": null,
+      "value_text": "35 Amps",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "35 Amps",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "starting voltage",
+      "value": null,
+      "value_max": null,
+      "value_text": "24 volt, negative ground",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "24 volt, negative ground",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Full authority electronic (FAE) Cummins HPI-TP",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Full authority electronic (FAE) Cummins HPI-TP",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fuel filter",
+      "value": null,
+      "value_max": null,
+      "value_text": "Single spin-on combination full flow and bypass filters",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Single spin-on combination full flow and bypass filters",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard cooling system",
+      "value": null,
+      "value_max": null,
+      "value_text": "40 \u00baC (104 \u00baF) ambient radiator",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "40 \u00baC (104 \u00baF) ambient radiator",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator design",
+      "value": null,
+      "value_max": null,
+      "value_text": "Brushless, 4 pole, drip-proof revolving field",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Brushless, 4 pole, drip-proof revolving field",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator pitch",
+      "value": null,
+      "value_max": null,
+      "value_text": "2/3 pitch",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "2/3 pitch",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator bearing",
+      "value": null,
+      "value_max": null,
+      "value_text": "Single bearing, flexible discs",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Single bearing, flexible discs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "insulation system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Class H",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Insulation system Class H",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "standard temperature rise",
+      "value": null,
+      "value_max": null,
+      "value_text": "125 \u00b0C standby at 40 \u00b0C ambient",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "125 \u00b0C standby at 40 \u00b0C ambient",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "exciter type",
+      "value": null,
+      "value_max": null,
+      "value_text": "PMG (Permanent Magnet Generator)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "PMG (Permanent Magnet Generator)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "phase rotation",
+      "value": null,
+      "value_max": null,
+      "value_text": "A (U), B (V), C (W)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "A (U), B (V), C (W)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "alternator cooling",
+      "value": null,
+      "value_max": null,
+      "value_text": "Direct drive centrifugal blower fan",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Direct drive centrifugal blower fan",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AC waveform total harmonic distortion (THDV)",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 5% no load to full linear load, < 3% for any single harmonic",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "< 5% no load to full linear load, < 3% for any single harmonic",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "telephone influence factor (TIF)",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 50% per NEMA MG1-22.43",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "< 50% per NEMA MG1-22.43",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "telephone harmonic factor (THF)",
+      "value": null,
+      "value_max": null,
+      "value_text": "< 3%",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "< 3%",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "available voltages 60 Hz line-neutral/line-line",
+      "value": null,
+      "value_max": null,
+      "value_text": "110/190 | 110/220 | 115/200 | 115/230 | 120/208 | 127/220 | 139/240 | 220/380 | 230/400 | 240/416 | 255/440 | 277/480 | 347/600",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Available voltages 60 Hz Line \u2013 Neutral/Line - Line",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional voltages",
+      "value": null,
+      "value_max": null,
+      "value_text": "Consult factory for other voltages",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 2,
+        "quote": "Note: Consult factory for other voltages.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control system",
+      "value": null,
+      "value_max": null,
+      "value_text": "PowerCommand electronic control is standard equipment",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 1,
+        "quote": "The PowerCommand\u00ae electronic control is standard equipment",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "control features",
+      "value": null,
+      "value_max": null,
+      "value_text": "automatic remote starting/stopping, precise frequency and voltage regulation, alarm and status message display, AmpSentry protection, output metering, auto-shutdown at fault detection and NFPA 110 Level 1 compliance",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 1,
+        "quote": "automatic remote starting/stopping, precise frequency and voltage regulation",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cooling system",
+      "value": null,
+      "value_max": null,
+      "value_text": "Standard integral set-mounted radiator system, designed and tested for rated ambient temperatures",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 1,
+        "quote": "Standard integral set-mounted radiator system",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional enclosure",
+      "value": null,
+      "value_max": null,
+      "value_text": "weather protective and sound attenuated enclosures",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 1,
+        "quote": "Optional weather protective and sound attenuated enclosures are available.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional fuel tanks",
+      "value": null,
+      "value_max": null,
+      "value_text": "Dual wall sub-base fuel tanks",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 1,
+        "quote": "Dual wall sub-base fuel tanks are also available.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "NFPA 110 load acceptance",
+      "value": null,
+      "value_max": null,
+      "value_text": "The genset accepts full rated load in a single step in accordance with NFPA 110 for Level 1 systems.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 1,
+        "quote": "The genset accepts full rated load in a single step in accordance with NFPA 110",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional engine option",
+      "value": null,
+      "value_max": null,
+      "value_text": "200 W anti-condensation heater; 1022 L to 9558 L sub-base fuel tank sizes; 50 \u00b0C high ambient radiator; PC 3.3 control panel; 2 year to 10 year warranties; UL 2200 Listed; spring isolators; and other listed options",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 3,
+        "quote": "Generator set options",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional UL 2200 listing",
+      "value": null,
+      "value_max": null,
+      "value_text": "UL 2200 Listed",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 3,
+        "quote": "UL 2200 Listed",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "optional control system 2.3",
+      "value": null,
+      "value_max": null,
+      "value_text": "The PowerCommand 2.3 control system - An integrated generator set control system providing voltage regulation, engine protection, generator protection, operator interface and isochronous governing (optional).",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 3,
+        "quote": "isochronous governing (optional)",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ambient operation",
+      "value": null,
+      "value_max": null,
+      "value_text": "Suitable for operation in ambient temperatures from -40 \u00b0C to +70 \u00b0C and altitudes to feet (5000 meters)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 3,
+        "quote": "Suitable for operation in ambient temperatures from -40 \u00b0C to +70 \u00b0C",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AmpSentry protective relay",
+      "value": null,
+      "value_max": null,
+      "value_text": "Over current warning and shutdown; over and under voltage shutdown; over and under frequency shutdown; over excitation (loss of sensing) fault; field overload; overload warning; reverse kW shutdown; reverse Var shutdown; short circuit protection",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 3,
+        "quote": "AmpSentry protective relay",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Overspeed shutdown; low oil pressure warning and shutdown; high coolant temperature warning and shutdown; low coolant level warning or shutdown; low coolant temperature warning",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_s1582_60hz.pdf",
+        "page": 3,
+        "quote": "Overspeed shutdown",
+        "verified": false
+      }
+    }
+  ]
+}

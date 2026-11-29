@@ -1,0 +1,157 @@
+{
+  "matches": [
+    {
+      "req_id": "R120",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts show exhaust gas temperature, flow and backpressure but nothing about moisture or condensation protection of the silencer.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R121",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "The product facts give exhaust temperature and flow data but do not mention an exhaust insulation blanket.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R122",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give only temperatures of combustion air, exhaust gas, motor starting and alternator rise; none states an insulation continuous temperature capability of 1200 \u00b0F.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R123",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give generator set weights but no average insulation blanket weight per square foot.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R124",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give exhaust data only; no exhaust insulation compliance standard such as MIL-I-16411D Type II is stated.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R126",
+      "fact_ids": [
+        14,
+        47
+      ],
+      "product_value": 3323.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "Litre",
+      "reason": "Integral tank useable capacity of 3323 L and fuel consumption at 100% load (135.2 L/hr) allow the run time to be calculated, but the product sheet does not print a base tank run time in hours, so this is only partly answered.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R127",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give integral and skid tank and base dimensions and capacities, but no statement of tank construction (steel, rupture basin, leak detection).",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R128",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give fuel system and tank capacity only; no remote fuel leak contact is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R129",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give fuel consumption and tank capacity but no pre-low fuel alarm remaining run time.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R130",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give fuel system and tank capacity only; no analog remote fuel level indication is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R131",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give fuel system and tank capacity only; no fuel level gauge is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R133",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give only the engine model; no vent line or fill whistle is mentioned.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R134",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Integral tank base dimensions are given but no count of spare top ports on the fuel tank.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R135",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give coolant capacities and fuel consumption but no fuel tank refill time.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R136",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Facts give fuel consumption and tank capacity but no fuel refill start level in hours.",
+      "judgement": "missing"
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "manufacturer": "Cummins",
+  "model_number": "DFEK",
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "derate function",
+      "value": null,
+      "value_max": null,
+      "value_text": "The derate function reduces output power of the genset in response to a fault condition.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "The derate function reduces output power of the genset in response to a fault condition.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable alarm and status inputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "The control accepts up to four alarm or status inputs (configurable contact closed to ground or open)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "The control accepts up to four alarm or status inputs",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "emergency stop",
+      "value": null,
+      "value_max": null,
+      "value_text": "Annunciated whenever either emergency stop signal is received from external switch.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Annunciated whenever either emergency stop signal is received from external switch.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "full authority electronic engine protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Engine fault detection is handled inside the engine ECM; fault information communicated via the SAE-J1939 data link for annunciation in the HMI.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Engine fault detection is handled inside the engine ECM.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low and high battery voltage warning",
+      "value": null,
+      "value_max": null,
+      "value_text": "Indicates status of battery charging system (failure) by continuously monitoring battery voltage.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Indicates status of battery charging system (failure) by continuously monitoring battery voltage.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "weak battery warning",
+      "value": null,
+      "value_max": null,
+      "value_text": "The control system will test the battery each time the generator set is signaled to start and indicate a warning if the battery indicates impending failure.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "The control system will test the battery each time the generator set is signaled to start",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fail to start (overcrank) shutdown",
+      "value": null,
+      "value_max": null,
+      "value_text": "The control system will indicate a fault if the generator set fails to start by the completion of the engine crack sequence.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Fail to start (overcrank) shutdown",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "fail to crank shutdown",
+      "value": null,
+      "value_max": null,
+      "value_text": "Control has signaled starter to crank engine but engine does not rotate.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Fail to crank shutdown - Control has signaled starter to crank engine but engine does not rotate.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "cranking lockout",
+      "value": null,
+      "value_max": null,
+      "value_text": "The control will not allow the starter to attempt to engage or to crank the engine when the engine is rotating.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Cranking lockout - The control will not allow the starter to attempt to engage or to crank the engine when the engine is rotating.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AmpSentry protective relay",
+      "value": null,
+      "value_max": null,
+      "value_text": "Comprehensive monitoring and control system integral to the PowerCommand Control System protecting alternator against wide array of fault conditions; provides single and three phase fault current regulation.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "AmpSentry protective relay - A comprehensive monitoring and control system integral to the PowerCommand Control System",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AmpSentry fault current regulation curve",
+      "value": null,
+      "value_max": null,
+      "value_text": "Thermal damage curve (3-Phase short) or fixed timer (2 sec for 1-Phase short, 5 sec for 2-Phase short).",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Thermal damage curve (3-Phase short) or fixed timer (2 sec for 1-Phase short, 5 sec for 2-Phase short).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "AmpSentry maintenance mode",
+      "value": null,
+      "value_max": null,
+      "value_text": "Instantaneous tripping if AmpSentry Maintenance mode is active (50mS response to turn off AVR excitation/shutdown genset) for arc flash reduction when personnel are near genset.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "AmpSentry Maintenance Mode (AMM) - Instantaneous tripping, if AmpSentry Maintenance mode is active",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "high AC voltage shutdown (59)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Values adjustable from 105-125% of nominal voltage, with time delay adjustable from 0.1-10 seconds. Default value is 110% for 10 seconds.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Values adjustable from 105-125% of nominal voltage, with time delay adjustable from 0.1-10 seconds.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "low AC voltage shutdown (27)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Adjustable over a range of 50-95% of reference voltage, time delay 2-20 seconds. Default value is 85% for 10 seconds.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Adjustable over a range of 50-95% of reference voltage, time delay 2-20 seconds.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "under frequency shutdown (81 u)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Settings adjustable from 2-10 Hz below reference governor set point, for a 5-20 second time delay. Default: 6 Hz, 10 seconds.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Settings are adjustable from 2-10 Hz below reference governor set point, for a 5- 20 second time delay.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "over frequency shutdown/warning (81 o)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Settings adjustable from 2-10 Hz above nominal governor set point for a 1-20 second time delay. Default: 6 Hz, 20 seconds, disabled.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 18,
+        "quote": "Settings are adjustable from 2-10 Hz above nominal governor set point for a 1-20 second time delay.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "overcurrent warning/shutdown",
+      "value": null,
+      "value_max": null,
+      "value_text": "Thresholds and time delays are configurable. Implementation of the thermal damage curve with instantaneous trip level calculated based on current transformer ratio and application power rating.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Overcurrent warning/shutdown - Thresholds and time delays are configurable.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "loss of sensing voltage shutdown",
+      "value": null,
+      "value_max": null,
+      "value_text": "Shutdown of generator set will occur on loss of voltage sensing inputs to the control.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Loss of sensing voltage shutdown - Shutdown of generator set will occur on loss of voltage sensing inputs to the control.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "field overload shutdown",
+      "value": null,
+      "value_max": null,
+      "value_text": "Monitors field voltage to shutdown generator set when a field overload condition occurs.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Field overload shutdown - Monitors field voltage to shutdown generator set when a field overload condition occurs.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "overload (kW) warning",
+      "value": null,
+      "value_max": null,
+      "value_text": "Adjustment range: 80-140% of application rated kW, 0-120 second delay. Defaults: 105%, 60 seconds.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Adjustment range: 80-140% of application rated kW, 0-120 second delay.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "reverse power shutdown (32)",
+      "value": null,
+      "value_max": null,
+      "value_text": "Adjustment range: 5-20% of standby kW rating, delay 1-15 seconds. Default: 10%, 3 seconds.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Adjustment range: 5-20% of standby kW rating, delay 1-15 seconds.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "reverse var shutdown",
+      "value": null,
+      "value_max": null,
+      "value_text": "Shutdown level adjustable 15-50% of rated Var output, delay 10-60 seconds. Default: 20%, 10 seconds.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Reverse Var shutdown - Shutdown level is adjustable: 15-50% of rated Var output, delay 10-60 seconds.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "short circuit protection",
+      "value": null,
+      "value_max": null,
+      "value_text": "Output current on any phase is more than 175% of rating and approaching the thermal damage point of the alternator.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Output current on any phase is more than 175% of rating and approaching the thermal damage point of the alternator.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "field control input signal",
+      "value": null,
+      "value_max": null,
+      "value_text": "Coolant level (where applicable)|Fuel level (where applicable)|Remote emergency stop|Remote fault reset|Remote start|Battleshort|Rupture basin|Start type signal|Configurable inputs (4)",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Input signals to the PowerCommand control include:",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "load dump output signal",
+      "value": null,
+      "value_max": null,
+      "value_text": "Operates when the generator set is in an overload condition.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Load dump signal: Operates when the generator set is in an overload condition.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "delayed off output signal",
+      "value": null,
+      "value_max": null,
+      "value_text": "Time delay based output which will continue to remain active after the control has removed the run command. Adjustment range: 0 \u2013 120 seconds. Default: 0 seconds.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Delayed off signal: Time delay based output which will continue to remain active after the control has removed the run command.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "configurable relay outputs",
+      "value": null,
+      "value_max": null,
+      "value_text": "Control includes (4) relay output contacts (3 A, 30 VDC). Can be configured to activate on any control warning or shutdown fault as well as ready to load, not in auto, common alarm, common warning and common shutdown.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Configurable relay outputs: Control includes (4) relay output contacts (3 A, 30 VDC).",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "ready to load (generator set running) signal",
+      "value": null,
+      "value_max": null,
+      "value_text": "Operates when the generator set has reached 90% of rated speed and voltage and latches until generator set is switched to off or idle mode.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Ready to load (generator set running) signal: Operates when the generator set has reached 90% of rated speed and voltage",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "PC tool interface",
+      "value": null,
+      "value_max": null,
+      "value_text": "This RS-485 communication port allows the control to communicate with a personal computer running InPower software.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "PC tool interface: This RS-485 communication port allows the control to communicate with a personal computer running InPower software.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "modbus RS-485 port",
+      "value": null,
+      "value_max": null,
+      "value_text": "Allows the control to communicate with external devices such as PLCs using Modbus protocol.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Modbus RS-485 port: Allows the control to communicate with external devices such as PLCs using Modbus protocol.",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "networking port",
+      "value": null,
+      "value_max": null,
+      "value_text": "This RS-485 communication port allows connection from the control to the other Cummins products.",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 19,
+        "quote": "Networking: This RS-485 communication port allows connection from the control to the other Cummins products.",
+        "verified": false
+      }
+    }
+  ]
+}

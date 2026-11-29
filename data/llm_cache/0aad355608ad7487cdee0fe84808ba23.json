@@ -1,0 +1,34 @@
+{
+  "matches": [
+    {
+      "req_id": "R188",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Accessory power for emissions controls is not stated in any candidate fact; the candidates only cover control features and options.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R189",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Closed transition transfer is not addressed by the product facts; only generator ratings and regulation data are given, with no transfer-mode or 2000 kW transfer capability.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R191",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "No fact states a minimum time on source between transfers; the candidates cover time delay start/cool down, battery, clock and emissions, none of which give a transfer timing value.",
+      "judgement": "missing"
+    }
+  ]
+}

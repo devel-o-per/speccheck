@@ -1,0 +1,85 @@
+{
+  "manufacturer": null,
+  "model_number": null,
+  "equipment_type": "generator",
+  "facts": [
+    {
+      "parameter": "certification program",
+      "value": null,
+      "value_max": null,
+      "value_text": "Prototype Test Supported (PTS) seal",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 23,
+        "quote": "commercial generator sets bearing the Prototype Test Supported",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "design intent",
+      "value": null,
+      "value_max": null,
+      "value_text": "designed specifically for emergency/standby applications that require high reliability and rapid response",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 23,
+        "quote": "The PTS certified generator set must be designed specifically for emergency/standby applications",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "prototype testing",
+      "value": null,
+      "value_max": null,
+      "value_text": "design suitability proven by tests on preproduction prototype models",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 23,
+        "quote": "Design suitability of the PTS certified generator set must be proven by tests on preproduction prototype models",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "short circuit test",
+      "value": null,
+      "value_max": null,
+      "value_text": "several 3-phase short circuits of 20 second duration at rated load",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 23,
+        "quote": "several 3-phase short circuits of 20 second duration",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "production model testing",
+      "value": null,
+      "value_max": null,
+      "value_text": "complete production tests demonstrating conformance at all rated conditions, including start-up, full load pickup and a performance run at full rated load and power factor",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 23,
+        "quote": "PTS certified generator sets must be subjected to complete production tests",
+        "verified": false
+      }
+    },
+    {
+      "parameter": "documentation",
+      "value": null,
+      "value_max": null,
+      "value_text": "single drawing package with all components identified with Cummins Power Generation part numbers; PTS test certificate created for each PTS generator set",
+      "unit": null,
+      "citation": {
+        "doc_id": "ds_generator_cummins_dfek_submittal_60hz.pdf",
+        "page": 23,
+        "quote": "documented in a single drawing package with all components identified with Cummins Power Generation part numbers",
+        "verified": false
+      }
+    }
+  ]
+}

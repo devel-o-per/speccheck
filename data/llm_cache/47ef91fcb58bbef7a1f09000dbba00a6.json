@@ -1,0 +1,166 @@
+{
+  "equipment_type": "generator",
+  "spec_style": "US",
+  "requirements": [
+    {
+      "req_id": "R1",
+      "parameter": "generator load bank type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "balanced, three-phase, dry-type, reactive (0.8 power factor)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 89,
+        "quote": "balanced, three-phase, dry-type, reactive (0.8 power factor) load banks",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R2",
+      "parameter": "continuous run test full load duration",
+      "operator": "==",
+      "value": 1.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hour",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 89,
+        "quote": "1 hour - full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R3",
+      "parameter": "generator load bank type",
+      "operator": "==",
+      "value": null,
+      "value_max": null,
+      "value_text": "balanced, three-phase, dry-type, resistive (1.0 power factor)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 90,
+        "quote": "balanced, three-phase, dry-type, resistive (1.0 power factor) load banks",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R4",
+      "parameter": "continuous run test full load duration",
+      "operator": "==",
+      "value": 2.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 90,
+        "quote": "2 hours, full load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R5",
+      "parameter": "enclosure leak test",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "enclosure does not leak under water test at full load capacity",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 90,
+        "quote": "to confirm the enclosure does not leak",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R6",
+      "parameter": "air intake louvers",
+      "operator": "present",
+      "value": null,
+      "value_max": null,
+      "value_text": "eliminate water intrusion to interior of generator enclosure at full load (maximum airflow)",
+      "unit": null,
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 90,
+        "quote": "air intake louvers",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R7",
+      "parameter": "facility load test duration",
+      "operator": ">=",
+      "value": 4.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "hours",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 90,
+        "quote": "operated for a minimum of four (4) hours with facility loads",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R8",
+      "parameter": "closed transition transfer load",
+      "operator": "==",
+      "value": 2000.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "kW",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 91,
+        "quote": "at 2000kW of load",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R9",
+      "parameter": "closed transition transfers to generator and back",
+      "operator": "==",
+      "value": 3.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "transfers",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 91,
+        "quote": "Three (3) closed transition transfers from the utility service to the generator",
+        "verified": false
+      }
+    },
+    {
+      "req_id": "R10",
+      "parameter": "minimum time on source between transfers",
+      "operator": ">=",
+      "value": 5.0,
+      "value_max": null,
+      "value_text": null,
+      "unit": "minutes",
+      "mandatory": true,
+      "citation": {
+        "doc_id": "spec_generator_us_faypwc.pdf",
+        "page": 91,
+        "quote": "at least five (5) minutes in between transfers",
+        "verified": false
+      }
+    }
+  ]
+}

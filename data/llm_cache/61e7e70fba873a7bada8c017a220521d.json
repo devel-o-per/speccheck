@@ -1,0 +1,279 @@
+{
+  "matches": [
+    {
+      "req_id": "R1",
+      "fact_ids": [
+        11
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "480V | 600V",
+      "product_unit": "VAC",
+      "reason": "Product offers 480V and 600V, matching the allowed output voltages.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R2",
+      "fact_ids": [
+        10
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "Standby",
+      "product_unit": null,
+      "reason": "Product is rated Standby performance, matching the standby rating basis.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R3",
+      "fact_ids": [
+        8
+      ],
+      "product_value": 500.0,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": "ekW",
+      "reason": "Standby genset rating is 500 ekW with fan at 0.8 power factor, which meets 500 kW.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R4",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Total standby generation capacity for this single unit is not stated in the product data, so it cannot be verified against the 3000 kW total.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R5",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Capacity with any single set out of service is a plant-level figure not stated in the product data.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R6",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "EPA TIER 2; EPA Certified for Stationary Emergency Application",
+      "product_unit": null,
+      "reason": "Product is EPA Certified for Stationary Emergency Application and listed as EPA TIER 2, which addresses the base bid Tier 2 requirement.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R7",
+      "fact_ids": [
+        12
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "EPA TIER 2",
+      "product_unit": null,
+      "reason": "Product data lists EPA Tier 2 only; no Tier 4 certification is stated.",
+      "judgement": "deviates"
+    },
+    {
+      "req_id": "R8",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "UL142, UL489, UL869, UL2200",
+      "product_unit": null,
+      "reason": "Product data lists UL 142, UL 489, UL 869 and UL 2200 standards but does not mention UL inspection labels.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R9",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NEMA MG1-22, NEMA MG1-33",
+      "product_unit": null,
+      "reason": "Product lists NEMA MG1-22 and NEMA MG1-33 as applicable standards.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R10",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO8528",
+      "product_unit": null,
+      "reason": "Product lists ISO8528 among applicable codes and standards.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R11",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "ISO3046",
+      "product_unit": null,
+      "reason": "Product lists ISO3046 among applicable codes and standards.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R12",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "NFPA110",
+      "product_unit": null,
+      "reason": "Product lists NFPA110 among applicable codes and standards.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R13",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "UL 508A is not listed in the product's applicable codes and standards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R14",
+      "fact_ids": [
+        56,
+        57
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "UL2200; optional UL 2200 listed package",
+      "product_unit": null,
+      "reason": "UL 2200 is listed in applicable standards, but the UL 2200 listed package is only offered as an option.",
+      "judgement": "unclear"
+    },
+    {
+      "req_id": "R15",
+      "fact_ids": [
+        56
+      ],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": "UL142",
+      "product_unit": null,
+      "reason": "Product lists UL142 among applicable codes and standards.",
+      "judgement": "complies"
+    },
+    {
+      "req_id": "R16",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "UL 1236 is not listed in the product's applicable codes and standards.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R17",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator efficiency data at 50%, 75%, and 100% load is not in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R18",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Guaranteed noise levels are not stated in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R19",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Alternator strip heater is not mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R20",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Seismically rated vibration isolators are not mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R21",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Battery charger is not mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R22",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Jacket coolant heater is not mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R23",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel level device with pre-low and low indication is not mentioned; only the integral fuel tank capacities are given.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R24",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Output circuit breaker and trip unit are not mentioned in the product facts.",
+      "judgement": "missing"
+    },
+    {
+      "req_id": "R25",
+      "fact_ids": [],
+      "product_value": null,
+      "product_value_max": null,
+      "product_value_text": null,
+      "product_unit": null,
+      "reason": "Fuel polishing system interface is not mentioned in the product facts.",
+      "judgement": "missing"
+    }
+  ]
+}
