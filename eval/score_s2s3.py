@@ -197,7 +197,12 @@ def grade(key: dict, s2, risks, pkg, test: str, reports: list) -> list[dict]:
               lp, ok)
 
         # 6. missing extended-warranty option
-        has_opt_gap = "option not offered" in gaps_l
+        # S2 round 4 moved "Option not offered" from unpriced_gaps to the new
+        # report field `clarifications` (questions that do not affect ranking).
+        # Same meaning, new place: look in both. (Scorer change, Nov 29, Person B.)
+        clar = [c for vend, items in (getattr(s2, "clarifications", None) or {}).items()
+                if same_vendor(vend, name) for c in items]
+        has_opt_gap = "option not offered" in gaps_l or any("option not offered" in c.lower() for c in clar)
         check("S2", name, "missing extended-warranty option flagged", bool(v["missing_options"]), has_opt_gap,
               has_opt_gap == bool(v["missing_options"]))
 
