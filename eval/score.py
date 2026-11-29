@@ -213,7 +213,10 @@ def match_finding(label: dict, findings: list[dict]):
         ov = evidence_overlap(label, req)
         if ov:
             ratio = round(param_ratio(label["parameter"], req.get("parameter", "")), 2)
-            key = (ratio, ov)
+            # shared key words break ties between names that are both below the
+            # similarity bar (e.g. 'rated voltage' vs 'operating voltage' / 'frequency')
+            shared = len(_words(label["parameter"]) & _words(req.get("parameter", "")))
+            key = (ratio, shared, ov)
             if by_quote_key is None or key > by_quote_key:
                 by_quote, by_quote_key = f, key
 
@@ -245,7 +248,10 @@ def match_finding(label: dict, findings: list[dict]):
                 by_name, by_name_key = f, key
 
     # 4. an evidence match wins, unless its name fits poorly and a finding elsewhere has
-    #    a clearly matching name (S1 took the requirement from another sentence or page)
+    #    a clearly matching name (S1 took the requirement from another sentence or page).
+    #    On the label's own page the usual same-page bar (PARAM_MIN_RATIO) is enough:
+    #    S1 often quotes only a short piece (e.g. '65° C rise') that is too short to
+    #    count as quote overlap, while a sibling requirement from the same sentence does.
     if by_quote is not None:
         quote_ratio = by_quote_key[0]
         override = None
@@ -253,7 +259,9 @@ def match_finding(label: dict, findings: list[dict]):
             for f in findings:
                 req = f.get("requirement") or {}
                 r = round(param_ratio(label["parameter"], req.get("parameter", "")), 2)
-                if r >= PARAM_OVERRIDE and r > quote_ratio and (override is None or r > override[0]):
+                same_page = (req.get("citation") or {}).get("page") == page
+                bar = PARAM_MIN_RATIO if same_page else PARAM_OVERRIDE
+                if r >= bar and r > quote_ratio and (override is None or r > override[0]):
                     override = (r, f)
         if override:
             return override[1], "parameter"
