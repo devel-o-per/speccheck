@@ -108,7 +108,10 @@ def param_ratio(a: str, b: str) -> float:
     wa, wb = _words(a), _words(b)
     if not wa or not wb or len(wa & wb) / len(wa | wb) < WORD_MIN_OVERLAP:
         return 0.0
-    return SequenceMatcher(None, clean_param(a), clean_param(b)).ratio()
+    # word order must not matter: 'voltage regulation steady state' is the same name as
+    # 'steady-state voltage regulation', so also compare the key words sorted
+    return max(SequenceMatcher(None, clean_param(a), clean_param(b)).ratio(),
+               SequenceMatcher(None, " ".join(sorted(wa)), " ".join(sorted(wb))).ratio())
 
 
 UNIT_VALUE = re.compile(r"^\d+(kw|kva|kv|v|hz|a|ka|mva|va|w|mm|cm|m|db|dba|ph|rpm|hp|ah|vdc|vac|c|f|s|min|hr|hrs|yr|ft|in|lb|kg|gal|l)$")
@@ -255,6 +258,11 @@ def match_finding(label: dict, findings: list[dict]):
     if by_quote is not None:
         quote_ratio = by_quote_key[0]
         override = None
+        # Tried 2026-11-30 and dropped: "a quote covering the label's whole sentence is never
+        # overridden". It fixed P16-30/33/35 but broke 6 dev pairings (P03-03, P05-02, P06-02,
+        # P11-02, P11-03, P12-01), because a dev sentence such as "4 wire, 415 volt, 50 Hz" holds
+        # several requirements and S1 quotes it for each. Known pairing limits are listed in
+        # eval/SCORER_NOTES.md.
         if quote_ratio < PARAM_MIN_RATIO:
             for f in findings:
                 req = f.get("requirement") or {}

@@ -1,0 +1,35 @@
+# Scorer notes (eval/score.py)
+
+**Not frozen yet.** Person B is still extending the evaluation for real-data edge cases. The scorer
+is frozen just before the held-out v3/v4 run. Every change is written here with its reason, and a
+change is never made to make an output score better.
+
+## Last change (2026-11-30)
+
+- Kept: requirement-name similarity ignores word order ("voltage regulation steady state" =
+  "steady-state voltage regulation"). Effect: P16-08 now pairs with R65 (the real deviation).
+  The 128 rows of P01-P15 pair exactly as before (checked on Person A's round-4 JSONs).
+- Tried and dropped: "a quote that covers the label's whole sentence is never overridden by a
+  name match". It fixed P16-30, P16-33 and P16-35 but broke 6 dev pairings (P03-03, P05-02,
+  P06-02, P11-02, P11-03, P12-01): in dev, one spec sentence often holds several requirements
+  ("4 wire, 415 volt, 50 Hz, neutral grounded ...") and S1 quotes that sentence for each.
+
+Check on Person A's round-4 dev results (out/r4_dev) and the P16 run:
+
+| Scorer | P01-P15 (128 rows) | P16 (39 rows) |
+|---|---|---|
+| main before (e537c74) | 114/128 | 19/39 |
+| with whole-sentence rule | 112/128 (6 wrong pairings) | 20/39 |
+| **frozen (word order only)** | **114/128, same pairings** | **20/39** |
+
+## Known pairing limits (read these rows by eye in score_details_*.csv)
+
+- **P16-30** (battery charger UL 1236) pairs with R158 (the Kohler charger model sentence) instead of
+  R159 (the UL 1236 sentence). It shows as a false alarm that S1 did not make on the UL 1236 line.
+- **P16-33** (remote annunciator) pairs with R187 (finish) instead of R186 (the label's sentence).
+- **P16-35** (warranty 5 years or 1,500 hours) pairs with R10; R11 quotes the same sentence and
+  is where S1's real false alarm sits (1,500 vs 2,500 hours; rule A3 for Person A).
+- **P05-02 / P06-02** (rated voltage 415 V) pair with R12 (transformer voltage ratio): S1 made no
+  separate finding for the 415 V system voltage.
+- A label whose spec sentence holds several requirements can pair with the wrong one of them.
+  "Rows matched by requirement name only" in the report shows how many rows to check by eye.
