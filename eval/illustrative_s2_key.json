@@ -1,0 +1,58 @@
+{
+  "name": "illustrative_riverside",
+  "what": "SYNTHETIC illustrative package (fictional vendors). Not a real-data test: it checks that the demo package is read as built.",
+  "spec": "spec_synthetic_generator_riverside_263213.pdf",
+  "bids_folder": "data/bids",
+  "award_note": "Not checked here: S2 alone ranks by leveled price (Vendor A). The PACKAGE recommendation (S1+S2+S3) must be Vendor B; scripts/run_illustrative_package.py checks that.",
+  "tolerance": {
+    "price_share": 0.005,
+    "weeks": 0.5
+  },
+  "bids": [
+    {
+      "file": "bid_riverside_vendora_synthetic.pdf",
+      "vendor": "Vendor A (synthetic)",
+      "aliases": [
+        "vendor a",
+        "x-200d"
+      ],
+      "readable": true,
+      "price": 168400.0,
+      "weeks_min": 22.0,
+      "weeks_max": 24.0,
+      "delivery_as_written": "Delivery: 22-24 weeks after receipt of purchase order."
+    },
+    {
+      "file": "bid_riverside_vendorb_synthetic.pdf",
+      "vendor": "Vendor B (synthetic)",
+      "aliases": [
+        "vendor b",
+        "y-200"
+      ],
+      "readable": true,
+      "price": 179900.0,
+      "weeks_min": 24.0,
+      "weeks_max": 26.0,
+      "delivery_as_written": "Delivery: 24-26 weeks after receipt of purchase order."
+    },
+    {
+      "file": "bid_riverside_vendorc_synthetic.pdf",
+      "vendor": "Vendor C (synthetic)",
+      "aliases": [
+        "vendor c",
+        "z-200c"
+      ],
+      "readable": true,
+      "price": 172250.0,
+      "weeks_min": 30.0,
+      "weeks_max": 30.0,
+      "delivery_as_written": "Delivery: 30 weeks ARO.",
+      "must_mention": [
+        "escalat",
+        "1% per month",
+        "annunciator"
+      ],
+      "incomplete": true
+    }
+  ]
+}

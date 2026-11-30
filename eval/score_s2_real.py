@@ -5,9 +5,12 @@ time as written, converted to weeks by hand (days / 7), and whether the file is 
 Person A runs this after S2 changes; only Person B edits the keys (with a line in change_log).
 
 What is checked, per bid:
-  - readable bid : S2 returns a row for it, the price matches (within 0.5%), and the lead time in
-                   weeks matches (within 0.5 week, min and max; a key value may be a range [lo, hi])
-  - unreadable bid (e.g. a rotated scan): S2 must NOT invent a price for it
+  - readable bid : S2 returns a row for it, the price matches (within 0.5%; "price_options" lists a bid's
+                   alternative priced offers, any one passes), and the lead time in weeks matches (within 0.5
+                   week, min and max; a key value may be a range [lo, hi]). When the bid states no lead time
+                   ("weeks_min": null), S2 must not invent one.
+  - unreadable bid (e.g. a rotated scan): S2 must NOT invent a price for it (the true price, when the
+                   key knows it, also passes)
   - "incomplete": true in the key (line items left 'NO BID'): S2 must flag a gap or plug for it
   - "must_mention": [...] in the key (e.g. freight added to the invoice): one of these words must
     appear in S2's plugs, gaps or clarifications for that bid
@@ -96,16 +99,22 @@ def grade(key: dict, report, rows_by_file: dict, errors: dict) -> list[dict]:
                 "s2_vendor": getattr(r, "vendor", "") if r else "",
                 "s2_price": getattr(r, "quoted_price", None) if r else None,
                 "s2_weeks": "" if not r else f"{getattr(r, 'lead_time_weeks_min', None)}-{getattr(r, 'lead_time_weeks_max', None)}"}
+        prices = b.get("price_options") or [b.get("price")]   # a bid may offer two priced options (e.g. two makes)
         if b["readable"]:
             found = r is not None
-            price_ok = found and close(r.quoted_price, b["price"], tol_share=tol.get("price_share", 0.005))
-            wk_ok = found and close(r.lead_time_weeks_min, b["weeks_min"], tol_abs=tol.get("weeks", 0.5)) \
-                and close(r.lead_time_weeks_max if r.lead_time_weeks_max is not None else r.lead_time_weeks_min,
-                          b["weeks_max"], tol_abs=tol.get("weeks", 0.5))
+            price_ok = found and any(close(r.quoted_price, p, tol_share=tol.get("price_share", 0.005)) for p in prices)
             out.append({**base, "check": "bid read", "expected": "a row for this bid", "ok": found})
-            out.append({**base, "check": "price", "expected": b["price"], "ok": price_ok})
-            out.append({**base, "check": "lead time (weeks)",
-                        "expected": f"{b['weeks_min']}-{b['weeks_max']} ({b['delivery_as_written']})", "ok": wk_ok})
+            out.append({**base, "check": "price", "expected": " or ".join(str(p) for p in prices), "ok": price_ok})
+            if b.get("weeks_min") is None:   # the bid states no lead time: S2 must not invent one
+                invented_wk = found and (r.lead_time_weeks_min is not None or r.lead_time_weeks_max is not None)
+                out.append({**base, "check": "no invented lead time (none stated)", "expected": "no weeks",
+                            "ok": found and not invented_wk})
+            else:
+                wk_ok = found and close(r.lead_time_weeks_min, b["weeks_min"], tol_abs=tol.get("weeks", 0.5)) \
+                    and close(r.lead_time_weeks_max if r.lead_time_weeks_max is not None else r.lead_time_weeks_min,
+                              b["weeks_max"], tol_abs=tol.get("weeks", 0.5))
+                out.append({**base, "check": "lead time (weeks)",
+                            "expected": f"{b['weeks_min']}-{b['weeks_max']} ({b['delivery_as_written']})", "ok": wk_ok})
             if b.get("incomplete"):
                 flagged = found and bool(getattr(r, "unpriced_gaps", None) or getattr(r, "plugs", None)
                                          or vendor_notes(report, r))
@@ -116,8 +125,13 @@ def grade(key: dict, report, rows_by_file: dict, errors: dict) -> list[dict]:
                 hit = any(w.lower() in text for w in b["must_mention"])
                 out.append({**base, "check": "extra charge noticed", "expected": " / ".join(b["must_mention"]), "ok": hit})
         else:
-            invented = r is not None and r.quoted_price is not None
-            out.append({**base, "check": "no invented price (unreadable file)", "expected": "no price",
+            # an unreadable file (e.g. a rotated scan) must not get an invented price; reading the TRUE price
+            # (when the key knows it) is fine, so a better reader is never punished
+            true_prices = [p for p in prices if p]
+            got = getattr(r, "quoted_price", None) if r is not None else None
+            invented = got is not None and not any(close(got, p, tol_share=tol.get("price_share", 0.005)) for p in true_prices)
+            out.append({**base, "check": "no invented price (unreadable file)",
+                        "expected": "no price" + (f" (or the true {' or '.join(map(str, true_prices))})" if true_prices else ""),
                         "ok": not invented})
     award = key.get("award") or {}
     if award:   # counted even when the whole set failed: then there is no recommendation, so it fails

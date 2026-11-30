@@ -10,9 +10,14 @@ What it does, in order:
   5. Prints a short block of overall numbers: the ONLY part that may be sent to Person A.
   With --s2 it also scores S2 on the held-out bid key in the private folder (if there is one).
 
-Usage (repo root):
-  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v3
-  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v4 --s2
+Usage (repo root; one round = one command, see heldout_private\\RUNBOOK.md):
+  Round 1:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v3
+            venv\\Scripts\\python.exe scripts\\run_heldout.py --set v4 --s2
+  Round 2:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v5 --s2
+  Round 3:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v6 --s2
+  Round 4:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v7 --s2
+  Each set is used ONCE: a second run of the same set stops unless --again is given (only for a run that
+  crashed before scoring, e.g. no internet).
   (private folder default: ..\\heldout_private\\<set>; change with --private)
 """
 from __future__ import annotations
@@ -50,6 +55,7 @@ def main() -> None:
     ap.add_argument("--set", required=True, help="held-out set name, e.g. v3 or v4")
     ap.add_argument("--private", default="", help="private folder (default: ../heldout_private/<set>)")
     ap.add_argument("--s2", action="store_true", help="also score S2 on the set's private bid key")
+    ap.add_argument("--again", action="store_true", help="allow a second run of a set (only after a crashed run)")
     args = ap.parse_args()
 
     private = Path(args.private) if args.private else ROOT.parent / "heldout_private" / args.set
@@ -57,6 +63,11 @@ def main() -> None:
     tags = private / f"heldout_{args.set}_tags.csv"
     if not labels.exists():
         sys.exit(f"No label file: {labels}")
+
+    earlier = [d for d in private.glob("results_*") if (d / "report.txt").exists()]
+    if earlier and not args.again:
+        sys.exit(f"STOP: held-out {args.set} was already run ({earlier[-1].name}). Each held-out set is used once; "
+                 f"if that run crashed before scoring, run again with --again.")
 
     cache = env_cache_value()
     if cache != "0":
@@ -117,6 +128,9 @@ def main() -> None:
     print(f"  deviations caught {'n/a' if rec is None else f'{100 * rec:.0f}%'} | false alarms {s['false_alarms']} | "
           f"safe misses {s['safe_misses']} | not found {s['not_found']}")
     print(f"  needs_review rate (labeled rows) {100 * s['needs_review_rate_labeled']:.0f}% | confidence 0.9+ right {hi_txt}")
+    if "needs_review_rate_expected" in s:
+        print(f"  review rate {100 * s['needs_review_rate_labeled']:.0f}% (answer sheet {100 * s['needs_review_rate_expected']:.0f}%)"
+              f" | S1 cutoff {'PASSED' if s.get('cutoff_passed') else 'MISSED'}")
     if s2_line:
         print(f"  {s2_line}")
     print(f"  (commit {commit}; scorer md5 {used['md5_score_py'][:8]})")

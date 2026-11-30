@@ -409,6 +409,27 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
     print(f"Citations blocked by the Evidence Gate   {blocked}")
     print(f"Trap cases correct            {sum(t['correct'] for t in traps)}/{len(traps)}")
     print()
+    # ---- the agreed cutoff, one line per rule (DATA_STOCK_PLAN / RUNBOOK); review rate added Dec 1:
+    # S1 must not send far more rows to a human than the answer sheet says truly need one
+    exp_nr = per["needs_review"]["expected"]
+    dev_missed_as_complies = sum(r["expected"] == "deviates" and r["got"] == "complies" for r in rows_out)
+    hi = [c for c in calib if c["bucket"].startswith("0.9")]
+    hi_ok = (not hi or not hi[0]["rows"]) or hi[0]["correct"] / hi[0]["rows"] >= 0.90
+    dev_exp, dev_ok_n = per["deviates"]["expected"], per["deviates"]["correct"]
+    dev_ok = (dev_exp == 0) or (dev_ok_n >= dev_exp - 1 if dev_exp < 5 else dev_ok_n / dev_exp >= 0.70)
+    review_ok = nr_labeled / n <= exp_nr / n + 0.10
+    cutoff = [("accuracy >= 70%", correct / n >= 0.70, f"{pct(correct, n)}"),
+              ("deviations caught >= 70% (under 5: miss at most 1)", dev_ok, f"{dev_ok_n}/{dev_exp}"),
+              ("no real deviation marked complies", dev_missed_as_complies == 0, f"{dev_missed_as_complies} marked complies"),
+              ("confidence 0.9+ right >= 90%", hi_ok,
+               f"{hi[0]['correct']}/{hi[0]['rows']}" if hi and hi[0]["rows"] else "no rows"),
+              ("review rate <= answer sheet + 10 points", review_ok,
+               f"S1 {pct(nr_labeled, n)} vs answer sheet {pct(exp_nr, n)}")]
+    print("CUTOFF CHECK")
+    for name, ok, val in cutoff:
+        print(f"  {'PASS' if ok else 'FAIL'}  {name:<52} {val}")
+    print(f"  => {'ROUND PASSES (S1)' if all(ok for _, ok, _ in cutoff) else 'ROUND MISSES (S1)'}")
+    print()
     print("Per verdict        expected  predicted  correct   recall  precision")
     for v in VERDICTS:
         p = per[v]
@@ -475,6 +496,8 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
         "deviation_recall": per["deviates"]["recall"], "false_alarms": len(false_alarms),
         "safe_misses": len(safe_misses), "not_found": len(not_found),
         "needs_review_rate_labeled": nr_labeled / n,
+        "needs_review_rate_expected": per["needs_review"]["expected"] / n,
+        "cutoff": {name: ok for name, ok, _ in cutoff}, "cutoff_passed": all(ok for _, ok, _ in cutoff),
         "needs_review_rate_all_findings": all_findings["needs_review"] / total_findings if total_findings else None,
         "citations_blocked": blocked,
         "traps_correct": sum(t["correct"] for t in traps), "traps_total": len(traps),
