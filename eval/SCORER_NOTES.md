@@ -16,11 +16,16 @@ change is never made to make an output score better.
 
 ## Dev pairs P17-P19 (2026-11-30)
 
-- 29 new dev rows (196 total): short synthetic test specs against real submittal pages
+- 41 new dev rows (208 total; first built as 29 rows, see the rebuild note below): short synthetic test specs against real submittal pages
   (Cummins C150N6 and Cat D200 GC from CSDG, Kohler 600REOZVB from Ellington CT), built and
   quote-checked by `scripts/build_realpage_pairs.py`. They give rows to the edge cases that
   had none: picture_page (6), negative_line, referenced_section (2), garbled_text, plus more
   footnote_condition, multi_model_table, list_count and in_doc_conflict rows.
+- Rebuilt the same day, after one baseline S1 run and before any tuning: version 1 had spec lines
+  holding several requirements (e.g. "225 A, 3-pole, ... 100 percent rated"). S1 splits such a line
+  into several findings and the scorer pairs the label with one of them, so S1's correct 80% vs 100%
+  deviation (R15) was scored against the 225 A finding. Rule now: ONE requirement per synthetic spec
+  line. Verdicts still come only from the real pages. Baseline v1 results kept in out/old_p17_19/.
 - New edge-case tag garbled_text (Cat p.6 doubled letters). Report now separates "no label
   rows" from "label rows but no S1 result yet".
 
@@ -53,3 +58,14 @@ Check on Person A's round-4 dev results (out/r4_dev) and the P16 run:
   separate finding for the 415 V system voltage.
 - A label whose spec sentence holds several requirements can pair with the wrong one of them.
   "Rows matched by requirement name only" in the report shows how many rows to check by eye.
+
+## S2 on real bids and the held-out runner (2026-11-30)
+
+- `eval/score_s2_real.py` + `eval/s2_real_keys/austin_multitap.json`: S2 on 7 real City of Austin bids
+  (IFB 2200 MLJ1026REBID, multi-tap transformer; files in data/bids/austin_multitap/, spec
+  data/specs/spec_transformer_us_austin_multitap.pdf). Checks per bid: read, price, lead time in weeks,
+  no invented price for the unreadable scan; plus the real awardee (PulseMAC). Keys may also ask for
+  "incomplete" (NO BID lines flagged) and "must_mention" (e.g. freight added to the invoice).
+- `scripts/run_heldout.py --set v3` / `--set v4 --s2`: the only way to run a held-out set. Stops unless
+  .env has LLM_CACHE=0, records commit + md5s, keeps all details in the private folder and prints only
+  the overall numbers that may be sent to Person A.
