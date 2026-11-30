@@ -1,0 +1,22 @@
+tag,doc_ref,meaning
+plain_value,,The value is printed plainly on the sheet and only needs comparing with the limit
+not_stated,,The sheet says nothing about the requirement (expected: missing)
+detail_unstated,,The item is on the sheet but a key detail (type; class; number) is not
+option_only,,Listed only as an option or 'available'; not confirmed as ordered
+bom_selection,,A configured submittal's bill of material picks the option or value
+multi_model_table,S1-2,A table lists several models; ratings or columns and the right one must be picked
+different_type,,The product states a different type; material or rating basis
+makes_and_substitution,A1 / S1-9,Approved makes list; basis of design; or a substitution
+limit_direction,A2-A3,Better than asked still complies (class; hours; rise; ambient)
+footnote_condition,S1-3,The claim holds only under a footnote or condition
+in_doc_conflict,S1-6,Two pages of one document disagree
+equivalence_judgment,,A different standard or grade name that needs an engineer to judge
+derived_value,,The value must be worked out (derating; runtime; range)
+unit_or_format,,Unit conversion or a different way of writing the same value
+terms_and_warranty,S1-1,Warranty; service or contract terms
+exception_list,C5,The supplier's own list of exceptions to the specification
+list_count,B4,A count or number inside a long list of features
+picture_page,S1-5,The evidence is on a picture or scanned page
+negative_line,S1-4,A bill-of-material line saying NO / WITHOUT / LESS an item
+referenced_section,S1-1,The requirement sits in another spec section that is not supplied
+garbled_text,S2-5,The text layer is garbled or doubled (e.g. 'EEPPAA TTIIEERR' for 'EPA TIER')
