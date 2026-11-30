@@ -8,6 +8,7 @@ Usage (from the repo root):
     python eval/score.py --pairs P01,P02                   # only some test pairs
     python eval/score.py --labels eval/heldout_labels.csv  # held-out run (once)
     python eval/score.py --run                             # first run S1 for each pair, then score
+    python eval/score.py --tags eval/dev_tags.csv          # tag file (default: <labels>_tags.csv if present)
 
 How a label row is matched to an S1 finding (same test pair only):
     1. Same spec page, and the evidence overlaps: after lowercasing and keeping only
@@ -30,6 +31,10 @@ Scoring rules:
     - Expected "deviates" but S1 said "needs_review" is a "safe miss": not correct,
       but reported separately, because a human still sees it.
     - Test pairs with no result file are skipped and listed (they do not count).
+
+Edge-case tags (optional): a CSV with case_id + edge_case (or tag), e.g. eval/dev_tags.csv.
+    The report then shows accuracy per edge case. eval/edge_case_tags.csv lists every known
+    edge case, so cases with no label rows yet are shown as gaps. Tags never change a score.
 
 Outputs: a printed report, plus two files in the results folder:
     score_details_<labels>.csv  (one line per label row: expected, got, how matched)
@@ -287,8 +292,27 @@ def pct(a: int, b: int) -> str:
     return f"{100 * a / b:5.1f}%" if b else "   n/a"
 
 
+def load_tags(path: Path | None) -> dict[str, str]:
+    """case_id -> edge-case tag, from a CSV with a 'case_id' column and an 'edge_case' or 'tag' column."""
+    if not path or not path.exists():
+        return {}
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.DictReader(f))
+    col = "edge_case" if rows and "edge_case" in rows[0] else "tag"
+    return {r["case_id"].strip(): (r.get(col) or "").strip() for r in rows if r.get("case_id")}
+
+
+def load_vocab(path: Path) -> list[str]:
+    """Every known edge-case tag, in the order of eval/edge_case_tags.csv."""
+    if not path.exists():
+        return []
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return [r["tag"].strip() for r in csv.DictReader(f) if r.get("tag")]
+
+
 def score(labels: list[dict], results_dir: Path, details_path: Path, summary_path: Path,
-          labels_name: str) -> dict:
+          labels_name: str, tags: dict[str, str] | None = None, vocab: list[str] | None = None) -> dict:
+    tags, vocab = tags or {}, vocab or []
     pairs = defaultdict(list)
     for r in labels:
         pairs[r["case_id"][:3]].append(r)
@@ -320,6 +344,7 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
             conf = (f.get("gate") or {}).get("confidence") if f else None
             rows_out.append({
                 "case_id": r["case_id"], "pair": pair_id, "parameter": r["parameter"],
+                "edge_case": tags.get(r["case_id"], ""),
                 "is_trap": r["is_trap"].lower() == "yes",
                 "expected": r["expected_verdict"], "got": got_v,
                 "correct": got_v == r["expected_verdict"],
@@ -403,6 +428,24 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
         per_pair[r["pair"]][0] += r["correct"]
         per_pair[r["pair"]][1] += 1
     print("Per pair: " + "   ".join(f"{p} {c}/{t}" for p, (c, t) in sorted(per_pair.items())))
+    per_case = {}
+    if tags:
+        for r in rows_out:
+            c = per_case.setdefault(r["edge_case"] or "(no tag)", {"rows": 0, "correct": 0, "false_alarms": 0,
+                                                                   "safe_misses": 0, "not_found": 0})
+            c["rows"] += 1
+            c["correct"] += r["correct"]
+            c["false_alarms"] += r["got"] == "deviates" and r["expected"] != "deviates"
+            c["safe_misses"] += r["safe_miss"]
+            c["not_found"] += r["got"] == "not_found"
+        print()
+        print("Per edge case (worst first)   rows  correct   share  false alarms  safe misses  not found")
+        for name, c in sorted(per_case.items(), key=lambda kv: (kv[1]["correct"] / kv[1]["rows"], -kv[1]["rows"])):
+            print(f"  {name:<26} {c['rows']:>6} {c['correct']:>8}  {pct(c['correct'], c['rows'])}"
+                  f"  {c['false_alarms']:>12} {c['safe_misses']:>12} {c['not_found']:>10}")
+        gaps = [v for v in vocab if v not in per_case]
+        if gaps:
+            print("  No label rows yet (S1 is not tested on these): " + ", ".join(gaps))
     wrong = [r for r in rows_out if not r["correct"]]
     if wrong:
         print()
@@ -410,7 +453,8 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
         for r in wrong:
             tag = "  TRAP" if r["is_trap"] else ""
             tag += "  SAFE MISS" if r["safe_miss"] else ""
-            print(f"  {r['case_id']}  {r['expected']} -> {r['got']}  [{r['match']}]  {r['parameter']}{tag}")
+            case = f"  <{r['edge_case']}>" if r["edge_case"] else ""
+            print(f"  {r['case_id']}  {r['expected']} -> {r['got']}  [{r['match']}]  {r['parameter']}{tag}{case}")
     print(line)
     print(f"Details: {details_path}")
 
@@ -430,7 +474,8 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
         "needs_review_rate_all_findings": all_findings["needs_review"] / total_findings if total_findings else None,
         "citations_blocked": blocked,
         "traps_correct": sum(t["correct"] for t in traps), "traps_total": len(traps),
-        "per_verdict": per, "calibration": calib,
+        "per_verdict": per, "calibration": calib, "per_edge_case": per_case,
+        "edge_cases_without_rows": [v for v in vocab if tags and v not in per_case],
     }
     with open(summary_path, "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=2)
@@ -449,6 +494,7 @@ def main() -> None:
     ap.add_argument("--results", default="out", help="folder with *.compliance.json (default: out)")
     ap.add_argument("--pairs", default="", help="only these pairs, e.g. P01,P02")
     ap.add_argument("--run", action="store_true", help="run S1 for each pair first (uses the AI quota)")
+    ap.add_argument("--tags", default="", help="edge-case tag CSV (default: <labels stem with _tags>.csv if present)")
     args = ap.parse_args()
 
     labels_path = Path(args.labels)
@@ -481,9 +527,20 @@ def main() -> None:
                 if out_file.exists():
                     print(f"  NOTE: scoring the older result file {out_file.name} for this pair")
 
+    if args.tags:
+        tags_path = Path(args.tags) if Path(args.tags).is_absolute() else ROOT / args.tags
+        if not tags_path.exists():
+            sys.exit(f"Tag file not found: {tags_path}")
+    else:
+        tags_path = labels_path.with_name(labels_path.stem.replace("_labels", "_tags") + ".csv")
+    tags = load_tags(tags_path)
+    vocab = load_vocab(ROOT / "eval" / "edge_case_tags.csv")
+    if tags:
+        print(f"Edge-case tags: {tags_path.name} ({len(tags)} rows)")
+
     stem = labels_path.stem
     score(labels, results_dir, results_dir / f"score_details_{stem}.csv",
-          results_dir / f"score_summary_{stem}.json", labels_path.name)
+          results_dir / f"score_summary_{stem}.json", labels_path.name, tags, vocab)
 
 
 if __name__ == "__main__":

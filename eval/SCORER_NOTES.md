@@ -4,7 +4,17 @@
 is frozen just before the held-out v3/v4 run. Every change is written here with its reason, and a
 change is never made to make an output score better.
 
-## Last change (2026-11-30)
+## Edge-case report (2026-11-30)
+
+- New: `eval/edge_case_tags.csv` (20 edge cases, from the real-data study) and `eval/dev_tags.csv`
+  (one tag per dev row, built by `scripts/build_dev_tags.py`; dev_labels.csv is untouched,
+  md5 d96fc249792a0568273d6fa72c1480dc). The report prints accuracy per edge case and lists
+  edge cases with no label rows. Pairing and scoring are unchanged (P01-P15 still 114/128).
+- P01-P16 on 2026-11-30 (A's round-4 files + our P16 run): 134/167. Worst: exception_list 0/2,
+  list_count 0/2, makes_and_substitution 6/9 (3 false alarms), limit_direction 4/6 (1 false alarm).
+  No rows yet: picture_page, negative_line, referenced_section.
+
+## Earlier change (2026-11-30)
 
 - Kept: requirement-name similarity ignores word order ("voltage regulation steady state" =
   "steady-state voltage regulation"). Effect: P16-08 now pairs with R65 (the real deviation).
