@@ -160,7 +160,8 @@ def _column_text(page) -> str:
 
 
 def _is_doubled(tok: str) -> bool:
-    return len(tok) >= 4 and len(tok) % 2 == 0 and tok[::2] == tok[1::2] and any(c.isalpha() for c in tok)
+    return len(tok) >= 4 and len(tok) % 2 == 0 and tok[::2] == tok[1::2] and any(c.isalpha() for c in tok) \
+        and (len(set(tok)) >= 2 or len(tok) <= 8)   # 'IIIIII' = 'III', but a rule line 'hhhhhhhh...' stays
 
 
 def _undouble(text: str) -> str:
@@ -182,7 +183,7 @@ def read_pdf(path: str | Path) -> list[Page]:
     with pdfplumber.open(path) as pdf:
         raw = [_undouble(p.extract_text() or "") for p in pdf.pages]
         tables = [_tables(p) for p in pdf.pages]
-        cols = [_column_text(p) for p in pdf.pages]
+        cols = [_undouble(_column_text(p)) for p in pdf.pages]
         pictures = [i for i, p in enumerate(pdf.pages) if _is_picture_page(p, raw[i])]
     repeated = _find_repeated(raw)
     pages = []

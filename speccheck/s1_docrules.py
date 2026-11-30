@@ -274,17 +274,42 @@ def _rule_either_or(req, finding, sub_facts, sub_pages, spec_pages, doc_id):
 _BOM_LINE = re.compile(r"^(\S{2,12})\s+(.+?)\s+(\d{1,3})$")
 
 
-def bom_lines(pages: list[Page]) -> list[tuple[int, str, str]]:
-    """(page, description, line) for each line of a 'Bill of Materials' with feature codes and quantities."""
+_FCODE = re.compile(r"^[A-Z][A-Z0-9]{1,5}-\d{1,2}$")   # Cummins feature codes: A331-2, KV45-2, L193-2
+
+
+def _coded_lines(pg: Page) -> list[tuple[str, str, str]]:
     out = []
-    for pg in pages:
-        if not re.search(r"bill of materials", pg.text, re.I) or not re.search(r"feature\s+code", pg.text, re.I):
-            continue
-        for ln in pg.text.split("\n"):
-            mt = _BOM_LINE.match(ln.strip())
-            if mt and not re.match(r"feature", mt.group(1), re.I):
-                out.append((pg.page, mt.group(2), ln.strip()))
+    for ln in pg.text.split("\n"):
+        mt = _BOM_LINE.match(ln.strip())
+        if mt and _FCODE.match(mt.group(1)):
+            out.append((mt.group(1), mt.group(2), ln.strip()))
     return out
+
+
+def bom_lines(pages: list[Page]) -> list[tuple[int, str, str]]:
+    """(page, description, line) for each line of a 'Bill of Materials' with feature codes and quantities.
+    A page counts when it says 'bill of material(s)' and has a 'Feature code' header or 5+ coded lines, or when it
+    directly follows such a page with 5+ coded lines (the list runs on)."""
+    out, prev = [], False
+    for pg in pages:
+        bill = bool(re.search(r"bill\s+of\s+materials?", pg.text, re.I))
+        coded = _coded_lines(pg)
+        if bill and re.search(r"feature\s+code", pg.text, re.I):
+            rows = [(mt.group(2), ln.strip()) for ln in pg.text.split("\n")
+                    if (mt := _BOM_LINE.match(ln.strip())) and not re.match(r"feature", mt.group(1), re.I)]
+        elif (bill or prev) and len(coded) >= 5:
+            rows = [(desc, line) for _, desc, line in coded]
+        else:
+            prev = False
+            continue
+        out += [(pg.page, d, l) for d, l in rows]
+        prev = True
+    return out
+
+
+def bom_codes(pages: list[Page]) -> set[str]:
+    """Feature codes selected in the bill of material ('B943-2')."""
+    return {ln.split()[0] for _, _, ln in bom_lines(pages) if _FCODE.match(ln.split()[0])}
 
 
 _STD_ID = re.compile(r"\b(UL|CSA|NFPA|IEEE|ANSI|IEC|NEMA|ULC)[\s\-]?([A-Z]?\d[\w.\-]*)", re.I)
@@ -335,6 +360,9 @@ def _rule_bom_number(req, finding, sub_pages, spec_pages, doc_id):
         share = len(want & _quantity_words(desc))
         if share < 2:
             continue
+        volt_groups = re.findall(r"\d+(?:\.\d+)?(?:\s*/\s*\d+(?:\.\d+)?)*\s*V(?:AC|DC)?\b", desc, re.I)
+        if len(volt_groups) > 1 and rd[0] == "voltage_v":
+            continue   # 'Battery Charger-20Amp, 120/208/240VAC, 12/24V': input and output voltages on one line
         for n in _NUMU.finditer(desc):
             b = to_base(1, n.group(2))
             if b and b[0] == rd[0] and (best is None or share > best[0]):
@@ -541,6 +569,163 @@ def _rule_dual_unit(req, finding, sub_pages, spec_pages, doc_id):
 # ---------------------------------------------------------------------------
 
 # ---------------------------------------------------------------------------
+# option columns: the bill of material's feature code picks the column of a data-sheet table
+# ---------------------------------------------------------------------------
+_NUM = re.compile(r"(?<![\w.])\d+(?:\.\d+)?(?![\w.])")
+
+
+def column_value(req: Requirement, sub_pages: list[Page]):
+    """For a numeric requirement: (value, unit, page, row line, code) read from the table column whose feature code
+    the BOM selects. Example (Cummins C150N6 p.11): 'Feature code BB88-2 B986-2 B946-2 B943-2 ...' and
+    'Surge kW 152 156 156 156 ...'; the BOM selects B943-2, the 4th column, so surge = 156 kW (not 152)."""
+    if req.value is None:
+        return None
+    chosen = bom_codes(sub_pages)
+    if not chosen:
+        return None
+    want = _stems(req.parameter) - {"altern", "genera", "minimu", "maximu", "capabi", "rating"}
+    for pg in sub_pages:
+        lines = [ln.strip() for ln in pg.text.split("\n")]
+        for i, ln in enumerate(lines):
+            if not re.match(r"feature\s+code\b", ln, re.I):
+                continue
+            codes = ln.split()[2:]
+            hit = [j for j, c in enumerate(codes) if c in chosen]
+            if len(codes) < 3 or len(hit) != 1:
+                continue
+            j = hit[0]
+            for row in lines[i + 1:]:
+                if re.match(r"feature\s+code\b", row, re.I):
+                    break
+                label = _NUM.split(row)[0]
+                nums = _NUM.findall(row)
+                if len(nums) > j and want and want & _stems(label):
+                    unit = next((u for u in ("kW", "kVA", "A", "V", "Hz", "%") if re.search(rf"\b{u}\b", label)), req.unit)
+                    return float(nums[j]), unit, pg.page, row, codes[j]
+    return None
+
+
+def _rule_option_column(req, finding, sub_pages, spec_pages, doc_id):
+    got = column_value(req, sub_pages)
+    if not got:
+        return None
+    value, unit, page, row, code = got
+    ok = compare(req.operator if req.operator in ("<=", ">=", "==", "<", ">") else ">=", req.value, req.value_max,
+                 req.unit, value, None, unit)
+    if ok is None:
+        return None
+    verdict = "complies" if ok else "deviates"
+    fact = ProductFact(parameter=f"{req.parameter} (column {code})", value=value, unit=unit,
+                       citation=_cite(doc_id, page, row))
+    expl = (f"The bill of material selects {code}; in that column of the table on p.{page} the value is {value:g} "
+            f"{unit or ''} ('{row[:70]}'). Spec: {req.operator} {req.value:g} {req.unit or ''}.")
+    return _finding(req, fact, verdict, 0.9, expl,
+                    ["option column picked by the BOM feature code (checked by code)"], spec_pages, sub_pages)
+
+
+# ---------------------------------------------------------------------------
+# footnote conditions: 'Class G3*' ... '*- with heavy-duty engine air cleaner option installed'
+# ---------------------------------------------------------------------------
+_FOOT = re.compile(r"^\s*(\*{1,3})\s*[-–:]?\s*((?:with|when|requires?|only with|if)\b.+)$", re.I)
+_COND_SKIP = {"option", "instal", "requir", "only", "with", "when", "includ"}
+
+
+def _rule_footnote_condition(req, finding, sub_pages, spec_pages, doc_id):
+    """A value that holds only under a footnote condition counts only when the bill of material shows that
+    condition. The BOM picks the same item without it -> deviates (P17-05); no BOM line on it -> needs_review."""
+    if finding.verdict == "deviates":
+        return None
+    req_text = f" {req.parameter} {req.value_text or ''} {req.citation.quote} ".lower()
+    for pg in sub_pages:
+        notes = [(m.group(1), m.group(2).strip()) for ln in pg.text.split("\n") if (m := _FOOT.match(ln))]
+        for star, cond in notes:
+            starred = {t.lower() for t in re.findall(rf"\b([A-Za-z0-9][\w.-]{{0,10}}){re.escape(star)}(?!\*)", pg.text)}
+            if not any(re.search(rf"\b{re.escape(t)}\b", req_text) for t in starred if len(t) >= 2):
+                continue
+            need = _stems(cond) - _COND_SKIP
+            same = [(p, d, l) for p, d, l in bom_lines(sub_pages) if len(need & _stems(d)) >= 2]
+            note = f"{star}{cond}"
+            if same and not any(need <= _stems(d) for _, d, _ in same):
+                p, d, line = same[0]
+                fact = ProductFact(parameter=f"{req.parameter} (condition not ordered)", value_text=line,
+                                   citation=_cite(doc_id, p, line))
+                expl = (f"The data sheet's value holds only '{cond}' (footnote, p.{pg.page}), but the bill of material "
+                        f"selects '{d}' (p.{p}). As configured, the requirement is not met.")
+                return _finding(req, fact, "deviates", 0.85, expl,
+                                ["footnote condition not met by the BOM (checked by code)"], spec_pages, sub_pages)
+            if not same:
+                finding.explanation = (f"The value holds only under a footnote condition ('{note}', p.{pg.page}) and the "
+                                       f"bill of material does not show it. Proposed: {finding.verdict}. "
+                                       f"{finding.explanation}")
+                finding.verdict, finding.gate.passed = "needs_review", False
+                finding.gate.confidence = min(finding.gate.confidence, 0.5)
+                finding.gate.reasons.append("footnote condition not shown in the BOM (checked by code)")
+                return finding
+    return None
+
+
+# ---------------------------------------------------------------------------
+# breaker rating: '225A,3P,600VAC,80%' against 'percent rated' / '100% rated'
+# ---------------------------------------------------------------------------
+def _rule_breaker_percent(req, finding, sub_pages, spec_pages, doc_id):
+    """A breaker the spec wants 100 percent rated, selected in the BOM as 80% (P17-08)."""
+    q = f"{req.parameter} {req.value_text or ''} {req.citation.quote}"
+    mt = re.search(r"(\d{2,3})\s*(?:%|percent)\s*rated", q, re.I)
+    if not mt or not re.search(r"breaker", q, re.I) or finding.verdict == "deviates":
+        return None
+    want = int(mt.group(1))
+    amps = re.search(r"(\d{2,4})\s*a\b", q, re.I)
+    for p, d, line in bom_lines(sub_pages):
+        if not re.search(r"\bCB\b|breaker", d, re.I):
+            continue
+        if amps and not re.search(rf"\b{amps.group(1)}\s*A\b", d, re.I):
+            continue
+        got = re.search(r"\b(\d{2,3})\s*%", d)
+        if got and int(got.group(1)) < want:
+            fact = ProductFact(parameter="main circuit breaker (BOM)", value_text=line, citation=_cite(doc_id, p, line))
+            expl = (f"The spec requires a {want}% rated breaker; the bill of material selects '{d}' (p.{p}), "
+                    f"which is {got.group(1)}% rated.")
+            return _finding(req, fact, "deviates", 0.85, expl, ["breaker percent rating read from the BOM (checked by code)"],
+                            spec_pages, sub_pages)
+    return None
+
+
+# ---------------------------------------------------------------------------
+# the submittal contradicts itself on the set's rating: 'C7.1 - 200kw' (cover) vs 'C13GC - 400kw' (BOM header)
+# ---------------------------------------------------------------------------
+_TITLE_KW = re.compile(r"^(?P<model>[A-Z][\w.()/ ]{0,30}?)\s*[-–]\s*(?P<kw>\d{2,4})\s*e?kw\s*$", re.I)
+
+
+def rating_titles(sub_pages: list[Page]) -> list[tuple[int, str, float]]:
+    """(page, line, kW) for short title lines that name a model and its kW ('C13GC - 400kw')."""
+    return [(pg.page, ln.strip(), float(m.group("kw"))) for pg in sub_pages for ln in pg.text.split("\n")
+            if (m := _TITLE_KW.match(ln.strip()))]
+
+
+def _rule_rating_conflict(req, finding, sub_pages, spec_pages, doc_id):
+    """A power-rating requirement while the submittal's own title lines name two different ratings -> needs_review,
+    citing the line that disagrees with the spec and naming the other (B's S1-6, Cat D200 GC P18-01)."""
+    b = to_base(1, req.unit) if req.unit else None
+    if req.value is None or not b or b[0] != "power_kw":
+        return None
+    titles = rating_titles(sub_pages)
+    if len({kw for _, _, kw in titles}) < 2:
+        return None
+    want = to_base(req.value, req.unit)[1]
+    off = next((t for t in titles if abs(t[2] - want) > 0.01 * want), None)
+    on = next((t for t in titles if abs(t[2] - want) <= 0.01 * want), None)
+    if not off:
+        return None
+    fact = ProductFact(parameter="rating named in the submittal", value=off[2], unit="kW",
+                       citation=_cite(doc_id, off[0], off[1]))
+    other = f"p.{on[0]} says '{on[1]}'" if on else "other pages name another rating"
+    expl = (f"The submittal contradicts itself: p.{off[0]} says '{off[1]}', while {other}. Ask the supplier which "
+            f"unit is offered before deciding. Proposed: {finding.verdict}.")
+    return _finding(req, fact, "needs_review", 0.5, expl,
+                    ["the submittal names two different ratings (checked by code)"], spec_pages, sub_pages)
+
+
+# ---------------------------------------------------------------------------
 # a requirement that points to another spec section that was not supplied
 # ---------------------------------------------------------------------------
 _SECTION_REF = re.compile(r"\b(?:section|sect\.|ref\.?)\s*(\d{2})\s?(\d{2})\s?(\d{2})(?:\.\d+)?", re.I)
@@ -559,13 +744,13 @@ def referenced_sections_missing(req: Requirement, spec_pages: list[Page]) -> lis
 
 def _rule_referenced_section(req, finding, spec_pages):
     """The full requirement lives in a section we were not given: never 'complies' (B's S1-1, Ellington 01 78 30)."""
-    if finding.verdict != "complies":
-        return None
+    if finding.verdict not in ("complies", "missing"):
+        return None   # the term lives in a section we do not have: 'missing' is not provable either
     gone = referenced_sections_missing(req, spec_pages)
     if not gone:
         return None
     finding.explanation = (f"The spec points to Section {', '.join(gone)} for this, and that section was not "
-                           f"supplied, so the full requirement cannot be checked. Proposed: complies. "
+                           f"supplied, so the full requirement cannot be checked. Proposed: {finding.verdict}. "
                            f"{finding.explanation}")
     finding.verdict, finding.gate.passed = "needs_review", False
     finding.gate.confidence = min(finding.gate.confidence, 0.5)
@@ -729,6 +914,10 @@ def apply_doc_rules(req: Requirement, finding: Finding, facts_r: list[ProductFac
     for rule in (lambda: _rule_negative_line(req, finding, sub_pages, spec_pages, doc_id),   # the order says NO
                  lambda: _rule_referenced_section(req, finding, spec_pages),
                  lambda: _rule_conditional_listing(req, finding, sub_pages),
+                 lambda: _rule_option_column(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_footnote_condition(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_breaker_percent(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_rating_conflict(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_rating_table(req, model, sub_pages, spec_pages, doc_id),
                  lambda: _rule_either_or(req, finding, sub_facts, sub_pages, spec_pages, doc_id),
                  lambda: _rule_warranty(req, finding, sub_facts, sub_pages, spec_pages, doc_id),

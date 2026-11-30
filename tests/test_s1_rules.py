@@ -22,6 +22,10 @@ DOCS = {
     "abb": D / "submittals/ds_switchboard_abb_tmaxlink.pdf",
     "d500": D / "submittals/ds_generator_cat_d500gc_60hz.pdf",
     "dfek": D / "submittals/ds_generator_cummins_dfek_submittal_60hz.pdf",
+    "c150": D / "submittals/ds_generator_cummins_c150n6_csdg_record.pdf",
+    "d200": D / "submittals/ds_generator_cat_d200gc_csdg_submittal.pdf",
+    "ng150": D / "specs/spec_synthetic_generator_ng150.pdf",
+    "dsl200": D / "specs/spec_synthetic_generator_diesel200.pdf",
 }
 pytestmark = pytest.mark.skipif(not all(p.exists() for p in DOCS.values()), reason="dev PDFs missing")
 _pages: dict = {}
@@ -798,4 +802,92 @@ def test_covered_sentences_are_not_read_again():
     pg = [Page(doc_id="s", page=5, text=t, raw_text=t)]
     have = [_req("R1", "alternator type", "present", "The alternator shall be brushless", 5)]
     got = [s for _, s in uncovered_sentences(pg, have)]
-    assert got == ["The enclosure shall be painted green.", "Training shall be provided."]
+    assert got == ["The enclosure shall be painted green."]      # training is a contractor duty: not re-read
+
+
+
+# ---- B's real-page pairs P17 (Cummins C150N6 record) and P18 (Cat D200 GC) ----
+
+def _f(r, verdict="complies"):
+    from speccheck.schemas import Finding, GateResult
+    return Finding(requirement=r, product_fact=None, verdict=verdict, explanation="x",
+                   gate=GateResult(citations_verified=True, confidence=0.8, passed=True, reasons=[]))
+
+
+def test_bom_without_feature_code_header_and_its_next_page_are_read():
+    from speccheck.s1_docrules import bom_codes, bom_lines
+    lines = bom_lines(pages("c150"))
+    assert {p for p, _, _ in lines} == {2, 3} and {"B943-2", "D041-2", "KV45-2"} <= bom_codes(pages("c150"))
+
+
+def test_p17_06_bom_feature_code_picks_the_table_column():
+    from speccheck.s1_docrules import _rule_option_column
+    r = _req("R6", "alternator surge capability", ">=", "Alternator surge capability shall be not less than 155 kW.", 1,
+             value=155, unit="kW")
+    o = _rule_option_column(r, _f(r, "deviates"), pages("c150"), pages("ng150"), "c150")
+    assert o.verdict == "complies" and o.product_fact.value == 156 and o.gate.citations_verified   # not 152
+
+
+def test_p17_05_footnote_condition_not_in_the_bom_is_a_deviation():
+    from speccheck.s1_docrules import _rule_footnote_condition
+    r = _req("R5", "governor regulation class", "==",
+             "Governor regulation shall meet ISO 8528 Part 1, performance class G3.", 1,
+             vt="ISO 8528 Part 1, performance class G3")
+    o = _rule_footnote_condition(r, _f(r), pages("c150"), pages("ng150"), "c150")
+    assert o.verdict == "deviates" and "Normal Duty" in o.product_fact.citation.quote
+
+
+def test_p17_08_breaker_percent_rating_from_the_bom():
+    from speccheck.s1_docrules import _rule_breaker_percent
+    r = _req("R8", "generator main circuit breaker", "present",
+             "Provide a 225 A, 3-pole generator main circuit breaker, 100 percent rated.", 1,
+             vt="225 A, 3-pole, 100 percent rated")
+    o = _rule_breaker_percent(r, _f(r), pages("c150"), pages("ng150"), "c150")
+    assert o.verdict == "deviates" and "80%" in o.product_fact.citation.quote
+
+
+def test_p17_10_referenced_section_missing_also_blocks_missing():
+    from speccheck.s1_docrules import _rule_referenced_section
+    r = _req("R10", "warranty", "present", "Provide the warranty specified in Section 01 78 36, Warranties.", 1)
+    assert _rule_referenced_section(r, _f(r, "missing"), pages("ng150")).verdict == "needs_review"
+
+
+def test_p18_01_two_ratings_in_one_submittal_go_to_review():
+    from speccheck.s1_docrules import _rule_rating_conflict
+    r = _req("R1", "rated standby power", ">=", "The generator set shall be rated 200 kW standby at 60 Hz.", 1,
+             value=200, unit="kW")
+    o = _rule_rating_conflict(r, _f(r), pages("d200"), pages("dsl200"), "d200")
+    assert o.verdict == "needs_review" and "400kw" in o.product_fact.citation.quote and "200kw" in o.explanation
+    dfek = _rule_rating_conflict(r, _f(r), pages("dfek"), pages("dsl200"), "dfek")
+    assert dfek is None                                    # 'CSDG – 500kw' twice: no conflict
+
+
+def test_p18_02_doubled_letters_in_two_column_text():
+    assert "D200 GC 250 kVA, 200 ekW EPA TIER III" in pages("d200")[5].text
+
+
+def test_p16_31_bom_line_with_input_and_output_voltages_decides_nothing():
+    from speccheck.pdf_reader import Page
+    from speccheck.s1_docrules import _rule_bom_number
+    t = ("BILL OF MATERIALS\nA331-2 Duty Rating-Standby 1\nA333-2 Battery Charger-20Amp, 120/208/240VAC, 12/24V, "
+         "50/60Hz 1\nA334-2 x 1\nA335-2 y 1\nA336-2 z 1")
+    sub = [Page(doc_id="d", page=1, text=t, raw_text=t)]
+    q = "with voltage ranging from 105- to 264-V rms."
+    spec = [Page(doc_id="s", page=1, text=q, raw_text=q)]
+    r = _req("R149", "battery charger AC input voltage range", "range", q, 1, value=105, unit="V rms")
+    r.value_max = 264
+    assert _rule_bom_number(r, _f(r, "needs_review"), sub, spec, "d") is None
+
+
+def test_p16_16_dc_control_voltage_never_judges_an_ac_heater_voltage():
+    from speccheck.pdf_reader import Page
+    q = "suitable for operation on 208 volts AC."
+    spec = [Page(doc_id="s", page=1, text=q, raw_text=q)]
+    t = "Coolant Heater - 208/240/480 Volts AC, Below 40F Ambient Temperature\\nOperating voltage 6.5 - 31 VDC"
+    sub = [Page(doc_id="d", page=1, text=t, raw_text=t)]
+    r = _req("R30", "engine jacket heater voltage", "==", q, 1, value=208, unit="V")
+    f = _fact("control operating voltage", "6.5 - 31 VDC", "Operating voltage 6.5 - 31 VDC", 1, value=6.5, unit="VDC")
+    f.value_max = 31
+    o = _decide(r, _Match(req_id="R30", fact_ids=[0], judgement="unclear", reason="x", product_value=6.5,
+                          product_value_max=31, product_unit="VDC"), [f], spec, sub)
+    assert o.verdict != "deviates"

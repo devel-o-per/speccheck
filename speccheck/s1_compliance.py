@@ -257,6 +257,13 @@ def extract_spec(path: str | Path, llm: LLM | None = None, equipment: Optional[s
                 r.citation.doc_id = doc_id
                 extra.append(r)
         merged = [r for r in _merge(merged + extra) if not _is_contractor_item(r)]
+        if RECALL_LOG:
+            Path(RECALL_LOG).mkdir(parents=True, exist_ok=True)
+            with open(Path(RECALL_LOG) / f"{Path(doc_id).stem}__{hint or 'any'}.txt", "w", encoding="utf-8") as fh:
+                fh.write(f"{len(missed)} sentences sent\n" + "\n".join(f"p.{a}: {b}" for a, b in missed))
+                fh.write(f"\n\n{len(extra)} requirements found\n" + "\n".join(
+                    f"p.{r.citation.page} {r.parameter!r} {r.operator} {r.value} {r.unit} {r.value_text!r} | "
+                    f"{r.citation.quote[:120]}" for r in extra))
     merged += _core_ratings(pages, merged, doc_id, hint)
     for i, r in enumerate(merged, 1):
         r.req_id = f"R{i}"
@@ -269,12 +276,18 @@ def extract_spec(path: str | Path, llm: LLM | None = None, equipment: Optional[s
 # Code finds the requirement sentences no extracted requirement cites, and the AI reads only those, once more.
 # ---------------------------------------------------------------------------
 RECALL = os.getenv("S1_RECALL", "1") == "1"
-RECALL_MAX_SENTENCES = int(os.getenv("S1_RECALL_MAX", "120"))
+RECALL_MAX_SENTENCES = int(os.getenv("S1_RECALL_MAX", "160"))
+RECALL_LOG = os.getenv("S1_RECALL_LOG", "")   # a folder: write what the second look read and found (debugging)
 RECALL_NOTE = """
 SECOND LOOK: the text below is only the requirement sentences that the first reading did not capture, each under
-its real page number. Extract the checkable product requirements they state, with the same rules. Quote the
-sentence words exactly. A sentence about the contractor's work, submittals, tests or training gives no requirement."""
-_REQ_VERB = re.compile(r"\b(?:shall|must|is required|are required|to be provided)\b", re.I)
+its real page number. Extract the checkable requirements they state, with the same rules. Quote the sentence words
+exactly. Also extract: acceptable makers or models; warranty terms (a warranty 'specified in Section XX XX XX' is kept
+with the section number in value_text); test durations a submittal can state (e.g. 'load bank test of at least 4
+hours'); items to provide ('Provide a second circuit breaker'). A sentence only about submittals, drawings, training
+or the contractor's own work gives no requirement."""
+_REQ_VERB = re.compile(r"\b(?:shall|must|is required|are required|to be provided)\b"
+                       r"|^\s*(?:[A-Z0-9]{1,2}[.)]\s*)?(?:provide|furnish|include|equip)\b", re.I)   # 'Provide a second ...'
+
 
 
 def _sentences(text: str) -> list[str]:
@@ -284,19 +297,35 @@ def _sentences(text: str) -> list[str]:
 
 
 def _covered(sentence: str, quotes: list[str]) -> bool:
+    """True when the requirement quotes taken from this sentence cover most of its words. A long sentence with
+    several requirements ('...PMG excitation support system ... to support 300% of rated current for 10 seconds')
+    is NOT covered by one quote about its last part."""
     ns = _norm_text(sentence)
     sw = _content_words(sentence)
+    if not sw:
+        return True
+    seen: set[str] = set()
     for q in quotes:
-        nq = _norm_text(q)
-        if len(nq) >= 15 and (nq in ns or ns in nq):
-            return True
-        if sw and len(sw & _content_words(q)) >= max(3, 0.5 * len(sw)):
-            return True
-    return False
+        nq, qw = _norm_text(q), _content_words(q)
+        if len(nq) >= 15 and ns in nq:
+            return True                      # one quote holds the whole sentence
+        if (len(nq) >= 15 and nq in ns) or len(sw & qw) >= 3:
+            seen |= sw & qw
+    return len(seen) >= 0.7 * len(sw)
+
+
+_DUTY = re.compile(r"\b(?:contractor|submit|submittals?|shop drawings?|install(?:ed|ation)?\b|coordinate|deliver|"
+                   r"store|storage|handle|training|instruct|o\s*&\s*m|manuals?|field test|start-?up|commission|"
+                   r"clean|protect|payment|bid|owner shall|engineer shall|architect)", re.I)
+_PRODUCTISH = re.compile(r"\d|\b(?:rated|rating|manufactur|model|class|type|listed|standard|material|steel|"
+                         r"aluminum|copper|enclosure|alternator|engine|breaker|voltage|insulation|excitation|"
+                         r"capacity|minimum|maximum|not less|not exceed)\b", re.I)
 
 
 def uncovered_sentences(pages, reqs) -> list[tuple[int, str]]:
-    """(page, sentence) for requirement sentences ('shall', 'must', 'is required') that no requirement quotes."""
+    """(page, sentence) for requirement sentences ('shall', 'must', 'is required') that no requirement quotes.
+    Contractor duties (submit, install, train, deliver...) are left out; sentences that name a product property
+    (a number, a maker, a class, a material) come first, then the rest, up to RECALL_MAX_SENTENCES."""
     by_page: dict[int, list[str]] = {}
     for r in reqs:
         by_page.setdefault(r.citation.page, []).append(r.citation.quote)
@@ -304,9 +333,13 @@ def uncovered_sentences(pages, reqs) -> list[tuple[int, str]]:
     for pg in pages:
         near = by_page.get(pg.page, []) + by_page.get(pg.page - 1, []) + by_page.get(pg.page + 1, [])
         for sent in _sentences(pg.text):
-            if 25 <= len(sent) <= 400 and _REQ_VERB.search(sent) and not _covered(sent, near):
+            if 25 <= len(sent) <= 400 and _REQ_VERB.search(sent) and not _DUTY.search(sent) \
+                    and not _covered(sent, near):
                 out.append((pg.page, sent))
-    return out[:RECALL_MAX_SENTENCES]
+    first = [x for x in out if _PRODUCTISH.search(x[1])]
+    rest = [x for x in out if not _PRODUCTISH.search(x[1])]
+    keep = set((first + rest)[:RECALL_MAX_SENTENCES])
+    return [x for x in out if x in keep]          # page order, for the prompt
 
 
 def _sentence_pages(missed: list[tuple[int, str]]) -> list[Page]:
@@ -378,9 +411,9 @@ def _core_ratings(pages, reqs, doc_id, equipment: Optional[str] = None) -> list[
     return out
 
 
-_CONTRACTOR = re.compile(
-    r"\b(test|tests|testing|load bank|spare parts?|training|instruct\w*|submittals?|installation|installed|"
-    r"field|start-?up|commissioning|measuring instrument|drawings?|manuals?|delivery|shipping|warranty administration)\b")
+_CONTRACTOR = re.compile(   # tests and load banks are NOT here: real submittals state them ('Loadbank Testing Hours - 2')
+    r"\b(spare parts?|training|instruct\w*|submittals?|installation|installed|start-?up|commissioning|"
+    r"measuring instrument|drawings?|manuals?|delivery|shipping|warranty administration)\b")
 _PRODUCT_RATING = re.compile(r"\b(voltage|kv|withstand|impulse|bil|dielectric)\b")
 
 
@@ -1248,6 +1281,12 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                             + " that range" + ("; confirm the rating on the order" if ok else ""))
                 else:
                     ok = compare(op, rv, rmax, runit, pv, pmax, m.product_unit)
+                if ok is not None and _is_voltage_req(req):
+                    rq = f"{req.citation.quote} {req.unit or ''}"
+                    pu = f"{m.product_unit or ''}"
+                    if (re.search(r"\bv?dc\b", pu, re.I) and re.search(r"\bac\b|vac", rq, re.I)) or \
+                            (re.search(r"\bv?ac\b", pu, re.I) and re.search(r"\bdc\b|vdc", rq, re.I)):
+                        ok, note = None, "AC and DC voltages are not compared (a control or battery voltage)"
                 if note:
                     reasons.append(f"rule: {note}")
                 if ok is None and verdict == "needs_review":

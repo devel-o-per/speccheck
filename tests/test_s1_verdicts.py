@@ -242,11 +242,12 @@ def test_different_requirements_not_merged():
 
 
 def test_contractor_items_filtered():
-    for p in ("load bank test duration", "spare parts supply period", "source quality test duration",
-              "sound measuring instrument standard", "operator training"):
+    for p in ("spare parts supply period", "sound measuring instrument standard", "operator training"):
         assert _is_contractor_item(R(p, "present")), p
-    for p in ("rated power", "impulse test voltage", "power frequency withstand test voltage",
-              "minimum efficiency", "warranty period", "battery charger output current"):
+    # Mon Nov 30: real submittals state tests ('Loadbank Testing Hours - 2', P19-09) and load banks are products
+    # (P16-34 'Simplex MARS 900'): kept
+    for p in ("rated power", "impulse test voltage", "power frequency withstand test voltage", "load bank test duration",
+              "load bank make and model", "minimum efficiency", "warranty period", "battery charger output current"):
         assert not _is_contractor_item(R(p, "present")), p
 
 
