@@ -207,6 +207,25 @@ def _status(bid: BidExtraction, lines: list[int], excl: list[int]) -> str:
     return "not_mentioned"
 
 
+_SCOPE_GENERIC = {"supply", "provide", "including", "include", "included", "required", "system", "equipment",
+                  "generator", "complete", "services", "service", "price", "standard", "owner", "owners"}
+
+
+def _named_in_priced_line(scope: str, bid: BidExtraction):
+    """Code's keyword search: a priced line whose own words name the scope item ('...and one training session for
+    Owner's operation and maintenance personnel' names 'Training'). Returns (line number from 1, line) or None."""
+    words = {w[:6] for w in re.findall(r"[a-z]+", scope.lower()) if len(w) >= 5 and w not in _SCOPE_GENERIC}
+    if not words:
+        return None
+    for i, li in enumerate(bid.line_items):
+        if li.amount is None or _is_option(li.description):
+            continue
+        have = {w[:6] for w in re.findall(r"[a-z]+", li.description.lower())}
+        if words <= have:
+            return i + 1, li
+    return None
+
+
 def _single_scope_price(plan: _ScopePlan, b: int, li_index: int, bid: BidExtraction):
     """A line item can price a plug only if it covers exactly ONE scope row, has an amount,
     and its quote was verified on the page."""
@@ -254,6 +273,17 @@ def _level(plan: _ScopePlan, bids: list[BidExtraction]) -> tuple[list[LeveledBid
             if row.spec_status != "required" and not common:
                 continue
             how = "excludes" if status == "excluded" else "does not mention"
+            if status == "not_mentioned" and not common:
+                # Silence is not an exclusion: never charge a bidder for something it may have bundled elsewhere.
+                hit = _named_in_priced_line(row.scope, bid)
+                if hit is not None:
+                    n, li = hit
+                    asks.append(f"{row.scope}: may be included in {bid.vendor}'s line {n} (\"{li.description[:90]}\", "
+                                f"page {li.citation.page}). Confirm with {bid.vendor}; not plugged.")
+                else:
+                    asks.append(f"{row.scope}: {bid.vendor} does not mention it (the spec requires it). Ask "
+                                f"{bid.vendor} to confirm it is included or to price it; not plugged.")
+                continue
             if common:
                 pass   # not in the spec, but every other bidder prices it (e.g. freight to site): same basis needed
             elif not (row.spec_citation and row.spec_citation.verified):

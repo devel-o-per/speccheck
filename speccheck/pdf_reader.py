@@ -14,12 +14,14 @@ Person A owns this file.
 """
 from __future__ import annotations
 
+import os
 import re
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
 import pdfplumber
+from pydantic import BaseModel
 
 
 @dataclass
@@ -30,6 +32,7 @@ class Page:
     raw_text: str            # original extracted text (for quote verification)
     tables: list[list[list[str]]] = field(default_factory=list)
     column_text: str = ""    # text read column by column, if the page has two columns (else "")
+    from_image: bool = False  # True: the page is a picture; its text was read by Claude vision
 
 
 _NOTE_BLOCK = re.compile(r"\*{10,}.*?\*{10,}", re.S)
@@ -156,19 +159,110 @@ def _column_text(page) -> str:
         return ""
 
 
+def _is_doubled(tok: str) -> bool:
+    return len(tok) >= 4 and len(tok) % 2 == 0 and tok[::2] == tok[1::2] and any(c.isalpha() for c in tok)
+
+
+def _undouble(text: str) -> str:
+    """Bold or shadowed fonts can come out with every character twice: 'EEPPAA TTIIEERR IIIIII' = 'EPA TIER III'.
+    A line is repaired only when most of its longer words are doubled, so 'COOLL' or '1000' elsewhere stay as they are."""
+    out = []
+    for line in text.split("\n"):
+        toks = line.split(" ")
+        longw = [t for t in toks if len(t) >= 4 and any(c.isalpha() for c in t)]
+        if longw and sum(_is_doubled(t) for t in longw) / len(longw) >= 0.6:
+            # in a doubled line every character is doubled, numbers too ('220000' = '200')
+            line = " ".join(t[::2] if len(t) >= 2 and len(t) % 2 == 0 and t[::2] == t[1::2] else t for t in toks)
+        out.append(line)
+    return "\n".join(out)
+
+
 def read_pdf(path: str | Path) -> list[Page]:
     path = Path(path)
     with pdfplumber.open(path) as pdf:
-        raw = [(p.extract_text() or "") for p in pdf.pages]
+        raw = [_undouble(p.extract_text() or "") for p in pdf.pages]
         tables = [_tables(p) for p in pdf.pages]
         cols = [_column_text(p) for p in pdf.pages]
+        pictures = [i for i, p in enumerate(pdf.pages) if _is_picture_page(p, raw[i])]
     repeated = _find_repeated(raw)
     pages = []
     for i in range(len(raw)):
         best = cols[i] or raw[i]  # two-column pages are sent to the LLM in reading order
         pages.append(Page(doc_id=path.name, page=i + 1, text=_clean(best, repeated), raw_text=raw[i],
                           tables=tables[i], column_text=cols[i]))
+    if pictures and os.getenv("PDF_VISION", "1") == "1":
+        _read_pictures(path, pages, pictures)
     return pages
+
+
+# ---------------------------------------------------------------------------
+# Picture pages inside a text PDF (a scanned bill of material, a pasted screenshot)
+# ---------------------------------------------------------------------------
+VISION_LLM = None          # check_submittal sets its own LLM here, so the cost is counted in the run
+VISION_MAX_PAGES = int(os.getenv("PDF_VISION_MAX_PAGES", "12"))   # per document: a cap on cost
+_VISION_MEMO: dict[tuple, str] = {}
+
+
+def _is_picture_page(p, raw: str) -> bool:
+    """Under 200 characters of text and images covering at least 30% of the page."""
+    if len(raw.strip()) >= 200:
+        return False
+    area = float(p.width * p.height) or 1.0
+    covered = sum(abs((im["x1"] - im["x0"]) * (im["bottom"] - im["top"])) for im in p.images)
+    return covered / area >= 0.30
+
+
+class _PictureText(BaseModel):
+    lines: list[str]
+
+
+_PICTURE_PROMPT = (
+    "This is one page of a construction submittal or specification, stored as a picture. Copy ALL printed text on "
+    "it exactly as printed, one line of the page per item in `lines`, top to bottom. For a table, one row per item, "
+    "cells separated by ' | '. Keep codes, numbers, units, capital letters and words like NO / WITHOUT / LESS "
+    "exactly. Do not fix, translate, summarise or add anything. Handwritten review marks or stamps: skip them.")
+
+
+def _render_png(path: Path, index: int) -> bytes:
+    import io
+
+    import pypdfium2 as pdfium
+    doc = pdfium.PdfDocument(str(path))
+    try:
+        img = doc[index].render(scale=2).to_pil()
+    finally:
+        doc.close()
+    img.thumbnail((1568, 1568))   # Claude's recommended long edge; keeps cost per page low
+    buf = io.BytesIO()
+    img.convert("RGB").save(buf, format="PNG", optimize=True)
+    return buf.getvalue()
+
+
+def _read_pictures(path: Path, pages: list[Page], picture_idx: list[int]) -> None:
+    """Read each picture page with Claude vision (up to VISION_MAX_PAGES per document). The text read becomes the
+    page's text AND the text quotes are checked against, and the page is marked from_image, so every finding
+    that cites it says 'read from image'. Any failure leaves the page as it was (empty), never invents text."""
+    global VISION_LLM
+    for i in picture_idx[:VISION_MAX_PAGES]:
+        key = (str(path.resolve()), path.stat().st_mtime, i)
+        text = _VISION_MEMO.get(key)
+        if text is None:
+            try:
+                if VISION_LLM is None:
+                    from speccheck.llm import LLM
+                    VISION_LLM = LLM()
+                out = VISION_LLM.extract_image(_PICTURE_PROMPT, _render_png(path, i), _PictureText)
+                text = "\n".join(l.rstrip() for l in out.lines if l.strip())
+            except Exception as e:   # no key, no network, other provider: the page stays unread
+                print(f"  [pdf] {path.name} p.{i + 1} is a picture and could not be read ({str(e)[:80]})")
+                continue
+            _VISION_MEMO[key] = text
+        if text:
+            pg = pages[i]
+            pg.text, pg.raw_text, pg.from_image = text, text, True
+    if len(picture_idx) > VISION_MAX_PAGES:
+        print(f"  [pdf] {path.name}: {len(picture_idx)} picture pages, read the first {VISION_MAX_PAGES} "
+              f"(PDF_VISION_MAX_PAGES)")
 
 
 def is_scanned(pages: list[Page]) -> bool:

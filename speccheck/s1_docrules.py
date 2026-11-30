@@ -123,7 +123,23 @@ def rating_row(model: Optional[str], pages: list[Page], doc_id: str):
     return None
 
 
+# A plant-level requirement ('total generation capacity 3000 kW', 'with any single set out of service 2500 kW')
+# cannot be answered by one set's data sheet: never compare it with one row of a rating table.
+_PLANT = re.compile(r"\b(total(?! harmonic| demand)|combined|aggregate|plant|on-site|out of service|redundan\w*|"
+                    r"all (?:sets|units|generators)|any (?:single|one) (?:set|unit))\b", re.I)
+_PLANT_DIMS = {"power_kw", "apparent_kva", "time_s", "volume_l"}
+
+
+def is_plant_level(req: Requirement) -> bool:
+    """'Total generation capacity 3000 kW', 'with any single set out of service 2500 kW', 'total on-site fuel storage
+    run time 48 hours': about the whole plant, so one unit's data sheet cannot decide it."""
+    b = to_base(1, req.unit) if req.unit else None
+    return bool(b and b[0] in _PLANT_DIMS and _PLANT.search(f"{req.parameter} {req.citation.quote} {req.value_text or ''}"))
+
+
 def _rule_rating_table(req, model, sub_pages, spec_pages, doc_id):
+    if _PLANT.search(f"{req.parameter} {req.citation.quote} {req.value_text or ''}"):
+        return None
     rd = to_base(1, req.unit) if req.unit else None
     if not rd or rd[0] not in ("power_kw", "apparent_kva") or req.value is None or req.operator not in (">=", "==", "<="):
         return None
@@ -524,6 +540,175 @@ def _rule_dual_unit(req, finding, sub_pages, spec_pages, doc_id):
 # entry point
 # ---------------------------------------------------------------------------
 
+# ---------------------------------------------------------------------------
+# a requirement that points to another spec section that was not supplied
+# ---------------------------------------------------------------------------
+_SECTION_REF = re.compile(r"\b(?:section|sect\.|ref\.?)\s*(\d{2})\s?(\d{2})\s?(\d{2})(?:\.\d+)?", re.I)
+
+
+def referenced_sections_missing(req: Requirement, spec_pages: list[Page]) -> list[str]:
+    """'Warranty per Section 01 78 30' while the spec supplied has no 'SECTION 01 78 30' -> ['01 78 30']."""
+    refs = {" ".join(m) for m in _SECTION_REF.findall(f"{req.citation.quote} {req.value_text or ''}")}
+    if not refs:
+        return []
+    # a section is supplied when its own heading starts a line ('SECTION 26 32 13'), not when it is mentioned
+    have = {"".join(m) for p in spec_pages
+            for m in re.findall(r"(?m)^\s*SECTION\s+(\d{2})\s?(\d{2})\s?(\d{2})", p.text)}
+    return sorted(r for r in refs if r.replace(" ", "") not in have)
+
+
+def _rule_referenced_section(req, finding, spec_pages):
+    """The full requirement lives in a section we were not given: never 'complies' (B's S1-1, Ellington 01 78 30)."""
+    if finding.verdict != "complies":
+        return None
+    gone = referenced_sections_missing(req, spec_pages)
+    if not gone:
+        return None
+    finding.explanation = (f"The spec points to Section {', '.join(gone)} for this, and that section was not "
+                           f"supplied, so the full requirement cannot be checked. Proposed: complies. "
+                           f"{finding.explanation}")
+    finding.verdict, finding.gate.passed = "needs_review", False
+    finding.gate.confidence = min(finding.gate.confidence, 0.5)
+    finding.gate.reasons.append(f"referenced section not supplied: {', '.join(gone)} (checked by code)")
+    return finding
+
+
+# ---------------------------------------------------------------------------
+# a listing claimed in a codes list that carries a 'may not be available in all configurations' note
+# ---------------------------------------------------------------------------
+_NOT_ALL = re.compile(r"may not be available|not (?:be )?available (?:in|on|for) all|available (?:in|on) (?:some|select)|"
+                      r"depending on (?:the )?(?:model|configuration|option)", re.I)
+
+
+def _rule_conditional_listing(req, finding, sub_pages):
+    """'UL2200' in a list of codes under 'Codes may not be available in all model configurations' (P15-08): the
+    listing depends on the configuration ordered, so it is a question for the supplier, not 'complies'."""
+    if finding.verdict != "complies" or finding.product_fact is None:
+        return None
+    if not (_ids(f"{req.parameter} {req.value_text or ''} {req.citation.quote}") & _ids(
+            f"{finding.product_fact.value_text or ''} {finding.product_fact.citation.quote}")):
+        return None
+    need = _ids(f"{req.parameter} {req.value_text or ''} {req.citation.quote}")
+    if any(need & _ids(desc) for _, desc, _ in bom_lines(sub_pages)):
+        return None   # the bill of material selects it: _rule_bom_listing confirms it
+    pg = next((p for p in sub_pages if p.page == finding.product_fact.citation.page), None)
+    line = next((ln.strip() for ln in (pg.text.split("\n") if pg else [])
+                 if _NOT_ALL.search(ln) and re.search(r"code|standard|complian|listing|option", ln, re.I)), None)
+    if not line:
+        return None
+    finding.explanation = (f"The listing appears in a list of codes, but the same page says '{line[:100]}'. Confirm "
+                           f"it applies to the configuration ordered. Proposed: complies. {finding.explanation}")
+    finding.verdict, finding.gate.passed = "needs_review", False
+    finding.gate.confidence = min(finding.gate.confidence, 0.5)
+    finding.gate.reasons.append("listing claimed under a 'not available in all configurations' note (checked by code)")
+    return finding
+
+
+# ---------------------------------------------------------------------------
+# negative configuration lines: "NO 2ND CIRCUIT BREAKER", "LESS BATTERY CHARGER", "SPACE HEATER: NONE"
+# ---------------------------------------------------------------------------
+_NEG = re.compile(r"^(?:[\w./-]*\d[\w./-]*\s+)?(?:NO|WITHOUT|LESS)\s+(?P<item>[A-Z0-9][A-Z0-9 &/,.'()-]{2,80})$"
+                  r"|^(?P<item2>[A-Z][A-Z0-9 &/,.'()-]{2,60}?)\s*[:-]\s*NONE\s*$")
+_ORDINAL = re.compile(r"\b(2nd|second|two|2|dual|additional|extra|3rd|third|three|3)\b", re.I)
+_NEG_GENERIC = {"option", "option", "standa", "provid", "includ", "requir", "suppli"}
+
+
+def negative_lines(pages: list[Page]) -> list[tuple[int, str, str]]:
+    """(page, item, line) for configuration lines that say something is NOT provided. Only lines printed in
+    capitals (bills of material, order sheets), so ordinary prose ('No fuel spills...') never counts."""
+    out = []
+    for page, ln in _lines(pages):
+        letters = [c for c in ln if c.isalpha()]
+        if len(letters) < 6 or sum(c.isupper() for c in letters) / len(letters) < 0.8:
+            continue
+        mt = _NEG.match(ln.strip())
+        if mt:
+            out.append((page, (mt.group("item") or mt.group("item2")).strip(" .,"), ln.strip()))
+    return out
+
+
+def _rule_negative_line(req, finding, sub_pages, spec_pages, doc_id):
+    """The configuration says the required item is NOT provided -> deviates, citing that line. A numbered item
+    ('NO 2ND CIRCUIT BREAKER') only counts against a requirement that also asks for a second / two of them."""
+    if finding.verdict == "deviates":
+        return None
+    want_text = f"{req.parameter} {req.value_text or ''}"
+    want = _stems(want_text) - _NEG_GENERIC
+    for page, item, line in negative_lines(sub_pages):
+        words = {w for w in _stems(_ORDINAL.sub(" ", item)) if not w.isdigit()} - _NEG_GENERIC
+        if not words or not words <= want:
+            continue
+        if _ORDINAL.search(item) and not (_ORDINAL.search(want_text) or (req.value or 0) >= 2):
+            continue   # 'NO 2ND BREAKER' says nothing against a requirement for one breaker
+        fact = ProductFact(parameter=f"{item.lower()} (not provided)", value_text=line,
+                           citation=_cite(doc_id, page, line))
+        expl = (f"The submittal's configuration says this is not provided: '{line}' (p.{page}). The spec requires "
+                f"it ('{req.citation.quote[:80]}').")
+        return _finding(req, fact, "deviates", 0.85, expl,
+                        finding.gate.reasons + ["configuration line says NOT provided (checked by code)"],
+                        spec_pages, sub_pages)
+    return None
+
+
+# ---------------------------------------------------------------------------
+# conflicting values: the sheet prints another range for the same item that DOES meet the spec
+# ---------------------------------------------------------------------------
+_ADJ_RANGE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:-|–|—|to|through)\s*(\d+(?:\.\d+)?)\s*"
+                        r"(seconds?|secs?|s|minutes?|mins?|hours?|hrs?|h|%|hz|v|kv|a|°\s*[cf]|º\s*[cf])(?![a-z])", re.I)
+_WEAK = {"time", "delay", "adjust", "adjustable", "range", "value", "control", "contro", "config", "settin",
+         "setting", "period", "functi", "minute", "second", "hour", "hours", "provid"}
+
+
+def _join(text: str) -> str:
+    """'cool down' / 'cool-down' / 'COOLDOWN' -> 'cooldown', so the same item is found however it is printed."""
+    return re.sub(r"\b(cool|warm|start|shut|time)[\s-]+(down|up|out)\b", r"\1\2", (text or "").lower())
+
+
+def _covers(req: Requirement, lo: float, hi: float, unit: str) -> Optional[bool]:
+    b_lo, b_hi = to_base(lo, unit), to_base(hi, unit)
+    r = to_base(req.value, req.unit) if req.value is not None else None
+    if not (b_lo and b_hi and r) or b_lo[0] != r[0]:
+        return None
+    if req.value_max is not None:
+        rmax = to_base(req.value_max, req.unit)
+        return bool(rmax) and b_lo[1] <= r[1] + 1e-9 and b_hi[1] >= rmax[1] - 1e-9   # adjustable over the whole range
+    if req.operator == ">=":
+        return b_hi[1] >= r[1] - 1e-9
+    if req.operator == "<=":
+        return b_lo[1] <= r[1] + 1e-9
+    return None
+
+
+def _rule_conflicting_values(req, finding, sub_pages, spec_pages, doc_id):
+    """A deviation decided from one printed range, while the same sheet prints another range for the SAME item that
+    meets the spec ('Time delay of 0-600 seconds prior to shutdown' vs 'time delay engine cooldown (0-3600 sec)'):
+    the sheet contradicts itself, so a person checks. Never turns a deviation into complies."""
+    if finding.verdict != "deviates" or req.value is None:
+        return None
+    want = {w for w in _stems(_join(req.parameter)) if w not in _WEAK}
+    if not want:
+        return None
+    for pg in sub_pages:
+        text = pg.text.replace("\n", " ")
+        for mt in _ADJ_RANGE.finditer(text.replace(",", "")):
+            lead = _join(text.replace(",", "")[max(0, mt.start() - 50):mt.start()])
+            if not want <= _stems(lead):
+                continue   # the words just before the range must name the same item
+            unit = re.sub(r"\s", "", mt.group(3))
+            if _covers(req, float(mt.group(1)), float(mt.group(2)), unit):
+                quote = text.replace(",", "")[max(0, mt.start() - 40):mt.end() + 1].strip()
+                q = next((ln for ln in pg.text.split("\n") if mt.group(0).split()[0] in ln.replace(",", "")), quote)
+                fact = ProductFact(parameter=req.parameter, value=float(mt.group(1)), value_max=float(mt.group(2)),
+                                   unit=unit, value_text=mt.group(0), citation=_cite(doc_id, pg.page, q.strip()))
+                expl = (f"The data sheet is not consistent: this finding's value does not meet the spec, but page "
+                        f"{pg.page} also prints '{q.strip()[:80]}', which does. A person confirms which applies. "
+                        f"Proposed: deviates. {finding.explanation}")
+                return _finding(req, fact, "needs_review", 0.5, expl, finding.gate.reasons +
+                                ["the data sheet prints another value for the same item that meets the spec "
+                                 "(checked by code)"], spec_pages, sub_pages)
+    return None
+
+
 def apply_doc_rules(req: Requirement, finding: Finding, facts_r: list[ProductFact], sub_facts: list[ProductFact],
                     sub_pages: list[Page], spec_pages: list[Page], model: Optional[str], doc_id: str) -> Finding:
     if is_alternate_only(req, spec_pages):
@@ -533,7 +718,18 @@ def apply_doc_rules(req: Requirement, finding: Finding, facts_r: list[ProductFac
             finding.verdict, finding.gate.passed = "needs_review", False
             finding.gate.reasons.append("alternate-bid requirement (checked by code)")
         return finding
-    for rule in (lambda: _rule_rating_table(req, model, sub_pages, spec_pages, doc_id),
+    if is_plant_level(req):
+        if finding.verdict in ("deviates", "complies"):
+            finding.explanation = (f"This is a plant-level requirement (several sets together); one set's data sheet "
+                                   f"cannot decide it. Proposed: {finding.verdict}. {finding.explanation}")
+            finding.verdict, finding.gate.passed = "needs_review", False
+            finding.gate.confidence = min(finding.gate.confidence, 0.5)
+            finding.gate.reasons.append("plant-level requirement: a person checks it (checked by code)")
+        return finding
+    for rule in (lambda: _rule_negative_line(req, finding, sub_pages, spec_pages, doc_id),   # the order says NO
+                 lambda: _rule_referenced_section(req, finding, spec_pages),
+                 lambda: _rule_conditional_listing(req, finding, sub_pages),
+                 lambda: _rule_rating_table(req, model, sub_pages, spec_pages, doc_id),
                  lambda: _rule_either_or(req, finding, sub_facts, sub_pages, spec_pages, doc_id),
                  lambda: _rule_warranty(req, finding, sub_facts, sub_pages, spec_pages, doc_id),
                  lambda: _rule_exclusive_excitation(req, finding, sub_pages, spec_pages, doc_id),
@@ -541,7 +737,8 @@ def apply_doc_rules(req: Requirement, finding: Finding, facts_r: list[ProductFac
                  lambda: _rule_bom_number(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_dual_unit(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_agency_compliant(req, finding, facts_r, spec_pages, sub_pages),
-                 lambda: _rule_standard_vs_option(req, finding, facts_r, sub_facts, sub_pages, spec_pages)):
+                 lambda: _rule_standard_vs_option(req, finding, facts_r, sub_facts, sub_pages, spec_pages),
+                 lambda: _rule_conflicting_values(req, finding, sub_pages, spec_pages, doc_id)):
         out = rule()
         if out is not None:
             return out

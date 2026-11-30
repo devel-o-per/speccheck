@@ -78,9 +78,9 @@ def replay(r, matches, sub, spec_pages, sub_pages, model, sub_doc):
 
 def main():
     args = sys.argv[1:]
-    labels = list(csv.DictReader(open(ROOT / "eval/dev_labels.csv", encoding="utf-8")))
+    labels = list(csv.DictReader(open(ROOT / "eval/dev_labels.csv", encoding="utf-8-sig")))
     if args[:1] == ["--wrong"]:
-        det = list(csv.DictReader(open(args[1], encoding="utf-8")))
+        det = list(csv.DictReader(open(args[1], encoding="utf-8-sig")))
         key = next((k for k in det[0] if k.lower() in ("correct", "is_correct", "ok")), None)
         want = {d["case_id"] for d in det if key and str(d[key]).strip().lower() in ("false", "0", "no")}
     else:
@@ -93,9 +93,12 @@ def main():
     for x in rows:
         by_pair[(x["spec_doc"], x["submittal_doc"], x["submitted_model"] or None)].append(x)
     llm = LLM()
+    from speccheck import pdf_reader
+    pdf_reader.VISION_LLM = llm   # picture pages: same saved answers as the scored run
     for (spec_doc, sub_doc, model), items in by_pair.items():
         sp, sb = ROOT / "data/specs" / spec_doc, ROOT / "data/submittals" / sub_doc
         spec_pages, sub_pages = read_pdf(sp), read_pdf(sb)
+        kind = s1.equipment_of(sub_pages)
         spec = s1.extract_spec(sp, llm, s1.equipment_of(sub_pages))
         sub = s1.extract_submittal(sb, llm, model)
         matches = s1._second_look(llm, spec, sub, s1._match(llm, spec, sub))
@@ -116,6 +119,9 @@ def main():
                 print(f"  -- {r.req_id} (closeness {sc:.2f}) {r.parameter!r} op={r.operator} value={r.value} "
                       f"max={r.value_max} unit={r.unit!r} text={r.value_text!r}\n     spec p.{r.citation.page}: "
                       f"{r.citation.quote[:140]!r}")
+                if s1._other_equipment(r, kind):
+                    print(f"     SET ASIDE: about other equipment than the submitted {kind} (not checked)")
+                    continue
                 replay(r, matches, sub, spec_pages, sub_pages, model, sub_doc)
     print(f"\nAI calls made: {llm.meta.llm_calls} (0 means everything came from the saved answers)")
 

@@ -10,6 +10,7 @@ Every call:
 """
 from __future__ import annotations
 
+import base64
 import hashlib
 import json
 import os
@@ -57,7 +58,14 @@ CACHE_DIR = Path(os.getenv("LLM_CACHE_DIR", ".cache/llm"))
 # Shared, committed answers (scripts/share_cache.py): read FIRST, so every laptop gets the same
 # result for the same document and prompt (Claude has no temperature setting). Never written to.
 SHARED_CACHE_DIR = Path(os.getenv("LLM_SHARED_CACHE_DIR", "data/llm_cache"))
-USE_CACHE = os.getenv("LLM_CACHE", "1") == "1"
+# LLM_FRESH=1 (set in the terminal, never in .env) = no saved answers are read or written: for cost/time
+# measurements and held-out runs. LLM_CACHE in .env cannot do this from the terminal, because .env overrides it.
+FRESH = os.getenv("LLM_FRESH", "0") == "1"
+# LLM_RUN_CACHE=<folder> (terminal only) together with LLM_FRESH=1: a fresh run keeps ITS OWN answers in that
+# folder and reads only from there. Old saved answers are still never used, but an interrupted fresh run
+# (laptop asleep, network lost) resumes where it stopped instead of paying for every call again.
+RUN_CACHE = Path(os.environ["LLM_RUN_CACHE"]) if FRESH and os.getenv("LLM_RUN_CACHE") else None
+USE_CACHE = (os.getenv("LLM_CACHE", "1") == "1" and not FRESH) or RUN_CACHE is not None
 
 SYSTEM_RULES = (
     "You extract facts from construction documents. Rules: "
@@ -120,6 +128,18 @@ class _RateLimiter:
 _LIMITER = _RateLimiter(MAX_RPM)
 
 
+_IMAGE = threading.local()   # the page picture for the call running on THIS thread (extract_image)
+
+
+def _user_content(prompt: str):
+    png = getattr(_IMAGE, "png", None)
+    if not png:
+        return prompt
+    return [{"type": "image", "source": {"type": "base64", "media_type": "image/png",
+                                         "data": base64.b64encode(png).decode()}},
+            {"type": "text", "text": prompt}]
+
+
 class LLM:
     def __init__(self, meta: RunMeta | None = None):
         self.meta = meta or RunMeta(model=f"{PROVIDER}:{MODEL}")
@@ -148,6 +168,18 @@ class LLM:
             except ValidationError as e:
                 last_err = str(e)[:500]
         raise LLMError(f"Model returned invalid output twice: {last_err}")
+
+    def extract_image(self, prompt: str, png: bytes, schema: Type[T]) -> T:
+        """Like extract(), with one page picture (PNG) sent to the model too. Claude provider only.
+        The picture's fingerprint is part of the cache key, so a changed page is never answered from the cache."""
+        if PROVIDER != "anthropic":
+            raise LLMError("Reading a page picture needs the Claude provider (LLM_PROVIDER=anthropic)")
+        digest = hashlib.sha256(png).hexdigest()[:16]
+        _IMAGE.png = png
+        try:
+            return self.extract(f"{prompt}\n[page picture sha256:{digest}]", schema)
+        finally:
+            _IMAGE.png = None
 
     # -- providers ----------------------------------------------------------
     def _call(self, prompt: str, schema: Type[BaseModel]) -> str:
@@ -304,7 +336,7 @@ class LLM:
             "max_tokens": int(os.getenv("LLM_MAX_OUTPUT_TOKENS", "16000")),
             # no "temperature": newer Claude models reject it (400 "temperature is deprecated")
             "system": SYSTEM_RULES,
-            "messages": [{"role": "user", "content": prompt}],
+            "messages": [{"role": "user", "content": _user_content(prompt)}],
             "tools": [tool],
             "tool_choice": {"type": "tool", "name": "fill_form"},
         }
@@ -342,12 +374,13 @@ class LLM:
         return h.hexdigest()[:32]
 
     def _cache_get(self, key: str):
-        for d in (SHARED_CACHE_DIR, CACHE_DIR):
+        for d in ((RUN_CACHE,) if RUN_CACHE else (SHARED_CACHE_DIR, CACHE_DIR)):
             f = d / f"{key}.json"
             if f.exists():
                 return json.loads(f.read_text(encoding="utf-8"))
         return None
 
     def _cache_put(self, key: str, data) -> None:
-        CACHE_DIR.mkdir(parents=True, exist_ok=True)
-        (CACHE_DIR / f"{key}.json").write_text(json.dumps(data, indent=2), encoding="utf-8")
+        d = RUN_CACHE or CACHE_DIR
+        d.mkdir(parents=True, exist_ok=True)
+        (d / f"{key}.json").write_text(json.dumps(data, indent=2), encoding="utf-8")

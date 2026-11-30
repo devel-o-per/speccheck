@@ -235,6 +235,7 @@ def extract_spec(path: str | Path, llm: LLM | None = None, equipment: Optional[s
     doc_id = Path(path).name
     parts = _run_chunks(llm, SPEC_INSTRUCTIONS, doc_id, chunk_pages(pages, max_chars=SPEC_CHUNK_CHARS), SpecExtraction)
 
+    hint = equipment
     equipment, style, items = "other", "other", []
     for part in parts:
         if equipment == "other" and part.equipment_type != "other":
@@ -246,9 +247,135 @@ def extract_spec(path: str | Path, llm: LLM | None = None, equipment: Optional[s
             items.append(r)
 
     merged = [r for r in _merge(items) if not _is_contractor_item(r)]
+    missed = uncovered_sentences(pages, merged) if RECALL else []
+    if missed:   # recall pass: 'shall' sentences no requirement cites get one more, smaller look
+        print(f"  [S1] {doc_id}: {len(missed)} 'shall' sentence(s) not captured on the first read: second look")
+        extra = []
+        for part in _run_chunks(llm, SPEC_INSTRUCTIONS + RECALL_NOTE, doc_id, chunk_pages(_sentence_pages(missed),
+                                max_chars=SPEC_CHUNK_CHARS), SpecExtraction):
+            for r in part.requirements:
+                r.citation.doc_id = doc_id
+                extra.append(r)
+        merged = [r for r in _merge(merged + extra) if not _is_contractor_item(r)]
+    merged += _core_ratings(pages, merged, doc_id, hint)
     for i, r in enumerate(merged, 1):
         r.req_id = f"R{i}"
     return SpecExtraction(equipment_type=equipment, spec_style=style, requirements=merged)
+
+
+# ---------------------------------------------------------------------------
+# Recall pass: the AI reading a long chunk sometimes drops a short "shall" sentence (FayPWC: "The engine-generator set
+# manufacturers shall be Power Secure, Cummins, or Caterpillar."; "...permanent magnet generator (PMG) excitation").
+# Code finds the requirement sentences no extracted requirement cites, and the AI reads only those, once more.
+# ---------------------------------------------------------------------------
+RECALL = os.getenv("S1_RECALL", "1") == "1"
+RECALL_MAX_SENTENCES = int(os.getenv("S1_RECALL_MAX", "120"))
+RECALL_NOTE = """
+SECOND LOOK: the text below is only the requirement sentences that the first reading did not capture, each under
+its real page number. Extract the checkable product requirements they state, with the same rules. Quote the
+sentence words exactly. A sentence about the contractor's work, submittals, tests or training gives no requirement."""
+_REQ_VERB = re.compile(r"\b(?:shall|must|is required|are required|to be provided)\b", re.I)
+
+
+def _sentences(text: str) -> list[str]:
+    flat = re.sub(r"\s*\n\s*", " ", text or "")
+    return [x.strip() for x in re.split(r"(?<=[.;])\s+(?=[A-Z0-9(])|\s+(?=[A-Z]\.\s)|\s+(?=\d{1,2}\.\s+[A-Z])", flat)
+            if x.strip()]
+
+
+def _covered(sentence: str, quotes: list[str]) -> bool:
+    ns = _norm_text(sentence)
+    sw = _content_words(sentence)
+    for q in quotes:
+        nq = _norm_text(q)
+        if len(nq) >= 15 and (nq in ns or ns in nq):
+            return True
+        if sw and len(sw & _content_words(q)) >= max(3, 0.5 * len(sw)):
+            return True
+    return False
+
+
+def uncovered_sentences(pages, reqs) -> list[tuple[int, str]]:
+    """(page, sentence) for requirement sentences ('shall', 'must', 'is required') that no requirement quotes."""
+    by_page: dict[int, list[str]] = {}
+    for r in reqs:
+        by_page.setdefault(r.citation.page, []).append(r.citation.quote)
+    out = []
+    for pg in pages:
+        near = by_page.get(pg.page, []) + by_page.get(pg.page - 1, []) + by_page.get(pg.page + 1, [])
+        for sent in _sentences(pg.text):
+            if 25 <= len(sent) <= 400 and _REQ_VERB.search(sent) and not _covered(sent, near):
+                out.append((pg.page, sent))
+    return out[:RECALL_MAX_SENTENCES]
+
+
+def _sentence_pages(missed: list[tuple[int, str]]) -> list[Page]:
+    pages: dict[int, list[str]] = {}
+    for page, sent in missed:
+        pages.setdefault(page, []).append(sent)
+    return [Page(doc_id="", page=n, text="\n".join(v), raw_text="\n".join(v)) for n, v in sorted(pages.items())]
+
+
+_CORE = [  # (parameter, dimension, labelled pattern) - the ratings every buyer checks first
+    ("rated frequency", "frequency_hz",
+     re.compile(r"\b(?:rated\s+)?frequency\b\s*(?:of\s*)?[:\-–]?\s*(\d{2})\s*(hz|c/s|cycles)\b"
+                r"|\b(50|60)\s*(hz|c/s|cycles)\b", re.I)),
+    ("rated voltage", "voltage_v",
+     re.compile(r"\brated\s+voltage\b\s*[:\-–]?\s*(\d[\d,]*(?:\.\d+)?)\s*(kv|v|volts?)\b", re.I)),
+    ("rated capacity", "apparent_kva",
+     re.compile(r"\brated\s+(?:capacity|mva|kva|output)\b[^\n\d]{0,25}(\d[\d,]*(?:\.\d+)?)\s*(mva|kva)\b", re.I)),
+]
+
+
+_CORE_FOR = {"rated frequency": None,                          # every kind of equipment
+             "rated voltage": {"generator", "switchgear"},       # a transformer has two windings: the AI reads it
+             "rated capacity": {"generator", "transformer"}}     # switchgear is rated in amps, not kVA
+
+
+def _core_ratings(pages, reqs, doc_id, equipment: Optional[str] = None) -> list[Requirement]:
+    """Safety net (code): the AI reading the spec sometimes drops a core rating ('Rated frequency : 50 Hz',
+    'Rated MVA (ONAN rating) 2.5 MVA'). If NO extracted requirement has that kind of unit, code adds it from the
+    printed line, but only when the scoped spec prints exactly ONE value for it (several values = a table of
+    sizes or two windings, which the AI must read). The quote is the printed line, so the Evidence Gate checks it."""
+    have = {(to_base(1, r.unit) or ("",))[0] for r in reqs if r.unit}
+    have_on = {((to_base(1, r.unit) or ("",))[0], r.citation.page) for r in reqs if r.unit}
+    out = []
+    for name, dim, rx in _CORE:
+        kinds = _CORE_FOR[name]
+        if kinds is not None and equipment not in kinds:
+            continue
+        if dim in have:
+            if name == "rated capacity" or (name == "rated voltage" and equipment != "generator"):
+                continue   # a switchboard's breaker section or a transformer winding: the AI must read it
+            # the AI found this kind of rating somewhere, but a printed 'Rated frequency : 50 Hz' line on a page
+            # where it took none is still added (P04-02: it took '50 Hz' from p.88, dropped the p.39 rating line)
+            lab = [(pg.page, ln.strip()) for pg in pages for ln in pg.text.split("\n")
+                   if re.match(r"\s*rated\s", ln, re.I) and rx.search(ln) and (dim, pg.page) not in have_on]
+            vals = {next(x for x in rx.search(l).groups() if x) for _, l in lab}
+            if len(vals) == 1 and len({l for _, l in lab}) == 1:
+                page, line = lab[0]
+                g = [x for x in rx.search(line).groups() if x is not None]
+                unit = "V" if g[1].lower().startswith("volt") else g[1]
+                out.append(Requirement(req_id="", parameter=name, operator="==", value=float(g[0].replace(",", "")),
+                                       unit=unit, citation=Citation(doc_id=doc_id, page=page, quote=line[:200])))
+            continue
+        hits = []
+        for pg in pages:
+            for line in pg.text.split("\n"):
+                for mt in rx.finditer(line):
+                    g = [x for x in mt.groups() if x is not None]
+                    v = float(g[0].replace(",", ""))
+                    b = to_base(v, g[1].lower().rstrip("s") if g[1].lower().startswith("volt") else g[1])
+                    if b and b[0] == dim:
+                        labelled = bool(re.search(r"frequency|rated", mt.group(0), re.I))
+                        hits.append((not labelled, pg.page, line.strip(), v, g[1], b[1]))
+        if len({round(h[5], 3) for h in hits}) != 1:
+            continue   # nothing printed, or several different values
+        _, page, line, v, unit, _b = sorted(hits)[0]   # prefer a labelled line ('Rated frequency : 50 Hz')
+        unit = "V" if unit.lower().startswith("volt") else unit
+        out.append(Requirement(req_id="", parameter=name, operator="==", value=v, unit=unit,
+                               citation=Citation(doc_id=doc_id, page=page, quote=line[:200])))
+    return out
 
 
 _CONTRACTOR = re.compile(
@@ -326,9 +453,9 @@ from typing import Literal, Optional  # noqa: E402
 from pydantic import BaseModel  # noqa: E402
 
 from speccheck.citations import verify_citation  # noqa: E402
-from speccheck.schemas import ComplianceReport, Finding, GateResult, ProductFact, Requirement  # noqa: E402
-from speccheck.units import (compare, fractions_to_decimals, mva_to_ka, numbers_in, split_unit_lists,  # noqa: E402
-                             to_base, upper_limit_covers, voltage_options, within)
+from speccheck.schemas import Citation, ComplianceReport, Finding, GateResult, ProductFact, Requirement  # noqa: E402
+from speccheck.units import (compare, connection, fractions_to_decimals, mva_to_ka, numbers_in,  # noqa: E402
+                             split_unit_lists, to_base, upper_limit_covers, voltage_options, within)
 
 CONFIDENCE_THRESHOLD = float(os.getenv("CONFIDENCE_THRESHOLD", "0.7"))
 MATCH_BATCH = 25  # requirements per AI call
@@ -422,11 +549,17 @@ def _second_look(llm: LLM, spec: SpecExtraction, sub: SubmittalExtraction, match
         if _is_model_list(r) or (m is not None and m.fact_ids and m.judgement != "missing"):
             continue
         name = _key_words(r.parameter)
+        kind = set().union(*[g for g in _SAME_KIND if g & name]) - {"rating", "power", "output"}   # 'overshoot' ~ 'rise'
         allw = name | _key_words(r.value_text or "")
         rd = to_base(1, r.unit) if r.unit else None
         same_dim = {i for i, f in enumerate(sub.facts)
                     if rd and rd[0] != "count" and (to_base(1, f.unit) or ("",))[0] == rd[0]}
-        cands = [i for i, fw in enumerate(fact_words) if (name & fw) or len(allw & fw) >= 2 or i in same_dim][:8]
+
+        def closeness(i, fw):   # facts naming the same thing first, so the 8 shown are the likely ones
+            return (-len(name & fw) - len(kind & fw), -(i in same_dim), i)
+        cands = sorted((i for i, fw in enumerate(fact_words)
+                        if (name & fw) or (kind & fw) or len(allw & fw) >= 2 or i in same_dim),
+                       key=lambda i: closeness(i, fact_words[i]))[:8]
         if cands:
             blocks.append(_req_line(r) + "\n" + "\n".join("    " + _fact_line(i, sub.facts[i]) for i in cands))
     if not blocks:
@@ -610,7 +743,10 @@ _SHORT_CIRCUIT = re.compile(r"short[- ]?circuit|fault level|withstand|interrupti
 _ALWAYS_MAX = re.compile(r"temperature\s+rise|\brise\b|sound|noise|voltage\s+dip|\bdip\b|harmonic|distortion|\bthd\b|"
                          r"\btif\b|telephone\s+influence|\blosses\b|(?:no[- ]?load|load|core|copper|total)\s+loss\b|"
                          r"partial\s+discharge", re.I)
-_ALWAYS_MIN = re.compile(r"efficiency|\bbil\b|basic\s+(?:lightning\s+)?impulse|insulation\s+resistance", re.I)
+# a regulation / variation / unbalance band is a size: '2% voltage regulation' means 'within 2%' (P01-07: ±1.0% meets 2%)
+_ALWAYS_MAX_BAND = re.compile(r"regulation|variation|modulation|unbalance|imbalance|overshoot|deviation|tolerance|"
+                              r"accuracy|droop|drift", re.I)
+_ALWAYS_MIN = re.compile(r"efficiency|warrant|\bbil\b|basic\s+(?:lightning\s+)?impulse|insulation\s+resistance", re.I)
 
 
 def _effective_rule(req: Requirement, prod_unit):
@@ -626,7 +762,11 @@ def _effective_rule(req: Requirement, prod_unit):
     if op == "==" and v is not None and re.search(rf"(±|\+\s*/\s*-|plus or minus)\s*{v:g}", text.replace(" .", ".")):
         op, use_abs, note = "<=", True, f"'±{v:g}' read as 'at most {v:g}'"
     if v is not None and vmax is None and op in ("==", "<=", ">="):
-        if _ALWAYS_MAX.search(req.parameter) and op != "<=":
+        if _ALWAYS_MAX_BAND.search(req.parameter) and not _ALWAYS_MIN.search(req.parameter) and v >= 0 \
+                and (op != "<=" or not use_abs):
+            op, use_abs = "<=", True
+            note = note or f"a {req.parameter.lower()} is a band: read as 'within {v:g}' (size of the product's band)"
+        elif _ALWAYS_MAX.search(req.parameter) and op != "<=":
             op, note = "<=", f"a {req.parameter.lower()} is always a maximum: read as 'at most {v:g}'"
         elif _ALWAYS_MIN.search(req.parameter) and op != ">=":
             op, note = ">=", f"a {req.parameter.lower()} is always a minimum: read as 'at least {v:g}'"
@@ -661,6 +801,9 @@ def _head(param: str) -> str:
 def _same_quantity(req_param: str, fact_param: str) -> bool:
     """False when the requirement and the fact clearly name different quantities
     ('voltage modulation' vs 'voltage variation'). Unsure -> True."""
+    if _is_test_voltage(req_param) != _is_test_voltage(fact_param) and \
+            re.search(r"volt|\bkv\b", f"{req_param} {fact_param}", re.I):
+        return False   # a dielectric / impulse TEST voltage says nothing about a rated or operating voltage
     hr, hf = _head(req_param), _head(fact_param)
     if not hr or not hf or hr == hf:
         return True
@@ -897,6 +1040,35 @@ def _is_model_list(req: Requirement) -> bool:
     return req.operator == "one_of" and any(w in p for w in ("manufacturer", "model", "make"))
 
 
+_BOD = re.compile(r"basis[\s-]+of[\s-]+design", re.I)
+_SUBST_OK = re.compile(r"substitut\w*\s*[:.\-]?\s*(?:are\s+)?(?:under\s+(?:the\s+)?provisions?\s+of\s+division\s*0?1|"
+                       r"(?:will\s+be\s+|are\s+|shall\s+be\s+)?(?:permitted|allowed|considered|acceptable))", re.I)
+_SUBST_NO = re.compile(r"substitut\w*\s*[:.\-]?\s*(?:are\s+|will\s+)?(?:not\s+(?:be\s+)?(?:permitted|allowed|"
+                       r"accepted|considered)|none|prohibited)", re.I)
+_PART_NO = re.compile(r"\b(?=[A-Z0-9-]*\d)(?=[A-Z0-9-]*[A-Z])[A-Z0-9][A-Z0-9-]{4,}\b")
+
+
+def _open_list(req: Requirement, spec_pages) -> Optional[str]:
+    """A named maker / model / part is a BASIS OF DESIGN, not a closed list, when the spec allows substitutions
+    ('Substitutions: Under provisions of Division 01') or names it 'basis of design' / 'or equal' right next to it.
+    Then another maker is a substitution an engineer approves: needs_review, never a code-made deviation."""
+    own = f"{req.parameter} {req.value_text or ''} {req.citation.quote}"
+    if _BOD.search(own) or re.search(r"\bor\s+(?:approved\s+)?equal\b", own, re.I):
+        return "the spec names it as basis of design / 'or equal'"
+    text = " ".join(p.text for p in spec_pages)
+    if _SUBST_NO.search(text):
+        return None
+    pg = next((p for p in spec_pages if p.page == req.citation.page), None)
+    if pg is not None:   # 'or equal' printed right after the list the requirement quotes
+        i = re.sub(r"\s+", " ", pg.text).find(re.sub(r"\s+", " ", req.citation.quote)[:40])
+        near = re.sub(r"\s+", " ", pg.text)[i:i + len(req.citation.quote) + 200] if i >= 0 else ""
+        if re.search(r"\bor\s+(?:approved\s+)?equal\b", near, re.I):
+            return "the spec allows 'or equal' for this item"
+    if _SUBST_OK.search(text) and (_BOD.search(text) or _PART_NO.search(req.citation.quote)):
+        return "the spec allows substitutions (basis of design)"
+    return None
+
+
 def _decide_model_list(req: Requirement, model_fact: ProductFact | None, spec_pages, sub_pages,
                        maker_fact: ProductFact | None = None) -> Finding:
     """'Acceptable manufacturers/models' is checked by code: is the submitted model in the list?
@@ -925,6 +1097,12 @@ def _decide_model_list(req: Requirement, model_fact: ProductFact | None, spec_pa
         verdict, conf = ("complies", 0.95) if listed else ("deviates", 0.9)
         expl = (f"Submitted model {model_fact.value_text} is on the acceptable list." if listed else
                 f"Submitted model {model_fact.value_text} is not on the acceptable list: substitution needs approval.")
+    why_open = _open_list(req, spec_pages) if verdict == "deviates" else None
+    if why_open:
+        verdict, conf = "needs_review", 0.5
+        expl = f"{expl.replace(': approval needed.', '.').replace(': substitution needs approval.', '.')} " \
+               f"This is a substitution: {why_open}, so an engineer approves it; not a deviation by itself."
+        reasons.append(f"substitution, not a closed list: {why_open} (checked by code)")
     if not cite_ok:
         conf = min(conf, 0.3)
         reasons.append("citation not verified")
@@ -938,6 +1116,13 @@ def _decide_model_list(req: Requirement, model_fact: ProductFact | None, spec_pa
 def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             spec_pages: list[Page], sub_pages: list[Page]) -> Finding:
     reasons: list[str] = []
+    if req.operator == "range" and req.value_max is None:   # AI kept only one end of '0-15 minute adjustable'
+        mt = _RANGE_FULL.search(f"{req.citation.quote} {req.value_text or ''}".replace(",", "")) or re.search(
+            r"(\d+(?:\.\d+)?)\s*(?:-|–|to)\s*(\d+(?:\.\d+)?)\s*([a-zA-Z°%]+)", req.citation.quote or "")
+        if mt and to_base(1, _norm_unit(mt.groups()[-1])):
+            req = req.model_copy(update={"value": float(mt.group(1)), "value_max": float(mt.group(2)),
+                                         "unit": _norm_unit(mt.groups()[-1])})
+            reasons.append("both ends of the required range read by code from the spec quote")
     if m is not None and m.product_value is not None and m.product_value_max is not None and \
             abs(m.product_value_max - m.product_value) < 1e-9:
         m = m.model_copy(update={"product_value_max": None})   # "35 to 35 kV" is one number, not a range
@@ -1093,12 +1278,15 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             else:
                 verdict, conf = "needs_review", 0.5
                 reasons.append(f"{len(vals) - len(inside)} listed rating(s) outside the offered range")
-        elif "volt" in req.parameter.lower() and req.value_text and len(numbers_in(req.value_text)) >= 2:
+        elif "volt" in req.parameter.lower() and req.value_text and len(numbers_in(req.value_text)) >= 2 and \
+                not _STD_REF.search(f"{req.parameter} {req.value_text}") and "%" not in req.value_text and \
+                not re.search(r"\btaps?\b", req.parameter, re.I):   # 'two (2) 2.5% taps' is not a voltage
             need = frozenset(numbers_in(req.value_text))
             # "480VAC or 600VAC" = alternatives; "208Y/120" = one system (a pair)
             alts = (voltage_options(req.value_text) if req.operator == "one_of" or "|" in req.value_text
                     else [need])
-            offered = [o for f in facts for o in voltage_options(f"{f.value_text or ''} {f.value or ''}")]
+            offered = [o for f in facts if _is_voltage_fact(f)   # never a frequency or a test voltage
+                       for o in voltage_options(f"{f.value_text or ''} {f.value or ''}")]
             if offered:
                 hit = next((ro for ro in alts for o in offered if ro == o or (len(ro) == 1 and ro <= o)), None)
                 verdict, conf = ("complies" if hit is not None else "deviates"), 0.9
@@ -1120,8 +1308,10 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
         if rb and rb[0] == "voltage_v" and req.operator == "==" and verdict in (None, "deviates", "needs_review") \
                 and m.judgement != "deviates":
             for f in facts:
-                if any(any(abs(n - rb[1]) < 0.5 or abs(n * 1000 - rb[1]) < 0.5 for n in o)
+                if any(any(abs(n - rb[1]) < 0.5 or abs(n * 1000 - rb[1]) < 0.5 for n in o if n == max(o))
                        for o in voltage_options(f"{f.value_text or ''} {f.citation.quote}") if len(o) >= 2):
+                    # only the SYSTEM (line-to-line, highest) number counts: in '24940GrdY/14400' the 14400 is the
+                    # line-to-neutral leg of a 24.94 kV system, not a 14.4 kV rating
                     verdict, conf = "complies", 0.85
                     reasons.append(f"required {req.value:g} {req.unit} is printed as part of the voltage rating "
                                    f"'{(f.value_text or f.citation.quote)[:40]}' (checked by code)")
@@ -1135,13 +1325,74 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             if codes and all(c in have for c in codes):
                 verdict, conf = "complies", 0.85
                 reasons.append(f"code(s) {', '.join(sorted(codes))} printed on the data sheet (checked by code)")
+        if verdict is None and facts and _INSUL.search(f"{req.parameter} {req.citation.quote}") and \
+                not re.search(r"\brise\b", f"{req.parameter} {req.citation.quote}", re.I):
+            want = _classes(f"{req.value_text or ''} {req.citation.quote}")
+            have = _classes(" ".join(f"{f.value_text or ''} {f.citation.quote}" for f in facts))
+            if len(want) == 1 and have and all(c in _CLASS_ORDER for c in want | have):
+                need = _CLASS_ORDER.index(next(iter(want)))
+                ok = [_CLASS_ORDER.index(c) >= need for c in have]
+                if all(ok) or not any(ok):
+                    reasons.append("insulation class is a minimum (A < E < B < F < H < N), checked by code")
+                if all(ok):
+                    verdict, conf = "complies", 0.9
+                    expl = (f"Insulation class {', '.join(sorted(c[-1].upper() for c in have))} printed; the spec "
+                            f"requires at least Class {next(iter(want))[-1].upper()}.")
+                elif not any(ok):
+                    verdict, conf = "deviates", 0.85
+                    expl = (f"Insulation class {', '.join(sorted(c[-1].upper() for c in have))} is below the "
+                            f"required Class {next(iter(want))[-1].upper()}.")
+                # mixed ('Class H ... Class F' for LV and HV windings): which winding the spec means is read in
+                # context by the AI; an AI 'deviates' there already went to review above
+        if verdict is None and m.judgement == "deviates" and facts:
+            want = _classes(f"{req.value_text or ''} {req.parameter} {req.citation.quote}") | \
+                ({f"class {req.value_text.strip().lower()}"} if re.fullmatch(r"\s*[A-HN]\s*", req.value_text or "")
+                 and "class" in req.parameter.lower() else set()) | \
+                _codes(f"{req.value_text or ''} {req.parameter}")
+            have = " ".join(f"{f.value_text or ''} {f.citation.quote}" for f in facts)
+            if want and want <= (_classes(have) | _codes(have)):
+                verdict, conf = "needs_review", 0.5
+                reasons.append(f"AI said deviates, but the required {', '.join(sorted(want))} is printed in the "
+                               "linked data sheet text (checked by code): a person confirms which configuration "
+                               "is offered")
+        if verdict is None and m.judgement == "deviates" and facts and _STD_REF.search(req.value_text or "") and \
+                any(_STD_REF.search(f"{f.value_text or ''} {f.citation.quote}") for f in facts):
+            verdict, conf = "needs_review", 0.5
+            reasons.append("the data sheet cites another standard (checked by code): whether it is equivalent is an "
+                           "engineering decision")
+            expl = (f"The spec names {req.value_text}; the data sheet cites a different standard "
+                    f"('{facts[0].citation.quote[:70]}'). An engineer decides whether it is equivalent. AI note: {m.reason}")
+        if verdict is None and m.judgement == "deviates" and "impedance" in req.parameter.lower():
+            want = [v for v in ([req.value] if req.value is not None else []) + numbers_in(req.value_text or "") if v < 30]
+            have = [v for f in facts for v in ([f.value] if f.value is not None else []) + numbers_in(f.value_text or "")
+                    if v < 30]
+            for rv in want:
+                tol = 0.075 if rv >= 10 else 0.10
+                pv = next((x for x in have if abs(x - rv) <= tol * rv), None)
+                if pv is not None:
+                    verdict, conf = "needs_review", 0.6
+                    expl = (f"Product impedance {pv:g}% differs from the specified {rv:g}% but is within the standard "
+                            f"tolerance of ±{tol * 100:g}% of the declared value (IEC 60076-1). Engineer to decide.")
+                    reasons.append("within standard impedance tolerance (checked by code)")
+                    break
+        if verdict is None and m.judgement == "deviates" and _PART_NO.search(req.citation.quote) and \
+                (why_open := _open_list(req, spec_pages)):
+            verdict, conf = "needs_review", 0.5
+            reasons.append(f"named part under a basis-of-design spec: {why_open} (checked by code)")
+            expl = (f"The spec names a specific part ('{req.citation.quote[:60]}') but {why_open}; another make is a "
+                    f"substitution an engineer approves. Judge the rating, not the brand. AI note: {m.reason}")
         if verdict is None:  # text requirement: AI judgement
             verdict = {"complies": "complies", "deviates": "deviates"}.get(m.judgement, "needs_review")
-            conf = 0.8 if verdict != "needs_review" else 0.4
+            conf = 0.75 if verdict == "deviates" else 0.8 if verdict == "complies" else 0.4
+            # AI-only text deviations were right 4/11 times at 0.8-0.85 on the real submittal (P16): lower bucket
             reasons.append("text requirement judged by AI")
         elif verdict == "complies" and m.judgement == "deviates" and "code used the full offered range" in reasons:
             conf = min(conf, 0.85)   # the AI judged one END of an offered range ('up to 35 kV') as the rating itself
             reasons.append("AI read one end of the offered range as the rating; code compares the whole offered range")
+        elif m.judgement in ("complies", "deviates") and verdict in ("complies", "deviates") and m.judgement != verdict \
+                and any(r.startswith("insulation class is a minimum") for r in reasons):
+            conf = min(conf, 0.85)   # every printed class is above (or below) the minimum: no winding can change it
+            reasons.append(f"code overrules the AI ({m.judgement}): every printed insulation class was compared")
         elif m.judgement in ("complies", "deviates") and verdict in ("complies", "deviates") and m.judgement != verdict:
             conf = min(conf, 0.5)
             reasons.append(f"code says {verdict} but AI said {m.judgement}")
@@ -1185,6 +1436,37 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             expl = (f"The only number found is '{ev0.parameter}' ({ev0.citation.quote[:60]}), a different quantity. "
                     f"{m.reason}")
 
+    # Voltage system connection: '12.47 kV Grounded Y' is not met by '12470 V Delta' even though the numbers match.
+    if facts and verdict in ("complies", "needs_review") and _is_voltage_req(req):
+        need = connection(f"{req.citation.quote} {req.value_text or ''}")
+        side = _winding(req.parameter)
+        for f in facts:
+            if side and _winding(f.parameter) not in (None, side):
+                continue   # a fact about the other winding says nothing about this one
+            ftxt = f"{f.value_text or ''} {f.citation.quote}"
+            if len({o for o in voltage_options(ftxt) if o}) > 1 or re.search(r"up to|through|available|option", ftxt, re.I):
+                continue   # a LIST of offered voltages ('24940GrdY/14400 13800'): one entry's connection says nothing
+            have = connection(f"{f.parameter} {ftxt}")
+            if need and have and need != have and _same_system_voltage(req, f):
+                verdict, conf = "deviates", 0.85
+                reasons.append(f"connection checked by code: the spec requires {need}, the data sheet states {have}")
+                expl = (f"The spec requires a {need} system ('{req.citation.quote[:60]}'); the data sheet states "
+                        f"{have} ('{f.citation.quote[:60]}'). The voltage number alone is not enough.")
+                break
+
+    # A row of a size table ('impedance 100 kVA', 'run time at 270 gallon tank') for a size the requirement does not
+    # name: the AI may have picked the wrong row, so it cannot prove a deviation (P09-04, P13-16).
+    if verdict == "deviates" and facts:
+        req_txt = f"{req.parameter} {req.value_text or ''} {req.citation.quote}".replace(",", "")
+        for f in facts:
+            mt = _SIZE_ROW.search(f.parameter.replace(",", ""))
+            if mt and mt.group(1) not in req_txt:
+                verdict, conf = "needs_review", min(conf, 0.5)
+                reasons.append(f"the number comes from the '{mt.group(0).strip()}' row of a size table, a size the "
+                               f"requirement does not name: a person confirms the row (checked by code)")
+                expl = f"Proposed: deviates. {expl} The value read is for {mt.group(0).strip()}; confirm the right row."
+                break
+
     # When code overrules the AI, the explanation must say what code checked (not the AI's contrary sentence).
     _AI_SAYS = {"complies": "complies", "deviates": "deviates", "missing": "missing", "unclear": "needs_review"}
     if m is not None and m.reason and expl == m.reason and verdict in ("complies", "deviates") and \
@@ -1221,6 +1503,101 @@ def _val(r: Requirement) -> str:
 # Dimensionless indices: the sheet may write "TIF < 50%" for "TIF shall be less than 50"; it is the same number.
 _INDEX = re.compile(r"\bTIF\b|telephone influence|\bTHF\b|telephone harmonic|\bTHD\b|harmonic (?:distortion|factor)|"
                     r"\bpower factor\b", re.I)
+
+
+_KIND_WORDS = {
+    "generator": r"generator|gen-?set|\bd\.?\s?g\.?\b|\bdg\b|engine|alternator",
+    "transformer": r"transformer",
+    "switchgear": r"switchgear|switchboard|\bpanel|breaker|\bmccb|\bacb|\bvcb|\bsfu|switch\s*fuse|feeder\s*pillar|"
+                  r"capacitor|bus\s*bar",
+}
+_NOBODY = r"\bups\b|bus\s*duct|bus\s*trunking|\blift\b|elevator|chiller"   # pumps, lights: often part of the set
+
+
+def _other_equipment(req: Requirement, kind: Optional[str]) -> bool:
+    """Long tenders (IIT Kanpur: 600 requirements) mix many items. A requirement whose NAME is about other
+    equipment ('approved makes for DG set engine', 'capacitor supply voltage') - or whose sentence starts with it
+    ('The switchgear shall be finished...') - is not checked against a transformer or switchboard data sheet."""
+    if kind not in _KIND_WORDS:
+        return False
+    own = re.compile(_KIND_WORDS[kind], re.I)
+    # a generator set carries its own breakers and control panel: only clearly separate switchgear counts there
+    gen_others = r"switchgear|switchboard|feeder\s*pillar|capacitor|\bsfu|switch\s*fuse"
+    words = [(gen_others if k == "switchgear" and kind == "generator" else w)
+             for k, w in _KIND_WORDS.items() if k != kind]
+    others = re.compile("|".join(words + [_NOBODY]), re.I)
+    name = req.parameter
+    if own.search(name) or own.search(req.value_text or ""):
+        return False
+    if others.search(name):
+        return True
+    subj = re.match(r"\s*(?:the|all|each|a|an)?\s*([\w/ .-]{0,40}?)\s+(?:shall|will|should|must)\b",
+                    req.citation.quote, re.I)
+    return bool(subj and others.search(subj.group(1)) and not own.search(subj.group(1)))
+
+
+_STD_REF = re.compile(r"\b(?:IS|IEC|EN|BS|UL|ANSI|IEEE|NEMA|NFPA|DIN|CSA|ISO)\s*[:\-/]?\s*[A-Z]{0,3}\s*\d{2,}|"
+                      r"\bstandard\b|\bcomplian|\bconform", re.I)
+_TEST_V = re.compile(r"dielectric|withstand|\btest|impulse|\bbil\b|hi-?pot|power frequency", re.I)
+
+
+def _is_test_voltage(param: str) -> bool:
+    """'dielectric test voltage', 'impulse withstand voltage', 'BIL' - not 'short-circuit withstand' (a current)."""
+    return bool(_TEST_V.search(param) and re.search(r"volt|\bkv\b|\bbil\b|impulse|dielectric|hi-?pot", param, re.I))
+
+
+def _is_voltage_fact(f: ProductFact) -> bool:
+    b = to_base(1, f.unit) if f.unit else None
+    named = re.search(r"\bvolt|\bkv\b", f"{f.parameter} {f.value_text or ''}", re.I)
+    return bool((b and b[0] == "voltage_v") or (named and not (b and b[0] != "voltage_v"))) \
+        and not _is_test_voltage(f.parameter)
+
+
+def _is_voltage_req(req: Requirement) -> bool:
+    b = to_base(1, req.unit) if req.unit else None
+    return bool((b and b[0] == "voltage_v") or re.search(r"\bvoltage|\bvolts?\b|\bkv\b", req.parameter, re.I))
+
+
+_SIZE_ROW = re.compile(r"(?:\bat\s+|\bfor\s+)?(\d+(?:\.\d+)?)\s*(?:kva|mva|kw|gallons?|gal\b|litres?|liters?)\b", re.I)
+_INSUL = re.compile(r"insulat", re.I)
+_CLASS_ORDER = ["class a", "class e", "class b", "class f", "class h", "class n"]
+_CLASS_RX = re.compile(r"\bclass\s*[:\-–]?\s*([A-HN]|I{1,3})\b(?!\s*(?:\d|kv|v\b))", re.I)
+_CLASS_AFTER = re.compile(r"\b([A-HN])\s+class\b", re.I)   # 'H class with temp. rise to that of class H'
+
+
+def _classes(text: str | None) -> set[str]:
+    """Insulation/temperature class letters: 'Insulation Class: H' -> {'class h'}; 'H class' -> {'class h'};
+    'Class 1 Div 2' -> no letter."""
+    t = text or ""
+    return {f"class {c.lower()}" for c in _CLASS_RX.findall(t) + _CLASS_AFTER.findall(t)}
+
+
+def _system_volts(value, unit, text) -> float | None:
+    """Line-to-line system voltage in V: the requirement's value, else the HIGHEST number printed
+    ('12.47GrdY/7.2kV' -> 12470; '24940GrdY/14400' -> 24940)."""
+    b = to_base(value, unit) if value is not None else None
+    if b and b[0] == "voltage_v":
+        return b[1]
+    nums = numbers_in(text)
+    if not nums:
+        return None
+    n = max(nums)
+    return n * 1000 if re.search(r"\bkv", text or "", re.I) or n < 100 else n
+
+
+def _same_system_voltage(req: Requirement, f: ProductFact) -> bool:
+    """The connection check only counts when both sides talk about the SAME system voltage. '14,400 V Delta'
+    vs '24940GrdY/14400' is a different system (14400 is only its line-to-neutral leg) -> not this check."""
+    rv = _system_volts(req.value, req.unit, req.value_text or req.citation.quote)
+    fv = _system_volts(f.value, f.unit, f.value_text or f.citation.quote)
+    return bool(rv and fv and abs(rv - fv) <= 0.01 * rv)
+
+
+def _winding(text: str) -> str | None:
+    t = (text or "").lower()
+    hv = bool(re.search(r"\bprimary|\bhv\b|high[- ]voltage|\bh\.v\.", t))
+    lv = bool(re.search(r"\bsecondary|\blv\b|low[- ]voltage|\bl\.v\.", t))
+    return "hv" if hv and not lv else "lv" if lv and not hv else None
 
 
 _QTY_SKIP = {"temper", "rated", "rating", "maximu", "minimu", "allowa", "value", "level", "nomina", "capaci",
@@ -1267,6 +1644,8 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
                     llm: LLM | None = None) -> ComplianceReport:
     """S1 end to end: extract both documents, match, decide, gate."""
     llm = llm or LLM()
+    from speccheck import pdf_reader
+    pdf_reader.VISION_LLM = llm   # picture pages are read with the run's own LLM, so their cost is counted
     spec_pages, sub_pages = read_pdf(spec_path), read_pdf(submittal_path)
     spec = extract_spec(spec_path, llm, equipment_of(sub_pages))
     sub = extract_submittal(submittal_path, llm, model)
@@ -1288,9 +1667,13 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
                   and any(o.req_id != r.req_id and o.citation.quote == r.citation.quote and o.value is not None
                           and (to_base(1, o.unit) or ("",))[0] in ("power_kw", "apparent_kva")
                           for o in spec.requirements)}
+    kind = equipment_of(sub_pages)
+    other = {r.req_id for r in spec.requirements if _other_equipment(r, kind)}
+    if other:
+        print(f"  [S1] {len(other)} requirement(s) are about other equipment than the submitted {kind}: not checked")
     findings = []
     for r in spec.requirements:
-        if r.req_id in basis_only:   # 'standby' basis is checked inside the kW rating requirement of the same sentence
+        if r.req_id in basis_only or r.req_id in other:   # 'standby' basis is checked inside the kW rating requirement of the same sentence
             continue
         if _is_model_list(r):
             findings.append(_decide_model_list(r, model_fact, spec_pages, sub_pages, maker_fact))
@@ -1338,6 +1721,16 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
             f.gate.passed = False
             f.gate.reasons.append("spec contradicts itself (checked by code)")
         findings.append(f)
+
+    pictures = {("sub", p.page) for p in sub_pages if p.from_image} | {("spec", p.page) for p in spec_pages
+                                                                         if p.from_image}
+    for f in findings:   # evidence read from a picture page is marked, and never carries top confidence
+        hits = ([f"data sheet p.{f.product_fact.citation.page}"] if f.product_fact and
+                ("sub", f.product_fact.citation.page) in pictures else []) + \
+               ([f"spec p.{f.requirement.citation.page}"] if ("spec", f.requirement.citation.page) in pictures else [])
+        if hits:
+            f.gate.reasons.append(f"read from image ({', '.join(hits)} is a picture, read by Claude vision)")
+            f.gate.confidence = min(f.gate.confidence, 0.75)
 
     counts: dict[str, int] = {}
     for f in findings:

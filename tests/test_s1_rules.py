@@ -18,6 +18,10 @@ DOCS = {
     "vre": D / "specs/spec_generator_us_vre.pdf", "c60c": D / "submittals/ds_generator_cummins_c60d6c_60hz.pdf",
     "c60r": D / "submittals/ds_generator_cummins_c60d6r_60hz.pdf",
     "columbus": D / "specs/spec_transformer_us_columbus.pdf", "ermco": D / "submittals/ds_transformer_ermco_padmount.pdf",
+    "prolec": D / "submittals/ds_transformer_prolecge_padmount.pdf",
+    "abb": D / "submittals/ds_switchboard_abb_tmaxlink.pdf",
+    "d500": D / "submittals/ds_generator_cat_d500gc_60hz.pdf",
+    "dfek": D / "submittals/ds_generator_cummins_dfek_submittal_60hz.pdf",
 }
 pytestmark = pytest.mark.skipif(not all(p.exists() for p in DOCS.values()), reason="dev PDFs missing")
 _pages: dict = {}
@@ -464,3 +468,334 @@ def test_explanation_follows_code_when_code_overrules_ai():
     out = _decide(r, ai, [prim], pages("columbus"), pages("ermco"))
     if out.verdict == "complies":
         assert out.explanation.startswith("Checked by code:") and "overruled" in out.explanation, out.explanation
+
+
+def test_range_requirement_with_one_end_missing():
+    """C60D6R R95 (fresh run): the AI stored '0-15 minute adjustable' as range 0..None. Code reads both ends from the
+    quote; the product's adjustable 0-3600 s (0-60 min) covers 0-15 min -> never a deviation."""
+    from speccheck.schemas import Requirement, ProductFact
+    sp = pages("vre") if "vre" in DOCS else None
+    r = Requirement(req_id="R95", parameter="cool down time delay range", operator="range", value=0, unit="minutes",
+                    citation={"doc_id": "spec_generator_us_vre.pdf", "page": 7,
+                              "quote": "Cool down time delay 0-15 minute adjustable."})
+    f = ProductFact(parameter="time delay engine cooldown", value=0, value_max=3600, unit="seconds", value_text="0-3600 sec",
+                    citation={"doc_id": DOCS["c60r"].name, "page": 6, "quote": "TIME DELAY START AND STOP (COOLDOWN)"})
+    out = _decide(r, m(judgement="unclear", product_value=0, product_value_max=3600, product_unit="seconds"), [f],
+                  sp, pages("c60r"))
+    assert out.verdict == "complies" and "both ends of the required range read by code from the spec quote" in out.gate.reasons
+    out2 = _decide(r, m(judgement="deviates", product_value=0, product_value_max=3600, product_unit="seconds"), [f],
+                   sp, pages("c60r"))
+    assert out2.verdict != "deviates"
+
+
+# ---- fresh-run hardening (Mon Nov 30): rows that broke when the AI answered differently ----
+
+def _req(rid, par, op, quote, page, value=None, unit=None, vt=None):
+    return Requirement(req_id=rid, parameter=par, operator=op, value=value, unit=unit, value_text=vt,
+                       citation={"doc_id": "s", "page": page, "quote": quote})
+
+
+def _fact(par, vt, quote, page, value=None, unit=None):
+    return ProductFact(parameter=par, value=value, unit=unit, value_text=vt,
+                       citation={"doc_id": "d", "page": page, "quote": quote})
+
+
+@pytest.mark.parametrize("ai", ["complies", "unclear", "deviates"])
+def test_p07_01_delta_does_not_meet_grounded_wye(ai):
+    """Same 12.47 kV number, but the spec needs a grounded-Y system and the product is Delta."""
+    r = _req("R1", "primary system voltage", "==", "suitable for use on a 12.47 Grounded Y/7.2kV electrical "
+             "distribution system", 1, value=12.47, unit="kV", vt="12.47 Grounded Y/7.2kV")
+    f = _fact("primary voltage", "12470 V Delta", "2.2a Primary Voltage V 12470 V Delta", 1, value=12470, unit="V")
+    o = _decide(r, _Match(req_id="R1", fact_ids=[0], judgement=ai, reason="r", product_value=12470,
+                          product_unit="V"), [f], pages("snopud"), pages("cws"))
+    assert o.verdict == "deviates"
+    assert any("connection checked by code" in x for x in o.gate.reasons)
+
+
+@pytest.mark.parametrize("ai", ["unclear", "deviates"])
+def test_p11_03_line_to_neutral_leg_is_not_the_rating(ai):
+    """14400 V Delta vs '24940GrdY/14400': 14400 is only the leg of a 24.94 kV system -> never complies,
+    and the connection check must not fire on a different system voltage."""
+    r = _req("R", "primary voltage", "==", "with primary voltages of 14,400 V Delta and below", 1,
+             value=14400, unit="V")
+    f = _fact("primary voltages", "24940GrdY/14400", "24940GrdY/14400", 2)
+    o = _decide(r, _Match(req_id="R", fact_ids=[0], judgement=ai, reason="r", product_value_text="24940GrdY/14400"),
+                [f], pages("columbus"), pages("prolec"))
+    assert o.verdict == "needs_review"
+
+
+@pytest.mark.parametrize("op,vt", [("one_of", "208Y/120|480Y/277"), ("==", "480Y/277")])
+def test_p12_04_side_by_side_voltage_pairs_are_separate_options(op, vt):
+    from speccheck.units import voltage_options
+    assert voltage_options("208Y/120 480Y/277") == [frozenset({208.0, 120.0}), frozenset({480.0, 277.0})]
+    r = _req("R", "secondary voltage", op, "The secondary voltage ratings shall be 208Y/120 V and 480Y/277 V.", 2,
+             unit="V", vt=vt)
+    f = _fact("L.V. standard voltages", "208Y/120 480Y/277", "480Y/277", 3)
+    for ai in ("complies", "unclear", "deviates"):
+        o = _decide(r, _Match(req_id="R", fact_ids=[0], judgement=ai, reason="r", product_value_text=f.value_text),
+                    [f], pages("columbus"), pages("ermco"))
+        assert o.verdict != "deviates", ai
+
+
+def test_p03_03_required_class_printed_among_configurations_goes_to_review():
+    r = _req("R", "alternator insulation class", "==", "Insulation Class: H", 39, vt="H")
+    both = _fact("insulation class", "Class H / Class F", "Insulation Class H Class F Class H Class F", 3)
+    o = _decide(r, _Match(req_id="R", fact_ids=[0], judgement="deviates", reason="HV is F"), [both],
+                pages("aiims"), pages("d5p"))
+    assert o.verdict == "needs_review"
+    only_f = _fact("insulation class", "Class F", "Insulation Class F", 3)
+    o = _decide(r, _Match(req_id="R", fact_ids=[0], judgement="deviates", reason="F"), [only_f],
+                pages("aiims"), pages("d5p"))
+    assert o.verdict == "deviates"   # a real class deviation still stands
+
+
+def test_connection_words():
+    from speccheck.units import connection
+    assert connection("12.47 Grounded Y/7.2kV") == "wye"
+    assert connection("2.2a Primary Voltage V 12470 V Delta") == "delta"
+    assert connection("480Y/277 V Wye-N") == "wye"
+    assert connection("415 volt") is None
+
+
+# ---- B's Sun/P16 messages (Mon Nov 30): general rules, tested on real and small made-up pages ----
+
+def test_r96_sheet_prints_a_second_cooldown_range_that_meets_the_spec():
+    """C60D6R p.6 prints 'Time delay of 0-600 seconds prior to shutdown' (10 min, below 0-15 min) AND
+    'time delay engine cooldown (0-3600 sec)' (covers it). The sheet contradicts itself: review, never complies."""
+    from speccheck.s1_docrules import _finding, _rule_conflicting_values
+    req = _req("R96", "cool down time delay", "range", "Cool down time delay 0-15 minute adjustable.", 7,
+               value=0, unit="minute")
+    req.value_max = 15
+    f = _fact("time delay prior to shutdown", None, "Time delay of 0-600 seconds prior to shutdown", 6,
+              value=0, unit="seconds")
+    f.value_max = 600
+    fin = _finding(req, f, "deviates", 0.85, "0-600 s is 10 min.", ["range checked by code"], pages("vre"),
+                   pages("c60r"))
+    out = _rule_conflicting_values(req, fin, pages("c60r"), pages("vre"), "c60r")
+    assert out.verdict == "needs_review" and "0-3600 sec" in out.product_fact.citation.quote
+    assert out.gate.citations_verified
+    assert _rule_conflicting_values(req, fin, pages("c60c"), pages("vre"), "c60c") is None   # nothing to conflict
+
+
+def _mini(text):
+    from speccheck.pdf_reader import Page
+    return [Page(page=1, text=text, doc_id="x", raw_text=text)]
+
+
+def test_insulation_class_is_a_minimum():
+    spec = _mini("Insulation: Class F.")
+    sub = _mini("Insulation class Class H on low and medium voltage, Class F on high voltage\nInsulation Class B")
+    r = _req("R62", "alternator insulation class", "==", "Insulation: Class F.", 1, vt="Class F")
+    hf = _fact("insulation class", "Class H LV/MV, Class F HV",
+               "Insulation class Class H on low and medium voltage, Class F on high voltage", 1)
+    b = _fact("insulation class", "Class B", "Insulation Class B", 1)
+    for ai in ("complies", "unclear", "deviates"):
+        assert _decide(r, _Match(req_id="R62", fact_ids=[0], judgement=ai, reason="x"), [hf], spec, sub).verdict \
+            == "complies", ai                                         # P16-11: H and F both meet 'Class F'
+        assert _decide(r, _Match(req_id="R62", fact_ids=[0], judgement=ai, reason="x"), [b], spec, sub).verdict \
+            == "deviates", ai                                         # B is below F: a real deviation stands
+
+
+def test_basis_of_design_with_substitutions_is_not_a_closed_list():
+    from speccheck.s1_compliance import _decide_model_list, _open_list
+    spec = _mini("A. Basis of Design: Kohler KD900.\nB. Substitutions: Under provisions of Division 01.\n"
+                 "Controller shall be Kohler APM603.")
+    sub = _mini("PowerCommand 3.3 control\nManufacturer Cummins")
+    maker = _req("R53", "manufacturer", "one_of", "A. Basis of Design: Kohler KD900.", 1, vt="Kohler")
+    mk = _fact("manufacturer", "Cummins", "Manufacturer Cummins", 1)
+    assert _decide_model_list(maker, None, spec, sub, mk).verdict == "needs_review"
+    part = _req("R170", "controller", "present", "Controller shall be Kohler APM603.", 1, vt="Kohler APM603")
+    pc = _fact("controller", "PowerCommand 3.3", "PowerCommand 3.3 control", 1)
+    assert _decide(part, _Match(req_id="R170", fact_ids=[0], judgement="deviates", reason="not Kohler"), [pc],
+                   spec, sub).verdict == "needs_review"
+    # the VRE acceptable-models list is closed (P02-03 stays a deviation)
+    vre = _req("R9", "acceptable manufacturer/model", "one_of",
+               "Cummins C60D6C (with mobile capable platform option to include trailer package)", 3, vt="C60D6C")
+    assert _open_list(vre, pages("vre")) is None
+
+
+def test_warranty_hours_are_a_minimum():
+    from speccheck.s1_compliance import _effective_rule
+    r = _req("R11", "warranty hours", "<=", "or 1,500 hours, whichever occurs first", 1, value=1500, unit="hours")
+    assert _effective_rule(r, "hours")[0] == ">="
+
+
+def test_ai_only_text_deviation_confidence_is_capped():
+    """P16: AI-judged text deviations at 0.8-0.85 were right only 4/11 times."""
+    spec, sub = _mini("Roof shall be shed type."), _mini("Roof 1 inch peak")
+    r = _req("R", "roof type", "present", "Roof shall be shed type.", 1, vt="shed type")
+    f = _fact("roof", "peak", "Roof 1 inch peak", 1)
+    o = _decide(r, _Match(req_id="R", fact_ids=[0], judgement="deviates", reason="peak, not shed"), [f], spec, sub)
+    assert o.verdict == "deviates" and o.gate.confidence < 0.8
+
+
+def test_core_ratings_safety_net_adds_a_dropped_rating_once():
+    """Fresh runs sometimes drop 'Rated frequency : 50 Hz' (P04-02) or 'Rated MVA (ONAN rating) 2.5 MVA' (P10-03).
+    Code adds them only when no requirement of that kind exists and the spec prints exactly one value."""
+    from speccheck.citations import verify_citation
+    from speccheck.s1_compliance import _core_ratings
+    aiims = pages("aiims")
+    got = {r.parameter: r for r in _core_ratings(aiims, [], "aiims", "generator")}
+    assert got["rated frequency"].value == 50 and got["rated frequency"].citation.page == 39
+    assert got["rated voltage"].value == 415
+    assert all(verify_citation(r.citation, aiims).verified for r in got.values())
+    have = [_req("R1", "frequency", "==", "Rated frequency : 50 Hz", 39, value=50, unit="Hz")]   # same page: no copy
+    assert "rated frequency" not in {r.parameter for r in _core_ratings(aiims, have, "aiims", "generator")}
+    iitk = pages("iitk")
+    tr = {r.parameter: r for r in _core_ratings(iitk, [], "iitk", "transformer")}
+    assert tr["rated capacity"].value == 2.5 and tr["rated capacity"].unit.lower() == "mva"
+    assert "rated voltage" not in tr                     # two windings: the AI must read which one
+    assert "rated capacity" not in {r.parameter for r in _core_ratings(iitk, [], "iitk", "switchgear")}
+
+
+def test_class_letter_before_the_word_class():
+    from speccheck.s1_compliance import _classes
+    assert _classes("H class with temp. rise to that of class H") == {"class h"}
+
+
+# ---- fresh run 3 false alarms (Mon Nov 30) ----
+
+def test_p01_07_regulation_band_is_a_maximum():
+    r = _req("R81", "voltage regulation", "==", "to maintain 2% voltage regulation from 0 to full load", 7,
+             value=2, unit="%")
+    f = _fact("voltage regulation, no load to full load", "± 1.0%", "Voltage regulation, no load to full load ± 1.0%", 2,
+              unit="%")
+    for ai in ("complies", "unclear"):
+        assert _decide(r, _Match(req_id="R81", fact_ids=[0], judgement=ai, reason="x"), [f], pages("vre"),
+                       pages("c60c")).verdict == "complies"
+    assert _decide(r, _Match(req_id="R81", fact_ids=[0], judgement="deviates", reason="x"), [f], pages("vre"),
+                   pages("c60c")).verdict == "needs_review"   # never a false deviation
+
+
+def test_p06_03_other_standard_cited_goes_to_review_not_voltage_options():
+    r = _req("R68", "standard compliance - low voltage switchgear assemblies", "present",
+             "Low voltage Switchgear and Controlgear assemblies IS 8623 : 1993", 45, vt="IS 8623 : 1993")
+    f = _fact("certification", "tested and certified to UL 891", "tested and certified to UL® 891", 1)
+    o = _decide(r, _Match(req_id="R68", fact_ids=[0], judgement="deviates", reason="UL 891"), [f], pages("iitk"),
+                pages("abb"))
+    assert o.verdict == "needs_review" and not any("voltage options" in x for x in o.gate.reasons)
+
+
+def test_p09_04_impedance_text_row_within_tolerance_goes_to_review():
+    r = _req("R37", "impedance", "one_of", "Impedance in % (IS Tol.) 6.25 or as per IS", 35, unit="%",
+             vt="6.25|as per IS 2026 applicable")
+    f = _fact("rated power 200 kVA short circuit impedance", None, "± 5% 6", 7, value=6.0, unit="%")
+    o = _decide(r, _Match(req_id="R37", fact_ids=[0], judgement="deviates", reason="6 not 6.25"), [f],
+                pages("iitk"), pages("siemens"))
+    assert o.verdict == "needs_review"
+
+
+def test_test_voltage_is_not_a_rated_voltage():
+    from speccheck.s1_compliance import _is_test_voltage, _same_quantity
+    assert not _same_quantity("secondary voltage", "dielectric test voltage")
+    assert not _is_test_voltage("short-circuit withstand")        # a current rating, not a test voltage
+
+
+def test_requirements_about_other_equipment_are_not_checked():
+    from speccheck.s1_compliance import _other_equipment
+
+    def r(par, q):
+        return _req("x", par, "present", q, 1)
+    assert _other_equipment(r("approved makes for DG set engine", "95 DG set engine Kirlosker/ Cummins"), "switchgear")
+    assert _other_equipment(r("capacitor supply voltage", "Capacitors shall be suitable for 415 volts"), "transformer")
+    assert _other_equipment(r("finish color", "The switchgear shall be finished in light gray"), "transformer")
+    assert not _other_equipment(r("finish paint color", "The transformer shall be finished with two coats"),
+                                "transformer")
+    assert not _other_equipment(r("rated frequency", "4 wire, 415 volt, 50 Hz, neutral grounded at transformer system"),
+                                "switchgear")                                   # P06-01 stays
+    assert not _other_equipment(r("main line circuit breaker", "Main breaker shall be 100% rated"), "generator")
+    assert not _other_equipment(r("filling plug", "A one inch filling plug shall be located at the top of the panel."),
+                                "transformer")
+
+
+# ---- fresh run 3b (Mon Nov 30 evening) ----
+
+def test_labelled_rating_line_added_when_the_ai_took_the_rating_elsewhere():
+    from speccheck.s1_compliance import _core_ratings
+    have = [_req("R1", "frequency", "==", "suitable for 50 Hz, 3 phase system", 88, value=50, unit="Hz"),
+            _req("R2", "voltage", "==", "3 phase, 415 volts, 50 Hz power supply", 30, value=415, unit="V")]
+    got = {r.parameter: r for r in _core_ratings(pages("aiims"), have, "aiims", "generator")}
+    assert got["rated frequency"].citation.quote == "Rated frequency : 50 Hz"          # P04-02
+    assert got["rated voltage"].citation.quote == "Rated voltage : 415 volts"          # P03-02
+    sw = {r.parameter for r in _core_ratings(pages("iitk"), have, "iitk", "switchgear")}
+    assert "rated voltage" not in sw                                                    # breaker-section voltage
+
+
+def test_p08_02_taps_are_not_voltage_options():
+    r = _req("R51", "taps for 480Y/277 V low-voltage rating", "present",
+             "Transformer(s)with480Y/277voltlow-voltageratingsshallhavetwo(2)2.5%tapsaboveandbelowratedvoltage", 5,
+             vt="two (2) 2.5% taps above and below rated voltage")
+    f = _fact("HV taps", "2–2-1/2% above and below normal, or 4–2-1/2% below normal",
+              "HV Taps: 2–2-1/2% above and below on the source voltage normal, or 4–2-1/2% below normal", 2)
+    o = _decide(r, _Match(req_id="R51", fact_ids=[0], judgement="unclear", reason="x"), [f], pages("snopud"),
+                pages("eaton"))
+    assert o.verdict != "deviates" and not any("voltage options" in x for x in o.gate.reasons)
+
+
+def test_p03_03_class_dash_h_goes_to_review():
+    r = _req("R317", "alternator insulation class", "==", "with class- H insulation", 88, vt="H")
+    f = _fact("alternator insulation class", "Class F", "Insulation Class H Class F Class H Class F", 3)
+    o = _decide(r, _Match(req_id="R317", fact_ids=[0], judgement="deviates", reason="F"), [f], pages("aiims"),
+                pages("d5p"))
+    assert o.verdict == "needs_review"
+
+
+def test_size_table_row_for_another_size_cannot_prove_a_deviation():
+    r = _req("R20", "percentage impedance at MVA base 75 C", "==", "% Impedance- 6.25", 34, value=6.25, unit="%")
+    f = _fact("short circuit impedance 100 kVA", None, "100 0.4 1.57 47 0.8", 6, value=4.0, unit="%")
+    o = _decide(r, _Match(req_id="R20", fact_ids=[0], judgement="deviates", reason="4 vs 6.25", product_value=4.0,
+                          product_unit="%"), [f], pages("iitk"), pages("siemens"))
+    assert o.verdict == "needs_review"                                                  # P09-04
+
+
+def test_p15_08_listing_under_not_available_note_goes_to_review_unless_bom_selects_it():
+    from speccheck.s1_docrules import _rule_conditional_listing
+    from speccheck.schemas import Finding, GateResult
+    r = _req("R17", "listed to UL 2200", "present", "UL 2200 – Stationary Engine Generator Assemblies", 69,
+             vt="UL 2200")
+
+    def run(key, page, quote):
+        f = _fact("codes", quote, quote, page)
+        fin = Finding(requirement=r, product_fact=f, verdict="complies", explanation="x",
+                      gate=GateResult(citations_verified=True, confidence=0.8, passed=True, reasons=[]))
+        out = _rule_conditional_listing(r, fin, pages(key))
+        return out.verdict if out else None
+    assert run("d500", 2, "UL142, UL489, UL869, UL2200, NFPA37") == "needs_review"      # Cat: codes may not apply
+    assert run("dfek", 9, "listed to UL 2200, Stationary") is None                      # DFEK: BOM selects it
+
+
+def test_recall_pass_reads_dropped_shall_sentences_once_more():
+    """FayPWC: the first read dropped 'The engine-generator set manufacturers shall be Power Secure, ...' and the
+    PMG sentence (P13-04, P15-10). Code finds uncaptured 'shall' sentences; one more AI read gets them."""
+    from speccheck import s1_compliance as s1
+    from speccheck.schemas import SpecExtraction
+    seen = []
+
+    class FakeLLM:
+        def extract(self, prompt, schema):
+            seen.append(prompt)
+            if "SECOND LOOK" not in prompt:
+                return SpecExtraction(equipment_type="generator", spec_style="other", requirements=[])
+            reqs = []
+            if "Power Secure" in prompt:
+                reqs.append(Requirement(req_id="", parameter="acceptable manufacturers", operator="one_of",
+                                        value_text="Power Secure|Cummins|Caterpillar",
+                                        citation={"doc_id": "x", "page": 76, "quote":
+                                                  "The engine-generator set manufacturers shall be Power Secure, "
+                                                  "Cummins, or Caterpillar."}))
+            return SpecExtraction(equipment_type="generator", spec_style="other", requirements=reqs)
+    spec = s1.extract_spec(D / "specs/spec_generator_us_faypwc.pdf", FakeLLM(), "generator")
+    assert any(r.parameter == "acceptable manufacturers" for r in spec.requirements)
+    second = [p for p in seen if "SECOND LOOK" in p]
+    assert second and "--- PAGE 77 ---" in "".join(second) and "PMG" in "".join(second)
+    assert all(len(p) < len(s1.SPEC_INSTRUCTIONS) + len(s1.RECALL_NOTE) + s1.SPEC_CHUNK_CHARS + 2000 for p in second)
+
+
+def test_covered_sentences_are_not_read_again():
+    from speccheck.s1_compliance import uncovered_sentences
+    from speccheck.pdf_reader import Page
+    t = "The alternator shall be brushless.\nThe enclosure shall be painted green. Training shall be provided."
+    pg = [Page(doc_id="s", page=5, text=t, raw_text=t)]
+    have = [_req("R1", "alternator type", "present", "The alternator shall be brushless", 5)]
+    got = [s for _, s in uncovered_sentences(pg, have)]
+    assert got == ["The enclosure shall be painted green.", "Training shall be provided."]

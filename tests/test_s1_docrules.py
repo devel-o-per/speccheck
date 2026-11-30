@@ -294,3 +294,32 @@ def test_agency_compliance_stated():
     f4 = ProductFact(parameter="emissions", value_text="EPA Tier 4 Final compliant",
                      citation={"doc_id": "d", "page": 1, "quote": "EPA Tier 4 Final compliant"})
     assert D._rule_agency_compliant(e, F("needs_review", f4, ["text requirement judged by AI"]), [f4], [], []) is None
+
+
+def test_plant_level_requirement_never_deviates():
+    """FayPWC R4/R5 (seen in the uncached run): 'total generation capacity >= 3000 kW' and 'with any single set out of
+    service >= 2500 kW' were marked deviates against one set's 500 kW. A plant-level requirement goes to a person."""
+    rows = [("total generation capacity (standby)", "total standby generation capacity of not less than 3000kW", 3000),
+            ("generation capacity with any single set out of service (standby)", "shall not be less than 2500kW", 2500)]
+    for param, quote, v in rows:
+        r = R(param, ">=", quote, 68, v, "kW")
+        f = F("deviates")
+        out = D.apply_doc_rules(r, f, [], [], pg("s1582"), pg("spec"), "DFEJ", P["s1582"].name)
+        assert out.verdict == "needs_review" and any("plant-level" in x for x in out.gate.reasons), out
+        assert D._rule_rating_table(r, "DFEJ", pg("s1582"), pg("spec"), P["s1582"].name) is None
+    per_set = R("generator set rating per unit", ">=", "rated no less than 500kW (standby rating) each", 68, 500, "kW")
+    assert not D.is_plant_level(per_set)
+    assert not D.is_plant_level(R("total harmonic distortion", "<=", "THD shall not exceed 5%", 77, 5, "%"))
+
+
+def test_llm_fresh_switch_beats_env_file(monkeypatch):
+    """.env is loaded with override=True, so 'set LLM_CACHE=0' in the terminal is ignored. LLM_FRESH=1 is never in .env:
+    it turns saved answers off for cost measurements and held-out runs."""
+    import importlib
+    import speccheck.llm as L
+    monkeypatch.setenv("LLM_FRESH", "1")
+    monkeypatch.delenv("LLM_RUN_CACHE", raising=False)   # a resumable fresh run in this terminal must not leak in
+    importlib.reload(L)
+    assert L.USE_CACHE is False
+    monkeypatch.setenv("LLM_FRESH", "0")
+    importlib.reload(L)

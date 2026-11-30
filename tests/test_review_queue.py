@@ -28,15 +28,36 @@ def test_possible_deviations_come_first_and_alarms_are_grouped():
     q = review_queue(rep)
     assert [g["group"] for g in q] == ["Possible deviation", "Number to confirm", "Feature to confirm",
                                        "Not on data sheet"]
-    alarms = q[-1]
-    assert alarms["count"] == 3 and alarms["quantity"] == "alarm" and "3 items" in alarms["title"]
+    alarms = q[-1]   # 'not on data sheet' is ONE group: one compliance letter from the supplier clears it
+    assert alarms["count"] == 3 and alarms["quantity"] == "not on data sheet" and "3 items" in alarms["title"]
     assert all(i["spec"].startswith("p.3:") for i in alarms["items"])          # every item keeps its citation
     s = review_summary(rep, top=2)
     assert s["items_to_review"] == 6 and s["groups"] == 4 and len(s["top"]) == 2
     assert s["top"][0]["priority"] == "Possible deviation"
 
 
-def test_required_feature_only_optional_is_a_possible_deviation():
+def test_required_feature_only_optional_is_its_own_group():
+    """B (P16 msg, item 13): 33 of 35 'Possible deviation' items were option-only; they get their own group."""
     rep = _report([_f("R1", "permanent magnet generator", ["text requirement judged by AI"],
-                      expl="The PMG is only offered as an option.")])
-    assert review_queue(rep)[0]["rank"] == 1
+                      expl="The PMG is only offered as an option."),
+                   _f("R2", "coolant heater", ["met only by an optional feature"], expl="Only offered as an option."),
+                   _f("R3", "rated voltage", ["code says complies but AI said deviates"], value=480)])
+    q = review_queue(rep)
+    assert q[0]["rank"] == 1 and q[0]["items"][0]["req_id"] == "R3"
+    assert q[1]["group"] == "Option only: confirm it is ordered" and q[1]["count"] == 2
+
+
+def test_review_count_breakdown_adds_up():
+    """B: review_queue_count (122) was more than the needs_review findings (117): the rest are conflicts, S2 gaps
+    and high-risk deliveries. The breakdown must add up to the package count."""
+    import json
+    from pathlib import Path
+    import pytest
+    from speccheck.review_queue import review_count_breakdown
+    from speccheck.schemas import PackageReport
+    paths = sorted(Path("out").glob("package_*.json"))
+    if not paths:
+        pytest.skip("no saved package report in out/")
+    pkg = PackageReport.model_validate(json.loads(paths[0].read_text(encoding="utf-8")))
+    b = review_count_breakdown(pkg)
+    assert b["total"] == pkg.review_queue_count, b

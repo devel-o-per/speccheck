@@ -90,10 +90,31 @@ def numbers_in(text: str | None) -> list[float]:
     return [float(x) for x in re.findall(r"-?\d+(?:\.\d+)?", t)]
 
 
+_VPAIR = re.compile(r"\d+(?:\.\d+)?\s*(?:k?V)?\s*(?:Grd\.?\s*Y|GrdY|Y|D|Δ)?\s*/\s*\d+(?:\.\d+)?", re.I)
+
+
 def voltage_options(text: str | None) -> list[frozenset[float]]:
-    """'120/208 | 277/480' -> [{120,208}, {277,480}]: each option is a set (order does not matter)."""
+    """'120/208 | 277/480' -> [{120,208}, {277,480}]: each option is a set (order does not matter).
+    Pairs printed side by side with only spaces between ('208Y/120 480Y/277') are separate options too."""
     opts = [o for o in re.split(r"[|;,•&]|\bor\b", text or "") if o.strip()]   # bullets and '&' separate offered voltages too
-    return [frozenset(numbers_in(o)) for o in opts if numbers_in(o)]
+    out = []
+    for o in opts:
+        pairs = _VPAIR.findall(o)
+        if len(pairs) >= 2:
+            out += [frozenset(numbers_in(p)) for p in pairs]
+        elif numbers_in(o):
+            out.append(frozenset(numbers_in(o)))
+    return out
+
+
+_WYE = re.compile(r"grd\.?\s*y|grounded[\s-]*(?:y\b|wye)|\bwye\b|\d\s*y\s*/|\by-connected", re.I)
+_DELTA = re.compile(r"\bdelta\b|Δ|\d\s*d\s*/", re.I)
+
+
+def connection(text: str | None) -> str | None:
+    """'12.47 Grounded Y/7.2kV' -> 'wye'; '12470 V Delta' -> 'delta'; both or neither printed -> None."""
+    w, d = bool(_WYE.search(text or "")), bool(_DELTA.search(text or ""))
+    return "wye" if w and not d else "delta" if d and not w else None
 
 
 def compare(op: str, req_value: float | None, req_max: float | None, req_unit: str | None,

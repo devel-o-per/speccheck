@@ -226,3 +226,38 @@ def test_common_scope_plug_is_a_labeled_assumption():
         {"scope": "Training", "amount": 1200, "source_vendor": "Vendor A", "why": "D excludes it; the spec requires it"}])
     a = _plug_assumptions([d])
     assert len(a) == 1 and a[0].value_min == 2100 and "not named in the spec" in a[0].name and "Vendor A" in a[0].note
+
+
+def test_silent_required_item_is_never_plugged_only_asked():
+    """B's rule (Sun Nov 29): plug only what a bid EXPLICITLY excludes. Vendor D bundles training into its priced
+    field-service line; when the AI marks training 'not_mentioned', code must not charge D for it again."""
+    from speccheck.s2_bids import _level, _ScopePlan, _ScopeRow, _ScopeRef
+    from speccheck.schemas import BidExclusion, BidExtraction, BidLineItem, Citation
+
+    def c(q):
+        return Citation(doc_id="x", page=1, quote=q, verified=True)
+
+    def bid(v, total, items, excl=()):
+        return BidExtraction(vendor=v, currency="USD", total_price=total,
+                             line_items=[BidLineItem(description=d, amount=a, citation=c(d)) for d, a in items],
+                             exclusions=[BidExclusion(description=d, citation=c(d)) for d in excl])
+    spec = c("training of Owner's personnel")
+    a = bid("A", 1000, [("genset", 800), ("Training", 200)])
+    d = bid("D", 950, [("genset", 700), ("Manufacturer's field service: startup and one training session for "
+                                         "Owner's operation and maintenance personnel", 250)])
+    plan = _ScopePlan(rows=[
+        _ScopeRow(scope="genset", spec_status="required", spec_citation=spec,
+                  per_bid=[_ScopeRef(bid=0, refs=["L0"]), _ScopeRef(bid=1, refs=["L0"])]),
+        _ScopeRow(scope="Training", spec_status="required", spec_citation=spec,
+                  per_bid=[_ScopeRef(bid=0, refs=["L1"]), _ScopeRef(bid=1, refs=[])]),   # AI: D 'not_mentioned'
+    ])
+    bids, _, clar = _level(plan, [a, d])
+    bd = bids[1]
+    assert bd.plugs == [] and bd.leveled_price == 950 and bd.unpriced_gaps == []
+    assert any("may be included in D's line 2" in x and "not plugged" in x for x in clar["D"]), clar
+    # an explicit exclusion is still plugged with the other bidder's price
+    d_x = bid("D", 950, [("genset", 700)], excl=["Training"])
+    plan.rows[1].per_bid[1].refs = ["X0"]
+    bids2, _, _ = _level(plan, [a, d_x])
+    assert [(p["scope"], p["amount"]) for p in bids2[1].plugs] == [("Training", 200)]
+    assert bids2[1].leveled_price == 1150
