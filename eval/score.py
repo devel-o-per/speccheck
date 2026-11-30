@@ -443,9 +443,13 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
         for name, c in sorted(per_case.items(), key=lambda kv: (kv[1]["correct"] / kv[1]["rows"], -kv[1]["rows"])):
             print(f"  {name:<26} {c['rows']:>6} {c['correct']:>8}  {pct(c['correct'], c['rows'])}"
                   f"  {c['false_alarms']:>12} {c['safe_misses']:>12} {c['not_found']:>10}")
-        gaps = [v for v in vocab if v not in per_case]
-        if gaps:
-            print("  No label rows yet (S1 is not tested on these): " + ", ".join(gaps))
+        labeled = {tags.get(r["case_id"], "") for r in labels}
+        no_rows = [v for v in vocab if v not in labeled]
+        no_results = [v for v in vocab if v in labeled and v not in per_case]
+        if no_results:
+            print("  Label rows exist but no S1 result was scored for them: " + ", ".join(no_results))
+        if no_rows:
+            print("  No label rows yet (S1 is not tested on these): " + ", ".join(no_rows))
     wrong = [r for r in rows_out if not r["correct"]]
     if wrong:
         print()
@@ -475,7 +479,9 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
         "citations_blocked": blocked,
         "traps_correct": sum(t["correct"] for t in traps), "traps_total": len(traps),
         "per_verdict": per, "calibration": calib, "per_edge_case": per_case,
-        "edge_cases_without_rows": [v for v in vocab if tags and v not in per_case],
+        "edge_cases_without_rows": [v for v in vocab if tags and v not in {tags.get(r["case_id"], "") for r in labels}],
+        "edge_cases_without_results": [v for v in vocab if tags and v not in per_case
+                                       and v in {tags.get(r["case_id"], "") for r in labels}],
     }
     with open(summary_path, "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=2)

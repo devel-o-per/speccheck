@@ -14,6 +14,16 @@ change is never made to make an output score better.
   list_count 0/2, makes_and_substitution 6/9 (3 false alarms), limit_direction 4/6 (1 false alarm).
   No rows yet: picture_page, negative_line, referenced_section.
 
+## Dev pairs P17-P19 (2026-11-30)
+
+- 29 new dev rows (196 total): short synthetic test specs against real submittal pages
+  (Cummins C150N6 and Cat D200 GC from CSDG, Kohler 600REOZVB from Ellington CT), built and
+  quote-checked by `scripts/build_realpage_pairs.py`. They give rows to the edge cases that
+  had none: picture_page (6), negative_line, referenced_section (2), garbled_text, plus more
+  footnote_condition, multi_model_table, list_count and in_doc_conflict rows.
+- New edge-case tag garbled_text (Cat p.6 doubled letters). Report now separates "no label
+  rows" from "label rows but no S1 result yet".
+
 ## Earlier change (2026-11-30)
 
 - Kept: requirement-name similarity ignores word order ("voltage regulation steady state" =

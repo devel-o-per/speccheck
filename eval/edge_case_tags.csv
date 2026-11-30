@@ -19,3 +19,4 @@ list_count,B4,A count or number inside a long list of features
 picture_page,S1-5,The evidence is on a picture or scanned page
 negative_line,S1-4,A bill-of-material line saying NO / WITHOUT / LESS an item
 referenced_section,S1-1,The requirement sits in another spec section that is not supplied
+garbled_text,S2-5,The text layer is garbled or doubled (e.g. 'EEPPAA TTIIEERR' for 'EPA TIER')

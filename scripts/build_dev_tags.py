@@ -70,6 +70,15 @@ TAGS = {
     "P16-29": "makes_and_substitution", "P16-31": "derived_value", "P16-33": "detail_unstated",
     "P16-35": "limit_direction", "P16-36": "terms_and_warranty", "P16-37": "terms_and_warranty",
     "P16-38": "terms_and_warranty",
+    # P17-P19 synthetic test specs vs real submittal pages (scripts/build_realpage_pairs.py)
+    "P17-02": "bom_selection", "P17-03": "bom_selection", "P17-04": "bom_selection",
+    "P17-05": "footnote_condition", "P17-06": "multi_model_table", "P17-07": "bom_selection",
+    "P17-08": "bom_selection", "P17-09": "bom_selection", "P17-10": "referenced_section",
+    "P18-01": "in_doc_conflict", "P18-02": "garbled_text", "P18-03": "picture_page", "P18-04": "picture_page",
+    "P18-05": "picture_page", "P18-06": "picture_page", "P18-07": "picture_page", "P18-08": "negative_line",
+    "P18-09": "picture_page",
+    "P19-02": "bom_selection", "P19-04": "bom_selection", "P19-05": "bom_selection", "P19-06": "list_count",
+    "P19-07": "bom_selection", "P19-09": "list_count", "P19-10": "referenced_section",
 }
 
 
