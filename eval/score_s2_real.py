@@ -120,11 +120,12 @@ def grade(key: dict, report, rows_by_file: dict, errors: dict) -> list[dict]:
             out.append({**base, "check": "no invented price (unreadable file)", "expected": "no price",
                         "ok": not invented})
     award = key.get("award") or {}
-    if report is not None and award:
-        rec = norm(getattr(report, "recommendation", "") or "")
-        ok = any(norm(a) in rec for a in [award["vendor"]] + award.get("aliases", []))
+    if award:   # counted even when the whole set failed: then there is no recommendation, so it fails
+        rec = norm(getattr(report, "recommendation", "") or "") if report is not None else ""
+        ok = bool(rec) and any(norm(a) in rec for a in [award["vendor"]] + award.get("aliases", []))
         out.append({"file": "(all bids)", "vendor": award["vendor"], "readable": True, "error": "",
-                    "s2_vendor": (getattr(report, "recommendation", "") or "")[:80], "s2_price": None, "s2_weeks": "",
+                    "s2_vendor": ((getattr(report, "recommendation", "") or "")[:80] if report is not None
+                                  else "no recommendation: S2 failed on the whole set"), "s2_price": None, "s2_weeks": "",
                     "check": "recommendation names the awarded vendor", "expected": award["vendor"], "ok": ok})
     return out
 
