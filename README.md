@@ -1,13 +1,116 @@
 # SpecCheck
 
-Specialist procurement agents for Amber (Kaya AI Grand Challenge, Track 03).
+Specialist procurement agents for **Amber**, built for the Kaya AI Grand Challenge (Edition 2, Track 03: Vertical Agents, Students division).
 
-## Setup (Day 1)
-```bash
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+SpecCheck reads the documents of an equipment purchase (the specification, the vendors' submittals and the bids) and answers three questions a procurement team asks before an award:
+
+| Agent | Question | Output |
+| --- | --- | --- |
+| **S1 – Spec & Submittal Compliance** | Does the submitted product meet each spec requirement? | One verdict per requirement: complies, deviates, missing or needs review, with a confidence score and cited quotes from both documents |
+| **S2 – Bid Leveling** | Are the bids comparable, and what is each one really offering? | Leveled prices, lead times, exclusions, escalation and conflicts, each cited to the bid |
+| **S3 – Delivery Risk** | Will the equipment arrive in time? | Expected delivery against the schedule's need-by date, as a range when the bid is vague |
+| **Coordinator** | What should we award, and why? | A package review: recommendation plus the **Ripple Check** |
+
+**Ripple Check:** a deviation found by S1 is followed into the award decision (S2) and the delivery date (S3), so the team sees what a "small" exception costs in money and days, with every step cited.
+
+**Evidence Gate:** every finding must carry a citation (document, page and exact quote) that is checked against the PDF text before it is shown. Findings that fail the check, have low confidence or need an engineer's judgment go to a human review queue instead of being presented as answers. Assumptions are labelled and shown as ranges.
+
+## MCP tools (for Amber)
+
+`mcp_server.py` exposes the agents as MCP tools:
+
+| Tool | Inputs | What it does |
+| --- | --- | --- |
+| `check_submittal` | spec, submittal, optional model | Runs S1 on one submittal |
+| `level_bids` | spec, list of bids | Runs S2 |
+| `assess_delivery_risk` | spec, bids, schedule, optional submittal log | Runs S3 |
+| `review_package` | spec, submittals, bids, schedule, optional log | Runs the coordinator: S1 + S2 + S3, recommendation and Ripple Check |
+| `list_documents` | – | Lists the documents in `data/` |
+
+Document paths can be given as full paths or as file names inside `data/`.
+
+## Setup (Windows)
+
+```bat
+python -m venv venv
+venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env             # then paste your Gemini API key
-pytest -q                        # schema tests should pass
-python scripts/day1_check.py data/specs/<spec>.pdf <page>
+copy .env.example .env
 ```
+
+Then open `.env` and set:
+
+```
+LLM_PROVIDER=anthropic
+CLAUDE_API_KEY=<your key>
+LLM_MODEL=claude-haiku-5-5
+LLM_CACHE=1
+```
+
+Notes:
+
+- The key variable is `CLAUDE_API_KEY`. `.env` is git-ignored; never commit it.
+- `LLM_PROVIDER` can also be `gemini` or `nvidia` with their own keys (see `.env.example`).
+- `LLM_CACHE=1` reuses earlier AI answers so repeated runs are free. Set `LLM_CACHE=0` for held-out runs.
+
+On macOS or Linux, use `source venv/bin/activate` and `cp` instead of `copy`.
+
+## Running
+
+| What | Command |
+| --- | --- |
+| Unit tests | `venv\Scripts\python.exe -m pytest -q` |
+| Demo app (Streamlit) | `venv\Scripts\python.exe -m streamlit run app.py` |
+| MCP server | `venv\Scripts\python.exe mcp_server.py` |
+| MCP check (free) | `venv\Scripts\python.exe scripts\mcp_smoke_test.py` |
+| MCP check (runs all agents) | `venv\Scripts\python.exe scripts\mcp_smoke_test.py --full` |
+| Illustrative demo package | `venv\Scripts\python.exe scripts\run_illustrative_package.py` |
+
+Runs that use the AI cost a few cents each. Results are written to `out/` (git-ignored).
+
+## Evaluation
+
+| What | Command |
+| --- | --- |
+| S1 on the dev set (run, then score) | `venv\Scripts\python.exe eval\score.py --run` |
+| S1 on some pairs only | `venv\Scripts\python.exe eval\score.py --run --pairs P13,P16` |
+| S2 + S3 on the synthetic VRE bids | `venv\Scripts\python.exe eval\score_s2s3.py` |
+| S2 on real City of Austin bids | `venv\Scripts\python.exe eval\score_s2_real.py` |
+| Held-out round (once per round) | `venv\Scripts\python.exe scripts\run_heldout.py --set <round> --s2` |
+
+`eval/score.py` reports accuracy, deviations caught, confidence calibration, results per edge-case tag and a **cutoff check**. A round passes S1 only if:
+
+- accuracy is at least 70%;
+- at least 70% of real deviations are caught (with fewer than 5 deviations, at most 1 missed);
+- no real deviation is marked "complies";
+- answers given with confidence 0.9 or higher are right at least 90% of the time;
+- the share sent to human review is at most 10 points above the answer sheet's share.
+
+S2 must reach at least 95% of its checks and S3 100%.
+
+### Honesty rules
+
+- Labels are written from the documents, never from SpecCheck output, and every quote is checked against its page.
+- Held-out sets are kept outside this repository and run **once**. A round that misses the target moves into the dev set and is not used for the reported score again.
+- Only held-out results are reported as accuracy. Synthetic data (marked "synthetic" in file names and on every page) is used for demos and bug-finding only.
+
+See [DATA_SOURCES.md](DATA_SOURCES.md) for every document, its origin and how the labels were made.
+
+## Repository layout
+
+```
+speccheck/        agents: S1, S2, S3, coordinator, PDF reader, citations, review queue, LLM client
+schemas.py        shared data formats (frozen)
+mcp_server.py     MCP server for Amber
+app.py            Streamlit demo app
+data/             specs, submittals, bids, schedules (public documents + labelled synthetic files)
+eval/             answer sheets, edge-case tags, scoring scripts
+scripts/          build, run and check scripts
+tests/            unit tests (pytest)
+out/              run results (git-ignored)
+```
+
+## Team
+
+- **Person A** – AI core: S1/S2/S3 logic, coordinator, PDF reading, citations, units, LLM client.
+- **Person B** – data, evaluation, MCP server, demo app, docs and pitch.
