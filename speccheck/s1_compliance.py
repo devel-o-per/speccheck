@@ -614,8 +614,19 @@ def _is_optional(f: ProductFact) -> bool:
     return f.parameter.strip().lower().startswith("optional")
 
 
+_NUMBER_WORDS = {w: i for i, w in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+    "seventeen eighteen nineteen twenty".split())}
+
+
+def _number_words(text: str) -> list[float]:
+    """'Two interior duplex receptacles' -> [2.0]: a count written as a word is a printed number."""
+    return [float(_NUMBER_WORDS[w]) for w in re.findall(r"[a-z]+", (text or "").lower()) if w in _NUMBER_WORDS]
+
+
 def _value_is_printed(m: _Match, facts: list[ProductFact]) -> bool:
-    """The AI's product number must be printed in the matched facts (value, text or quote)."""
+    """The AI's product number must be printed in the matched facts (value, text or quote), as digits or,
+    for a count, as a word ('Two interior duplex receptacles')."""
     if m.product_value is None:
         return True
     printed = set()
@@ -623,7 +634,10 @@ def _value_is_printed(m: _Match, facts: list[ProductFact]) -> bool:
         for x in (f.value, f.value_max):
             if x is not None:
                 printed.add(round(x, 6))
-        printed.update(round(n, 6) for n in numbers_in(fractions_to_decimals(f"{f.value_text or ''} {f.citation.quote}")))
+        text = f"{f.value_text or ''} {f.citation.quote}"
+        printed.update(round(n, 6) for n in numbers_in(fractions_to_decimals(text)))
+        if (to_base(1, m.product_unit) or ("count",))[0] == "count":
+            printed.update(_number_words(text))   # words count only for counts, never for a voltage or a power
     need = [m.product_value] + ([m.product_value_max] if m.product_value_max is not None else [])
     if m.product_value_max is not None and m.product_value == 0:
         need = [m.product_value_max]  # "up to 600 V" is read as 0..600: only the 600 is printed
@@ -819,7 +833,8 @@ def _effective_rule(req: Requirement, prod_unit):
 _SAME_KIND = [{"regulation", "variation", "accuracy", "tolerance", "deviation", "band"},
               {"rating", "power", "output", "capacity", "kw", "kva"},
               {"voltage", "volts"}, {"frequency", "hz"}, {"temperature", "rise"},
-              {"overshoot", "rise", "surge"}, {"dip", "drop", "sag"}]   # "voltage overshoot" = "voltage rise" on test sheets
+              {"overshoot", "rise", "surge"}, {"dip", "drop", "sag"},   # "voltage overshoot" = "voltage rise" on test sheets
+              {"slope", "peak"}]   # a roof 'sloped 2 in' vs a roof with a '1 in peak'
 _GENERIC = {"rated", "maximum", "minimum", "max", "min", "standard", "nominal", "value", "level", "total", "at",
             "full", "load", "steady", "state", "random", "percent", "type"} | _FILLER
 
@@ -844,6 +859,16 @@ def _same_quantity(req_param: str, fact_param: str) -> bool:
     if hr in words_f or hf in words_r:
         return True
     return any(hr in g and hf in g for g in _SAME_KIND)
+
+
+def _named_in_requirement(req: Requirement, fact: ProductFact) -> bool:
+    """The fact's name (2+ content words) uses only words of the requirement's own text: 'fan forced heaters' for
+    'Two (2) 4.8kW Electric Fan Forced unit heaters'. Then the fact describes the item the spec names."""
+    def words(t):
+        return {w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w
+                for w in re.findall(r"[a-z]+", (t or "").lower()) if w not in _GENERIC and len(w) > 1}
+    fw = words(fact.parameter)
+    return len(fw) >= 2 and fw <= words(f"{req.parameter} {req.value_text or ''} {req.citation.quote}")
 
 
 def _voltage_capability(facts: list[ProductFact]):
@@ -892,6 +917,27 @@ def _same_count(req: Requirement, prod_unit) -> bool:
     if wr == wp or not wp:
         return True
     return not wr and wp in req.parameter.lower()
+
+
+def _counted_unit(req: Requirement, prod_unit):
+    """A count with no unit ('minimum of three interior duplex receptacles') answered by a number of the same
+    things ('2 receptacles'): compare it as a plain count. Any other product unit is kept as it is."""
+    if prod_unit and to_base(1, prod_unit) is None and (to_base(1, req.unit) or ("",))[0] == "count" \
+            and _same_count(req, prod_unit):
+        return None
+    return prod_unit
+
+
+_USABLE = re.compile(r"\b(?:usable|useable)\b", re.I)
+
+
+def _usable_mismatch(req: Requirement, facts: list[ProductFact]) -> bool:
+    """A usable capacity and a total (gross) capacity are different numbers: compare only like with like."""
+    if (to_base(1, req.unit) or ("",))[0] != "volume_l":
+        return False
+    want = bool(_USABLE.search(f"{req.parameter} {req.value_text or ''} {req.citation.quote} {req.unit or ''}"))
+    have = any(_USABLE.search(f"{f.parameter} {f.value_text or ''} {f.citation.quote} {f.unit or ''}") for f in facts)
+    return want != have
 
 
 def _number_from_facts(req: Requirement, facts: list[ProductFact]):
@@ -1146,6 +1192,26 @@ def _decide_model_list(req: Requirement, model_fact: ProductFact | None, spec_pa
                    gate=GateResult(citations_verified=cite_ok, confidence=conf, passed=passed, reasons=reasons))
 
 
+_SILENCER = re.compile(r"silencer|muffler", re.I)
+_SILENCER_GRADE = re.compile(r"\b(super[\s-]*critical|critical|hospital(?:\s+plus)?|residential|industrial|"
+                             r"commercial)\b", re.I)
+
+
+def _silencer_grades(req: Requirement, facts: list[ProductFact]):
+    """('hospital plus', 'super critical') when the spec and the data sheet name different silencer grades.
+    Grades are each maker's own names for attenuation levels: no common scale says which is quieter."""
+    rt = f"{req.parameter} {req.value_text or ''} {req.citation.quote}"
+    ft = " ".join(f"{f.parameter} {f.value_text or ''} {f.citation.quote}" for f in facts)
+    if not (_SILENCER.search(rt) and _SILENCER.search(ft)):
+        return None
+    norm = lambda g: re.sub(r"[\s-]+", " ", g.lower())  # noqa: E731
+    want = {norm(g) for g in _SILENCER_GRADE.findall(rt)}
+    have = {norm(g) for g in _SILENCER_GRADE.findall(ft)}
+    if want and have and not (want & have):
+        return sorted(want)[0], sorted(have)[0]
+    return None
+
+
 def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             spec_pages: list[Page], sub_pages: list[Page]) -> Finding:
     reasons: list[str] = []
@@ -1280,7 +1346,9 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                             f"the required {rv:g} {runit or ''} " + ("lies inside" if ok else "is outside")
                             + " that range" + ("; confirm the rating on the order" if ok else ""))
                 else:
-                    ok = compare(op, rv, rmax, runit, pv, pmax, m.product_unit)
+                    ok = compare(op, rv, rmax, runit, pv, pmax, _counted_unit(req, m.product_unit))
+                    if ok is not None and _usable_mismatch(req, facts):
+                        ok, note = None, "usable and total capacity are not compared (only one side says usable)"
                 if ok is not None and _is_voltage_req(req):
                     rq = f"{req.citation.quote} {req.unit or ''}"
                     pu = f"{m.product_unit or ''}"
@@ -1420,6 +1488,13 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             reasons.append(f"named part under a basis-of-design spec: {why_open} (checked by code)")
             expl = (f"The spec names a specific part ('{req.citation.quote[:60]}') but {why_open}; another make is a "
                     f"substitution an engineer approves. Judge the rating, not the brand. AI note: {m.reason}")
+        if verdict is None and m.judgement == "deviates" and facts and \
+                (grades := _silencer_grades(req, facts)) is not None:
+            verdict, conf = "needs_review", 0.5
+            reasons.append("silencer grades are maker names for attenuation levels (checked by code): an engineer "
+                           "compares the attenuation in dB")
+            expl = (f"The spec asks for a {grades[0]} grade silencer; the data sheet offers a {grades[1]} one. Grade "
+                    f"names differ between makers, so compare the attenuation (dB). AI note: {m.reason}")
         if verdict is None:  # text requirement: AI judgement
             verdict = {"complies": "complies", "deviates": "deviates"}.get(m.judgement, "needs_review")
             conf = 0.75 if verdict == "deviates" else 0.8 if verdict == "complies" else 0.4
@@ -1436,13 +1511,15 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             conf = min(conf, 0.5)
             reasons.append(f"code says {verdict} but AI said {m.judgement}")
         elif verdict == "deviates" and numeric and facts and \
-                not _same_quantity(req.parameter, (_evidence_fact(m, facts) or facts[0]).parameter):
+                not _same_quantity(req.parameter, (_evidence_fact(m, facts) or facts[0]).parameter) and \
+                not _named_in_requirement(req, _evidence_fact(m, facts) or facts[0]):
             conf = min(conf, 0.5)  # the matched fact may describe a different quantity: a person checks
             ev = _evidence_fact(m, facts) or facts[0]
             reasons.append(f"matched fact '{ev.parameter}' may not be the same quantity as '{req.parameter}'")
         elif read_from_text and verdict == "deviates" and not (
                 m.judgement == "deviates" and facts and
-                _same_quantity(req.parameter, (_evidence_fact(m, facts) or facts[0]).parameter)):
+                (_same_quantity(req.parameter, (_evidence_fact(m, facts) or facts[0]).parameter) or
+                 _named_in_requirement(req, _evidence_fact(m, facts) or facts[0]))):
             conf = min(conf, 0.6)  # a number picked out of printed text may be the wrong number
             reasons.append("deviation based on a number read from printed text: a person confirms")
         elif read_from_text and verdict == "deviates":
@@ -1697,7 +1774,15 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
     maker_fact = _model_fact(_maker_word(sub.manufacturer), sub_pages)
     if maker_fact:
         maker_fact.parameter, maker_fact.value_text = "manufacturer", sub.manufacturer
-    from speccheck.s1_docrules import apply_doc_rules, is_alternate_only
+    from speccheck.s1_docrules import (ORDER_REASONS, apply_doc_rules, breaker_percent_requirements,
+                                       exception_findings, is_alternate_only, warranty_start_requirements)
+    # parts of a spec sentence no extracted requirement holds, added by code (decided by the document rules)
+    derived = warranty_start_requirements(spec.requirements, spec_pages, Path(spec_path).name) + \
+        breaker_percent_requirements(spec.requirements, spec_pages, Path(spec_path).name)
+    for i, r in enumerate(derived, len(spec.requirements) + 1):
+        r.req_id = f"R{i}"
+    spec.requirements += derived
+    derived_ids = {r.req_id for r in derived}
     alternate = {r.req_id for r in spec.requirements if is_alternate_only(r, spec_pages)}
     contradictions = _spec_contradictions([r for r in spec.requirements if r.req_id not in alternate])
     basis_only = {r.req_id for r in spec.requirements
@@ -1736,9 +1821,14 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
         f = _decide(r, m, facts_r, spec_pages, sub_pages)
         f = apply_doc_rules(r, f, facts_r, sub.facts, sub_pages, spec_pages, model or sub.model_number,
                             Path(submittal_path).name)
+        if r.req_id in derived_ids and m is None and f.verdict == "needs_review" and f.product_fact is None:
+            f.explanation = (f"Added by code from the spec sentence ('{r.citation.quote[:80]}'); no line in the "
+                             f"submittal could be compared with it by code. A person checks it.")
+            f.gate.reasons.append("requirement added by code from the spec sentence; not decided by code")
         if set_aside:
             f.gate.reasons.append(f"{set_aside} linked quote(s) not found on the page were set aside")
-        if f.verdict == "deviates" and "numeric check by code" not in f.gate.reasons and \
+        from_order = any(x in ORDER_REASONS for x in f.gate.reasons)   # the order itself: an unselected option is not the offer
+        if f.verdict == "deviates" and "numeric check by code" not in f.gate.reasons and not from_order and \
                 (opt := _optional_evidence(r, sub.facts)) is not None:
             f.verdict = "needs_review"
             f.explanation = (f"The standard version differs, but the sheet offers this as an option "
@@ -1760,6 +1850,10 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
             f.gate.passed = False
             f.gate.reasons.append("spec contradicts itself (checked by code)")
         findings.append(f)
+
+    # the submittal's own exceptions to the specification (may add requirements the first read missed)
+    findings += exception_findings(spec.requirements, findings, scope_pages(spec_pages, kind)[0], sub_pages,
+                                   Path(submittal_path).name, len(spec.requirements) + 1)
 
     pictures = {("sub", p.page) for p in sub_pages if p.from_image} | {("spec", p.page) for p in spec_pages
                                                                          if p.from_image}

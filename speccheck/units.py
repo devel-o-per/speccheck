@@ -60,7 +60,8 @@ _TEMP_F = {"f", "°f", "ºf", "degf", "deg f", "degree f", "degrees f", "fahrenh
 
 def clean_unit(unit: str | None) -> str:
     u = (unit or "").strip().lower().replace("°", "°").replace(".", "")
-    u = re.sub(r"\s+", " ", u)
+    u = re.sub(r"\b(?:usable|useable)\b", " ", u)   # '2,230 US usable gallon': usable is a qualifier, not a unit
+    u = re.sub(r"\s+", " ", u).strip()
     return u
 
 

@@ -668,11 +668,17 @@ def _rule_footnote_condition(req, finding, sub_pages, spec_pages, doc_id):
 # breaker rating: '225A,3P,600VAC,80%' against 'percent rated' / '100% rated'
 # ---------------------------------------------------------------------------
 def _rule_breaker_percent(req, finding, sub_pages, spec_pages, doc_id):
-    """A breaker the spec wants 100 percent rated, selected in the BOM as 80% (P17-08)."""
+    """A breaker the spec wants 'N percent rated', compared with the percent printed on the breaker line the bill of
+    material selects ('CB,Loc A,225A,3P,600VAC,80%,UL'). Below N -> deviates. At or above N -> complies, but only
+    when nothing else has decided the requirement yet."""
     q = f"{req.parameter} {req.value_text or ''} {req.citation.quote}"
     mt = re.search(r"(\d{2,3})\s*(?:%|percent)\s*rated", q, re.I)
     if not mt or not re.search(r"breaker", q, re.I) or finding.verdict == "deviates":
         return None
+    about_percent = (to_base(1, req.unit) or ("",))[0] == "percent" or \
+        bool(re.search(r"%|percent", f"{req.parameter} {req.value_text or ''}", re.I))
+    if not about_percent:
+        return None   # a requirement for the breaker's amps or poles from the same sentence stays about amps or poles
     want = int(mt.group(1))
     amps = re.search(r"(\d{2,4})\s*a\b", q, re.I)
     for p, d, line in bom_lines(sub_pages):
@@ -681,11 +687,18 @@ def _rule_breaker_percent(req, finding, sub_pages, spec_pages, doc_id):
         if amps and not re.search(rf"\b{amps.group(1)}\s*A\b", d, re.I):
             continue
         got = re.search(r"\b(\d{2,3})\s*%", d)
-        if got and int(got.group(1)) < want:
-            fact = ProductFact(parameter="main circuit breaker (BOM)", value_text=line, citation=_cite(doc_id, p, line))
+        if not got:
+            continue
+        fact = ProductFact(parameter="main circuit breaker (BOM)", value_text=line, citation=_cite(doc_id, p, line))
+        if int(got.group(1)) < want:
             expl = (f"The spec requires a {want}% rated breaker; the bill of material selects '{d}' (p.{p}), "
                     f"which is {got.group(1)}% rated.")
             return _finding(req, fact, "deviates", 0.85, expl, ["breaker percent rating read from the BOM (checked by code)"],
+                            spec_pages, sub_pages)
+        if finding.verdict in ("needs_review", "missing"):
+            expl = (f"The spec requires a {want}% rated breaker; the bill of material selects '{d}' (p.{p}), "
+                    f"which is {got.group(1)}% rated.")
+            return _finding(req, fact, "complies", 0.85, expl, ["breaker percent rating read from the BOM (checked by code)"],
                             spec_pages, sub_pages)
     return None
 
@@ -803,12 +816,14 @@ def negative_lines(pages: list[Page]) -> list[tuple[int, str, str]]:
     capitals (bills of material, order sheets), so ordinary prose ('No fuel spills...') never counts."""
     out = []
     for page, ln in _lines(pages):
-        letters = [c for c in ln if c.isalpha()]
-        if len(letters) < 6 or sum(c.isupper() for c in letters) / len(letters) < 0.8:
-            continue
-        mt = _NEG.match(ln.strip())
-        if mt:
-            out.append((page, (mt.group("item") or mt.group("item2")).strip(" .,"), ln.strip()))
+        for cell in ln.split("|"):   # a table row read from a picture: '1 | NO 2ND CIRCUIT BREAKER'
+            cell = cell.strip()
+            letters = [c for c in cell if c.isalpha()]
+            if len(letters) < 6 or sum(c.isupper() for c in letters) / len(letters) < 0.8:
+                continue
+            mt = _NEG.match(cell)
+            if mt:
+                out.append((page, (mt.group("item") or mt.group("item2")).strip(" .,"), ln.strip()))
     return out
 
 
@@ -823,8 +838,9 @@ def _rule_negative_line(req, finding, sub_pages, spec_pages, doc_id):
         words = {w for w in _stems(_ORDINAL.sub(" ", item)) if not w.isdigit()} - _NEG_GENERIC
         if not words or not words <= want:
             continue
-        if _ORDINAL.search(item) and not (_ORDINAL.search(want_text) or (req.value or 0) >= 2):
-            continue   # 'NO 2ND BREAKER' says nothing against a requirement for one breaker
+        is_count = (to_base(1, req.unit) or ("",))[0] == "count"   # '2 heaters', not '400 A'
+        if _ORDINAL.search(item) and not (_ORDINAL.search(want_text) or (is_count and (req.value or 0) >= 2)):
+            continue   # 'NO 2ND BREAKER' says nothing against a requirement for one breaker (e.g. a 400 A breaker)
         fact = ProductFact(parameter=f"{item.lower()} (not provided)", value_text=line,
                            citation=_cite(doc_id, page, line))
         expl = (f"The submittal's configuration says this is not provided: '{line}' (p.{page}). The spec requires "
@@ -894,6 +910,376 @@ def _rule_conflicting_values(req, finding, sub_pages, spec_pages, doc_id):
     return None
 
 
+# ---------------------------------------------------------------------------
+# the whole spec sentence a requirement's quote comes from
+# ---------------------------------------------------------------------------
+_SENTENCE_INDEX: dict[int, tuple[list[Page], list[tuple[int, str, str]]]] = {}
+
+
+def _sentence_index(pages: list[Page]) -> list[tuple[int, str, str]]:
+    """(page, sentence, normalised sentence) for every sentence, built once per document."""
+    from speccheck.s1_compliance import _sentences
+    from speccheck.citations import norm
+    hit = _SENTENCE_INDEX.get(id(pages))
+    if hit is None or hit[0] is not pages:
+        hit = (pages, [(pg.page, s, norm(s)) for pg in pages for s in _sentences(pg.text)])
+        if len(_SENTENCE_INDEX) >= 4:
+            _SENTENCE_INDEX.clear()
+        _SENTENCE_INDEX[id(pages)] = hit
+    return hit[1]
+
+
+def spec_sentence(req: Requirement, spec_pages: list[Page]) -> Optional[tuple[int, str]]:
+    """(page, sentence) holding the requirement's quote. The AI often quotes only part of a sentence."""
+    from speccheck.citations import norm
+    q = norm(req.citation.quote)[:60]
+    if len(q) < 8:
+        return None
+    found = [(p, s) for p, s, n in _sentence_index(spec_pages) if q in n]
+    return next((x for x in found if x[0] == req.citation.page), found[0] if found else None)   # cited page first
+
+
+def _new_req(parameter: str, operator: str, page: int, quote: str, doc_id: str, value=None, unit=None,
+             value_text=None) -> Requirement:
+    return Requirement(req_id="", parameter=parameter, operator=operator, value=value, unit=unit,
+                       value_text=value_text, citation=Citation(doc_id=doc_id, page=page, quote=quote[:300]))
+
+
+# ---------------------------------------------------------------------------
+# warranty start: 'five years ... from the date of generator commissioning' is two checks, the duration and the
+# event the warranty starts from. A start tied to the factory ship date can end the cover before the spec's term.
+# ---------------------------------------------------------------------------
+_EVENTS = [(0, re.compile(r"\bship(?:ped|ment|ping)?\b|\bdispatch|\binvoice|\bmanufactur|\bdate of sale|\bpurchase", re.I)),
+           (1, re.compile(r"\bdeliver|\breceipt\b|\barriv", re.I)),
+           (2, re.compile(r"\binstall", re.I)),
+           (3, re.compile(r"start[\s-]?up|\binitial start|\bcommission|\bacceptance|substantial completion|"
+                          r"final completion|beneficial (?:use|occupancy)", re.I))]
+_EVENT_NAMES = {0: "shipment", 1: "delivery", 2: "installation", 3: "start-up / commissioning"}
+_FROM_EVENT = re.compile(r"\bfrom\s+(?:the\s+)?(?:date\s+of\s+)?(?:the\s+)?([^,.;]{3,80})", re.I)
+_SOONER = re.compile(r"whichever\s+(?:is|occurs|comes)?\s*(?:sooner|earlier|first|earliest)", re.I)
+_PRODUCT_START = re.compile(r"warranty\s+start(?:\s+date)?|warranty\s+(?:period\s+)?(?:begins|starts|commences|"
+                            r"shall\s+begin|will\s+begin)", re.I)
+
+
+def _event_ranks(text: str) -> set[int]:
+    return {rank for rank, rx in _EVENTS if rx.search(text or "")}
+
+
+def _from_ranks(text: str) -> set[int]:
+    """Events named in 'from (the date of) ...' clauses only ('warranted by the manufacturer' is not an event)."""
+    return set().union(*(_event_ranks(mt.group(1)) for mt in _FROM_EVENT.finditer(text or ""))) \
+        if _FROM_EVENT.search(text or "") else set()
+
+
+def warranty_start_requirements(reqs: list[Requirement], spec_pages: list[Page], doc_id: str) -> list[Requirement]:
+    """One 'warranty start date' requirement per spec warranty sentence that names the event the warranty runs
+    from. Not added when one exists already, or when the spec itself allows a shipment-based start."""
+    if any("warrant" in r.parameter.lower() and re.search(r"start|commenc|begin", r.parameter, re.I) for r in reqs):
+        return []
+    out, seen = [], set()
+    for r in reqs:
+        if "warrant" not in f"{r.parameter} {r.citation.quote}".lower():
+            continue
+        found = spec_sentence(r, spec_pages)
+        if not found or found[1] in seen:
+            continue
+        page, sent = found
+        if "warrant" not in sent.lower():
+            continue
+        clause = next((mt for mt in _FROM_EVENT.finditer(sent) if _event_ranks(mt.group(1))), None)
+        if clause is None or 0 in _from_ranks(sent):
+            continue   # the spec itself lets the warranty run from shipment / dispatch
+        seen.add(sent)
+        event = re.sub(r"\s+", " ", clause.group(0)).strip()
+        quote = r.citation.quote if event.lower() in re.sub(r"\s+", " ", r.citation.quote).lower() else sent
+        out.append(_new_req("warranty start date", "present", page, quote, doc_id, value_text=event))
+    return out
+
+
+def _rule_warranty_start(req, finding, sub_pages, spec_pages, doc_id):
+    """The spec's start event against the submittal's own warranty-start sentence, by the order of events:
+    shipment < delivery < installation < start-up / commissioning."""
+    if not ("warrant" in req.parameter.lower() and re.search(r"start|commenc|begin", req.parameter, re.I)):
+        return None
+    need = _event_ranks(req.value_text or "") or _from_ranks(req.citation.quote)
+    if not need:
+        return None
+    spec_rank = min(need)
+    stated = [(p, s) for p, s, _ in _sentence_index(sub_pages) if _PRODUCT_START.search(s) and _event_ranks(s)]
+    if not stated:
+        return None
+    ranks = {frozenset(_event_ranks(s)) for _, s in stated}
+    page, sent = stated[0]
+    fact = ProductFact(parameter="warranty start (submittal)", value_text=sent[:200], citation=_cite(doc_id, page, sent))
+    if len(ranks) > 1:
+        return _finding(req, fact, "needs_review", 0.5,
+                        f"The submittal states the warranty start in more than one way (e.g. p.{page}: '{sent[:90]}'). "
+                        f"Ask the supplier which applies.", ["warranty start events compared by code"],
+                        spec_pages, sub_pages)
+    have = set(next(iter(ranks)))
+    earliest = min(have)
+    if earliest >= spec_rank:
+        return _finding(req, fact, "complies", 0.8,
+                        f"The warranty starts at {_EVENT_NAMES[earliest]} (p.{page}), not before the spec's "
+                        f"start ({req.value_text or req.citation.quote[:60]}).",
+                        ["warranty start events compared by code"], spec_pages, sub_pages)
+    if spec_rank == 3 and (len(have) == 1 or _SOONER.search(sent)):
+        return _finding(req, fact, "deviates", 0.85,
+                        f"The spec runs the warranty {req.value_text or 'from a later event'}; the submittal starts it "
+                        f"at {_EVENT_NAMES[earliest]} or earlier events (p.{page}: '{sent[:120]}'), so the cover can "
+                        f"end before the term the spec requires.", ["warranty start events compared by code"],
+                        spec_pages, sub_pages)
+    return _finding(req, fact, "needs_review", 0.5,
+                    f"The submittal ties the warranty start to {_EVENT_NAMES[earliest]} (p.{page}: '{sent[:120]}'); the "
+                    f"spec runs it {req.value_text or ''}. Which comes first depends on the project schedule.",
+                    ["warranty start events compared by code"], spec_pages, sub_pages)
+
+
+# ---------------------------------------------------------------------------
+# a breaker sentence that says 'N percent rated' but no requirement holds the percent rating
+# ---------------------------------------------------------------------------
+_PCT_RATED = re.compile(r"(\d{2,3})\s*(?:%|percent)\s*rated", re.I)
+
+
+def breaker_percent_requirements(reqs: list[Requirement], spec_pages: list[Page], doc_id: str) -> list[Requirement]:
+    near = [r for r in reqs if re.search(r"breaker|percent|%", f"{r.parameter} {r.value_text or ''} {r.citation.quote}",
+                                         re.I)]
+    sent_of = {id(r): spec_sentence(r, spec_pages) for r in near}
+    out, seen = [], set()
+    for r in near:
+        found = sent_of[id(r)]
+        if not found or found[1] in seen or not re.search(r"breaker", found[1], re.I):
+            continue
+        mt = _PCT_RATED.search(found[1])
+        if not mt:
+            continue
+        seen.add(found[1])
+        n = float(mt.group(1))
+        held = any((to_base(1, o.unit) or ("",))[0] == "percent" and o.value == n or
+                   re.search(rf"\b{mt.group(1)}\s*(?:%|percent)", f"{o.parameter} {o.value_text or ''}", re.I)
+                   for o in near if sent_of[id(o)] == found)
+        if not held:
+            out.append(_new_req("circuit breaker percent rating", ">=", found[0], found[1], doc_id, value=n, unit="%",
+                                value_text=f"{mt.group(1)} percent rated"))
+    return out
+
+
+# ---------------------------------------------------------------------------
+# the submittal's own list of exceptions to the specification
+# ---------------------------------------------------------------------------
+_EXC_HEAD = re.compile(r"^\s*(?:exceptions?|deviations?)\s*(?:(?:to|from)\s+(?:the\s+)?(?:spec\w*|specified)\b.*|:)\s*$",
+                       re.I)
+_EXC_ITEM = re.compile(r"^\s*(?:[-•*·]|\d{1,2}[.)])\s+(.+)$")
+_SPEC_REF = re.compile(r"^\s*(\d{1,2}\.\d{1,2}(?:\.[A-Za-z0-9]{1,3})*)\.?\s+(.+)$")
+_OMIT = re.compile(r"\bnot\s+(?:be\s+)?(?:included|provided|supplied|furnished|offered)\b|\bby others\b|\bexcluded\b|"
+                   r"\bomitted\b|\bdeleted\b", re.I)
+_OMIT_WORDS = {"includ", "provid", "suppli", "furnis", "offere", "others", "exclud", "omitte", "delete", "above",
+               "below", "follow"}
+_ENUM = re.compile(r"^\s*(?:\d{1,2}\.\d{2}\b|(?:\d{1,2}|[A-Z]|[a-z])[.)]\s)")
+
+
+def exception_items(sub_pages: list[Page]) -> list[tuple[int, Optional[str], str, str]]:
+    """(page, spec ref or None, item text, first line) for each item under an 'Exception(s) to the specification'
+    heading. Items start with a bullet or a number; following lines continue the item."""
+    out = []
+    for pg in sub_pages:
+        lines = [ln.strip() for ln in pg.text.split("\n")]
+        for i, ln in enumerate(lines):
+            if not _EXC_HEAD.match(ln):
+                continue
+            cur = None
+            for nxt in lines[i + 1:i + 40]:
+                if not nxt:
+                    continue
+                mt = _EXC_ITEM.match(nxt)
+                if mt:
+                    if cur:
+                        out.append(cur)
+                    body = mt.group(1).strip()
+                    ref = _SPEC_REF.match(body)
+                    cur = (pg.page, ref.group(1) if ref else None, ref.group(2) if ref else body, nxt)
+                elif cur and not re.match(r"^[A-Z][A-Za-z /]{2,30}:\s", nxt):
+                    cur = (cur[0], cur[1], f"{cur[2]} {nxt}", cur[3])
+                else:
+                    break
+            if cur:
+                out.append(cur)
+    return out
+
+
+def _spec_lines(spec_pages: list[Page]) -> list[tuple[int, str]]:
+    return [(p, ln) for p, ln in _lines(spec_pages)]
+
+
+def spec_paragraph(ref: str, spec_pages: list[Page]) -> Optional[tuple[int, str, str]]:
+    """'2.04.I.6' -> (page, first line, paragraph text) of item 6 under I. under 2.04, else None."""
+    parts = ref.split(".")
+    if len(parts) < 2:
+        return None
+    lines = _spec_lines(spec_pages)
+    want = [rf"^\s*{re.escape(parts[0])}\.{re.escape(parts[1])}\b"] + [rf"^\s*{re.escape(x)}[.)]\s" for x in parts[2:]]
+    i = 0
+    for rx in want:
+        while i < len(lines) and not re.match(rx, lines[i][1]):
+            i += 1
+        if i >= len(lines):
+            return None
+        start = i
+        i += 1
+    page, first = lines[start]
+    text = [first]
+    for _, ln in lines[start + 1:start + 12]:
+        if _ENUM.match(ln):
+            break
+        text.append(ln)
+    return page, first, " ".join(text)
+
+
+def _item_words(text: str) -> set[str]:
+    return {w for w in _stems(_OMIT.sub(" ", text)) if not w.isdigit()} - _OMIT_WORDS
+
+
+def exception_findings(reqs: list[Requirement], findings: list[Finding], spec_pages: list[Page], sub_pages: list[Page],
+                       doc_id: str, next_id: int) -> list[Finding]:
+    """Apply the submittal's own exceptions. An item that says the spec item is NOT included / by others is a
+    deviation of every requirement that names it; when no requirement names it, the one spec line that does becomes
+    a requirement. Any other exception (a declared change) only sends a 'complies' on the paragraph it cites to a
+    person. Returns the new findings; existing ones are changed in place."""
+    from speccheck.s1_compliance import _covered
+    new = []
+    by_id = {f.requirement.req_id: i for i, f in enumerate(findings)}
+    for page, ref, text, first in exception_items(sub_pages):
+        words = _item_words(text)
+        para = spec_paragraph(ref, spec_pages) if ref else None
+        fact = ProductFact(parameter="exception to the specification (submittal)", value_text=text[:200],
+                           citation=_cite(doc_id, page, first))
+        if _OMIT.search(text):
+            if len(words) < 2:
+                continue
+            hit = [f for f in findings if words <= _stems(
+                f"{f.requirement.parameter} {f.requirement.value_text or ''} {f.requirement.citation.quote}")]
+            for f in hit:
+                if f.verdict != "deviates":
+                    findings[by_id[f.requirement.req_id]] = _finding(
+                        f.requirement, fact, "deviates", 0.85,
+                        f"The submittal lists this as an exception to the specification: '{text[:120]}' (p.{page}).",
+                        f.gate.reasons + ["listed in the submittal's exceptions (checked by code)"], spec_pages, sub_pages)
+            if hit:
+                continue
+            cands = ([(para[0], para[1])] if para and words <= _stems(para[2]) else
+                     [(p, ln) for p, ln in _spec_lines(spec_pages) if words <= _stems(ln)])
+            if len({ln for _, ln in cands}) != 1:
+                continue   # no spec line, or several: nothing is claimed
+            sp, line = cands[0]
+            if _covered(line, [r.citation.quote for r in reqs]):
+                continue
+            clean = re.sub(r"^\s*(?:\d{1,2}|[A-Za-z])[.)]\s*", "", line).strip()
+            clean_param = re.sub(r"^(?:one|two|three|four|five|six)\s*\(\d+\)\s*", "", clean, flags=re.I).rstrip(".")
+            r = _new_req(clean_param.lower()[:80], "present", sp, clean, spec_pages[0].doc_id if spec_pages else "",
+                         value_text=clean_param)
+            r.req_id = f"R{next_id + len(new)}"
+            new.append(_finding(r, fact, "deviates", 0.85,
+                                f"The submittal lists this as an exception to the specification: '{text[:120]}' "
+                                f"(p.{page}). The spec requires '{clean[:100]}' (p.{sp}).",
+                                ["listed in the submittal's exceptions (checked by code)",
+                                 "requirement line found by code from the exception"], spec_pages, sub_pages))
+        elif para and len(words & _stems(para[2])) >= 2:
+            pnorm = re.sub(r"\s+", " ", para[2]).lower()
+            for f in findings:
+                q = re.sub(r"\s+", " ", f.requirement.citation.quote).lower()[:60]
+                if f.verdict == "complies" and q and q in pnorm:
+                    f.explanation = (f"The submittal lists an exception to this paragraph ({ref}): '{text[:120]}' "
+                                     f"(p.{page}). A person checks what is offered instead. Proposed: complies. "
+                                     f"{f.explanation}")
+                    f.verdict, f.gate.passed = "needs_review", False
+                    f.gate.confidence = min(f.gate.confidence, 0.5)
+                    f.gate.reasons.append("paragraph listed in the submittal's exceptions (checked by code)")
+    return new
+
+
+# ---------------------------------------------------------------------------
+# a different finish-coat material: 'Finish coat two-part aliphatic urethane' vs 'top coated with polysiloxane'
+# ---------------------------------------------------------------------------
+_COAT_ROLE = re.compile(r"\b(?:finish|top|final)[\s-]*coat(?:ed|ing|s)?\b(?:\s+(?:with|in|of))?([^.;]{0,50})", re.I)
+_COAT_FAMILY = [("urethane", re.compile(r"(?:poly)?urethane", re.I)), ("polysiloxane", re.compile(r"(?:poly)?siloxane", re.I)),
+                ("epoxy", re.compile(r"\bepoxy", re.I)), ("alkyd", re.compile(r"\balkyd", re.I)),
+                ("acrylic", re.compile(r"\bacrylic", re.I)), ("polyester", re.compile(r"\bpolyester", re.I)),
+                ("latex", re.compile(r"\blatex", re.I)), ("fluoropolymer", re.compile(r"fluoropolymer|\bpvdf\b", re.I))]
+
+
+def _coat_families(text: str) -> set[str]:
+    out = set()
+    for mt in _COAT_ROLE.finditer(text or ""):
+        out |= {name for name, rx in _COAT_FAMILY if rx.search(mt.group(1))}
+    return out
+
+
+def _rule_coating_material(req, finding, sub_pages, spec_pages, doc_id):
+    """The spec names the finish (top) coat material; the submittal's top coat is a different material family
+    -> deviates. Same family -> no verdict here (the thickness may still be unknown)."""
+    if finding.verdict == "deviates":
+        return None
+    want = _coat_families(f"{req.value_text or ''} {req.citation.quote}")
+    if len(want) != 1:
+        return None
+    hits = [(p, s, fam) for p, s, _ in _sentence_index(sub_pages) if (fam := _coat_families(s))]
+    have = set().union(*(h[2] for h in hits)) if hits else set()
+    if len(have) != 1 or have & want:
+        return None
+    page, sent, _ = hits[0]
+    fact = ProductFact(parameter="finish coat (submittal)", value_text=sent[:200], citation=_cite(doc_id, page, sent))
+    return _finding(req, fact, "deviates", 0.85,
+                    f"The spec requires a {next(iter(want))} finish coat; the submittal's top coat is "
+                    f"{next(iter(have))} (p.{page}: '{sent[:100]}'), a different material.",
+                    ["finish coat material compared by code"], spec_pages, sub_pages)
+
+
+# ---------------------------------------------------------------------------
+# a labelled duration line in an order summary: 'Loadbank Testing Hours - 2'
+# ---------------------------------------------------------------------------
+_LABELLED_TIME = re.compile(r"^(?P<label>[A-Za-z][A-Za-z /&-]{2,60}?)\s+(?P<unit>hours?|hrs?|minutes?|mins?)\s*"
+                            r"[-:–]\s*(?P<n>\d+(?:\.\d+)?)\s*$", re.I)
+
+
+def _stems4(text: str) -> set[str]:
+    return {w[:4] for w in _WORD.findall((text or "").lower()) if len(w) >= 4 and w not in _GENERIC}
+
+
+def _rule_labelled_duration(req, finding, sub_pages, spec_pages, doc_id):
+    """A test duration the spec requires, against a line that prints the unit in its label ('Loadbank Testing
+    Hours - 2'). The label must name a test and share 2+ words with the requirement ('loadbank' = 'load bank')."""
+    if finding.verdict in ("complies", "deviates") or req.value is None or not req.unit:
+        return None
+    if (to_base(1, req.unit) or ("",))[0] != "time_s" or not re.search(r"\btest", f"{req.parameter} {req.citation.quote}", re.I):
+        return None
+    want = _stems4(f"{req.parameter} {req.value_text or ''} {req.citation.quote}")
+    for page, ln in _lines(sub_pages):
+        mt = _LABELLED_TIME.match(ln)
+        if not mt or not re.search(r"test", mt.group("label"), re.I):
+            continue
+        label = re.sub(r"(?i)loadbank", "load bank", mt.group("label"))
+        if len(want & _stems4(label)) < 2:
+            continue
+        v, unit = float(mt.group("n")), mt.group("unit")
+        ok = compare(req.operator, req.value, req.value_max, req.unit, v, None, unit)
+        if ok is None:
+            return None
+        fact = ProductFact(parameter=mt.group("label").strip().lower(), value=v, unit=unit, value_text=ln,
+                           citation=_cite(doc_id, page, ln))
+        return _finding(req, fact, "complies" if ok else "deviates", 0.85,
+                        f"The submittal states '{ln}' (p.{page}): {v:g} {unit} "
+                        f"{'meets' if ok else 'does not meet'} the required {req.value:g} {req.unit}.",
+                        ["labelled line read by code", "numeric check by code"], spec_pages, sub_pages)
+    return None
+
+
+# deviations read from the order itself: an unselected catalog option does not change them
+ORDER_REASONS = ("breaker percent rating read from the BOM (checked by code)",
+                 "configuration line says NOT provided (checked by code)",
+                 "listed in the submittal's exceptions (checked by code)",
+                 "selected in the bill of materials (checked by code)")
+
+
 def apply_doc_rules(req: Requirement, finding: Finding, facts_r: list[ProductFact], sub_facts: list[ProductFact],
                     sub_pages: list[Page], spec_pages: list[Page], model: Optional[str], doc_id: str) -> Finding:
     if is_alternate_only(req, spec_pages):
@@ -917,6 +1303,9 @@ def apply_doc_rules(req: Requirement, finding: Finding, facts_r: list[ProductFac
                  lambda: _rule_option_column(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_footnote_condition(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_breaker_percent(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_warranty_start(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_coating_material(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_labelled_duration(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_rating_conflict(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_rating_table(req, model, sub_pages, spec_pages, doc_id),
                  lambda: _rule_either_or(req, finding, sub_facts, sub_pages, spec_pages, doc_id),
