@@ -299,6 +299,11 @@ def match_finding(label: dict, findings: list[dict]):
         if quote_ratio < PARAM_MIN_RATIO:
             for f in findings:
                 req = f.get("requirement") or {}
+                # Rule 3 (2026-12-01): when the quote match carries the one value the label names
+                # (e.g. 100 % for "(100% rated)"), a finding with another value cannot override it by
+                # name (P17-11: "rated 225 A" must not replace "100 percent rated").
+                if by_quote_key[1] and not value_in_name(label["parameter"], req):
+                    continue
                 r = round(param_ratio(label["parameter"], req.get("parameter", "")), 2)
                 same_page = (req.get("citation") or {}).get("page") == page
                 bar = PARAM_MIN_RATIO if same_page else PARAM_OVERRIDE
