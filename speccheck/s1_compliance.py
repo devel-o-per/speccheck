@@ -1750,6 +1750,9 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
         reasons.append("product value is a default setting, not a product limit (checked by code)")
 
     # --- Evidence Gate part 2: confidence ------------------------------------
+    if "text requirement judged by AI" in reasons and not any(
+            "by code" in r for r in reasons[reasons.index("text requirement judged by AI") + 1:]):
+        conf = min(conf, 0.8)   # a verdict no code check backs never joins the 0.9+ group
     if not cite_ok:
         conf = min(conf, 0.3)
     passed = cite_ok and conf >= CONFIDENCE_THRESHOLD and verdict != "needs_review"

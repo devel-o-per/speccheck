@@ -478,3 +478,27 @@ def test_labelled_test_hours_lines_that_disagree_go_to_review():
     assert out.verdict == "needs_review" and "different durations" in out.explanation, out
     same = [page("sub.pdf", 1, "Loadbank Testing Hours - 4"), page("sub.pdf", 2, "Loadbank Testing Hours - 4")]
     assert D._rule_labelled_duration(r, F(r), same, pg("dsl600"), "sub.pdf").verdict == "complies"
+
+
+# --- text requirements: the AI decides them, code still guards them --------------------------------------------
+
+def _text_case(fact_param, quote):
+    sub, spec = [page("sub.pdf", 1, quote)], [page("spec.pdf", 1, "The engine shall be water-cooled.")]
+    req = Requirement(req_id="R1", parameter="engine cooling", operator="present", value_text="water-cooled",
+                      citation={"doc_id": "spec.pdf", "page": 1, "quote": "The engine shall be water-cooled."})
+    f = ProductFact(parameter=fact_param, value_text=quote, citation={"doc_id": "sub.pdf", "page": 1, "quote": quote})
+    return req, [f], spec, sub
+
+
+def test_ai_text_verdicts_stay_below_the_high_confidence_group():
+    req, facts, spec, sub = _text_case("cooling system", "Radiator cooling, set-mounted")
+    yes = _decide(req, m(judgement="complies"), facts, spec, sub)
+    assert yes.verdict == "complies" and yes.gate.confidence <= 0.8, yes
+    no = _decide(req, m(judgement="deviates"), facts, spec, sub)
+    assert no.verdict == "deviates" and no.gate.confidence <= 0.8, no
+
+
+def test_ai_text_complies_on_an_option_only_fact_goes_to_review():
+    req, facts, spec, sub = _text_case("optional cooling system", "Optional radiator cooling package")
+    out = _decide(req, m(judgement="complies"), facts, spec, sub)
+    assert out.verdict == "needs_review" and "option" in out.explanation.lower(), out
