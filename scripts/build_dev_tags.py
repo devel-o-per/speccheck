@@ -71,14 +71,16 @@ TAGS = {
     "P16-35": "limit_direction", "P16-36": "terms_and_warranty", "P16-37": "terms_and_warranty",
     "P16-38": "terms_and_warranty",
     # P17-P19 synthetic test specs vs real submittal pages (scripts/build_realpage_pairs.py)
-    "P17-02": "bom_selection", "P17-03": "bom_selection", "P17-04": "bom_selection",
-    "P17-05": "footnote_condition", "P17-06": "multi_model_table", "P17-07": "bom_selection",
-    "P17-08": "bom_selection", "P17-09": "bom_selection", "P17-10": "referenced_section",
-    "P18-01": "in_doc_conflict", "P18-02": "garbled_text", "P18-03": "picture_page", "P18-04": "picture_page",
-    "P18-05": "picture_page", "P18-06": "picture_page", "P18-07": "picture_page", "P18-08": "negative_line",
-    "P18-09": "picture_page",
-    "P19-02": "bom_selection", "P19-04": "bom_selection", "P19-05": "bom_selection", "P19-06": "list_count",
-    "P19-07": "bom_selection", "P19-09": "list_count", "P19-10": "referenced_section",
+    "P17-03": "bom_selection", "P17-05": "bom_selection", "P17-06": "bom_selection",
+    "P17-07": "footnote_condition", "P17-08": "multi_model_table", "P17-09": "bom_selection",
+    "P17-10": "bom_selection", "P17-11": "bom_selection", "P17-12": "bom_selection", "P17-13": "bom_selection",
+    "P17-14": "referenced_section",
+    "P18-01": "in_doc_conflict", "P18-03": "garbled_text", "P18-04": "picture_page", "P18-05": "picture_page",
+    "P18-06": "picture_page", "P18-07": "picture_page", "P18-08": "picture_page", "P18-09": "picture_page",
+    "P18-10": "picture_page", "P18-11": "negative_line", "P18-12": "picture_page",
+    "P19-03": "bom_selection", "P19-05": "bom_selection", "P19-06": "bom_selection", "P19-07": "bom_selection",
+    "P19-08": "list_count", "P19-09": "list_count", "P19-10": "list_count", "P19-14": "list_count",
+    "P19-15": "referenced_section",
 }
 
 
@@ -96,7 +98,7 @@ def main() -> None:
             raise SystemExit(f"{r['case_id']}: tag '{tag}' is not in {VOCAB.name}")
         rows.append({"case_id": r["case_id"], "edge_case": tag})
     with open(OUT, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["case_id", "edge_case"])
+        w = csv.DictWriter(f, fieldnames=["case_id", "edge_case"], lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
     print(f"Wrote {len(rows)} rows to {OUT.relative_to(ROOT)}")
