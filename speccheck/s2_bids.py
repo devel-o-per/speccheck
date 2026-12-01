@@ -8,6 +8,10 @@ S2 - Bid Leveling: which bid is really the cheapest, on the SAME scope?
      one bidder excluded with the price another bidder quoted for it (cited), and lists gaps that
      nobody priced. CODE also joins the S1 results (deviations) and ranks the bids.
   4. Every citation is checked on its page (Evidence Gate). An unverified price is never used as a plug.
+  5. CODE reads what must not depend on the AI (speccheck/bid_files.py): the file type (Excel or PDF, a .zip of
+     bids unpacked first), the delivery time in weeks, escalation clauses (cost risk), the printed bidder name, and
+     amounts whose printing looks malformed (that bid's price stays unconfirmed and it cannot be recommended).
+     A bid that cannot be read is listed as 'could not read <file>: <reason>'; the other bids are still leveled.
 
 Public functions (signature agreed with Person B for the MCP tool):
   level_bids(spec_path, bid_paths, compliance=None, llm=None)        -> list[LeveledBid]
@@ -18,11 +22,14 @@ Person A owns this file.
 from __future__ import annotations
 
 import re
+import tempfile
 from pathlib import Path
 from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
+from speccheck.bid_files import (BidReadError, cost_risks, delivery_weeks, expand_bids, malformed_amount,
+                                 read_bid_pages, vendor_name)
 from speccheck.citations import verify_citation
 from speccheck.llm import LLM
 from speccheck.pdf_reader import Page, pages_to_prompt, read_pdf
@@ -113,6 +120,13 @@ class LeadTime(BaseModel):
     citation: Optional[Citation] = None
 
 
+class CostRisk(BaseModel):
+    """A clause that lets the price rise after award (escalation, price adjustment), read by code and cited."""
+    vendor: str
+    description: str
+    citation: Citation
+
+
 class S2Report(BaseModel):
     bids: list[LeveledBid]
     lead_times: list[LeadTime] = []
@@ -123,6 +137,12 @@ class S2Report(BaseModel):
     assumptions: list[Assumption] = []
     notes: list[str] = []
     clarifications: dict[str, list[str]] = {}   # vendor -> questions that are NOT unpriced gaps (ranking ignores them)
+    # optional fields added later (older readers ignore them)
+    unreadable: list[str] = []                  # 'could not read <file>: <reason>' per bid that could not be read
+    cost_risks: list[CostRisk] = []             # escalation / price-adjustment clauses
+    unconfirmed_prices: dict[str, str] = {}     # vendor -> why its leveled price is unconfirmed (malformed amount)
+    bid_files: list[str] = []                   # the file each leveled bid was read from, same order as bids
+    s1_models: dict[str, str] = {}              # vendor -> model number of the S1 report joined to that bid
 
 
 # ---------------------------------------------------------------------------
@@ -130,7 +150,7 @@ class S2Report(BaseModel):
 # ---------------------------------------------------------------------------
 
 def _read_bid(path: str | Path, llm: LLM) -> tuple[BidExtraction, list[Page]]:
-    pages = read_pdf(path)
+    pages = read_bid_pages(path)   # Excel or PDF by file type; raises BidReadError
     doc_id = Path(path).name
     prompt = (f"{BID_INSTRUCTIONS}\nDocument: {doc_id} (use doc_id='{doc_id}' in every citation)\n\n"
               f"{pages_to_prompt(pages)}")
@@ -139,6 +159,41 @@ def _read_bid(path: str | Path, llm: LLM) -> tuple[BidExtraction, list[Page]]:
         c.doc_id = doc_id
         verify_citation(c, pages)  # sets c.verified (and fixes the page if the quote is elsewhere)
     return bid, pages
+
+
+def _code_reads(bid: BidExtraction, pages: list[Page], doc_id: str) -> list[str]:
+    """Overwrite what code reads better than the AI: the bidder name and the delivery time in weeks. Notes back."""
+    notes = []
+    name, how = vendor_name(bid.vendor, pages, doc_id)
+    if name != bid.vendor:
+        notes.append(f"{name}: {how} (the AI read '{bid.vendor}').")
+        bid.vendor = name
+    d, why = delivery_weeks(pages, bid.lead_time_citation, bid.lead_time_basis)
+    if d is not None:
+        if (bid.lead_time_weeks_min, bid.lead_time_weeks_max) != (d.weeks_min, d.weeks_max) and d.note:
+            notes.append(f"{bid.vendor}: delivery '{d.citation.quote[:80]}' (p.{d.citation.page}) = "
+                         f"{d.weeks_min:g}-{d.weeks_max:g} weeks ({d.note}), converted by code.")
+        bid.lead_time_weeks_min, bid.lead_time_weeks_max = d.weeks_min, d.weeks_max
+        bid.lead_time_basis, bid.lead_time_citation = d.basis, d.citation
+    else:
+        if bid.lead_time_weeks_min is not None:
+            notes.append(f"{bid.vendor}: lead time not used ({why}); the AI's "
+                         f"{bid.lead_time_weeks_min:g} weeks is not printed as a delivery time.")
+        bid.lead_time_weeks_min = bid.lead_time_weeks_max = None
+        bid.lead_time_basis, bid.lead_time_citation = None, None
+    return notes
+
+
+def _malformed(bid: BidExtraction) -> Optional[str]:
+    """'amount printed as '<text>' looks malformed (p.N)' for the total or a priced line item, else None."""
+    items = [(bid.total_price, bid.total_price_citation)] + \
+        [(li.amount, li.citation) for li in bid.line_items if not _is_option(li.description)]
+    for amount, cite in items:
+        if amount is not None and cite is not None:
+            tok = malformed_amount(amount, cite.quote, bid.currency)
+            if tok:
+                return f"amount printed as '{tok}' looks malformed (p.{cite.page})"
+    return None
 
 
 def _all_citations(bid: BidExtraction) -> list[Citation]:
@@ -317,6 +372,10 @@ def _level(plan: _ScopePlan, bids: list[BidExtraction]) -> tuple[list[LeveledBid
             items = sum(li.amount for li in bid.line_items if li.amount is not None and not _is_option(li.description))
             base = max(bid.total_price, items) if bid.line_items else bid.total_price   # mismatch: the larger, to be safe
             leveled = round(base + sum(p["amount"] for p in plugs), 2)
+        if (mal := _malformed(bid)):   # never level on a number that may be misprinted: ask, and do not rank it
+            leveled = None
+            asks.append(f"Confirm the price: {mal}. {bid.vendor}'s leveled price stays unconfirmed until it is "
+                        f"confirmed.")
         if asks:
             clar[bid.vendor] = asks
         cites = [c for c in _all_citations(bid) if c.verified]
@@ -405,7 +464,7 @@ def _recommend(bids: list[LeveledBid], extracted: list[BidExtraction], pages: li
                     citations=([claim] if claim else []) + [f.requirement.citation for f in devs]))
         elif reports:
             notes.append(f"{lb.vendor}: no S1 report matches the model in this bid; compliance not joined.")
-        if (s := _sum_check(bid)):
+        if (s := _sum_check(bid)) and not _malformed(bid):
             notes.append(s)
         rng, asm, txt = _weeks_after_po(bid, pg)
         assumptions += asm
@@ -413,8 +472,11 @@ def _recommend(bids: list[LeveledBid], extracted: list[BidExtraction], pages: li
         lb.citations += [c for c in [_find_line(pg, _CLAIM)] if c and bid.claims_full_compliance]
 
     priced = [b for b in bids if b.leveled_price is not None]
+    unconfirmed = [(lb, m) for lb, bid in zip(bids, extracted) if (m := _malformed(bid))]
+    later = [f"{lb.vendor}: leveled price unconfirmed: {m}; ranked after every bid with a confirmed price and not "
+             f"eligible for award until the amount is confirmed." for lb, m in unconfirmed]
     if not priced:
-        return None, ["No bid has a readable total price."], conflicts, assumptions, notes
+        return None, ["No bid has a readable, confirmed total price."] + later, conflicts, assumptions, notes
     cur = priced[0].currency
     for b in priced:
         plug_txt = ", ".join(f"{p['scope']} +{_money(cur, p['amount'])} (from {p['source_vendor']})" for p in b.plugs)
@@ -422,6 +484,7 @@ def _recommend(bids: list[LeveledBid], extracted: list[BidExtraction], pages: li
                        + (f" [{plug_txt}]" if plug_txt else "") +
                        (f"; {len(b.unpriced_gaps)} unpriced gap(s)" if b.unpriced_gaps else "") +
                        (f"; S1: {b.deviations} deviation(s)" if reports else ""))
+    reasons += later
     cheapest = min(priced, key=lambda b: b.leveled_price)
     best = min(priced, key=lambda b: (b.deviations, len(b.unpriced_gaps), b.leveled_price))
     if best is cheapest:
@@ -464,15 +527,49 @@ def _plug_assumptions(bids: list[LeveledBid]) -> list[Assumption]:
 
 def level_bids_report(spec_path: str | Path, bid_paths: list, compliance: list[ComplianceReport] | None = None,
                       llm: LLM | None = None) -> S2Report:
-    """S2 end to end: read bids, align scope, level prices, join S1, recommend."""
+    """S2 end to end: read bids, align scope, level prices, join S1, recommend.
+    A bid that cannot be read is reported ('could not read <file>: <reason>') and the others still go on."""
     llm = llm or LLM()
     spec_pages = read_pdf(spec_path)
-    read = [_read_bid(p, llm) for p in bid_paths]
+    read, files, unreadable, notes0 = [], [], [], []
+    with tempfile.TemporaryDirectory(prefix="speccheck_bids_") as tmp:
+        paths, skipped = expand_bids(bid_paths, Path(tmp))
+        unreadable += [x for x in skipped if x.startswith("could not read")]
+        notes0 += [x for x in skipped if not x.startswith("could not read")]
+        for path in paths:
+            try:
+                bid, pages = _read_bid(path, llm)
+            except BidReadError as e:
+                unreadable.append(str(e))
+                continue
+            except Exception as e:   # the AI's answer was unusable, or anything else: this bid only
+                unreadable.append(f"could not read {Path(path).name}: {type(e).__name__}: {str(e)[:120]}")
+                continue
+            notes0 += _code_reads(bid, pages, Path(path).name)
+            read.append((bid, pages))
+            files.append(str(Path(path).relative_to(tmp)) if Path(tmp) in Path(path).parents else Path(path).name)
+    notes0 += [f"{u}. Not leveled or ranked." for u in unreadable]
+    if not read:
+        return S2Report(bids=[], recommendation=None, recommendation_reasons=["No bid could be read."],
+                        notes=notes0, unreadable=unreadable)
     extracted, pages = [r[0] for r in read], [r[1] for r in read]
     plan = _align(spec_pages, extracted, llm)
     bids, scope, clar = _level(plan, extracted)
     rec, reasons, conflicts, assumptions, notes = _recommend(bids, extracted, pages, compliance or [])
     assumptions += _plug_assumptions(bids)
+    risks = []
+    for bid, pg in zip(extracted, pages):
+        for c in cost_risks(pg):
+            risks.append(CostRisk(vendor=bid.vendor, citation=c,
+                                  description=f"Cost risk: the price can rise after award: '{c.quote[:120]}' "
+                                              f"(p.{c.page}). Ask {bid.vendor} to fix the price or cap the increase."))
+            clar.setdefault(bid.vendor, []).append(risks[-1].description)
+    unconfirmed = {lb.vendor: f"unconfirmed: {m}" for lb, bid in zip(bids, extracted) if (m := _malformed(bid))}
+    s1_models = {}
+    for lb, pg in zip(bids, pages):
+        rep_ = _report_for(pg, compliance) if compliance else None
+        if rep_ is not None and rep_.model_number:
+            s1_models[lb.vendor] = rep_.model_number
     lead_times = []
     for bid, pg in zip(extracted, pages):
         rng, _, how = _weeks_after_po(bid, pg)
@@ -483,8 +580,9 @@ def level_bids_report(spec_path: str | Path, bid_paths: list, compliance: list[C
                                    citation=bid.lead_time_citation if bid.lead_time_citation and
                                    bid.lead_time_citation.verified else None))
     return S2Report(bids=bids, lead_times=lead_times, scope=scope, recommendation=rec,
-                    recommendation_reasons=reasons, conflicts=conflicts, assumptions=assumptions, notes=notes,
-                    clarifications=clar)
+                    recommendation_reasons=reasons, conflicts=conflicts, assumptions=assumptions,
+                    notes=notes0 + notes, clarifications=clar, unreadable=unreadable, cost_risks=risks,
+                    unconfirmed_prices=unconfirmed, bid_files=files, s1_models=s1_models)
 
 
 def level_bids(spec_path: str | Path, bid_paths: list, compliance: list[ComplianceReport] | None = None,

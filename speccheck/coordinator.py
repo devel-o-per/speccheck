@@ -27,8 +27,7 @@ from typing import Optional
 
 from speccheck.llm import LLM
 from speccheck.s1_compliance import check_submittal
-from speccheck.pdf_reader import read_pdf
-from speccheck.s2_bids import S2Report, _report_for, level_bids_report
+from speccheck.s2_bids import S2Report, level_bids_report
 from speccheck.s3_delivery import assess_delivery_risk
 from speccheck.schemas import ComplianceReport, Conflict, PackageReport, RiskItem, RunMeta
 
@@ -44,11 +43,10 @@ def _fmt(d: Optional[date]) -> str:
 
 
 def _reports_by_vendor(s2: S2Report, bid_paths: list, reports: list[ComplianceReport]) -> dict:
-    """The S1 report for each vendor: the one whose model number is printed in that bid (code, same rule as S2)."""
-    out = {}
-    for lb, path in zip(s2.bids, bid_paths):  # S2 keeps the bids in the order given
-        out[lb.vendor] = _report_for(read_pdf(path), reports) if reports else None
-    return out
+    """The S1 report for each vendor: the one S2 joined to that bid (its model number is printed in the bid; code).
+    S2 may drop a bid it cannot read, so the bids are matched by vendor, not by position."""
+    by_model = {r.model_number: r for r in reports or [] if r.model_number}
+    return {lb.vendor: by_model.get(s2.s1_models.get(lb.vendor)) if reports else None for lb in s2.bids}
 
 
 def _spec_conflicts(reports: list[ComplianceReport]) -> list[Conflict]:

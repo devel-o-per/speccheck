@@ -261,3 +261,53 @@ def test_silent_required_item_is_never_plugged_only_asked():
     bids2, _, _ = _level(plan, [a, d_x])
     assert [(p["scope"], p["amount"]) for p in bids2[1].plugs] == [("Training", 200)]
     assert bids2[1].leveled_price == 1150
+
+
+# --- one unreadable bid never stops the set; a malformed amount never wins on price -----------------------------
+
+def test_unreadable_bid_is_reported_and_the_others_are_still_leveled(tmp_path):
+    broken = tmp_path / "broken.pdf"
+    broken.write_bytes(b"not a pdf at all")
+    rep = level_bids_report(SPEC, [BID_A, broken, BID_B], llm=FakeLLM())
+    assert [b.vendor for b in rep.bids] == ["Vendor A (synthetic)", "Vendor B (synthetic)"]
+    assert len(rep.unreadable) == 1 and rep.unreadable[0].startswith("could not read broken.pdf: ")
+    assert rep.recommendation and rep.bid_files == [BID_A.name, BID_B.name]
+    assert any(n.startswith("could not read broken.pdf") for n in rep.notes)
+
+
+def test_a_scan_without_text_is_never_sent_to_the_ai(tmp_path):
+    from reportlab.pdfgen import canvas
+    blank = tmp_path / "scan.pdf"
+    cv = canvas.Canvas(str(blank))
+    cv.showPage()
+    cv.save()
+
+    class L(FakeLLM):
+        def extract(self, prompt, schema):
+            assert "scan.pdf" not in prompt, "a page-less scan must not reach the AI"
+            return super().extract(prompt, schema)
+    rep = level_bids_report(SPEC, [BID_A, BID_B, blank], llm=L())
+    assert len(rep.bids) == 2 and "no text on any page" in rep.unreadable[0]
+
+
+def test_malformed_amount_on_the_cheapest_bid_is_unconfirmed_and_never_recommended():
+    from speccheck.s2_bids import _level, _recommend, _ScopePlan, _ScopeRow, _ScopeRef
+    from speccheck.schemas import BidExtraction, BidLineItem, Citation
+
+    def c(q):
+        return Citation(doc_id="x", page=2, quote=q, verified=True)
+    cheap = BidExtraction(vendor="P", currency="USD", total_price=900.0, total_price_citation=c("Total | $9,00"),
+                          line_items=[BidLineItem(description="genset", amount=900.0, citation=c("1 genset | $9,00"))])
+    fair = BidExtraction(vendor="Q", currency="USD", total_price=1000.0, total_price_citation=c("Total | $1,000.00"),
+                         line_items=[BidLineItem(description="genset", amount=1000.0, citation=c("1 genset | $1,000.00"))])
+    plan = _ScopePlan(rows=[_ScopeRow(scope="genset", spec_status="required", spec_citation=c("genset"),
+                                      per_bid=[_ScopeRef(bid=0, refs=["L0"]), _ScopeRef(bid=1, refs=["L0"])])])
+    bids, _, clar = _level(plan, [cheap, fair])
+    assert bids[0].leveled_price is None and bids[0].quoted_price == 900.0      # shown as read, not leveled
+    assert any("$9,00" in q and "unconfirmed" in q for q in clar["P"])
+    rec, reasons, *_ = _recommend(bids, [cheap, fair], [[], []], [])
+    assert rec.startswith("Q"), rec
+    assert any(r.startswith("P: leveled price unconfirmed: amount printed as '$9,00'") and "not eligible for award"
+               in r for r in reasons), reasons
+    alone, why, *_ = _recommend(bids[:1], [cheap], [[]], [])
+    assert alone is None and any("unconfirmed" in r for r in why)              # never recommended on its own either
