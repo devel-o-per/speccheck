@@ -29,6 +29,23 @@ SpecCheck reads the documents of an equipment purchase (the specification, the v
 
 Document paths can be given as full paths or as file names inside `data/`.
 
+### Connecting to Claude Desktop (or any MCP client)
+
+Add SpecCheck to the client's MCP config (Claude Desktop: Settings → Developer → Edit Config), using full paths on your machine:
+
+```json
+{
+  "mcpServers": {
+    "speccheck": {
+      "command": "D:\\path\\to\\speccheck\\venv\\Scripts\\python.exe",
+      "args": ["D:\\path\\to\\speccheck\\mcp_server.py"]
+    }
+  }
+}
+```
+
+Restart the client, then ask for example: "Use SpecCheck to list the documents, then review the Riverside illustrative package."
+
 ## Setup (Windows)
 
 ```bat
@@ -67,6 +84,16 @@ On macOS or Linux, use `source venv/bin/activate` and `cp` instead of `copy`.
 | Illustrative demo package | `venv\Scripts\python.exe scripts\run_illustrative_package.py` |
 
 Runs that use the AI cost a few cents each. Results are written to `out/` (git-ignored).
+
+### Model, cost and time per run
+
+All published numbers use **Claude Haiku 5.5** (`claude-haiku-5-5`) at $0.10 per million input tokens and $0.50 per million output tokens (prompts under 100,000 tokens). Every result file records its own model, AI calls, tokens, cost and time in `meta`.
+
+| Run | AI calls | Tokens (in / out) | Cost | Time |
+| --- | --- | --- | --- | --- |
+| Package step (S2 + S3 + coordinator), Riverside illustrative, 3 bids | 4 | 11,810 / 5,054 | $0.0037 | 19.5 s |
+| Package step, VRE, 4 bids | 5 | 28,017 / 9,164 | $0.0074 | 38.5 s |
+| S1 on one spec + one submittal, no cache | to be measured | | | |
 
 ## Evaluation
 

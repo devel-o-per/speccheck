@@ -10,3 +10,5 @@ rapidfuzz>=3.9
 mcp>=1.2
 streamlit>=1.67
 pytest>=8.0
+pypdf>=4.0         # data-build scripts only (scripts/build_*.py)
+reportlab>=4.0     # data-build scripts only (synthetic PDFs)
