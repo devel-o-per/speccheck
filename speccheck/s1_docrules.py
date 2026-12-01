@@ -624,6 +624,77 @@ def _rule_option_column(req, finding, sub_pages, spec_pages, doc_id):
 
 
 # ---------------------------------------------------------------------------
+# column headers that carry feature codes: 'Weather protective enclosure (F200, F203)' over one column of values
+# ---------------------------------------------------------------------------
+_HEAD_CODE = re.compile(r"\b([A-Z]{1,2}\d{3})(?:-\d{1,2})?\b")
+_PLAIN_NUM = re.compile(r"\d+(?:\.\d+)?")
+
+
+def _word_rows(words: list, tol: float = 3.0) -> list[list]:
+    rows: list[list] = []
+    for w in sorted(words, key=lambda w: (round(w[3]), w[1])):
+        if rows and abs(rows[-1][0][3] - w[3]) <= tol:
+            rows[-1].append(w)
+        else:
+            rows.append([w])
+    return [sorted(r, key=lambda w: w[1]) for r in rows]
+
+
+def _code_groups(row: list) -> list[tuple[set, float, float, float]]:
+    """'(F201, F204)' in a header line -> ({'F201', 'F204'}, x0, x1, top). Only groups in brackets."""
+    out, cur = [], None
+    for text, x0, x1, top in row:
+        if cur is None and text.startswith("(") and _HEAD_CODE.match(text[1:]):
+            cur = [set(), x0, x1, top]
+        if cur is not None:
+            cur[0] |= set(_HEAD_CODE.findall(text))
+            cur[2] = x1
+            if text.endswith(")"):
+                out.append(tuple(cur))
+                cur = None
+    return out
+
+
+def code_column_row(fact: ProductFact, sub_pages: list[Page]):
+    """The linked fact quotes a row of a table whose column HEADERS name feature codes (Cummins sound data:
+    'Weather protective enclosure (F200, F203)', 'QuietSite level 1 ... (F201, F204)', '... level 2 ... (F202,
+    F205)' over the row '500 DFEK 89 87 73'). Each header is lined up with one number of the row by its position
+    on the page (never by the AI's names for the columns). Returns (page, row, [(codes, value)], selected column
+    or None, (page, line) of the selecting BOM line or None); the selected column is the one whose code the bill of
+    material lists."""
+    pg = next((p for p in sub_pages if p.page == fact.citation.page and p.words), None)
+    quote = " ".join((fact.citation.quote or "").split())
+    if pg is None or len(quote) < 6:
+        return None
+    rows = _word_rows(pg.words)
+    hit = [r for r in rows if quote in " ".join(w[0] for w in r)]
+    if len(hit) != 1:
+        return None
+    row = hit[0]
+    groups = [g for r in rows if r[0][3] < row[0][3] for g in _code_groups(r)]
+    if len(groups) < 2:
+        return None
+    band = max(g[3] for g in groups)
+    groups = sorted((g for g in groups if g[3] >= band - 40), key=lambda g: g[1])   # the header nearest the row
+    if len(groups) < 2 or any(a[2] + 5 > b[1] for a, b in zip(groups, groups[1:])):
+        return None       # one header, or headers that overlap: the layout is not understood
+    nums = [w for w in row if _PLAIN_NUM.fullmatch(w[0])]
+    cols = []
+    for codes, x0, x1, _ in groups:
+        under = [w for w in nums if x0 - 15 <= (w[1] + w[2]) / 2 <= x1 + 15]
+        if len(under) != 1:
+            return None   # a header without exactly one number under it: the layout is not understood
+        cols.append((codes, float(under[0][0])))
+    bom = {ln.split()[0].split("-")[0]: (p, re.sub(r"\s+\d{1,3}$", "", ln))   # without the quantity column
+           for p, _, ln in bom_lines(sub_pages) if _FCODE.match(ln.split()[0])}
+    sel = [j for j, (codes, _) in enumerate(cols) if codes & set(bom)]
+    if len(sel) == 1:
+        line = next(bom[c] for c in sorted(cols[sel[0]][0]) if c in bom)
+        return pg.page, " ".join(w[0] for w in row), cols, sel[0], line
+    return pg.page, " ".join(w[0] for w in row), cols, None, None
+
+
+# ---------------------------------------------------------------------------
 # footnote conditions: 'Class G3*' ... '*- with heavy-duty engine air cleaner option installed'
 # ---------------------------------------------------------------------------
 _FOOT = re.compile(r"^\s*(\*{1,3})\s*[-–:]?\s*((?:with|when|requires?|only with|if)\b.+)$", re.I)
@@ -1330,6 +1401,7 @@ def _rule_labelled_duration(req, finding, sub_pages, spec_pages, doc_id):
     if (to_base(1, req.unit) or ("",))[0] != "time_s" or not re.search(r"\btest", f"{req.parameter} {req.citation.quote}", re.I):
         return None
     want = _stems4(f"{req.parameter} {req.value_text or ''} {req.citation.quote}")
+    found = []
     for page, ln in _lines(sub_pages):
         mt = _LABELLED_TIME.match(ln)
         if not mt or not re.search(r"test", mt.group("label"), re.I):
@@ -1341,13 +1413,22 @@ def _rule_labelled_duration(req, finding, sub_pages, spec_pages, doc_id):
         ok = compare(req.operator, req.value, req.value_max, req.unit, v, None, unit)
         if ok is None:
             return None
-        fact = ProductFact(parameter=mt.group("label").strip().lower(), value=v, unit=unit, value_text=ln,
-                           citation=_cite(doc_id, page, ln))
-        return _finding(req, fact, "complies" if ok else "deviates", 0.85,
-                        f"The submittal states '{ln}' (p.{page}): {v:g} {unit} "
-                        f"{'meets' if ok else 'does not meet'} the required {req.value:g} {req.unit}.",
-                        ["labelled line read by code", "numeric check by code"], spec_pages, sub_pages)
-    return None
+        found.append((page, ln, mt.group("label").strip().lower(), v, unit, ok))
+    if not found:
+        return None
+    page, ln, label, v, unit, ok = found[0]
+    fact = ProductFact(parameter=label, value=v, unit=unit, value_text=ln, citation=_cite(doc_id, page, ln))
+    if len({f[5] for f in found}) > 1:   # the lines disagree (one meets the requirement, another does not)
+        shown = "; ".join(f"'{f[1]}' (p.{f[0]})" for f in found[:4])
+        return _finding(req, fact, "needs_review", 0.5,
+                        f"The submittal states different durations: {shown}. A person confirms which one is supplied "
+                        f"(required {req.value:g} {req.unit}).",
+                        ["labelled lines read by code disagree"], spec_pages, sub_pages)
+    return _finding(req, fact, "complies" if ok else "deviates", 0.85,
+                    f"The submittal states '{ln}' (p.{page}): {v:g} {unit} "
+                    f"{'meets' if ok else 'does not meet'} the required {req.value:g} {req.unit}."
+                    + (f" {len(found) - 1} other line(s) agree." if len(found) > 1 else ""),
+                    ["labelled line read by code", "numeric check by code"], spec_pages, sub_pages)
 
 
 # ---------------------------------------------------------------------------

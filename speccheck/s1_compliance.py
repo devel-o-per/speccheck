@@ -879,6 +879,88 @@ def _named_in_requirement(req: Requirement, fact: ProductFact) -> bool:
     return len(fw) >= 2 and fw <= words(f"{req.parameter} {req.value_text or ''} {req.citation.quote}")
 
 
+_TIME_WORDS = {"duration", "time", "period", "length", "hour", "hours", "minute", "minutes", "min", "mins", "hr", "hrs"}
+
+
+def _number_names_item(req: Requirement, value: float | None, fact: ProductFact) -> bool:
+    """The fact prints the compared number with its unit and, within the next five words, 2+ of the requirement's
+    own words: 'with 2-hour load bank test' for 'load bank test duration'. Then the number IS that item's quantity,
+    whatever the fact is called ('startup')."""
+    rd = to_base(1, req.unit) if req.unit else None
+    if value is None or rd is None:
+        return False
+    want = {w for w in re.findall(r"[a-z]+", re.sub(r"(?i)loadbank", "load bank", f"{req.parameter} {req.citation.quote}").lower())
+            if len(w) > 2 and w not in _TIME_WORDS and w not in _FILLER}
+    text = re.sub(r"(?i)loadbank", "load bank", f"{fact.value_text or ''} {fact.citation.quote}")
+    for mt in re.finditer(r"(?<![\d.])(\d+(?:\.\d+)?)\s*-?\s*([A-Za-z]+)", text):
+        fu = to_base(1, mt.group(2))
+        if fu is None or fu[0] != rd[0] or abs(float(mt.group(1)) - value) > 1e-9:
+            continue
+        after = re.findall(r"[a-z]+", text[mt.end():].lower())[:5]
+        if len(want & set(after)) >= 2:
+            return True
+    return False
+
+
+def _configuration_check(req: Requirement, facts: list[ProductFact], sub_pages: list[Page], verdict: str | None):
+    """A limit (<=, >=, range) that the data sheet answers with DIFFERENT values for different configurations
+    (enclosure options, kits). Only the configuration the order selects can decide it:
+    - a linked fact quotes a row of a table whose column headers carry feature codes, and the bill of material
+      lists one of those codes: that column's value decides, either way;
+    - otherwise, when some of the printed values meet the limit and others do not, 'complies' is not proven: a
+      person confirms which configuration is supplied. (A 'deviates' is left as it is.)
+    Returns (verdict, confidence, explanation, reason) or None."""
+    from speccheck.s1_docrules import code_column_row
+    if req.value is None or req.operator not in ("<=", ">=", "range"):
+        return None
+    site = _is_site_condition(req)
+
+    def ok_of(v, vmax, unit):
+        if site:
+            return upper_limit_covers(req.value_max if req.value_max is not None else req.value, req.unit,
+                                      vmax if vmax is not None else v, unit)
+        return compare(req.operator, req.value, req.value_max, req.unit, v, vmax, unit)
+
+    need = f"{req.operator} {req.value:g}" + (f"-{req.value_max:g}" if req.value_max is not None else "") + \
+        f" {req.unit or ''}".rstrip()
+    for f in facts:
+        tab = code_column_row(f, sub_pages)
+        if tab is None:
+            continue
+        page, row, cols, sel, bom = tab
+        unit = f.unit or req.unit
+        oks = [ok_of(v, None, unit) for _, v in cols]
+        if any(o is None for o in oks):
+            continue
+        heads = [f"({', '.join(sorted(c))})" for c, _ in cols]
+        listing = "; ".join(f"{h}: {v:g} {unit or ''}".rstrip() for h, (_, v) in zip(heads, cols))
+        if sel is not None:
+            ok, v = oks[sel], cols[sel][1]
+            return ("complies" if ok else "deviates", 0.9,
+                    f"The bill of material selects '{bom[1][:70]}' (p.{bom[0]}). In the table on p.{page} "
+                    f"('{row[:60]}'), the column headed {heads[sel]} gives {v:g} {unit or ''}, which "
+                    f"{'meets' if ok else 'does not meet'} the spec ({need}). Other columns: {listing}.",
+                    "configuration column picked by the bill of material (checked by code)")
+        if len(set(oks)) > 1 and verdict == "complies":
+            return ("needs_review", 0.5,
+                    f"The data sheet prints a different value for each configuration (p.{page} '{row[:60]}': "
+                    f"{listing}); some meet the spec ({need}) and some do not, and the order does not select one. "
+                    f"A person confirms which configuration is supplied.",
+                    "values differ by configuration and the order selects none (checked by code)")
+        return None
+    if verdict != "complies":
+        return None
+    vals = [(f, ok_of(f.value, f.value_max, f.unit)) for f in facts if f.value is not None and not _is_optional(f)]
+    vals = [(f, o) for f, o in vals if o is not None]
+    if len({o for _, o in vals}) > 1:
+        shown = "; ".join(f"{f.value:g} {f.unit or ''} ('{f.parameter[:50]}', p.{f.citation.page})" for f, _ in vals[:4])
+        return ("needs_review", 0.5,
+                f"The linked data sheet values differ ({shown}); some meet the spec ({need}) and some do not. "
+                f"A person confirms which configuration is supplied.",
+                "linked values differ, some meet the limit and some do not (checked by code)")
+    return None
+
+
 def _voltage_capability(facts: list[ProductFact]):
     """'Voltage - Up to 600VAC', 'primary voltages 2.4 through 35 kV' -> (low, high) in volts, else None."""
     for f in facts:
@@ -1479,7 +1561,8 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             reasons.append("number requirement not checked by code (no comparable product number)")
         if verdict is None and m.judgement in ("unclear", "complies") and facts:
             codes = _codes(f"{req.value_text or ''} {req.parameter}")
-            have = _norm_code(" ".join(f"{f.value_text or ''} {f.citation.quote}" for f in facts))
+            have = _norm_code(" ".join(f"{f.value_text or ''} {f.citation.quote}" for f in facts
+                                       if not _is_optional(f)))   # an option is not what is supplied
             if codes and all(c in have for c in codes):
                 verdict, conf = "complies", 0.85
                 reasons.append(f"code(s) {', '.join(sorted(codes))} printed on the data sheet (checked by code)")
@@ -1563,14 +1646,16 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             reasons.append(f"code says {verdict} but AI said {m.judgement}")
         elif verdict == "deviates" and numeric and facts and \
                 not _same_quantity(req.parameter, (_evidence_fact(m, facts) or facts[0]).parameter) and \
-                not _named_in_requirement(req, _evidence_fact(m, facts) or facts[0]):
+                not _named_in_requirement(req, _evidence_fact(m, facts) or facts[0]) and \
+                not _number_names_item(req, m.product_value, _evidence_fact(m, facts) or facts[0]):
             conf = min(conf, 0.5)  # the matched fact may describe a different quantity: a person checks
             ev = _evidence_fact(m, facts) or facts[0]
             reasons.append(f"matched fact '{ev.parameter}' may not be the same quantity as '{req.parameter}'")
         elif read_from_text and verdict == "deviates" and not (
                 m.judgement == "deviates" and facts and
                 (_same_quantity(req.parameter, (_evidence_fact(m, facts) or facts[0]).parameter) or
-                 _named_in_requirement(req, _evidence_fact(m, facts) or facts[0]))):
+                 _named_in_requirement(req, _evidence_fact(m, facts) or facts[0]) or
+                 _number_names_item(req, m.product_value, _evidence_fact(m, facts) or facts[0]))):
             conf = min(conf, 0.6)  # a number picked out of printed text may be the wrong number
             reasons.append("deviation based on a number read from printed text: a person confirms")
         elif read_from_text and verdict == "deviates":
@@ -1578,6 +1663,11 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
         elif read_from_text and verdict == "complies" and m.judgement in ("deviates", "missing"):
             conf = min(conf, 0.5)
             reasons.append(f"number read from text; AI did not confirm ({m.judgement})")
+        if numeric and facts and cite_ok:
+            cfg = _configuration_check(req, facts, sub_pages, verdict)
+            if cfg is not None:
+                verdict, conf, expl = cfg[0], cfg[1], cfg[2]
+                reasons.append(cfg[3])
         tier = _tier_check(req, facts)
         if tier is not None:
             if tier[0] != verdict:

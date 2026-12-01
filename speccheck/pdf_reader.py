@@ -33,6 +33,7 @@ class Page:
     tables: list[list[list[str]]] = field(default_factory=list)
     column_text: str = ""    # text read column by column, if the page has two columns (else "")
     from_image: bool = False  # True: the page is a picture; its text was read by Claude vision
+    words: list = field(default_factory=list)   # (text, x0, x1, top) per word, to line table cells up by position
 
 
 _NOTE_BLOCK = re.compile(r"\*{10,}.*?\*{10,}", re.S)
@@ -99,12 +100,18 @@ def _lines(words: list[dict], tol: float = 3.0) -> list[list[dict]]:
     return [sorted(l, key=lambda w: w["x0"]) for l in lines]
 
 
-def _column_text(page) -> str:
+def _words(page) -> list[dict]:
+    try:
+        return page.extract_words()
+    except Exception:
+        return []
+
+
+def _column_text(page, words: list[dict]) -> str:
     """If the page is laid out in two columns, read the left column, then the right one,
     block by block, so sentences are not interleaved. Returns "" for one-column pages.
     Lines that cross the gutter (titles, full-width rows) and rows inside tables are kept whole."""
     try:
-        words = page.extract_words()
         if len(words) < 40:
             return ""
         width = float(page.width)
@@ -183,14 +190,16 @@ def read_pdf(path: str | Path) -> list[Page]:
     with pdfplumber.open(path) as pdf:
         raw = [_undouble(p.extract_text() or "") for p in pdf.pages]
         tables = [_tables(p) for p in pdf.pages]
-        cols = [_undouble(_column_text(p)) for p in pdf.pages]
+        words = [_words(p) for p in pdf.pages]
+        cols = [_undouble(_column_text(p, w)) for p, w in zip(pdf.pages, words)]
         pictures = [i for i, p in enumerate(pdf.pages) if _is_picture_page(p, raw[i])]
     repeated = _find_repeated(raw)
     pages = []
     for i in range(len(raw)):
         best = cols[i] or raw[i]  # two-column pages are sent to the LLM in reading order
         pages.append(Page(doc_id=path.name, page=i + 1, text=_clean(best, repeated), raw_text=raw[i],
-                          tables=tables[i], column_text=cols[i]))
+                          tables=tables[i], column_text=cols[i],
+                          words=[(w["text"], float(w["x0"]), float(w["x1"]), float(w["top"])) for w in words[i]]))
     if pictures and os.getenv("PDF_VISION", "1") == "1":
         _read_pictures(path, pages, pictures)
     return pages

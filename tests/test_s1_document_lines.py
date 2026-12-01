@@ -1,6 +1,7 @@
 """S1 rules that read a document line themselves: warranty start, breaker percent rating, silencer grades, usable
 capacity, roof slope, counts written as words, items named with the spec's own words, negative lines in table rows,
-the submittal's exception list, finish-coat material and labelled test durations.
+the submittal's exception list, finish-coat material, labelled test durations, table columns the bill of material
+selects, values that differ by configuration and codes printed only in an option.
 Every quote is copied from a real dev document (SCF spec + Cummins DQFAC package, synthetic test specs + Cummins
 C150N6, Cat D200 GC and Kohler 600REOZVB pages, FayPWC spec + Cummins DFEK package). No AI calls."""
 from pathlib import Path
@@ -374,3 +375,106 @@ def test_recall_keeps_deliverables_with_a_number():
              "startup and load bank test", "present")
     duty = R("riv_spec", 1, "Start-up shall be coordinated with the Owner.", "start-up coordination", "present")
     assert not _is_contractor_item(keep) and _is_contractor_item(duty)
+
+
+# --- values that depend on the configuration: only the one the order selects decides --------------------------
+
+def _sound_req(limit):
+    return R("faypwc", 86, "source noise to 85 dB(A) as measured at seven (7) meters from the enclosure.",
+             "sound level at 7 m from enclosure", "<=", limit, "dB(A)")
+
+
+def _sound_facts():
+    # the column names are the AI's own and are wrong on purpose (89 is really the weather protective column):
+    # code must line the headers up with the numbers itself
+    return [fact("dfek", 38, "500 DFEK 89 87 73", "sound pressure level, QuietSite level 1 (F201, F204)", 89, "dB(A)"),
+            fact("dfek", 38, "500 DFEK 89 87 73", "sound pressure level, QuietSite level 2 (F202, F205)", 73, "dB(A)")]
+
+
+def test_table_column_headers_with_feature_codes_are_read_by_position():
+    got = D.code_column_row(_sound_facts()[0], pg("dfek"))
+    page, row, cols, sel, bom = got
+    assert page == 38 and row == "500 DFEK 89 87 73"
+    assert cols == [({"F200", "F203"}, 89.0), ({"F201", "F204"}, 87.0), ({"F202", "F205"}, 73.0)]
+    assert sel == 0 and bom[0] == 4 and bom[1].startswith("F200-2 Steel Weather Protective Enclosure")
+    odd = fact("dfek", 38, "600 DQCA 90.6/86* 79.3/78* 74.1/73*", "sound", 74.1, "dB(A)")
+    assert D.code_column_row(odd, pg("dfek")) is None     # footnoted pairs: not understood, so no decision
+
+
+def test_bom_selected_enclosure_column_decides_sound_level():
+    req = _sound_req(85)
+    out = _decide(req, m(judgement="unclear", product_value=73, product_unit="dB(A)", fact_ids=[0, 1]),
+                  _sound_facts(), pg("faypwc"), pg("dfek"))
+    assert out.verdict == "deviates" and out.gate.confidence == 0.9, out
+    assert "F200-2" in out.explanation and "89" in out.explanation
+    ok = _decide(_sound_req(90), m(judgement="unclear", product_value=73, product_unit="dB(A)", fact_ids=[0, 1]),
+                 _sound_facts(), pg("faypwc"), pg("dfek"))
+    assert ok.verdict == "complies", ok                   # 89 <= 90 in the selected column
+
+
+def test_configuration_values_without_an_order_selection_are_reviewed():
+    no_bom = [p for p in pg("dfek") if p.page != 4]
+    out = _decide(_sound_req(85), m(judgement="unclear", product_value=73, product_unit="dB(A)", fact_ids=[0, 1]),
+                  _sound_facts(), pg("faypwc"), no_bom)
+    assert out.verdict == "needs_review" and "does not select" in out.explanation, out
+
+
+def test_linked_values_that_pass_and_fail_do_not_prove_complies():
+    sub = [page("sub.pdf", 1, "Sound level, standard enclosure: 82 dBA at 7 m\nSound level, critical silencer: 74 dBA at 7 m")]
+    spec = [page("spec.pdf", 1, "Sound level shall not exceed 78 dBA at 7 m.")]
+    req = Requirement(req_id="R1", parameter="sound level at 7 m", operator="<=", value=78, unit="dBA",
+                      citation={"doc_id": "spec.pdf", "page": 1, "quote": "Sound level shall not exceed 78 dBA at 7 m."})
+    facts = [ProductFact(parameter="sound level, standard enclosure", value=82, unit="dBA",
+                         citation={"doc_id": "sub.pdf", "page": 1, "quote": "Sound level, standard enclosure: 82 dBA at 7 m"}),
+             ProductFact(parameter="sound level, critical silencer", value=74, unit="dBA",
+                         citation={"doc_id": "sub.pdf", "page": 1, "quote": "Sound level, critical silencer: 74 dBA at 7 m"})]
+    out = _decide(req, m(judgement="unclear", product_value=74, product_unit="dBA", fact_ids=[0, 1]), facts, spec, sub)
+    assert out.verdict == "needs_review" and "82" in out.explanation, out
+    one = _decide(req, m(judgement="complies", product_value=74, product_unit="dBA", fact_ids=[1]), facts[1:], spec, sub)
+    assert one.verdict == "complies", one                 # one printed value: nothing to choose between
+
+
+# --- a number printed next to the requirement's own words is that item's quantity ------------------------------
+
+def test_two_hour_load_bank_test_in_a_startup_line_deviates_from_four_hours():
+    req = R("riv_spec", 1, "Startup by a factory-authorized technician with a 4-hour load bank test shall be included.",
+            "load bank test duration", ">=", 4, "hours")
+    f = fact("riv_a", 2, "X-SU Startup by factory-authorized technician with 2-hour load bank test", "startup",
+             text="Startup by factory-authorized technician with 2-hour load bank test")
+    out = _decide(req, m(judgement="deviates", product_value=2, product_unit="hour"), [f], pg("riv_spec"), pg("riv_a"))
+    assert out.verdict == "deviates", out
+    sub = [page("sub.pdf", 2, "X-SU Startup by factory-authorized technician, 2-hour response time")]
+    away = ProductFact(parameter="startup", value_text="Startup by factory-authorized technician, 2-hour response time",
+                       citation={"doc_id": "sub.pdf", "page": 2,
+                                 "quote": "X-SU Startup by factory-authorized technician, 2-hour response time"})
+    out2 = _decide(req, m(judgement="deviates", product_value=2, product_unit="hour"), [away], pg("riv_spec"), sub)
+    assert out2.verdict == "needs_review"   # '2-hour response time' is not the load bank test
+
+
+# --- audit: an option is not what is supplied; labelled lines must agree -----------------------------------------
+
+def test_code_printed_only_in_an_optional_fact_is_not_complies():
+    text = "Enclosure: IP23, steel\nOptional: IP54 enclosure upgrade kit"
+    sub, spec = [page("sub.pdf", 1, text)], [page("spec.pdf", 1, "The enclosure shall be IP54.")]
+    req = Requirement(req_id="R1", parameter="enclosure protection", operator="==", value_text="IP54",
+                      citation={"doc_id": "spec.pdf", "page": 1, "quote": "The enclosure shall be IP54."})
+    facts = [ProductFact(parameter="enclosure protection", value_text="IP23",
+                         citation={"doc_id": "sub.pdf", "page": 1, "quote": "Enclosure: IP23, steel"}),
+             ProductFact(parameter="optional enclosure upgrade", value_text="IP54",
+                         citation={"doc_id": "sub.pdf", "page": 1, "quote": "Optional: IP54 enclosure upgrade kit"})]
+    out = _decide(req, m(judgement="unclear", fact_ids=[0, 1]), facts, spec, sub)
+    assert out.verdict != "complies", out
+    std_sub = [page("sub.pdf", 1, "Enclosure: IP54, steel")]
+    std = ProductFact(parameter="enclosure protection", value_text="IP54",
+                      citation={"doc_id": "sub.pdf", "page": 1, "quote": "Enclosure: IP54, steel"})
+    assert _decide(req, m(judgement="unclear"), [std], spec, std_sub).verdict == "complies"   # standard line counts
+
+
+def test_labelled_test_hours_lines_that_disagree_go_to_review():
+    sub = [page("sub.pdf", 1, "Loadbank Testing Hours - 2"), page("sub.pdf", 2, "Loadbank Testing Hours - 4")]
+    r = R("dsl600", 1, "Perform a field load bank test of at least 4 hours at the site.",
+          "field load bank test duration", ">=", 4, "hours")
+    out = D._rule_labelled_duration(r, F(r), sub, pg("dsl600"), "sub.pdf")
+    assert out.verdict == "needs_review" and "different durations" in out.explanation, out
+    same = [page("sub.pdf", 1, "Loadbank Testing Hours - 4"), page("sub.pdf", 2, "Loadbank Testing Hours - 4")]
+    assert D._rule_labelled_duration(r, F(r), same, pg("dsl600"), "sub.pdf").verdict == "complies"
