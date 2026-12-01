@@ -118,28 +118,36 @@ def _fmt(d: date) -> str:
 
 def assess_delivery_risk(s2: S2Report, schedule_path: str | Path, equipment_tag: Optional[str] = None,
                          submittal_log_path: str | Path | None = None,
-                         resubmittal_weeks: tuple[float, float] = RESUBMITTAL_WEEKS) -> list[RiskItem]:
+                         resubmittal_weeks: tuple[float, float] = RESUBMITTAL_WEEKS,
+                         today: Optional[date] = None) -> list[RiskItem]:
+    """`today` (default: the real date) decides whether the need-by date or the latest order date is already past;
+    tests and demo samples pass a fixed date so their output never changes with the calendar."""
+    today = today or date.today()
     po_date, po_cite, need_by, need_cite, tag = read_schedule(schedule_path, equipment_tag)
     sub = read_submittal_status(submittal_log_path)
     devs = {b.vendor: b.deviations for b in s2.bids}
+    past = (f"The need-by date ({_fmt(need_by)}) is already past (today {_fmt(today)}): every delivery is late; "
+            f"agree a new need-by date with the owner.") if need_by < today else None
     risks = []
     for lt in s2.lead_times:
         cites = [po_cite, need_cite] + ([lt.citation] if lt.citation else [])
-        if lt.weeks_after_po_min is None:
-            risks.append(RiskItem(vendor=lt.vendor, need_by=need_by, order_date=po_date, risk_level="unknown",
-                                  drivers=["The bid states no lead time."],
+        if lt.weeks_after_po_min is None and lt.weeks_after_po_max is None:
+            risks.append(RiskItem(vendor=lt.vendor, need_by=need_by, order_date=po_date,
+                                  risk_level="high" if past else "unknown",
+                                  drivers=([past] if past else []) + ["The bid states no lead time."],
                                   actions=[f"Ask {lt.vendor} for a firm lead time."], citations=cites))
             continue
-        lo, hi = lt.weeks_after_po_min, lt.weeks_after_po_max or lt.weeks_after_po_min
+        lo = lt.weeks_after_po_min if lt.weeks_after_po_min is not None else lt.weeks_after_po_max
+        hi = lt.weeks_after_po_max if lt.weeks_after_po_max is not None else lo
         d = devs.get(lt.vendor, 0)
         n = _cycles(d)
         add_lo, add_hi = n * resubmittal_weeks[0], n * resubmittal_weeks[1]
         early = po_date + timedelta(weeks=lo + add_lo)
         late = po_date + timedelta(weeks=hi + add_hi)
         slack_min, slack_max = (need_by - late).days, (need_by - early).days
-        level = _level(slack_min, slack_max)
+        level = "high" if past else _level(slack_min, slack_max)
 
-        drivers = [f"Lead time {lt.quoted} ({lt.how})" if lt.quoted else lt.how]
+        drivers = ([past] if past else []) + [f"Lead time {lt.quoted} ({lt.how})" if lt.quoted else lt.how]
         assumptions = []
         if n:
             drivers.append(f"{d} deviation(s) found by S1 -> {n} resubmittal cycle(s), adding "
@@ -164,7 +172,7 @@ def assess_delivery_risk(s2: S2Report, schedule_path: str | Path, equipment_tag:
                               else f"still {-base_slack} days late."))
         latest_po = need_by - timedelta(weeks=hi + add_hi)
         if slack_min < 0:
-            if latest_po < date.today():
+            if latest_po < today:
                 actions.append(f"The order would have had to be placed by {_fmt(latest_po)} to be on time in the "
                                f"worst case: ask {lt.vendor} for an expedited delivery or move the need-by date.")
             else:

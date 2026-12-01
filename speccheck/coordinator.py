@@ -97,8 +97,10 @@ def _ripple(vendor: str, s2: S2Report, risk: Optional[RiskItem], rep: Optional[C
 def review_package(spec_path: str | Path, submittals: list, bid_paths: list, schedule_path: str | Path,
                    submittal_log_path: str | Path | None = None, equipment_tag: Optional[str] = None,
                    package_name: Optional[str] = None, llm: LLM | None = None,
-                   compliance: list[ComplianceReport] | None = None) -> PackageReport:
-    """The full chain. Pass `compliance` to reuse S1 reports already made (no S1 calls then)."""
+                   compliance: list[ComplianceReport] | None = None, today: Optional[date] = None) -> PackageReport:
+    """The full chain. Pass `compliance` to reuse S1 reports already made (no S1 calls then).
+    It never stops on a missing piece: no schedule, an unreadable bid or no confirmed price is said in the reasons.
+    `today` goes to S3 (default: the real date)."""
     t0 = time.time()
     llm = llm or LLM()
     reports = list(compliance or [])
@@ -108,7 +110,20 @@ def review_package(spec_path: str | Path, submittals: list, bid_paths: list, sch
             reports.append(check_submittal(spec_path, path, model, llm))
 
     s2 = level_bids_report(spec_path, bid_paths, reports, llm)
-    risks = assess_delivery_risk(s2, schedule_path, equipment_tag, submittal_log_path)
+    missing = []   # what the package could not assess, in plain words (goes to the reasons)
+    if not schedule_path or not Path(schedule_path).exists():
+        risks = []
+        missing.append("Delivery risk not assessed: no schedule file"
+                       + (f" ({Path(schedule_path).name} not found)." if schedule_path else " was given."))
+    else:
+        try:
+            risks = assess_delivery_risk(s2, schedule_path, equipment_tag, submittal_log_path, today=today)
+        except (ValueError, OSError, UnicodeDecodeError) as e:
+            risks = []
+            missing.append(f"Delivery risk not assessed: {e}.")
+    missing += [f"{u}: not leveled or ranked." for u in s2.unreadable]
+    missing += [f"{v}: leveled price {why}; ranked after every bid with a confirmed price and never recommended "
+                f"until it is confirmed." for v, why in s2.unconfirmed_prices.items()]
     risk_of = {r.vendor: r for r in risks}
 
     conflicts = list(s2.conflicts) + _spec_conflicts(reports)
@@ -155,9 +170,14 @@ def review_package(spec_path: str | Path, submittals: list, bid_paths: list, sch
                             else " before the PO")
                          + (f". Even then, {tail}" if tail else "."))
                 reasons.append(f"{r.vendor}: {a}")
+    else:
+        reasons.append("No recommendation: no bid has a confirmed price"
+                       + (" (no bid could be read)." if not s2.bids else "."))
+    reasons += missing
     review = (sum(r.counts.get("needs_review", 0) for r in reports) + len(conflicts)
               + sum(len(b.unpriced_gaps) for b in s2.bids)
-              + sum(1 for r in risks if r.risk_level in ("high", "unknown")))
+              + sum(1 for r in risks if r.risk_level in ("high", "unknown"))
+              + len(s2.unreadable) + len(s2.unconfirmed_prices))
     meta = getattr(llm, "meta", None)
     meta = meta.model_copy() if meta else RunMeta(model="none")
     meta.seconds = round(time.time() - t0, 1)

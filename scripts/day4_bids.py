@@ -31,6 +31,19 @@ def take(args, flag, default):
     return Path(default)
 
 
+def money(cur, x, why=None):
+    """A price for printing: 'n/a' when there is none, 'unconfirmed (...)' when S2 could not confirm it."""
+    if why:
+        return f"{cur} unconfirmed ({why})"
+    return "n/a" if x is None else f"{cur} {x:,.0f}"
+
+
+def weeks(lo, hi):
+    if lo is None:
+        return "no lead time stated"
+    return f"{lo:g}-{(hi if hi is not None else lo):g} wk"
+
+
 def main():
     args = sys.argv[1:]
     s1_dir, out = take(args, "--s1", "out"), take(args, "--out", "out")
@@ -60,8 +73,9 @@ def main():
 
     print("\nLEVELED BIDS")
     for b in rep.bids:
-        print(f"  {b.vendor}: quoted {b.currency} {b.quoted_price:,.0f} -> leveled {b.currency} {b.leveled_price:,.0f}"
-              f" | lead {b.lead_time_weeks_min:g}-{b.lead_time_weeks_max:g} wk | S1 deviations {b.deviations}")
+        print(f"  {b.vendor}: quoted {money(b.currency, b.quoted_price)} -> leveled "
+              f"{money(b.currency, b.leveled_price, rep.unconfirmed_prices.get(b.vendor))}"
+              f" | lead {weeks(b.lead_time_weeks_min, b.lead_time_weeks_max)} | S1 deviations {b.deviations}")
         for p in b.plugs:
             print(f"      + plug {p['scope']}: {b.currency} {p['amount']:,.0f} from {p['source_vendor']} "
                   f"(p.{p['citation']['page']}: \"{p['citation']['quote'][:60]}\")")
@@ -70,6 +84,10 @@ def main():
         for c in rep.clarifications.get(b.vendor, []):
             print(f"      ? ask: {c}")
 
+    for u in rep.unreadable:
+        print(f"  ! {u}")
+    for cr in rep.cost_risks:
+        print(f"  ! {cr.description}")
     print(f"\nRECOMMENDATION: {rep.recommendation}")
     for r in rep.recommendation_reasons:
         print(f"  - {r}")
