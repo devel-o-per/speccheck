@@ -1,0 +1,18 @@
+# SpecCheck app theme (Person B). Colours from the team status page.
+[theme]
+base = "light"
+primaryColor = "#3b4fd8"
+backgroundColor = "#F2F3F7"
+secondaryBackgroundColor = "#E6E9F0"
+textColor = "#1c2340"
+
+[theme.sidebar]
+backgroundColor = "#0e1a40"
+secondaryBackgroundColor = "#121d45"
+textColor = "#eef1fb"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
