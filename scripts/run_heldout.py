@@ -11,9 +11,9 @@ What it does, in order:
   With --s2 it also scores S2 on the held-out bid key in the private folder (if there is one).
 
 Usage (repo root; one round = one command, see heldout_private\\RUNBOOK.md):
-  Round 1:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v3
-            venv\\Scripts\\python.exe scripts\\run_heldout.py --set v4 --s2
-  Round 2:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v5 --s2
+  Round 1:  v3 was run on Dec 1 (missed) and moved to dev as P23-P26.
+  Round 2:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v4 --s2
+            venv\\Scripts\\python.exe scripts\\run_heldout.py --set v5 --s2
   Round 3:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v6 --s2
   Round 4:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v7 --s2
   Each set is used ONCE: a second run of the same set stops unless --again is given (only for a run that
@@ -128,9 +128,16 @@ def main() -> None:
     print(f"  deviations caught {'n/a' if rec is None else f'{100 * rec:.0f}%'} | false alarms {s['false_alarms']} | "
           f"safe misses {s['safe_misses']} | not found {s['not_found']}")
     print(f"  needs_review rate (labeled rows) {100 * s['needs_review_rate_labeled']:.0f}% | confidence 0.9+ right {hi_txt}")
+    # Every pair must be checked: a pair S1 refuses or crashes on is not scored, so the accuracy above would
+    # leave its rows out. Such a round never passes (added Dec 1 after held-out v3: 2 of 4 pairs refused).
+    p_done, p_all = s.get("pairs_scored"), s.get("pairs_total")
+    all_checked = p_done is not None and p_done == p_all
+    if p_done is not None:
+        print(f"  pairs checked {p_done} of {p_all}" + ("" if all_checked else "  (pairs not checked count as a MISS)"))
     if "needs_review_rate_expected" in s:
+        passed = bool(s.get("cutoff_passed")) and all_checked
         print(f"  review rate {100 * s['needs_review_rate_labeled']:.0f}% (answer sheet {100 * s['needs_review_rate_expected']:.0f}%)"
-              f" | S1 cutoff {'PASSED' if s.get('cutoff_passed') else 'MISSED'}")
+              f" | S1 cutoff {'PASSED' if passed else 'MISSED'}")
     if s2_line:
         print(f"  {s2_line}")
     print(f"  (commit {commit}; scorer md5 {used['md5_score_py'][:8]})")
