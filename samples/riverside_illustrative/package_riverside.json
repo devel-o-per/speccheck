@@ -1,0 +1,3810 @@
+{
+  "package_name": "Riverside Pump Station generator (ILLUSTRATIVE - synthetic documents)",
+  "compliance": [
+    {
+      "spec_doc": "spec_synthetic_generator_riverside_263213.pdf",
+      "submittal_doc": "ds_generator_synthetic_riverside_vendora.pdf",
+      "vendor": "Maker X",
+      "model_number": "X-200D",
+      "findings": [
+        {
+          "requirement": {
+            "req_id": "R1",
+            "parameter": "generator set rating",
+            "operator": ">=",
+            "value": 200.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "kW",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "rated not less than 200 kW standby at 0.8 power factor",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "standby rating 60 Hz",
+            "value": 200.0,
+            "value_max": null,
+            "value_text": "200 kW / 250 kVA at 0.8 PF",
+            "unit": "kW",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Standby rating: 200 kW / 250 kVA at 0.8 PF",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Standby rating is 200 kW, meeting the 200 kW minimum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R3",
+            "parameter": "power factor",
+            "operator": "==",
+            "value": 0.8,
+            "value_max": null,
+            "value_text": null,
+            "unit": "%",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "rated not less than 200 kW standby at 0.8 power factor",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "power factor (standby rating)",
+            "value": 0.8,
+            "value_max": null,
+            "value_text": "0.8 PF",
+            "unit": "%",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Standby rating: 200 kW / 250 kVA at 0.8 PF",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Standby power factor is 0.8 PF, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R4",
+            "parameter": "output voltage",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V",
+            "unit": "V",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "voltage",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V, 3 phase, 4 wire, 60 Hz",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Output voltage is 480/277 V, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.9,
+            "passed": true,
+            "reasons": [
+              "voltage options checked by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R5",
+            "parameter": "phases",
+            "operator": "==",
+            "value": 3.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "voltage",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V, 3 phase, 4 wire, 60 Hz",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Voltage fact states 3 phase, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R6",
+            "parameter": "wires",
+            "operator": "==",
+            "value": 4.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "voltage",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V, 3 phase, 4 wire, 60 Hz",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Voltage fact states 4 wire, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R7",
+            "parameter": "frequency",
+            "operator": "==",
+            "value": 60.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "Hz",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "voltage",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V, 3 phase, 4 wire, 60 Hz",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Voltage fact states 60 Hz, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R8",
+            "parameter": "listing",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 2200",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The generator set shall be listed to UL 2200.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "UL 2200 listed package",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-UL22 UL 2200 listed package",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-UL22 UL 2200 listed package",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Package is listed to UL 2200 (X-UL22).",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R9",
+            "parameter": "emissions certification",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "EPA Tier 3 certified for stationary emergency use",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The engine shall be EPA Tier 3 certified for stationary emergency use.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "EPA certification",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-EPA3 EPA Tier 3 certified, stationary emergency",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-EPA3 EPA Tier 3 certified, stationary emergency",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product is EPA Tier 3 certified for stationary emergency use.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R10",
+            "parameter": "alternator insulation class",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "Class H",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Alternator insulation shall be Class H.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "insulation class",
+            "value": null,
+            "value_max": null,
+            "value_text": "Class H",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Insulation: Class H",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Insulation is Class H, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R11",
+            "parameter": "alternator temperature rise",
+            "operator": "<=",
+            "value": 130.0,
+            "value_max": null,
+            "value_text": "at the standby rating",
+            "unit": "degrees C",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Alternator temperature rise shall not exceed 130 C at the standby rating.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "temperature rise at standby",
+            "value": 125.0,
+            "value_max": null,
+            "value_text": "125 C",
+            "unit": "C",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Temperature rise at standby: 125 C",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Temperature rise at standby is 125 C, which is within the 130 C maximum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R12",
+            "parameter": "excitation type",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "permanent magnet (PMG)",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Excitation shall be permanent magnet (PMG).",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "excitation",
+            "value": null,
+            "value_max": null,
+            "value_text": "PMG",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Excitation: PMG",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Excitation is PMG, matching the permanent magnet requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R13",
+            "parameter": "steady-state voltage regulation",
+            "operator": "<=",
+            "value": 0.5,
+            "value_max": null,
+            "value_text": null,
+            "unit": "%",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Steady-state voltage regulation shall be within +/-0.5%.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "steady-state voltage regulation",
+            "value": null,
+            "value_max": null,
+            "value_text": "+/-0.25%",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Steady-state voltage regulation: +/-0.25%",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Steady-state voltage regulation is +/-0.25%, within the 0.5% limit.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R14",
+            "parameter": "sound level at 7 m at full load",
+            "operator": "<=",
+            "value": 75.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "dB(A)",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Sound level shall not exceed 75 dB(A) at 7 m at full load.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "sound level at full load",
+            "value": 78.0,
+            "value_max": null,
+            "value_text": "78 dB(A) at 7 m",
+            "unit": "dB(A) at 7 m",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 3,
+              "quote": "Sound level at full load: 78 dB(A) at 7 m",
+              "verified": true
+            }
+          },
+          "verdict": "deviates",
+          "explanation": "Sound level at full load is 78 dB(A) at 7 m, which exceeds the 75 dB(A) limit.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R15",
+            "parameter": "enclosure material",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "aluminum",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The enclosure shall be aluminum, sound attenuated and weather protective.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "enclosure",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-ENC2 Aluminum sound attenuated weather protective enclosure",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-ENC2 Aluminum sound attenuated weather protective enclosure",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Enclosure is aluminum (X-ENC2).",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R16",
+            "parameter": "enclosure type",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "sound attenuated and weather protective",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The enclosure shall be aluminum, sound attenuated and weather protective.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "enclosure",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-ENC2 Aluminum sound attenuated weather protective enclosure",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-ENC2 Aluminum sound attenuated weather protective enclosure",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Enclosure is sound attenuated and weather protective.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R17",
+            "parameter": "enclosure wind load rating",
+            "operator": ">=",
+            "value": 150.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "mph",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The enclosure shall be rated for wind loads of at least 150 mph.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "enclosure wind rating",
+            "value": 180.0,
+            "value_max": null,
+            "value_text": "180 mph",
+            "unit": "mph",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-W180 Enclosure wind rating 180 mph",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Enclosure wind rating is 180 mph, above the 150 mph minimum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R18",
+            "parameter": "fuel tank standard",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 142 double-wall sub-base fuel tank",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The UL 142 double-wall sub-base fuel tank shall hold at least 24 hours of operation at full load.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "fuel tank",
+            "value": 360.0,
+            "value_max": null,
+            "value_text": "X-T360 UL 142 double-wall sub-base tank, 360 gal",
+            "unit": "gal",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-T360 UL 142 double-wall sub-base tank, 360 gal",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Fuel tank is a UL 142 double-wall sub-base tank.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R19",
+            "parameter": "fuel tank runtime at full load",
+            "operator": ">=",
+            "value": 24.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "hours",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "shall hold at least 24 hours of operation at full load",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "fuel tank",
+            "value": 360.0,
+            "value_max": null,
+            "value_text": "X-T360 UL 142 double-wall sub-base tank, 360 gal",
+            "unit": "gal",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-T360 UL 142 double-wall sub-base tank, 360 gal",
+              "verified": true
+            }
+          },
+          "verdict": "needs_review",
+          "explanation": "Fuel consumption is 14.2 gal/h and tank is 360 gal, giving about 25 hours, but the sheet does not state a runtime figure.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.4,
+            "passed": false,
+            "reasons": [
+              "units could not be compared by code; AI judgement used",
+              "number requirement not checked by code (no comparable product number)"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R20",
+            "parameter": "main line circuit breaker rating",
+            "operator": "==",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "A",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The main line circuit breaker shall be 400 A, 100% rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "main line circuit breaker",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "X-CB400-80 Main line circuit breaker 400 A, 80% rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-CB400-80 Main line circuit breaker 400 A, 80% rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Main line circuit breaker is 400 A, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R21",
+            "parameter": "main line circuit breaker rating percentage",
+            "operator": "==",
+            "value": 100.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "%",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The main line circuit breaker shall be 400 A, 100% rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "main line circuit breaker",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "X-CB400-80 Main line circuit breaker 400 A, 80% rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-CB400-80 Main line circuit breaker 400 A, 80% rated",
+              "verified": true
+            }
+          },
+          "verdict": "deviates",
+          "explanation": "Breaker is printed as 80% rated, not 100%.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R22",
+            "parameter": "main line circuit breaker shunt trip",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "shunt trip",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The main line circuit breaker shall have a shunt trip.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "shunt trip",
+            "value": 12.0,
+            "value_max": null,
+            "value_text": "X-ST12 Shunt trip, 12 V DC",
+            "unit": "V DC",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-ST12 Shunt trip, 12 V DC",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Shunt trip is provided (12 V DC).",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R23",
+            "parameter": "battery charger rating",
+            "operator": ">=",
+            "value": 10.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "A",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The battery charger shall be 10 A minimum and NFPA 110 compliant.",
+              "verified": true
+            }
+          },
+          "product_fact": null,
+          "verdict": "missing",
+          "explanation": "No battery charger rating is stated in the product facts.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": []
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R24",
+            "parameter": "remote annunciator",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "NFPA 110 Level 1",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "A remote annunciator meeting NFPA 110 Level 1 shall be provided.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "remote annunciator",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-RA20 Remote annunciator, 20 light, NFPA 110 Level 1",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-RA20 Remote annunciator, 20 light, NFPA 110 Level 1",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Remote annunciator is NFPA 110 Level 1.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R25",
+            "parameter": "engine coolant heater",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "120 V, thermostatically controlled",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "An engine coolant heater, 120 V, thermostatically controlled, shall be provided.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "coolant heater",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-CH15 Coolant heater 120 V, 1500 W, thermostat",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-CH15 Coolant heater 120 V, 1500 W, thermostat",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Coolant heater is 120 V with thermostat.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R26",
+            "parameter": "automatic transfer switch poles",
+            "operator": "==",
+            "value": 3.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be 400 A, 3 pole, 480 V and service entrance rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "X-ATS400 Transfer switch 400 A, 3 pole, 480 V, non-service entrance rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-ATS400 Transfer switch 400 A, 3 pole, 480 V, non-service entrance rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Transfer switch fact F19 states 3 pole, matching the required 3 poles.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R27",
+            "parameter": "automatic transfer switch voltage",
+            "operator": "==",
+            "value": 480.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "V",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be 400 A, 3 pole, 480 V and service entrance rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "X-ATS400 Transfer switch 400 A, 3 pole, 480 V, non-service entrance rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-ATS400 Transfer switch 400 A, 3 pole, 480 V, non-service entrance rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Transfer switch fact F19 states 480 V, matching the required 480 V.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R28",
+            "parameter": "automatic transfer switch service entrance rating",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "service entrance rated",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be 400 A, 3 pole, 480 V and service entrance rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "X-ATS400 Transfer switch 400 A, 3 pole, 480 V, non-service entrance rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-ATS400 Transfer switch 400 A, 3 pole, 480 V, non-service entrance rated",
+              "verified": true
+            }
+          },
+          "verdict": "deviates",
+          "explanation": "The transfer switch is printed as non-service entrance rated, which contradicts the required service entrance rating.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R29",
+            "parameter": "automatic transfer switch listing",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 1008",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be listed to UL 1008.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch listing",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-ATSUL UL 1008 listed transfer switch",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-ATSUL UL 1008 listed transfer switch",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Fact F20 states the transfer switch is a UL 1008 listed transfer switch.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        }
+      ],
+      "counts": {
+        "complies": 23,
+        "deviates": 3,
+        "needs_review": 1,
+        "missing": 1,
+        "citations_blocked": 0
+      }
+    },
+    {
+      "spec_doc": "spec_synthetic_generator_riverside_263213.pdf",
+      "submittal_doc": "ds_generator_synthetic_riverside_vendorb.pdf",
+      "vendor": "Maker Y",
+      "model_number": "Y-200",
+      "findings": [
+        {
+          "requirement": {
+            "req_id": "R1",
+            "parameter": "generator set rating",
+            "operator": ">=",
+            "value": 200.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "kW",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "rated not less than 200 kW standby at 0.8 power factor",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "standby rating 60 Hz",
+            "value": 205.0,
+            "value_max": null,
+            "value_text": "205 kW / 256 kVA at 0.8 PF",
+            "unit": "kW",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Standby rating: 205 kW / 256 kVA at 0.8 PF",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Standby rating of 205 kW meets the 200 kW minimum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R3",
+            "parameter": "power factor",
+            "operator": "==",
+            "value": 0.8,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "rated not less than 200 kW standby at 0.8 power factor",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "standby rating 60 Hz",
+            "value": 205.0,
+            "value_max": null,
+            "value_text": "205 kW / 256 kVA at 0.8 PF",
+            "unit": "kW",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Standby rating: 205 kW / 256 kVA at 0.8 PF",
+              "verified": true
+            }
+          },
+          "verdict": "needs_review",
+          "explanation": "Standby rating is stated at 0.8 PF, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.4,
+            "passed": false,
+            "reasons": [
+              "units could not be compared by code; AI judgement used",
+              "number requirement not checked by code (no comparable product number)"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R4",
+            "parameter": "output voltage",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V",
+            "unit": "V",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "voltage",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V, 3 phase, 4 wire, 60 Hz",
+            "unit": "V",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Output voltage is 480/277 V, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.9,
+            "passed": true,
+            "reasons": [
+              "voltage options checked by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R5",
+            "parameter": "phases",
+            "operator": "==",
+            "value": 3.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "voltage",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V, 3 phase, 4 wire, 60 Hz",
+            "unit": "V",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product is 3 phase, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R6",
+            "parameter": "wires",
+            "operator": "==",
+            "value": 4.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "voltage",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V, 3 phase, 4 wire, 60 Hz",
+            "unit": "V",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product is 4 wire, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R7",
+            "parameter": "frequency",
+            "operator": "==",
+            "value": 60.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "Hz",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "voltage",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V, 3 phase, 4 wire, 60 Hz",
+            "unit": "V",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product frequency is 60 Hz, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R8",
+            "parameter": "listing",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 2200",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The generator set shall be listed to UL 2200.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "listing",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 2200 listed package",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-L2200 UL 2200 listed package",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product is a UL 2200 listed package, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R9",
+            "parameter": "emissions certification",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "EPA Tier 3 certified for stationary emergency use",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The engine shall be EPA Tier 3 certified for stationary emergency use.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "certification",
+            "value": null,
+            "value_max": null,
+            "value_text": "EPA Tier 3 certified, stationary emergency",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-E3 EPA Tier 3 certified, stationary emergency",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product is EPA Tier 3 certified for stationary emergency use, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R10",
+            "parameter": "alternator insulation class",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "Class H",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Alternator insulation shall be Class H.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "insulation class",
+            "value": null,
+            "value_max": null,
+            "value_text": "Class H",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Insulation: Class H",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Alternator insulation is Class H, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R11",
+            "parameter": "alternator temperature rise",
+            "operator": "<=",
+            "value": 130.0,
+            "value_max": null,
+            "value_text": "at the standby rating",
+            "unit": "degrees C",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Alternator temperature rise shall not exceed 130 C at the standby rating.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "temperature rise at standby",
+            "value": 130.0,
+            "value_max": null,
+            "value_text": "130 C",
+            "unit": "C",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Temperature rise at standby: 130 C",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Standby temperature rise is 130 C, which meets the 130 C maximum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R12",
+            "parameter": "excitation type",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "permanent magnet (PMG)",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Excitation shall be permanent magnet (PMG).",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "excitation",
+            "value": null,
+            "value_max": null,
+            "value_text": "PMG",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Excitation: PMG",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Excitation is PMG, matching the permanent magnet requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R13",
+            "parameter": "steady-state voltage regulation",
+            "operator": "<=",
+            "value": 0.5,
+            "value_max": null,
+            "value_text": null,
+            "unit": "%",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Steady-state voltage regulation shall be within +/-0.5%.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "steady-state voltage regulation",
+            "value": 0.5,
+            "value_max": null,
+            "value_text": "+/-0.5%",
+            "unit": "%",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Steady-state voltage regulation: +/-0.5%",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Steady-state voltage regulation is +/-0.5%, meeting the 0.5% maximum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R14",
+            "parameter": "sound level at 7 m at full load",
+            "operator": "<=",
+            "value": 75.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "dB(A)",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Sound level shall not exceed 75 dB(A) at 7 m at full load.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "sound level at full load",
+            "value": 74.0,
+            "value_max": null,
+            "value_text": "74 dB(A) at 7 m",
+            "unit": "dB(A) at 7 m",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 3,
+              "quote": "Sound level at full load: 74 dB(A) at 7 m",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Sound level at full load is 74 dB(A) at 7 m, which meets the 75 dB(A) maximum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R15",
+            "parameter": "enclosure material",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "aluminum",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The enclosure shall be aluminum, sound attenuated and weather protective.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "enclosure",
+            "value": null,
+            "value_max": null,
+            "value_text": "Aluminum sound attenuated weather protective enclosure",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-AL2 Aluminum sound attenuated weather protective enclosure",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Enclosure is aluminum, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R16",
+            "parameter": "enclosure type",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "sound attenuated and weather protective",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The enclosure shall be aluminum, sound attenuated and weather protective.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "enclosure",
+            "value": null,
+            "value_max": null,
+            "value_text": "Aluminum sound attenuated weather protective enclosure",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-AL2 Aluminum sound attenuated weather protective enclosure",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Enclosure is sound attenuated and weather protective, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R17",
+            "parameter": "enclosure wind load rating",
+            "operator": ">=",
+            "value": 150.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "mph",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The enclosure shall be rated for wind loads of at least 150 mph.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "enclosure wind rating",
+            "value": 150.0,
+            "value_max": null,
+            "value_text": "Enclosure wind rating 150 mph",
+            "unit": "mph",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-W150 Enclosure wind rating 150 mph",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Enclosure wind rating is 150 mph, meeting the 150 mph minimum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R18",
+            "parameter": "fuel tank standard",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 142 double-wall sub-base fuel tank",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The UL 142 double-wall sub-base fuel tank shall hold at least 24 hours of operation at full load.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "fuel tank",
+            "value": 420.0,
+            "value_max": null,
+            "value_text": "UL 142 double-wall sub-base tank, 420 gal",
+            "unit": "gal",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-T420 UL 142 double-wall sub-base tank, 420 gal",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Fuel tank is UL 142 double-wall sub-base, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R19",
+            "parameter": "fuel tank runtime at full load",
+            "operator": ">=",
+            "value": 24.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "hours",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "shall hold at least 24 hours of operation at full load",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "fuel tank",
+            "value": 420.0,
+            "value_max": null,
+            "value_text": "UL 142 double-wall sub-base tank, 420 gal",
+            "unit": "gal",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-T420 UL 142 double-wall sub-base tank, 420 gal",
+              "verified": true
+            }
+          },
+          "verdict": "needs_review",
+          "explanation": "No runtime in hours at full load is stated; only fuel consumption (15.1 gal/h) and tank size (420 gal) are given, which would need calculation and is not a stated runtime.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.4,
+            "passed": false,
+            "reasons": [
+              "units could not be compared by code; AI judgement used",
+              "number requirement not checked by code (no comparable product number)"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R20",
+            "parameter": "main line circuit breaker rating",
+            "operator": "==",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "A",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The main line circuit breaker shall be 400 A, 100% rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "main line circuit breaker",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "400 A, 100% rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-MCB400 Main line circuit breaker 400 A, 100% rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Main line circuit breaker is 400 A, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R21",
+            "parameter": "main line circuit breaker rating percentage",
+            "operator": "==",
+            "value": 100.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "%",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The main line circuit breaker shall be 400 A, 100% rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "main line circuit breaker",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "400 A, 100% rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-MCB400 Main line circuit breaker 400 A, 100% rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Main line circuit breaker is 100% rated, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R22",
+            "parameter": "main line circuit breaker shunt trip",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "shunt trip",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The main line circuit breaker shall have a shunt trip.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "shunt trip",
+            "value": 24.0,
+            "value_max": null,
+            "value_text": "24 V DC",
+            "unit": "V DC",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-SHT Shunt trip, 24 V DC",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "A shunt trip (24 V DC) is provided, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R23",
+            "parameter": "battery charger rating",
+            "operator": ">=",
+            "value": 10.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "A",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The battery charger shall be 10 A minimum and NFPA 110 compliant.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "battery charger",
+            "value": 12.0,
+            "value_max": null,
+            "value_text": "12 A, NFPA 110",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-CHG12 Battery charger 12 A, NFPA 110",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Battery charger is 12 A, meeting the 10 A minimum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R24",
+            "parameter": "remote annunciator",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "NFPA 110 Level 1",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "A remote annunciator meeting NFPA 110 Level 1 shall be provided.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "optional remote annunciator",
+            "value": null,
+            "value_max": null,
+            "value_text": "available",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Optional: remote annunciator, NFPA 110 Level 1 (available)",
+              "verified": true
+            }
+          },
+          "verdict": "needs_review",
+          "explanation": "Remote annunciator with NFPA 110 Level 1 is only offered as an option.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.4,
+            "passed": false,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R25",
+            "parameter": "engine coolant heater",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "120 V, thermostatically controlled",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "An engine coolant heater, 120 V, thermostatically controlled, shall be provided.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "coolant heater",
+            "value": 2000.0,
+            "value_max": null,
+            "value_text": "120 V, 2000 W, thermostat",
+            "unit": "W",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-JWH Coolant heater 120 V, 2000 W, thermostat",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Coolant heater is 120 V, 2000 W with thermostat, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R26",
+            "parameter": "automatic transfer switch poles",
+            "operator": "==",
+            "value": 3.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be 400 A, 3 pole, 480 V and service entrance rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "400 A, 3 pole, 480 V, service entrance rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-ATS400SE Transfer switch 400 A, 3 pole, 480 V, service entrance rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Transfer switch is stated as 3 pole, matching the required 3 poles.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R27",
+            "parameter": "automatic transfer switch voltage",
+            "operator": "==",
+            "value": 480.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "V",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be 400 A, 3 pole, 480 V and service entrance rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "400 A, 3 pole, 480 V, service entrance rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-ATS400SE Transfer switch 400 A, 3 pole, 480 V, service entrance rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Transfer switch is rated 480 V, matching the required 480 V.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R28",
+            "parameter": "automatic transfer switch service entrance rating",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "service entrance rated",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be 400 A, 3 pole, 480 V and service entrance rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "400 A, 3 pole, 480 V, service entrance rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-ATS400SE Transfer switch 400 A, 3 pole, 480 V, service entrance rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Transfer switch is stated as service entrance rated.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R29",
+            "parameter": "automatic transfer switch listing",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 1008",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be listed to UL 1008.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch listing",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 1008 listed transfer switch",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-UL1008 UL 1008 listed transfer switch",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Transfer switch is stated as UL 1008 listed.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        }
+      ],
+      "counts": {
+        "complies": 25,
+        "needs_review": 3,
+        "citations_blocked": 0
+      }
+    },
+    {
+      "spec_doc": "spec_synthetic_generator_riverside_263213.pdf",
+      "submittal_doc": "ds_generator_synthetic_riverside_vendorc.pdf",
+      "vendor": "Maker Z",
+      "model_number": "Z-200C",
+      "findings": [
+        {
+          "requirement": {
+            "req_id": "R1",
+            "parameter": "generator set rating",
+            "operator": ">=",
+            "value": 200.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "kW",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "rated not less than 200 kW standby at 0.8 power factor",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "standby rating 60 Hz",
+            "value": 200.0,
+            "value_max": null,
+            "value_text": "200 kW / 250 kVA at 0.8 PF",
+            "unit": "kW",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 3,
+              "quote": "Standby rating: 200 kW / 250 kVA at 0.8 PF",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Standby rating of 200 kW meets the minimum 200 kW requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R3",
+            "parameter": "power factor",
+            "operator": "==",
+            "value": 0.8,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "rated not less than 200 kW standby at 0.8 power factor",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "standby rating 60 Hz",
+            "value": 200.0,
+            "value_max": null,
+            "value_text": "200 kW / 250 kVA at 0.8 PF",
+            "unit": "kW",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 3,
+              "quote": "Standby rating: 200 kW / 250 kVA at 0.8 PF",
+              "verified": true
+            }
+          },
+          "verdict": "needs_review",
+          "explanation": "Standby rating is stated at 0.8 power factor.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.4,
+            "passed": false,
+            "reasons": [
+              "units could not be compared by code; AI judgement used",
+              "number requirement not checked by code (no comparable product number)"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R4",
+            "parameter": "output voltage",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V",
+            "unit": "V",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "rated voltage",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V, 3 phase, 4 wire, 60 Hz",
+            "unit": "V",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Rated voltage is 480/277 V, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.9,
+            "passed": true,
+            "reasons": [
+              "voltage options checked by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R5",
+            "parameter": "phases",
+            "operator": "==",
+            "value": 3.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "phases",
+            "value": 3.0,
+            "value_max": null,
+            "value_text": "3 phase, 4 wire",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product is 3 phase, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R6",
+            "parameter": "wires",
+            "operator": "==",
+            "value": 4.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "rated voltage",
+            "value": null,
+            "value_max": null,
+            "value_text": "480/277 V, 3 phase, 4 wire, 60 Hz",
+            "unit": "V",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product is 4 wire, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R7",
+            "parameter": "frequency",
+            "operator": "==",
+            "value": 60.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "Hz",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Output shall be 480/277 V, 3 phase, 4 wire, 60 Hz.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "frequency",
+            "value": 60.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "Hz",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 3,
+              "quote": "Voltage: 480/277 V, 3 phase, 4 wire, 60 Hz",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Frequency is 60 Hz, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R8",
+            "parameter": "listing",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 2200",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The generator set shall be listed to UL 2200.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "UL 2200 listed package",
+            "value": null,
+            "value_max": null,
+            "value_text": "Z-UL UL 2200 listed package",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-UL UL 2200 listed package",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Z-UL UL 2200 listed package is stated, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R9",
+            "parameter": "emissions certification",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "EPA Tier 3 certified for stationary emergency use",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The engine shall be EPA Tier 3 certified for stationary emergency use.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "emissions certification",
+            "value": null,
+            "value_max": null,
+            "value_text": "EPA Tier 2 certified, stationary emergency",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-T2 EPA Tier 2 certified, stationary emergency",
+              "verified": true
+            }
+          },
+          "verdict": "needs_review",
+          "explanation": "The spec names Tier 3; the data sheet does not print it, so compliance cannot be confirmed.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.5,
+            "passed": false,
+            "reasons": [
+              "text requirement judged by AI",
+              "standard named in the spec not printed in the data sheet (checked by code)"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R10",
+            "parameter": "alternator insulation class",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "Class H",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Alternator insulation shall be Class H.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "insulation class",
+            "value": null,
+            "value_max": null,
+            "value_text": "Class H",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 3,
+              "quote": "Insulation: Class H",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Insulation is Class H, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R11",
+            "parameter": "alternator temperature rise",
+            "operator": "<=",
+            "value": 130.0,
+            "value_max": null,
+            "value_text": "at the standby rating",
+            "unit": "degrees C",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Alternator temperature rise shall not exceed 130 C at the standby rating.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "temperature rise at standby",
+            "value": 105.0,
+            "value_max": null,
+            "value_text": "105 C",
+            "unit": "C",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 3,
+              "quote": "Temperature rise at standby: 105 C",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Temperature rise at standby is 105 C, below the 130 C maximum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R12",
+            "parameter": "excitation type",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "permanent magnet (PMG)",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Excitation shall be permanent magnet (PMG).",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "excitation",
+            "value": null,
+            "value_max": null,
+            "value_text": "PMG",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 3,
+              "quote": "Excitation: PMG",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Excitation is PMG, matching the permanent magnet requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R13",
+            "parameter": "steady-state voltage regulation",
+            "operator": "<=",
+            "value": 0.5,
+            "value_max": null,
+            "value_text": null,
+            "unit": "%",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Steady-state voltage regulation shall be within +/-0.5%.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "steady-state voltage regulation",
+            "value": null,
+            "value_max": null,
+            "value_text": "+/-0.5%",
+            "unit": "%",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 3,
+              "quote": "Steady-state voltage regulation: +/-0.5%",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Steady-state voltage regulation is +/-0.5%, meeting the 0.5% maximum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R14",
+            "parameter": "sound level at 7 m at full load",
+            "operator": "<=",
+            "value": 75.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "dB(A)",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Sound level shall not exceed 75 dB(A) at 7 m at full load.",
+              "verified": true
+            }
+          },
+          "product_fact": null,
+          "verdict": "missing",
+          "explanation": "No sound level at 7 m is stated in the product facts.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": []
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R15",
+            "parameter": "enclosure material",
+            "operator": "==",
+            "value": null,
+            "value_max": null,
+            "value_text": "aluminum",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The enclosure shall be aluminum, sound attenuated and weather protective.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "enclosure",
+            "value": null,
+            "value_max": null,
+            "value_text": "Aluminum sound attenuated weather protective enclosure",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-AE Aluminum sound attenuated weather protective enclosure",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Enclosure is aluminum, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R16",
+            "parameter": "enclosure type",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "sound attenuated and weather protective",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The enclosure shall be aluminum, sound attenuated and weather protective.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "enclosure",
+            "value": null,
+            "value_max": null,
+            "value_text": "Aluminum sound attenuated weather protective enclosure",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-AE Aluminum sound attenuated weather protective enclosure",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Enclosure is sound attenuated and weather protective, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R17",
+            "parameter": "enclosure wind load rating",
+            "operator": ">=",
+            "value": 150.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "mph",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The enclosure shall be rated for wind loads of at least 150 mph.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "enclosure wind rating",
+            "value": 165.0,
+            "value_max": null,
+            "value_text": "Enclosure wind rating 165 mph",
+            "unit": "mph",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-W165 Enclosure wind rating 165 mph",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Enclosure wind rating is 165 mph, exceeding the 150 mph minimum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R18",
+            "parameter": "fuel tank standard",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 142 double-wall sub-base fuel tank",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The UL 142 double-wall sub-base fuel tank shall hold at least 24 hours of operation at full load.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "sub-base fuel tank",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 142 double-wall sub-base tank, 48-hour capacity at full load",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-T48 UL 142 double-wall sub-base tank, 48-hour capacity at full load",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "UL 142 double-wall sub-base tank is provided.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R19",
+            "parameter": "fuel tank runtime at full load",
+            "operator": ">=",
+            "value": 24.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "hours",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "shall hold at least 24 hours of operation at full load",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "sub-base fuel tank",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 142 double-wall sub-base tank, 48-hour capacity at full load",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-T48 UL 142 double-wall sub-base tank, 48-hour capacity at full load",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Sub-base tank provides 48-hour capacity at full load, exceeding 24 hours.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R20",
+            "parameter": "main line circuit breaker rating",
+            "operator": "==",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "A",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The main line circuit breaker shall be 400 A, 100% rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "main line circuit breaker",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "Main line circuit breaker 400 A, 100% rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-CB400 Main line circuit breaker 400 A, 100% rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Main line circuit breaker is 400 A, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R21",
+            "parameter": "main line circuit breaker rating percentage",
+            "operator": "==",
+            "value": 100.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "%",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The main line circuit breaker shall be 400 A, 100% rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "main line circuit breaker",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "Main line circuit breaker 400 A, 100% rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-CB400 Main line circuit breaker 400 A, 100% rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Main line circuit breaker is stated as 100% rated.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R22",
+            "parameter": "main line circuit breaker shunt trip",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "shunt trip",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The main line circuit breaker shall have a shunt trip.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "shunt trip",
+            "value": 24.0,
+            "value_max": null,
+            "value_text": "Shunt trip, 24 V DC",
+            "unit": "V DC",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-ST Shunt trip, 24 V DC",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Shunt trip (24 V DC) is provided.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R23",
+            "parameter": "battery charger rating",
+            "operator": ">=",
+            "value": 10.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "A",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The battery charger shall be 10 A minimum and NFPA 110 compliant.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "battery charger",
+            "value": 10.0,
+            "value_max": null,
+            "value_text": "Battery charger 10 A, 24 V, NFPA 110",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-BC10 Battery charger 10 A, 24 V, NFPA 110",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Battery charger is 10 A, meeting the 10 A minimum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R24",
+            "parameter": "remote annunciator",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "NFPA 110 Level 1",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "A remote annunciator meeting NFPA 110 Level 1 shall be provided.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "remote annunciator",
+            "value": null,
+            "value_max": null,
+            "value_text": "NO REMOTE ANNUNCIATOR",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "NO REMOTE ANNUNCIATOR",
+              "verified": true
+            }
+          },
+          "verdict": "needs_review",
+          "explanation": "The spec names NFPA 110; the data sheet does not print it, so compliance cannot be confirmed.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.5,
+            "passed": false,
+            "reasons": [
+              "text requirement judged by AI",
+              "standard named in the spec not printed in the data sheet (checked by code)"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R25",
+            "parameter": "engine coolant heater",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "120 V, thermostatically controlled",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "An engine coolant heater, 120 V, thermostatically controlled, shall be provided.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "coolant heater",
+            "value": 1500.0,
+            "value_max": null,
+            "value_text": "Coolant heater 120 V, 1500 W, thermostat",
+            "unit": "W",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-CH Coolant heater 120 V, 1500 W, thermostat",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Coolant heater is 120 V, 1500 W with thermostat, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R26",
+            "parameter": "automatic transfer switch poles",
+            "operator": "==",
+            "value": 3.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be 400 A, 3 pole, 480 V and service entrance rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "Transfer switch 400 A, 3 pole, 480 V, service entrance rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-TS400 Transfer switch 400 A, 3 pole, 480 V, service entrance rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Transfer switch is stated as 3 pole, matching the required 3 poles.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R27",
+            "parameter": "automatic transfer switch voltage",
+            "operator": "==",
+            "value": 480.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "V",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be 400 A, 3 pole, 480 V and service entrance rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "Transfer switch 400 A, 3 pole, 480 V, service entrance rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-TS400 Transfer switch 400 A, 3 pole, 480 V, service entrance rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Transfer switch is rated 480 V, matching the required 480 V.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R28",
+            "parameter": "automatic transfer switch service entrance rating",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "service entrance rated",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be 400 A, 3 pole, 480 V and service entrance rated.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch",
+            "value": 400.0,
+            "value_max": null,
+            "value_text": "Transfer switch 400 A, 3 pole, 480 V, service entrance rated",
+            "unit": "A",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-TS400 Transfer switch 400 A, 3 pole, 480 V, service entrance rated",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Transfer switch is stated as service entrance rated.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R29",
+            "parameter": "automatic transfer switch listing",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 1008",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "The automatic transfer switch shall be listed to UL 1008.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "transfer switch listing",
+            "value": null,
+            "value_max": null,
+            "value_text": "UL 1008 listed transfer switch",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-UL1008 UL 1008 listed transfer switch",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Transfer switch is stated as UL 1008 listed.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        }
+      ],
+      "counts": {
+        "complies": 24,
+        "needs_review": 3,
+        "missing": 1,
+        "citations_blocked": 0
+      }
+    }
+  ],
+  "bids": [
+    {
+      "vendor": "Vendor A (synthetic)",
+      "currency": "USD",
+      "quoted_price": 168400.0,
+      "plugs": [],
+      "unpriced_gaps": [],
+      "leveled_price": 168400.0,
+      "deviations": 3,
+      "missing": 1,
+      "lead_time_weeks_min": 22.0,
+      "lead_time_weeks_max": 24.0,
+      "citations": [
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "Total Proposal Price $168,400.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery: 22-24 weeks after receipt of purchase order.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "1 X-200D generator set 200 kW with aluminum enclosure, 360 gal UL 142 sub-base $151,900.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "2 X-ATS400 automatic transfer switch, 400 A, 3 pole, 480 V, as submitted $9,800.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "3 Startup and load bank test as submitted $3,200.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "4 Freight to site $3,500.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "Exclusions: sales tax.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "vendor": "Vendor B (synthetic)",
+      "currency": "USD",
+      "quoted_price": 179900.0,
+      "plugs": [],
+      "unpriced_gaps": [],
+      "leveled_price": 179900.0,
+      "deviations": 0,
+      "missing": 0,
+      "lead_time_weeks_min": 24.0,
+      "lead_time_weeks_max": 26.0,
+      "citations": [
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Total Proposal Price",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery: 24-26 weeks after receipt of purchase order.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "1 Y-200 generator set 205 kW with aluminum enclosure, 420 gal UL 142 sub-base $162,400.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "2 Y-ATS400SE automatic transfer switch, 400 A, service entrance rated $10,600.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "3 Startup and 4-hour load bank test",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "4 Freight to site",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Exclusions: sales tax.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "vendor": "Vendor C (synthetic)",
+      "currency": "USD",
+      "quoted_price": 172250.0,
+      "plugs": [],
+      "unpriced_gaps": [
+        "Remote annunciator: Vendor C (synthetic) excludes it and no other bid prices it separately. Ask Vendor C (synthetic) for a price."
+      ],
+      "leveled_price": 172250.0,
+      "deviations": 0,
+      "missing": 1,
+      "lead_time_weeks_min": 30.0,
+      "lead_time_weeks_max": 30.0,
+      "citations": [
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Total Proposal Price $172,250.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery: 30 weeks ARO.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "1 Z-200C generator set 200 kW with aluminum enclosure, 48-hour UL 142 sub-base $155,850.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "2 Z-TS400 automatic transfer switch, 400 A, service entrance rated $9,900.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "3 Startup and 4-hour load bank test $3,000.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "4 Freight to site $3,500.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Exclusions: remote annunciator (by others); sales tax.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Exclusions: remote annunciator (by others); sales tax.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "vendor": "Vendor A (synthetic)",
+      "need_by": "2027-08-02",
+      "order_date": "2027-01-11",
+      "expected_delivery_earliest": "2027-07-26",
+      "expected_delivery_latest": "2027-09-20",
+      "slack_days_min": -49,
+      "slack_days_max": 7,
+      "risk_level": "high",
+      "drivers": [
+        "Lead time 22-24 weeks after receipt of purchase order (Vendor A (synthetic): 22-24 weeks after PO (as quoted).)",
+        "3 deviation(s) found by S1 -> 2 resubmittal cycle(s), adding 6-12 weeks (assumption).",
+        "Worst case arrives 49 days after the need-by date (Aug 2, 2027).",
+        "Submittal log status: Not yet submitted."
+      ],
+      "actions": [
+        "Resolve the 3 deviation(s) with Vendor A (synthetic) before the PO (RFI or clarification): without the resubmittal delay the worst case is Jun 28, 2027, 35 days before the need-by date.",
+        "The order would have had to be placed by Nov 23, 2026 to be on time in the worst case: ask Vendor A (synthetic) for an expedited delivery or move the need-by date."
+      ],
+      "assumptions": [
+        {
+          "name": "Vendor A (synthetic): resubmittal delay",
+          "value_min": 6.0,
+          "value_max": 12.0,
+          "unit": "weeks",
+          "note": "2 cycle(s) x 3-6 weeks (vendor revises 1-2 weeks + engineer re-reviews 2-4 weeks); 1-2 deviations = 1 cycle, 3+ = 2 cycles."
+        }
+      ],
+      "citations": [
+        {
+          "doc_id": "schedule_riverside_synthetic.csv",
+          "page": 2,
+          "quote": "A1000,Award generator purchase order,GEN-1,generator,2027-01-11,,SYNTHETIC. Planned PO date for the Riverside Pump Station generator (Section 26 32 13)",
+          "verified": true
+        },
+        {
+          "doc_id": "schedule_riverside_synthetic.csv",
+          "page": 3,
+          "quote": "A1010,Generator set GEN-1 delivered to site,GEN-1,generator,2027-08-02,A1000,SYNTHETIC. Need-by date: 29 weeks after the planned PO",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery: 22-24 weeks after receipt of purchase order.",
+          "verified": true
+        },
+        {
+          "doc_id": "submittal_log_riverside_synthetic.csv",
+          "page": 2,
+          "quote": "26 32 13-001,26 32 13,Generator set GEN-1: product data (SYNTHETIC),Award pending,Not yet submitted,,,0",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "vendor": "Vendor B (synthetic)",
+      "need_by": "2027-08-02",
+      "order_date": "2027-01-11",
+      "expected_delivery_earliest": "2027-06-28",
+      "expected_delivery_latest": "2027-07-12",
+      "slack_days_min": 21,
+      "slack_days_max": 35,
+      "risk_level": "low",
+      "drivers": [
+        "Lead time 24-26 weeks after receipt of purchase order (Vendor B (synthetic): 24-26 weeks after PO (as quoted).)",
+        "Submittal log status: Not yet submitted."
+      ],
+      "actions": [],
+      "assumptions": [],
+      "citations": [
+        {
+          "doc_id": "schedule_riverside_synthetic.csv",
+          "page": 2,
+          "quote": "A1000,Award generator purchase order,GEN-1,generator,2027-01-11,,SYNTHETIC. Planned PO date for the Riverside Pump Station generator (Section 26 32 13)",
+          "verified": true
+        },
+        {
+          "doc_id": "schedule_riverside_synthetic.csv",
+          "page": 3,
+          "quote": "A1010,Generator set GEN-1 delivered to site,GEN-1,generator,2027-08-02,A1000,SYNTHETIC. Need-by date: 29 weeks after the planned PO",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery: 24-26 weeks after receipt of purchase order.",
+          "verified": true
+        },
+        {
+          "doc_id": "submittal_log_riverside_synthetic.csv",
+          "page": 2,
+          "quote": "26 32 13-001,26 32 13,Generator set GEN-1: product data (SYNTHETIC),Award pending,Not yet submitted,,,0",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "vendor": "Vendor C (synthetic)",
+      "need_by": "2027-08-02",
+      "order_date": "2027-01-11",
+      "expected_delivery_earliest": "2027-08-09",
+      "expected_delivery_latest": "2027-08-09",
+      "slack_days_min": -7,
+      "slack_days_max": -7,
+      "risk_level": "high",
+      "drivers": [
+        "Lead time 30-30 weeks ARO (Vendor C (synthetic): 30-30 weeks after PO (as quoted).)",
+        "Worst case arrives 7 days after the need-by date (Aug 2, 2027).",
+        "Submittal log status: Not yet submitted."
+      ],
+      "actions": [
+        "To be on time in the worst case, place the order by Jan 4, 2027 (planned Jan 11, 2027), or ask Vendor C (synthetic) for an expedited delivery."
+      ],
+      "assumptions": [],
+      "citations": [
+        {
+          "doc_id": "schedule_riverside_synthetic.csv",
+          "page": 2,
+          "quote": "A1000,Award generator purchase order,GEN-1,generator,2027-01-11,,SYNTHETIC. Planned PO date for the Riverside Pump Station generator (Section 26 32 13)",
+          "verified": true
+        },
+        {
+          "doc_id": "schedule_riverside_synthetic.csv",
+          "page": 3,
+          "quote": "A1010,Generator set GEN-1 delivered to site,GEN-1,generator,2027-08-02,A1000,SYNTHETIC. Need-by date: 29 weeks after the planned PO",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery: 30 weeks ARO.",
+          "verified": true
+        },
+        {
+          "doc_id": "submittal_log_riverside_synthetic.csv",
+          "page": 2,
+          "quote": "26 32 13-001,26 32 13,Generator set GEN-1: product data (SYNTHETIC),Award pending,Not yet submitted,,,0",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "recommendation": "Award to Vendor B (synthetic) (leveled USD 179,900, 0 deviation(s), low delivery risk).",
+  "recommendation_reasons": [
+    "Ripple Check: Vendor A (synthetic): leveled price USD 168,400 -> 3 deviation(s) on X-200D (sound level at 7 m at full load, spec p.1; main line circuit breaker rating percentage, spec p.1; automatic transfer switch service entrance rating, spec p.1) -> resubmittal adds 6-12 weeks (assumption) -> delivery Jul 26, 2027 - Sep 20, 2027 vs need-by Aug 2, 2027: between 49 days late and 7 days early (high risk).",
+    "Ripple Check: Vendor B (synthetic): leveled price USD 179,900 -> no deviations found by S1 -> delivery Jun 28, 2027 - Jul 12, 2027 vs need-by Aug 2, 2027: 21 to 35 days of slack (low risk).",
+    "Vendor A (synthetic) is USD 11,500 cheaper after leveling, but its deviations ripple into the award and the delivery date.",
+    "Vendor B (synthetic): ask before award: Remote annunciator: Vendor B (synthetic) does not mention it and no bid prices it separately. Ask Vendor B (synthetic) to confirm it is included.",
+    "Vendor A (synthetic): Resolve the 3 deviation(s) with Vendor A (synthetic) before the PO (RFI or clarification): without the resubmittal delay the worst case is Jun 28, 2027, 35 days before the need-by date.",
+    "Vendor C (synthetic): To be on time in the worst case, place the order by Jan 4, 2027 (planned Jan 11, 2027), or ask Vendor C (synthetic) for an expedited delivery."
+  ],
+  "review_queue_count": 10,
+  "meta": {
+    "model": "anthropic:claude-haiku-5-5",
+    "llm_calls": 4,
+    "input_tokens": 11810,
+    "output_tokens": 5054,
+    "cost_usd": 0.0037080000000000004,
+    "seconds": 19.5
+  }
+}

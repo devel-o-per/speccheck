@@ -1,0 +1,644 @@
+"""SpecCheck demo app: a window into the same agents Amber calls over MCP.
+
+Owner: Person B.   Run:  venv\\Scripts\\python.exe -m streamlit run app.py
+
+Opens saved results from samples/ (instant, no AI cost, safe for the video). "Run live" re-runs
+S2, S3 and the coordinator for a full package (reusing its saved S1 results) and saves the result
+to out/. The app shows only what is in the reports: no verdict, number or quote is changed or
+invented, and nothing from data/heldout/ is ever read.
+
+Add a sample: copy its result files into samples/<folder>/ and add an entry to samples/samples.json.
+"""
+from __future__ import annotations
+
+import html
+import json
+import os
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+import pandas as pd
+import streamlit as st
+
+ROOT = Path(__file__).resolve().parent
+os.chdir(ROOT)  # the agents read .env, data/ and out/ relative to the repo root
+
+import importlib  # noqa: E402
+
+import app_data  # noqa: E402
+
+importlib.reload(app_data)  # pick up edits to app_data.py without restarting Streamlit
+from app_data import (ACCURACY_COLUMNS, ACCURACY_METHOD, OUTCOMES, RISK_LABEL, VERDICTS,  # noqa: E402
+                      ResultMissing, SampleError, condition, date_range, day_range, decision_key, finding_rows,
+                      fmt_date, fmt_money,
+                      load_accuracy, load_decisions, load_entry, load_manifest, product_counts, review_groups,
+                      ripple_impact, ripple_rows, save_decision, summary_sentence, sync_issues, timeline,
+                      title_block, winner)
+
+st.set_page_config(page_title="SpecCheck", page_icon="✅", layout="wide", initial_sidebar_state="expanded")
+
+# ---------------------------------------------------------------------------
+# Look: light page, blue sidebar and blue cards (colours from the team status page)
+# ---------------------------------------------------------------------------
+st.markdown("""<style>
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;500;600&display=swap');
+html, body, [data-testid="stAppViewContainer"], [data-testid="stSidebar"] { font-family:'Red Hat Text', system-ui, sans-serif; }
+h1, h2, h3, h4 { font-family:'Red Hat Display', system-ui, sans-serif !important; letter-spacing:-0.01em; }
+[data-testid="stMainBlockContainer"], .block-container { padding-top:2rem; max-width:1400px; }
+#MainMenu, footer { visibility:hidden; }
+.stTabs [data-baseweb="tab"] { font-weight:600; font-size:15px; }
+.sc-brand { display:flex; align-items:center; gap:10px; margin:0 0 18px; }
+.sc-brand b { font-family:'Red Hat Display',sans-serif; font-size:22px; font-weight:800; color:#eef1fb; }
+.sc-brand span { display:block; font-size:12.5px; color:#aeb6d6; }
+.sc-kicker { font-size:13px; font-weight:600; color:#4a5378; margin:0; }
+.sc-title { font-family:'Red Hat Display',sans-serif; font-weight:800; font-size:32px; color:#0b1433; margin:2px 0 4px; line-height:1.1; }
+.sc-about { color:#4a5378; font-size:14px; margin:0 0 14px; }
+.sc-tb { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); background:#0e1a40; border-radius:12px; overflow:hidden; margin-bottom:8px; }
+.sc-tb div { padding:10px 16px; border-right:1px solid #2a3870; }
+.sc-tb small { display:block; color:#aeb6d6; font-size:12px; }
+.sc-tb strong { color:#eef1fb; font-weight:600; font-size:14px; overflow-wrap:anywhere; }
+.sc-card { background:#121d45; color:#eef1fb; border:1px solid #2a3870; border-radius:12px; padding:18px 20px; margin-bottom:14px; }
+.sc-card h3 { color:#eef1fb; margin:0 0 4px; font-size:19px; }
+.sc-card p { color:#aeb6d6; margin:0; font-size:13.5px; }
+.sc-empty { border:1.5px dashed #b9c0d4; border-radius:12px; padding:28px; text-align:center; color:#4a5378; }
+.sc-bar { display:flex; height:10px; border-radius:6px; overflow:hidden; background:#1b2757; margin:14px 0 10px; }
+.sc-legend { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13.5px; color:#eef1fb; }
+.sc-dot { display:inline-block; width:9px; height:9px; border-radius:3px; margin-right:6px; }
+.v-deviates { background:#e8452c; } .v-needs_review { background:#f7e463; } .v-complies { background:#4fc1c6; } .v-missing { background:#6b76a8; }
+.sc-muted { color:#aeb6d6; font-size:12.5px; margin-top:10px; }
+.sc-award { border-top:4px solid #4fc1c6; }
+.sc-award .who { font-family:'Red Hat Display',sans-serif; font-weight:800; font-size:30px; color:#eef1fb; margin:2px 0 12px; }
+.sc-facts { display:flex; flex-wrap:wrap; gap:8px 32px; }
+.sc-facts small { display:block; color:#aeb6d6; font-size:12px; } .sc-facts b { font-size:18px; color:#eef1fb; }
+.sc-cond { margin-top:14px; background:rgba(247,228,99,.14); color:#f7e463; border-radius:8px; padding:10px 14px; font-size:14px; }
+.sc-ripwrap { overflow-x:auto; } .sc-ripin { min-width:760px; }
+.sc-riphead, .sc-rip { display:grid; grid-template-columns:140px repeat(6,minmax(0,1fr)); gap:6px; }
+.sc-riphead { padding:0 10px 8px; font-size:12px; font-weight:600; color:#aeb6d6; }
+.sc-rip { position:relative; padding:10px; border-radius:10px; background:#F7F8FB; margin-bottom:8px; align-items:stretch; }
+.sc-rip.win { background:#EEF8F8; box-shadow:inset 0 0 0 2px #4fc1c6; }
+.sc-rip .line { position:absolute; left:156px; right:20px; top:50%; height:2px; background:#C5CBDB; }
+.sc-rip .vend { position:relative; color:#0b1433; font-weight:700; font-size:14px; }
+.sc-rip .tag { display:inline-block; margin-top:4px; background:#0b1433; color:#f7e463; border-radius:999px; padding:1px 9px; font-size:11.5px; font-weight:600; }
+.sc-step { position:relative; border-radius:8px; padding:7px 8px; min-width:0; }
+.sc-step b { display:block; font-size:13.5px; } .sc-step span { display:block; font-size:11.5px; opacity:.92; overflow-wrap:anywhere; }
+.st-ok { background:#4fc1c6; color:#0b1433; } .st-bad { background:#ff8a76; color:#0b1433; } .st-warn { background:#f7e463; color:#0b1433; }
+.st-n { background:#121d45; color:#eef1fb; } .st-win { background:#0b1433; color:#4fc1c6; box-shadow:inset 0 0 0 2px #4fc1c6; }
+.sc-ev h3 { font-size:20px; margin:2px 0 0; }
+.sc-evh { display:flex; justify-content:space-between; gap:12px; align-items:flex-start; margin-bottom:14px; }
+.sc-evh small { color:#aeb6d6; font-size:12.5px; font-weight:600; }
+.sc-stamp { border:3px double currentColor; border-radius:8px; padding:6px 12px; text-align:center; font-weight:800;
+  font-family:'Red Hat Display',sans-serif; font-size:15px; white-space:nowrap; }
+.sc-stamp small { display:block; font-family:'Red Hat Text',sans-serif; font-weight:600; font-size:11.5px; color:inherit; opacity:.9; }
+.s-deviates { color:#ff8a76; } .s-needs_review { color:#f7e463; } .s-complies { color:#4fc1c6; } .s-missing { color:#aeb6d6; }
+.sc-q { margin:0 0 14px; }
+.sc-qh { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; font-size:12.5px; color:#aeb6d6; }
+.sc-qh span:first-child { color:#eef1fb; font-weight:600; font-size:13.5px; }
+.sc-q blockquote { margin:6px 0 0; padding:10px 14px; background:#0e1a40; border-left:3px solid; border-radius:6px;
+  color:#eef1fb; font-style:italic; font-size:14.5px; line-height:1.5; }
+.sc-none { margin-top:6px; padding:10px 14px; border:1.5px dashed #34448a; border-radius:6px; color:#aeb6d6; font-size:13.5px; }
+.sc-ok { color:#4fc1c6; font-weight:600; margin-left:6px; } .sc-bad { color:#ff8a76; font-weight:600; margin-left:6px; }
+.sc-why { color:#eef1fb !important; font-size:14px !important; margin:2px 0 12px !important; }
+.sc-gate { background:#0e1a40; border-radius:8px; padding:10px 14px; font-size:13px; color:#aeb6d6; }
+.sc-gate b { color:#eef1fb; } .sc-gate ul { margin:6px 0 0; padding-left:18px; }
+.sc-lq { margin:4px 0 10px; padding:8px 12px; background:#fff; border-left:3px solid #3b4fd8; border-radius:6px; color:#1c2340; font-style:italic; font-size:14px; }
+.sc-lq small { display:block; font-style:normal; color:#4a5378; font-size:12px; margin-bottom:2px; }
+.sc-flag { background:#FBE3DE; color:#7a1a10; border-radius:8px; padding:10px 14px; margin:0 0 10px; font-size:14px; }
+.sc-note { background:#FBF3C8; color:#5c4a00; border-radius:8px; padding:8px 12px; margin:0 0 8px; font-size:13.5px; }
+.sc-asm { border:1.5px dashed #b7962a; border-radius:8px; padding:8px 12px; margin:0 0 8px; font-size:13.5px; color:#1c2340; background:#fffdf3; }
+.sc-banner { background:#FBF3C8; color:#4a3b00; border:1px solid #e2c75a; border-radius:10px; padding:10px 16px; margin:0 0 14px; font-weight:600; font-size:14.5px; }
+.sc-sum { font-size:16px; color:#1c2340; margin:4px 0 12px; } .sc-sum b { color:#0b1433; }
+.sc-grp { background:#fff; border:1px solid #d3d8e4; border-radius:10px; padding:10px 14px; margin:10px 0 4px; }
+.sc-grp b { color:#0b1433; font-size:15px; } .sc-grp .n { color:#4a5378; font-weight:600; margin-left:6px; }
+.sc-grp .eg { display:block; color:#4a5378; font-size:13px; font-style:italic; margin-top:2px; overflow-wrap:anywhere; }
+.sc-impact { background:rgba(232,69,44,.14); border-radius:8px; padding:10px 14px; font-size:13px; color:#eef1fb; margin-bottom:12px; }
+.sc-impact b { color:#ff8a76; }
+.sc-run { display:flex; flex-wrap:wrap; gap:10px 24px; margin-top:6px; }
+.sc-run small { display:block; font-size:12.5px; color:#aeb6d6; } .sc-run b { font-size:22px; color:#eef1fb; font-weight:700; }
+.sc-runm { font-size:12.5px; color:#aeb6d6; margin-top:6px; }
+.sc-evh { flex-wrap:wrap; } .sc-evh > div:first-child { flex:1 1 200px; min-width:0; }
+.sc-chart h3 { margin-bottom:2px; } .sc-key { display:flex; flex-wrap:wrap; gap:4px 16px; font-size:12.5px; color:#aeb6d6; margin:8px 0 12px; }
+.sc-key i { display:inline-block; width:11px; height:11px; border-radius:3px; margin-right:6px; vertical-align:-1px; }
+.sc-brow { display:grid; grid-template-columns:minmax(120px,190px) 1fr minmax(90px,120px); gap:12px; align-items:center; padding:9px 0; border-top:1px solid #2a3870; }
+.sc-brow .who { font-weight:600; font-size:14px; } .sc-brow .who span { display:inline-block; margin-left:6px; background:#4fc1c6; color:#0b1433; border-radius:999px; padding:0 8px; font-size:11.5px; }
+.sc-track { display:flex; height:20px; border-radius:5px; overflow:hidden; background:#1b2757; }
+.sc-brow .val { text-align:right; font-weight:700; font-variant-numeric:tabular-nums; } .sc-brow .val small { display:block; font-weight:400; font-size:11.5px; color:#aeb6d6; }
+.sc-tl { position:relative; margin-left:170px; padding-top:22px; } .sc-tlrow { display:flex; align-items:center; height:46px; border-top:1px solid #2a3870; }
+.sc-tlrow .who { width:170px; margin-left:-170px; flex:none; font-size:13.5px; font-weight:600; padding-right:10px; }
+.sc-tlrow .lane { position:relative; flex:1; height:100%; }
+.sc-tlrow .bar { position:absolute; top:12px; height:22px; border-radius:5px; }
+.sc-ticks { position:relative; height:24px; border-top:1px solid #2a3870; } .sc-ticks span { top:6px; } .sc-ticks span { position:absolute; font-size:11.5px; color:#aeb6d6; transform:translateX(-50%); white-space:nowrap; }
+.sc-vline { position:absolute; top:0; bottom:24px; border-left:2px dashed #aeb6d6; pointer-events:none; }
+.sc-vline.need { border-left:3px solid #f7e463; }
+.sc-vline span { position:absolute; top:2px; left:5px; font-size:11.5px; font-weight:700; white-space:nowrap; color:#aeb6d6; }
+.sc-vline.need span { color:#f7e463; } .sc-vline.flip span { left:auto; right:5px; }
+.r-low { background:#4fc1c6; } .r-medium { background:#f7e463; } .r-high { background:#ff8a76; } .r-unknown { background:#6b76a8; }
+.sc-plain { border-radius:8px; padding:8px 12px; margin:0 0 8px; font-size:13.5px; color:#1c2340; background:#fff; }
+</style>""", unsafe_allow_html=True)
+
+
+def esc(x) -> str:
+    return html.escape(str(x if x is not None else "—"))
+
+
+def md(s: str) -> None:
+    # one line of HTML, never indented: Markdown would turn indented HTML into a code block
+    st.markdown(s, unsafe_allow_html=True)
+
+
+def cite_light(c: dict | None, prefix: str = "") -> str:
+    if not c:
+        return ""
+    ok = "verified on the page" if c.get("verified") else "not verified"
+    return (f'<div class="sc-lq"><small>{esc(prefix)}{esc(Path(c["doc_id"]).name)}, page {esc(c["page"])}, {ok}</small>'
+            f'{esc(c["quote"])}</div>')
+
+
+def empty(msg: str, sub: str = "") -> None:
+    md(f'<div class="sc-empty"><b>{esc(msg)}</b>' + (f"<br>{esc(sub)}" if sub else "") + "</div>")
+
+
+def assumption(a: dict) -> str:
+    return (f'<div class="sc-asm"><b>Assumption:</b> {esc(a["name"])}, {a["value_min"]:g} to {a["value_max"]:g} '
+            f'{esc(a["unit"])}. {esc(a.get("note", ""))}</div>')
+
+
+# ---------------------------------------------------------------------------
+# Data (cached; reloads when a sample file changes)
+# ---------------------------------------------------------------------------
+@st.cache_data(show_spinner=False)
+def _manifest(_stamp: float) -> list[dict]:
+    return load_manifest(ROOT)
+
+
+@st.cache_data(show_spinner="Opening saved results…")
+def _entry(entry: dict, _stamp: float) -> dict:
+    return load_entry(ROOT, entry)
+
+
+def _stamp(*rel: str | None) -> float:
+    return sum((ROOT / "samples" / r).stat().st_mtime for r in rel if r and (ROOT / "samples" / r).exists())
+
+
+def run_live(entry: dict, saved: dict) -> dict:
+    """S2 + S3 + coordinator again for a full package, reusing its saved S1 results. Saved to out/."""
+    from speccheck.audit_log import log_call
+    from speccheck.coordinator import review_package
+    from speccheck.schemas import ComplianceReport
+    cfg = entry["live"]
+    d = ROOT / "data"
+    spec, schedule = d / "specs" / cfg["spec"], d / "schedules" / cfg["schedule"]
+    subs = [(d / "submittals" / s["path"], s.get("model")) for s in cfg["submittals"]]
+    bids = [d / "bids" / b for b in cfg["bids"]]
+    log = d / "schedules" / cfg["submittal_log"] if cfg.get("submittal_log") else None
+    for p in [spec, schedule, *[s for s, _ in subs], *bids, *([log] if log else [])]:
+        if "heldout" in p.as_posix().lower() or not p.is_file():
+            raise FileNotFoundError(f"not found or not allowed: {p.relative_to(ROOT)}")
+    compliance = [ComplianceReport.model_validate(c) for c in saved["report"]["compliance"]]
+    inputs = {"package": entry["id"], **cfg, "compliance_reused": True}
+    t0 = time.perf_counter()
+    try:
+        rep = review_package(str(spec), [(str(s), m) for s, m in subs], [str(b) for b in bids], str(schedule),
+                             submittal_log_path=str(log) if log else None, equipment_tag=cfg.get("equipment_tag"),
+                             package_name=f"{entry['id']}_live", compliance=compliance)
+    except Exception as e:
+        log_call("app_run_live", inputs, error=e, seconds=time.perf_counter() - t0)
+        raise
+    result = rep.model_dump(mode="json")
+    out = ROOT / "out" / f"package_{entry['id']}_live.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    log_call("app_run_live", inputs, result, seconds=time.perf_counter() - t0, meta=rep.meta)
+    return {**saved, "report": result, "s2": None, "files": [str(out.relative_to(ROOT))]}
+
+
+try:
+    entries = _manifest(_stamp("samples.json"))
+except SampleError as e:
+    st.error(f"Could not open the samples: {e}")
+    st.stop()
+
+# ---------------------------------------------------------------------------
+# Sidebar
+# ---------------------------------------------------------------------------
+with st.sidebar:
+    md('<div class="sc-brand"><svg aria-hidden="true" width="28" height="32" viewBox="0 0 30 34">'
+       '<path d="M2 2h18l8 8v22H2z" fill="none" stroke="#eef1fb" stroke-width="2.2"/>'
+       '<path d="M20 2v8h8" fill="none" stroke="#eef1fb" stroke-width="2.2"/>'
+       '<path d="M8 20l4.5 4.5L22 15" fill="none" stroke="#4fc1c6" stroke-width="3"/></svg>'
+       '<div><b>SpecCheck</b><span>Procurement review for Amber</span></div></div>')
+    by_id = {e["id"]: e for e in entries}
+    pick = st.selectbox("Package", list(by_id), format_func=lambda i: by_id[i]["title"])
+    entry = by_id[pick]
+    missing = None
+    try:
+        saved = _entry(entry, _stamp(entry.get("package"), entry.get("s2_report"), *(entry.get("reports") or [])))
+    except ResultMissing as e:
+        missing, saved = str(e), None
+    except SampleError as e:
+        st.error(str(e))
+        st.stop()
+    if missing:
+        st.caption("This sample's result has not been generated yet.")
+
+    live_key = f"live_{pick}"
+    view = saved
+    if missing:
+        pass
+    elif live_key in st.session_state:
+        which = st.segmented_control("Results", ["Saved", "Live run"], default="Live run", key=f"which_{pick}")
+        view = st.session_state[live_key] if which == "Live run" else saved
+    else:
+        st.caption("Saved results open instantly and cost nothing.")
+
+    if entry.get("live") and not missing:
+        with st.popover("Run live", width="stretch"):
+            st.markdown("Runs bid leveling, delivery risk and the coordinator again with your `CLAUDE_API_KEY`. "
+                        "The saved compliance results are reused. The result is saved to `out/`.")
+            if st.button("Start the run", type="primary"):
+                try:
+                    with st.spinner("Running S2, S3 and the coordinator…"):
+                        st.session_state[live_key] = run_live(entry, saved)
+                    st.rerun()
+                except Exception as e:  # show the problem, keep the saved results on screen
+                    st.error(f"The live run stopped: {type(e).__name__}: {e}")
+    else:
+        st.button("Run live", width="stretch", disabled=True,
+                  help="Live runs are set up for full packages (with bids and a schedule).")
+
+    meta = view["report"].get("meta") if view else None
+    if meta:
+        md(f'<div class="sc-run"><div><small>Cost per run</small><b>${meta["cost_usd"]:.4f}</b></div>'
+           f'<div><small>Time per run</small><b>{meta["seconds"]:.1f} s</b></div></div>'
+           f'<div class="sc-runm">{esc(meta["model"])}, {esc(meta["llm_calls"])} AI calls</div>')
+
+if missing:
+    md(f'<p class="sc-kicker">Package review</p><div class="sc-title">{esc(entry.get("title") or pick)}</div>')
+    if entry.get("banner"):
+        md(f'<div class="sc-banner">{esc(entry["banner"])}</div>')
+    st.info(f"Result not generated yet — run {entry.get('make') or 'the script that makes it'}\n\n(missing: {missing})")
+    st.stop()
+
+report = view["report"]
+s2 = view.get("s2")
+has_bids = bool(report.get("bids"))
+
+# ---------------------------------------------------------------------------
+# Header
+# ---------------------------------------------------------------------------
+md(f'<p class="sc-kicker">Package review</p><div class="sc-title">{esc(view["title"])}</div>'
+   f'<p class="sc-about">{esc(view["about"])}</p>')
+if view.get("banner"):
+    md(f'<div class="sc-banner">{esc(view["banner"])}</div>')
+md('<div class="sc-tb">' + "".join(f"<div><small>{esc(k)}</small><strong>{esc(v)}</strong></div>"
+                                    for k, v in title_block(view)) + "</div>")
+
+tab_pkg, tab_comp, tab_bids, tab_del, tab_rev = st.tabs(["Package", "Compliance", "Bids", "Delivery", "Review queue"])
+
+
+def product_card(c: dict) -> str:
+    pc = product_counts(c)
+    bar = "".join(f'<div class="v-{v}" style="width:{100 * pc["counts"][v] / max(pc["total"], 1):.2f}%"></div>'
+                  for v, _ in VERDICTS)
+    legend = "".join(f'<span><span class="sc-dot v-{v}"></span>{esc(lbl)} <b>{pc["counts"][v]}</b></span>'
+                     for v, lbl in VERDICTS)
+    name = c.get("model_number") or Path(c["submittal_doc"]).stem
+    blocked = f' Quotes blocked by the citation checker: {pc["blocked"]}.' if pc["blocked"] else ""
+    return (f'<div class="sc-card"><h3>{esc(name)}</h3><p>{esc(c.get("vendor"))}, {esc(Path(c["submittal_doc"]).name)}</p>'
+            f'<div class="sc-bar">{bar}</div><div class="sc-legend">{legend}</div>'
+            f'<div class="sc-muted">{esc(summary_sentence(c))}{blocked}</div></div>')
+
+
+def product_picker(comp: list[dict], key: str, start: int = 0) -> int:
+    names = [c.get("model_number") or Path(c["submittal_doc"]).stem for c in comp]
+    if len(comp) < 2:
+        return 0
+    choice = st.segmented_control("Product", list(range(len(comp))), format_func=lambda i: names[i],
+                                  default=start, key=key)
+    return start if choice is None else choice
+
+
+# ---------------------------------------------------------------------------
+# Package tab: the award and the Ripple Check
+# ---------------------------------------------------------------------------
+with tab_pkg:
+    if has_bids:
+        win = winner(report)
+        wb = next((b for b in report["bids"] if b["vendor"] == win), None)
+        wr = next((r for r in report.get("risks") or [] if r["vendor"] == win), None)
+        facts = ""
+        if wb:
+            facts += f'<div><small>Leveled price</small><b>{esc(fmt_money(wb.get("leveled_price"), wb.get("currency", "")))}</b></div>'
+            facts += f'<div><small>Spec deviations</small><b>{esc(wb.get("deviations", 0))}</b></div>'
+        if wr:
+            facts += f'<div><small>Delivery risk</small><b>{esc(RISK_LABEL.get(wr["risk_level"], wr["risk_level"]))}</b></div>'
+            facts += f'<div><small>Slack to need-by</small><b>{esc(day_range(wr.get("slack_days_min"), wr.get("slack_days_max")))}</b></div>'
+        cond = condition(report)
+        md(f'<div class="sc-card sc-award"><p>Recommended award</p><div class="who">{esc(win or report.get("recommendation") or "No award")}</div>'
+           f'<div class="sc-facts">{facts}</div>'
+           + (f'<div class="sc-cond"><b>Before you award:</b> {esc(cond)}</div>' if cond else "") + "</div>")
+
+        rows = ripple_rows(report)
+        head = "".join(f"<span>{h}</span>" for h in ["Vendor", "Leveled price", "Spec deviations", "Resubmittal delay",
+                                                       "Expected delivery", "Slack to need-by", "Award"])
+        body = ""
+        for i, r in enumerate(rows):
+            tag = '<span class="tag">Cheapest after leveling</span>' if i == 0 and len(rows) > 1 else ""
+            steps = "".join(f'<div class="sc-step st-{cls}"><b>{esc(t)}</b><span>{esc(sub)}</span></div>'
+                            for cls, t, sub in r["steps"])
+            body += (f'<div class="sc-rip{" win" if r["is_winner"] else ""}"><div class="line"></div>'
+                     f'<div class="vend">{esc(r["vendor"])}<br>{tag}</div>{steps}</div>')
+        md(f'<div class="sc-card"><h3>Ripple Check</h3><p>A spec deviation means a resubmittal, the resubmittal '
+           f'moves the delivery date, and the delivery date decides whether a low price is still worth it. '
+           f'Bids are sorted from cheapest.</p><div style="height:14px"></div>'
+           f'<div class="sc-ripwrap"><div class="sc-ripin"><div class="sc-riphead">{head}</div>{body}</div></div></div>')
+
+        with st.expander("How the coordinator reached this, with page citations"):
+            for line in report.get("recommendation_reasons") or []:
+                st.markdown(f"- {line}")
+        if report.get("conflicts"):
+            n = len(report["conflicts"])
+            with st.expander(f"Sent to a person: {n} conflict{'' if n == 1 else 's'} between the agents"):
+                for cf in report["conflicts"]:
+                    md(f'<div class="sc-flag">{esc(cf["description"])}</div>')
+                    for c in cf.get("citations") or []:
+                        md(cite_light(c))
+        with st.expander("Products checked"):
+            for c in report.get("compliance") or []:
+                md(product_card(c))
+    else:
+        for c in report.get("compliance") or []:
+            md(product_card(c))
+        st.caption("This sample is a compliance check only: no bids, so no award or delivery risk.")
+
+    with st.expander("How accurate is SpecCheck?"):
+        rounds = load_accuracy(ROOT)
+        if rounds:
+            st.dataframe(pd.DataFrame([{label: r.get(key, "—") for key, label in ACCURACY_COLUMNS} for r in rounds]),
+                         hide_index=True)
+            st.caption("Held-out rounds only: every round is shown, including misses.")
+        else:
+            st.markdown("**Held-out result: pending**")
+        st.markdown(ACCURACY_METHOD)
+        st.caption("Illustrative and catalog samples in this app are never used for an accuracy number.")
+    st.caption("Files: " + ", ".join(view["files"]))
+
+# ---------------------------------------------------------------------------
+# Compliance tab: every requirement with its evidence
+# ---------------------------------------------------------------------------
+VERDICT_CELL = {  # table cells on the light page: soft background, dark text
+    "deviates": "background-color:#FBE3DE;color:#7a1a10;font-weight:600",
+    "needs_review": "background-color:#FBF3C8;color:#5c4a00;font-weight:600",
+    "complies": "background-color:#DDF3F3;color:#0e5457;font-weight:600",
+    "missing": "background-color:#E8EAF2;color:#39424E",
+}
+LABEL_TO_VERDICT = {lbl: v for v, lbl in VERDICTS}
+
+
+def quote_block(title: str, cit: dict | None, accent: str) -> str:
+    if not cit:
+        return (f'<div class="sc-q"><div class="sc-qh"><span>{esc(title)}</span></div>'
+                f'<div class="sc-none">The data sheet does not state this, so there is no product quote.</div></div>')
+    badge = ('<span class="sc-ok">Verified on the page</span>' if cit.get("verified")
+             else '<span class="sc-bad">Not verified</span>')
+    return (f'<div class="sc-q"><div class="sc-qh"><span>{esc(title)}</span>'
+            f'<span>{esc(Path(cit["doc_id"]).name)}, page {esc(cit["page"])} {badge}</span></div>'
+            f'<blockquote style="border-left-color:{accent}">{esc(cit["quote"])}</blockquote></div>')
+
+
+def evidence_card(row: dict, impact: list[str] | None = None) -> str:
+    f = row["finding"]
+    g = f["gate"]
+    gate = "Passed the Evidence Gate" if g["passed"] else "Sent to a person: the Evidence Gate was not sure enough"
+    reasons = "".join(f"<li>{esc(x)}</li>" for x in g.get("reasons") or [])
+    return (f'<div class="sc-card sc-ev">'
+            f'<div class="sc-evh"><div><small>{esc(row["id"])}</small><h3>{esc(row["requirement"])}</h3></div>'
+            f'<div class="sc-stamp s-{row["verdict"]}">{esc(row["verdict_label"])}<small>confidence {g["confidence"]:.2f}</small></div></div>'
+            + quote_block(f'Spec requires: {row["requires"]}', f["requirement"]["citation"], "#3b4fd8")
+            + quote_block(f'Product offers: {row["offers"]}', (f.get("product_fact") or {}).get("citation"), "#4fc1c6")
+            + f'<p class="sc-why">{esc(f["explanation"])}</p>'
+            + "".join(f'<div class="sc-impact"><b>Ripple Check:</b> {esc(x)}</div>' for x in (impact or []))
+            + f'<div class="sc-gate"><b>{esc(gate)}</b>{"<ul>" + reasons + "</ul>" if reasons else ""}</div></div>')
+
+
+with tab_comp:
+    comp = report.get("compliance") or []
+    if not comp:
+        empty("No compliance check in this package.")
+    else:
+        start = max(range(len(comp)), key=lambda i: product_counts(comp[i])["counts"]["deviates"])
+        idx = product_picker(comp, f"prod_{pick}", start)
+        c = comp[idx]
+        pc = product_counts(c)
+        rows = finding_rows(c)
+        filters = ["All"] + [lbl for v, lbl in VERDICTS if pc["counts"][v]]
+        flt = st.segmented_control(
+            "Show", filters, default="All", key=f"flt_{pick}_{idx}",
+            format_func=lambda x: f"{x} {pc['total'] if x == 'All' else pc['counts'][LABEL_TO_VERDICT[x]]}") or "All"
+        shown = rows if flt == "All" else [r for r in rows if r["verdict_label"] == flt]
+        md(f'<p class="sc-sum"><b>{esc(summary_sentence(c))}</b></p>')
+        note = f"{c.get('vendor') or ''} {c.get('model_number') or ''}, {Path(c['submittal_doc']).name}."
+        if pc["blocked"]:
+            note += f" {pc['blocked']} quote{'s' if pc['blocked'] != 1 else ''} blocked by the citation checker."
+        st.caption(note.strip())
+
+        left, right = st.columns([3, 2], gap="medium")
+        with left:
+            df = pd.DataFrame([{k: r[k] for k in ("id", "requirement", "verdict_label", "confidence", "requires", "offers")}
+                               for r in shown])
+            styled = df.style.map(lambda v: VERDICT_CELL.get(LABEL_TO_VERDICT.get(v, ""), ""), subset=["verdict_label"])
+            event = st.dataframe(
+                styled, hide_index=True, height=560, on_select="rerun", selection_mode="single-row",
+                key=f"tbl_{pick}_{idx}_{flt}",
+                column_config={
+                    "id": st.column_config.TextColumn("ID", width="small"),
+                    "requirement": st.column_config.TextColumn("Requirement", width="medium"),
+                    "requires": st.column_config.TextColumn("Spec requires", width="medium"),
+                    "offers": st.column_config.TextColumn("Product offers", width="medium"),
+                    "verdict_label": st.column_config.TextColumn("Verdict", width="small"),
+                    "confidence": st.column_config.NumberColumn("Confidence", format="%.2f", width="small"),
+                })
+            st.caption("Click a row to see its evidence.")
+        with right:
+            sel = event.selection.rows if event is not None else []
+            if shown:
+                row = shown[sel[0]] if sel else shown[0]
+                impact = ripple_impact(report, c.get("model_number")) if row["verdict"] == "deviates" else []
+                md(evidence_card(row, impact))
+
+# ---------------------------------------------------------------------------
+# Bids tab: from quoted price to leveled price
+# ---------------------------------------------------------------------------
+with tab_bids:
+    if not has_bids:
+        empty("No bids in this package.", "This sample is a compliance check only.")
+    else:
+        for issue in sync_issues(report, s2):
+            st.warning(f"The two result files disagree. {issue}. This page uses the package report; "
+                       "re-run the package before the demo.")
+        win = winner(report)
+        lead = {lt["vendor"]: lt for lt in (s2 or {}).get("lead_times") or []}
+        table = []
+        top = max((b.get("leveled_price") or 0) for b in report["bids"]) or 1
+        cur = report["bids"][0].get("currency", "")
+        rows_html = ""
+        for b in report["bids"]:
+            q, lv = b.get("quoted_price") or 0, b.get("leveled_price") or 0
+            add = max(lv - q, 0)
+            lt = lead.get(b["vendor"])
+            weeks = (f"{lt['weeks_after_po_min']:g} to {lt['weeks_after_po_max']:g} weeks after PO" if lt else
+                     f"{b.get('lead_time_weeks_min') or 0:g} to {b.get('lead_time_weeks_max') or 0:g} weeks")
+            table.append({"Vendor": b["vendor"] + ("  (award)" if b["vendor"] == win else ""),
+                          "Quoted": fmt_money(b.get("quoted_price"), b.get("currency", "")),
+                          "Added by leveling": fmt_money(add),
+                          "Leveled": fmt_money(b.get("leveled_price"), b.get("currency", "")),
+                          "Spec deviations": b.get("deviations", 0),
+                          "Lead time": weeks})
+            rows_html += (f'<div class="sc-brow"><div class="who">{esc(b["vendor"])}'
+                          + ('<span>Award</span>' if b["vendor"] == win else "") + '</div>'
+                          f'<div class="sc-track"><div style="width:{100 * q / top:.2f}%;background:#8fa0f5"></div>'
+                          f'<div style="width:{100 * add / top:.2f}%;background:#f7e463"></div></div>'
+                          f'<div class="val">{esc(fmt_money(lv))}<small>quoted {esc(fmt_money(q))}</small></div></div>')
+        md(f'<div class="sc-card sc-chart"><h3>From quoted price to leveled price</h3>'
+           f'<p>Leveled price = quoted price plus anything the bid left out, priced from another bid ({esc(cur)}).</p>'
+           f'<div class="sc-key"><span><i style="background:#8fa0f5"></i>Quoted</span>'
+           f'<span><i style="background:#f7e463"></i>Added by leveling</span></div>{rows_html}</div>')
+        st.dataframe(pd.DataFrame(table), hide_index=True)
+        if report.get("recommendation"):
+            st.markdown(f"**Recommendation:** {report['recommendation']}")
+
+        st.markdown("#### Each bid in detail")
+        conflicts = {cf.get("vendor"): cf for cf in report.get("conflicts") or []}
+        notes = (s2 or {}).get("notes") or []
+        clar = (s2 or {}).get("clarifications") or {}
+        for b in report["bids"]:
+            v = b["vendor"]
+            flags = []
+            if v in conflicts:
+                flags.append("claims full compliance, S1 found deviations")
+            if b.get("unpriced_gaps"):
+                k = len(b["unpriced_gaps"])
+                flags.append(f"{k} unpriced gap{'s' if k != 1 else ''}")
+            if any(n.startswith(v) and "but the total says" in n for n in notes):
+                flags.append("total does not match its line items")
+            label = f"{v}: {fmt_money(b.get('leveled_price'), b.get('currency', ''))}" + (f" ({'; '.join(flags)})" if flags else "")
+            with st.expander(label):
+                if v in conflicts:
+                    md(f'<div class="sc-flag"><b>Claims full compliance, but S1 found deviations.</b> {esc(conflicts[v]["description"])}</div>')
+                    for c in conflicts[v].get("citations") or []:
+                        md(cite_light(c))
+                for p in b.get("plugs") or []:
+                    md(f'<p><b>Hidden exclusion priced in:</b> {esc(p.get("scope"))}, +{esc(fmt_money(p.get("amount")))} '
+                       f'from {esc(p.get("source_vendor"))}. {esc(p.get("why", ""))}. Rule: {esc(p.get("rule", ""))}.</p>')
+                    md(cite_light(p.get("citation"), "Price from: ") + cite_light(p.get("spec_citation"), "Spec: "))
+                for gap in b.get("unpriced_gaps") or []:
+                    md(f'<div class="sc-flag"><b>Nobody priced this.</b> {esc(gap)}</div>')
+                for n in notes:
+                    if n.startswith(v) and "line items" in n:
+                        md(f'<div class="{"sc-note" if "but the total says" in n else "sc-plain"}">{esc(n)}</div>')
+                lt = lead.get(v)
+                if lt:
+                    md(f'<p><b>Lead time:</b> {esc(lt.get("how"))}</p>' + cite_light(lt.get("citation")))
+                if clar.get(v):
+                    st.markdown("**Ask the bidder before award**\n" + "\n".join(f"- {q}" for q in clar[v]))
+                if not s2:
+                    st.caption("Notes, lead-time working and questions come from the S2 report file, which this run did not save.")
+
+# ---------------------------------------------------------------------------
+# Delivery tab: expected delivery against the need-by date
+# ---------------------------------------------------------------------------
+with tab_del:
+    risks = report.get("risks") or []
+    if not risks:
+        empty("No bids in this package.", "Delivery risk needs bids and a schedule.")
+    else:
+        tl = timeline(risks)
+        ticks = "".join(f'<span style="left:{t["left"]:.2f}%">{esc(t["label"])}</span>' for t in tl["ticks"])
+        vlines = "".join(f'<div class="sc-vline{" need" if ln["kind"] == "need_by" else ""}{" flip" if ln["left"] > 70 else ""}" '
+                         f'style="left:{ln["left"]:.2f}%">'
+                         f'<span>{esc(ln["label"])}</span></div>' for ln in tl["lines"])
+        rows_html = "".join(
+            f'<div class="sc-tlrow"><div class="who">{esc(r["vendor"])}</div><div class="lane">'
+            + (f'<div class="bar r-{r["level"]}" style="left:{r["left"]:.2f}%;width:{r["width"]:.2f}%" '
+               f'title="{esc(r["range"])}, slack {esc(r["slack"])}"></div>' if r["left"] is not None else "")
+            + '</div></div>' for r in tl["rows"])
+        md(f'<div class="sc-card sc-chart"><h3>Expected delivery against the need-by date</h3>'
+           f'<p>Each bar runs from the earliest to the latest expected delivery, including any resubmittal delay.</p>'
+           f'<div class="sc-key"><span><i class="r-low"></i>Low risk</span><span><i class="r-medium"></i>Medium risk</span>'
+           f'<span><i class="r-high"></i>High risk</span></div>'
+           f'<div class="sc-ripwrap"><div style="min-width:640px"><div class="sc-tl">'
+           f'{rows_html}<div class="sc-ticks">{ticks}</div>{vlines}</div></div></div></div>')
+        st.dataframe(pd.DataFrame([{"Vendor": r["vendor"],
+                                    "Expected delivery": date_range(r.get("expected_delivery_earliest"), r.get("expected_delivery_latest")),
+                                    "Slack to need-by (negative = late)": day_range(r.get("slack_days_min"), r.get("slack_days_max")),
+                                    "Risk": RISK_LABEL.get(r["risk_level"], r["risk_level"])} for r in risks]),
+                     hide_index=True)
+
+        st.markdown("#### What drives each date")
+        for r in risks:
+            with st.expander(f"{r['vendor']}: {RISK_LABEL.get(r['risk_level'], r['risk_level']).lower()}"):
+                for d in r.get("drivers") or []:
+                    st.markdown(f"- {d}")
+                for a in r.get("assumptions") or []:
+                    md(assumption(a))
+                if r.get("actions"):
+                    st.markdown("**What to do**\n" + "\n".join(f"- {x}" for x in r["actions"]))
+        if (s2 or {}).get("assumptions"):
+            with st.expander("Assumptions used for lead times"):
+                for a in s2["assumptions"]:
+                    md(assumption(a))
+
+# ---------------------------------------------------------------------------
+# Review queue: the Evidence Gate's hand-off to a person
+# ---------------------------------------------------------------------------
+with tab_rev:
+    comp = report.get("compliance") or []
+    mine = {k: d for k, d in load_decisions(ROOT).items() if k.startswith(f"{pick}|")}
+    total = sum(product_counts(c)["counts"]["needs_review"] for c in comp)
+    st.markdown(f"#### {len(mine)} of {total} reviewed")
+    st.progress(min(len(mine) / total, 1.0) if total else 0.0)
+    st.caption("When the Evidence Gate is not sure, it hands the item to a person instead of guessing. Items are "
+               "grouped by the reason they need a person. Decisions are saved to out/review_decisions.json and "
+               "the audit log.")
+    if not comp:
+        empty("Nothing to review.")
+    else:
+        start = max(range(len(comp)), key=lambda i: (product_counts(comp[i])["counts"]["deviates"],
+                                                     product_counts(comp[i])["counts"]["needs_review"]))
+        idx = product_picker(comp, f"rprod_{pick}", start)
+        c = comp[idx]
+        product = c.get("model_number") or Path(c["submittal_doc"]).stem
+        md(f'<p class="sc-sum"><b>{esc(summary_sentence(c))}</b></p>')
+        for g in review_groups(c):
+            ex = g["findings"][0]
+            q = (ex.get("product_fact") or {}).get("citation") or ex["requirement"]["citation"]
+            quote = q["quote"] if len(q["quote"]) <= 140 else q["quote"][:140] + "…"
+            md(f'<div class="sc-grp"><b>{esc(g["title"])}</b><span class="n">{g["count"]}</span>'
+               f'<span class="eg">e.g. {esc(ex["requirement"]["req_id"])} {esc(ex["requirement"]["parameter"])}: '
+               f'“{esc(quote)}” ({esc(Path(q["doc_id"]).name)}, page {esc(q["page"])})</span></div>')
+            with st.expander(f"Open the {g['count']} item{'s' if g['count'] != 1 else ''}"):
+                for f in g["findings"]:
+                    req = f["requirement"]
+                    key = decision_key(pick, product, req["req_id"])
+                    d = mine.get(key)
+                    status = (d["outcome"] + (f" ({d['note']})" if d.get("note") else "")) if d else "Open"
+                    st.markdown(f"**{req['req_id']} {req['parameter']}**, {status}")
+                    st.caption(f["explanation"])
+                    md(cite_light(req.get("citation"), "Spec: ")
+                       + cite_light((f.get("product_fact") or {}).get("citation"), "Submittal: "))
+                    with st.popover("Record a review decision"):
+                        outcome = st.radio("Review outcome", list(OUTCOMES), key=f"o_{key}",
+                                           index=list(OUTCOMES).index(d["outcome"]) if d else 0)
+                        note = st.text_input("Note (optional)", value=(d or {}).get("note", ""), key=f"n_{key}")
+                        if st.button("Save decision", type="primary", key=f"s_{key}"):
+                            from speccheck.audit_log import log_call
+                            rec = {"key": key, "package": pick, "product": product, "req_id": req["req_id"],
+                                   "parameter": req["parameter"], "reason": g["title"], "outcome": outcome,
+                                   "verdict_after": OUTCOMES[outcome], "verdict_before": f["verdict"],
+                                   "note": note.strip(), "time": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+                            save_decision(ROOT, rec)
+                            log_call("review_decision", {k: rec[k] for k in ("package", "product", "req_id", "outcome", "note")},
+                                     {"saved_to": "out/review_decisions.json", "verdict_after": rec["verdict_after"]})
+                            st.toast(f"Saved: {req['req_id']} {outcome}")
+                            st.rerun()
+                    st.divider()

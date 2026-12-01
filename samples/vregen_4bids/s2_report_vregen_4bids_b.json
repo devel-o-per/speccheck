@@ -1,0 +1,847 @@
+{
+  "bids": [
+    {
+      "vendor": "Vendor A (synthetic)",
+      "currency": "USD",
+      "quoted_price": 69750.0,
+      "plugs": [
+        {
+          "scope": "Load bank test (4-hour, full load, independent testing agency)",
+          "amount": 3600.0,
+          "source_vendor": "Vendor B (synthetic)",
+          "citation": {
+            "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+            "page": 1,
+            "quote": "4 Independent testing agency 4-hour load bank test at full load, including load banks $3,600.00",
+            "verified": true
+          },
+          "why": "Vendor A (synthetic) excludes it; the spec requires it",
+          "spec_citation": {
+            "doc_id": "spec_generator_us_vre.pdf",
+            "page": 1,
+            "quote": "Independent testing agency shall provide a 4-hour load bank test at full load",
+            "verified": true
+          },
+          "rule": "highest price quoted for this scope by another bidder"
+        }
+      ],
+      "unpriced_gaps": [],
+      "leveled_price": 73350.0,
+      "deviations": 0,
+      "missing": 37,
+      "lead_time_weeks_min": 14.0,
+      "lead_time_weeks_max": 16.0,
+      "citations": [
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "Total Proposal Price $69,750.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery to site 14-16 weeks after approved submittals.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "1 Cummins C60D6C generator set on permanent trailer, with sub-base 100-gallon $58,400.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "2 Portable Type DLO output cabling with inline cam-lock connectors, sized for full $3,150.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "3 Manufacturer's field service: inspection, pre-startup checks, initial startup and $2,600.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "4 Training of facility operation and maintenance personnel (one 4-hour session on $1,200.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "5 Spare parts and extra materials for one year of operation, and two sets of $1,850.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "6 Fuel for a full sub-base tank after completion of commissioning $450.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "7 Freight to site $2,100.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "8 1-year standard warranty Included",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "Extended warranty, 5 years total, through the generator manufacturer: $4,300.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 2,
+          "quote": "5.1 Automatic transfer switch and its installation (provided by others",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 2,
+          "quote": "Prices do not include sales or use tax.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendora_synthetic.pdf",
+          "page": 2,
+          "quote": "Load bank testing, including the independent testing agency and the rental of load banks, is not included in this proposal and shall be provided by others.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "vendor": "Vendor B (synthetic)",
+      "currency": "USD",
+      "quoted_price": 62400.0,
+      "plugs": [
+        {
+          "scope": "Operation and maintenance personnel training",
+          "amount": 1200.0,
+          "source_vendor": "Vendor A (synthetic)",
+          "citation": {
+            "doc_id": "bid_vregen_vendora_synthetic.pdf",
+            "page": 1,
+            "quote": "4 Training of facility operation and maintenance personnel (one 4-hour session on $1,200.00",
+            "verified": true
+          },
+          "why": "Vendor B (synthetic) excludes it; the spec requires it",
+          "spec_citation": {
+            "doc_id": "spec_generator_us_vre.pdf",
+            "page": 10,
+            "quote": "Provide training of facility operation and maintenance personnel.",
+            "verified": true
+          },
+          "rule": "highest price quoted for this scope by another bidder"
+        }
+      ],
+      "unpriced_gaps": [],
+      "leveled_price": 63600.0,
+      "deviations": 3,
+      "missing": 41,
+      "lead_time_weeks_min": 18.0,
+      "lead_time_weeks_max": 22.0,
+      "citations": [
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Total Proposal Price $62,400.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery to site 18-22 weeks after receipt of purchase order.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "1 Cummins C60D6R generator set, trailer-mounted, with 100-gallon fuel tank and $49,900.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "2 Portable Type DLO output cabling with inline cam-lock connectors $2,800.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "3 Manufacturer's field service: inspection, startup and operational checks $2,300.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "4 Independent testing agency 4-hour load bank test at full load, including load banks $3,600.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "5 Spare parts for one year of operation and two sets of enclosure keys $1,500.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "6 Fuel for a full sub-base tank after commissioning $400.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "7 Freight to site $1,900.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "8 1-year standard warranty Included",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 2,
+          "quote": "5.1 Automatic transfer switch (by others).",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 2,
+          "quote": "5.2 Sales and use tax.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 2,
+          "quote": "6.6 Training of Owner's personnel can be provided at additional cost and is not part of this proposal.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Vendor B (synthetic) confirms that the equipment and services offered fully comply with Specification Section 26 32",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "vendor": "Vendor C (synthetic)",
+      "currency": "USD",
+      "quoted_price": 71295.0,
+      "plugs": [],
+      "unpriced_gaps": [],
+      "leveled_price": 71925.0,
+      "deviations": 0,
+      "missing": 37,
+      "lead_time_weeks_min": 16.0,
+      "lead_time_weeks_max": 18.0,
+      "citations": [
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Total Proposal Price $71,295.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery to site 16-18 weeks ARO.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "$57,900.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Portable Type DLO output cabling with inline cam-lock connectors, rated for full $3,000.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Manufacturer's field service representative: inspection, pre-startup checks, initial $2,450.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Training of facility operation and maintenance personnel $1,100.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Independent testing agency 4-hour load bank test at full load, including load banks, $3,400.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Spare parts and extra materials for one year of operation, and two sets of $1,700.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Fuel for a full sub-base tank after completion of commissioning $425.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Freight to site $1,950.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "1-year standard warranty Included",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Extended warranty, 5 years total, through the generator manufacturer: $3,900.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 2,
+          "quote": "5.1 Automatic transfer switch (provided by others).",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+          "page": 2,
+          "quote": "5.2 Sales and use tax.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "vendor": "Vendor D (synthetic)",
+      "currency": "USD",
+      "quoted_price": 59330.0,
+      "plugs": [
+        {
+          "scope": "Operation and maintenance personnel training",
+          "amount": 1200.0,
+          "source_vendor": "Vendor A (synthetic)",
+          "citation": {
+            "doc_id": "bid_vregen_vendora_synthetic.pdf",
+            "page": 1,
+            "quote": "4 Training of facility operation and maintenance personnel (one 4-hour session on $1,200.00",
+            "verified": true
+          },
+          "why": "Vendor D (synthetic) does not mention it; the spec requires it",
+          "spec_citation": {
+            "doc_id": "spec_generator_us_vre.pdf",
+            "page": 10,
+            "quote": "Provide training of facility operation and maintenance personnel.",
+            "verified": true
+          },
+          "rule": "highest price quoted for this scope by another bidder"
+        },
+        {
+          "scope": "Freight to site",
+          "amount": 2100.0,
+          "source_vendor": "Vendor A (synthetic)",
+          "citation": {
+            "doc_id": "bid_vregen_vendora_synthetic.pdf",
+            "page": 1,
+            "quote": "7 Freight to site $2,100.00",
+            "verified": true
+          },
+          "why": "Vendor D (synthetic) excludes it; every other bidder prices it (common scope)",
+          "spec_citation": null,
+          "rule": "highest price quoted for this scope by another bidder"
+        }
+      ],
+      "unpriced_gaps": [
+        "Air permit applications and fees: Vendor D (synthetic) excludes it and no other bid prices it separately. Ask Vendor D (synthetic) for a price."
+      ],
+      "leveled_price": 62630.0,
+      "deviations": 3,
+      "missing": 41,
+      "lead_time_weeks_min": 20.0,
+      "lead_time_weeks_max": 24.0,
+      "citations": [
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Total Proposal Price $59,330.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery to site 20-24 weeks after approval of submittals.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Cummins C60D6R generator set, trailer-mounted, with 100-gallon fuel tank and $48,700.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Portable Type DLO output cabling with inline cam-lock connectors $2,650.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Manufacturer's field service: inspection, startup, operational checks, written $2,900.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Independent testing agency 4-hour load bank test at full load, including load banks $3,300.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Spare parts for one year of operation and two sets of enclosure keys $1,400.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Fuel for a full sub-base tank after commissioning $380.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "1-year standard warranty Included",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 2,
+          "quote": "5.1 Automatic transfer switch (by others).",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 2,
+          "quote": "5.2 Sales and use tax.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 2,
+          "quote": "5.3 Air permit applications and fees (Virginia Department of Environmental Quality) are by the Owner.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Prices are FOB factory; freight to site is not included.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Vendor D (synthetic) confirms that the equipment and services offered fully comply with Specification Section 26 32",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "lead_times": [
+    {
+      "vendor": "Vendor A (synthetic)",
+      "weeks_after_po_min": 18.0,
+      "weeks_after_po_max": 22.0,
+      "quoted": "14-16 weeks after approved submittals",
+      "how": "Vendor A (synthetic): 14-16 weeks after approved submittals = about 18-22 weeks after PO (2 weeks to issue submittals (stated in the bid), plus 2-4 weeks review, assumed).",
+      "citation": {
+        "doc_id": "bid_vregen_vendora_synthetic.pdf",
+        "page": 1,
+        "quote": "Delivery to site 14-16 weeks after approved submittals.",
+        "verified": true
+      }
+    },
+    {
+      "vendor": "Vendor B (synthetic)",
+      "weeks_after_po_min": 18.0,
+      "weeks_after_po_max": 22.0,
+      "quoted": "18-22 weeks after receipt of purchase order",
+      "how": "Vendor B (synthetic): 18-22 weeks after PO (as quoted).",
+      "citation": {
+        "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+        "page": 1,
+        "quote": "Delivery to site 18-22 weeks after receipt of purchase order.",
+        "verified": true
+      }
+    },
+    {
+      "vendor": "Vendor C (synthetic)",
+      "weeks_after_po_min": 16.0,
+      "weeks_after_po_max": 18.0,
+      "quoted": "16-18 weeks ARO",
+      "how": "Vendor C (synthetic): 16-18 weeks after PO (as quoted).",
+      "citation": {
+        "doc_id": "bid_vregen_vendorc_synthetic.pdf",
+        "page": 1,
+        "quote": "Delivery to site 16-18 weeks ARO.",
+        "verified": true
+      }
+    },
+    {
+      "vendor": "Vendor D (synthetic)",
+      "weeks_after_po_min": 25.0,
+      "weeks_after_po_max": 31.0,
+      "quoted": "20-24 weeks after approval of submittals",
+      "how": "Vendor D (synthetic): 20-24 weeks after approved submittals = about 25-31 weeks after PO (3 weeks to issue submittals (stated in the bid), plus 2-4 weeks review, assumed).",
+      "citation": {
+        "doc_id": "bid_vregen_vendord_synthetic.pdf",
+        "page": 1,
+        "quote": "Delivery to site 20-24 weeks after approval of submittals.",
+        "verified": true
+      }
+    }
+  ],
+  "scope": [
+    {
+      "scope": "Generator set (60 kW, trailer-mounted, with sub-base tank and enclosure)",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "The generator shall be provided with a sub-base, 100-gallon fuel tank, and a level 2 sound-attenuated, weatherproof enclosure",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced",
+        "Vendor D (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Portable Type DLO output cabling with cam-lock connectors",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "consisting of appropriately sized Type DLO (Diesel Locomotive Cable) conductors rated for the generator’s full load output",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced",
+        "Vendor D (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Manufacturer's field service (inspection, startup, written statement)",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 10,
+        "quote": "Employ and pay for services of equipment manufacturer's field service representative(s) to:",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced",
+        "Vendor D (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Operation and maintenance personnel training",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 10,
+        "quote": "Provide training of facility operation and maintenance personnel.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "excluded",
+        "Vendor C (synthetic)": "priced",
+        "Vendor D (synthetic)": "not_mentioned"
+      }
+    },
+    {
+      "scope": "Spare parts and extra materials for one year, and two sets of enclosure keys",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 3,
+        "quote": "Furnish spare parts and extra materials sufficient for one year of operation",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced",
+        "Vendor D (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Fuel for full sub-base tank after commissioning",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Provide fuel for a full sub base tank after completion of commissioning.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced",
+        "Vendor D (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Freight to site",
+      "spec_status": "not_in_spec",
+      "spec_citation": null,
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced",
+        "Vendor D (synthetic)": "excluded"
+      }
+    },
+    {
+      "scope": "1-year standard warranty",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Provide 1-year standard warranty as part of initial generator purchase.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "included",
+        "Vendor B (synthetic)": "included",
+        "Vendor C (synthetic)": "included",
+        "Vendor D (synthetic)": "included"
+      }
+    },
+    {
+      "scope": "Extended warranty (5 years total) through generator manufacturer",
+      "spec_status": "option",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 9,
+        "quote": "Include options for purchasing extended warranties through generator manufacturer at the time of bid.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "option",
+        "Vendor B (synthetic)": "not_mentioned",
+        "Vendor C (synthetic)": "option",
+        "Vendor D (synthetic)": "not_mentioned"
+      }
+    },
+    {
+      "scope": "Automatic transfer switch (ATS)",
+      "spec_status": "by_others",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "A new ATS is currently being installed by others and is not part of this scope of work.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "excluded",
+        "Vendor B (synthetic)": "excluded",
+        "Vendor C (synthetic)": "excluded",
+        "Vendor D (synthetic)": "excluded"
+      }
+    },
+    {
+      "scope": "Sales and use tax",
+      "spec_status": "not_in_spec",
+      "spec_citation": null,
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "excluded",
+        "Vendor B (synthetic)": "excluded",
+        "Vendor C (synthetic)": "excluded",
+        "Vendor D (synthetic)": "excluded"
+      }
+    },
+    {
+      "scope": "Load bank test (4-hour, full load, independent testing agency)",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "Independent testing agency shall provide a 4-hour load bank test at full load",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "excluded",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced",
+        "Vendor D (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Air permit applications and fees",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_generator_us_vre.pdf",
+        "page": 1,
+        "quote": "Contractor shall comply with all air permitting requirements in accordance with Virginia Department of Environmental Quality.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "not_mentioned",
+        "Vendor B (synthetic)": "not_mentioned",
+        "Vendor C (synthetic)": "not_mentioned",
+        "Vendor D (synthetic)": "excluded"
+      }
+    }
+  ],
+  "recommendation": "Vendor C (synthetic): fewest deviations (0 vs 3) for USD 9,295 more than Vendor D (synthetic) after leveling. Conditional: confirm Vendor C (synthetic)'s total (printed USD 71,295 vs line items USD 71,925).",
+  "recommendation_reasons": [
+    "Vendor A (synthetic): quoted USD 69,750, leveled USD 73,350 [Load bank test (4-hour, full load, independent testing agency) +USD 3,600 (from Vendor B (synthetic))]; S1: 0 deviation(s)",
+    "Vendor B (synthetic): quoted USD 62,400, leveled USD 63,600 [Operation and maintenance personnel training +USD 1,200 (from Vendor A (synthetic))]; S1: 3 deviation(s)",
+    "Vendor C (synthetic): quoted USD 71,295, leveled USD 71,925; S1: 0 deviation(s)",
+    "Vendor D (synthetic): quoted USD 59,330, leveled USD 62,630 [Operation and maintenance personnel training +USD 1,200 (from Vendor A (synthetic)), Freight to site +USD 2,100 (from Vendor A (synthetic))]; 1 unpriced gap(s); S1: 3 deviation(s)",
+    "Vendor D (synthetic) is cheapest after leveling but has 3 deviation(s): the low price does not buy the specified product.",
+    "2 conflict(s) sent to human review."
+  ],
+  "conflicts": [
+    {
+      "kind": "bid_claims_compliance_but_deviations_found",
+      "vendor": "Vendor B (synthetic)",
+      "description": "Vendor B (synthetic) states full compliance, but S1 found 3 deviation(s) for C60D6R: engine generator manufacturer; stator and rotor temperature rise; cool down time delay",
+      "citations": [
+        {
+          "doc_id": "bid_vregen_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Vendor B (synthetic) confirms that the equipment and services offered fully comply with Specification Section 26 32",
+          "verified": true
+        },
+        {
+          "doc_id": "spec_generator_us_vre.pdf",
+          "page": 3,
+          "quote": "Bobcat PG70",
+          "verified": true
+        },
+        {
+          "doc_id": "spec_generator_us_vre.pdf",
+          "page": 6,
+          "quote": "130 degrees C temperature rise with minimum Class H insulated",
+          "verified": true
+        },
+        {
+          "doc_id": "spec_generator_us_vre.pdf",
+          "page": 7,
+          "quote": "Cool down time delay 0-15 minute adjustable.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "kind": "bid_claims_compliance_but_deviations_found",
+      "vendor": "Vendor D (synthetic)",
+      "description": "Vendor D (synthetic) states full compliance, but S1 found 3 deviation(s) for C60D6R: engine generator manufacturer; stator and rotor temperature rise; cool down time delay",
+      "citations": [
+        {
+          "doc_id": "bid_vregen_vendord_synthetic.pdf",
+          "page": 1,
+          "quote": "Vendor D (synthetic) confirms that the equipment and services offered fully comply with Specification Section 26 32",
+          "verified": true
+        },
+        {
+          "doc_id": "spec_generator_us_vre.pdf",
+          "page": 3,
+          "quote": "Bobcat PG70",
+          "verified": true
+        },
+        {
+          "doc_id": "spec_generator_us_vre.pdf",
+          "page": 6,
+          "quote": "130 degrees C temperature rise with minimum Class H insulated",
+          "verified": true
+        },
+        {
+          "doc_id": "spec_generator_us_vre.pdf",
+          "page": 7,
+          "quote": "Cool down time delay 0-15 minute adjustable.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    {
+      "name": "Vendor A (synthetic): submittal review and approval",
+      "value_min": 2.0,
+      "value_max": 4.0,
+      "unit": "weeks",
+      "note": "Typical engineer review time; not stated in the bid."
+    },
+    {
+      "name": "Vendor D (synthetic): submittal review and approval",
+      "value_min": 2.0,
+      "value_max": 4.0,
+      "unit": "weeks",
+      "note": "Typical engineer review time; not stated in the bid."
+    },
+    {
+      "name": "Vendor D (synthetic): Freight to site plugged (not named in the spec)",
+      "value_min": 2100.0,
+      "value_max": 2100.0,
+      "unit": "USD",
+      "note": "All other bidders include it; highest other quote (Vendor A (synthetic)) used so the bids are compared on the same basis."
+    }
+  ],
+  "notes": [
+    "Vendor A (synthetic): line items add up to the total (USD 69,750.00), checked by code.",
+    "Vendor A (synthetic): 14-16 weeks after approved submittals = about 18-22 weeks after PO (2 weeks to issue submittals (stated in the bid), plus 2-4 weeks review, assumed).",
+    "Vendor B (synthetic): line items add up to the total (USD 62,400.00), checked by code.",
+    "Vendor B (synthetic): 18-22 weeks after PO (as quoted).",
+    "Vendor C (synthetic): line items add up to USD 71,925.00 but the total says 71,295.00. Check the bid. Leveled from the larger amount (USD 71,925.00) to be safe.",
+    "Vendor C (synthetic): 16-18 weeks after PO (as quoted).",
+    "Vendor D (synthetic): line items add up to the total (USD 59,330.00), checked by code.",
+    "Vendor D (synthetic): 20-24 weeks after approved submittals = about 25-31 weeks after PO (3 weeks to issue submittals (stated in the bid), plus 2-4 weeks review, assumed)."
+  ],
+  "clarifications": {
+    "Vendor A (synthetic)": [
+      "Air permit applications and fees: Vendor A (synthetic) does not mention it and no bid prices it separately. Ask Vendor A (synthetic) to confirm it is included."
+    ],
+    "Vendor B (synthetic)": [
+      "Option not offered: Extended warranty (5 years total) through generator manufacturer (spec asks for it as an option).",
+      "Air permit applications and fees: Vendor B (synthetic) does not mention it and no bid prices it separately. Ask Vendor B (synthetic) to confirm it is included."
+    ],
+    "Vendor C (synthetic)": [
+      "Air permit applications and fees: Vendor C (synthetic) does not mention it and no bid prices it separately. Ask Vendor C (synthetic) to confirm it is included."
+    ],
+    "Vendor D (synthetic)": [
+      "Option not offered: Extended warranty (5 years total) through generator manufacturer (spec asks for it as an option)."
+    ]
+  }
+}

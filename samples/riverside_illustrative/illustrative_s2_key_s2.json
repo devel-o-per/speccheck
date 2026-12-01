@@ -1,0 +1,414 @@
+{
+  "bids": [
+    {
+      "vendor": "Vendor A (synthetic)",
+      "currency": "USD",
+      "quoted_price": 168400.0,
+      "plugs": [],
+      "unpriced_gaps": [],
+      "leveled_price": 168400.0,
+      "deviations": 0,
+      "missing": 0,
+      "lead_time_weeks_min": 22.0,
+      "lead_time_weeks_max": 24.0,
+      "citations": [
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "Total Proposal Price $168,400.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery: 22-24 weeks after receipt of purchase order.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "1 X-200D generator set 200 kW with aluminum enclosure, 360 gal UL 142 sub-base $151,900.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "2 X-ATS400 automatic transfer switch, 400 A, 3 pole, 480 V, as submitted $9,800.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "3 Startup and load bank test as submitted $3,200.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "4 Freight to site $3,500.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendora_synthetic.pdf",
+          "page": 1,
+          "quote": "Exclusions: sales tax.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "vendor": "Vendor B (synthetic)",
+      "currency": "USD",
+      "quoted_price": 179900.0,
+      "plugs": [],
+      "unpriced_gaps": [],
+      "leveled_price": 179900.0,
+      "deviations": 0,
+      "missing": 0,
+      "lead_time_weeks_min": 24.0,
+      "lead_time_weeks_max": 26.0,
+      "citations": [
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Total Proposal Price",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery: 24-26 weeks after receipt of purchase order.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "1 Y-200 generator set 205 kW with aluminum enclosure, 420 gal UL 142 sub-base $162,400.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "2 Y-ATS400SE automatic transfer switch, 400 A, service entrance rated $10,600.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "3 Startup and 4-hour load bank test",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "4 Freight to site",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+          "page": 1,
+          "quote": "Exclusions: sales tax.",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "vendor": "Vendor C (synthetic)",
+      "currency": "USD",
+      "quoted_price": 172250.0,
+      "plugs": [],
+      "unpriced_gaps": [
+        "Remote annunciator: Vendor C (synthetic) excludes it and no other bid prices it separately. Ask Vendor C (synthetic) for a price."
+      ],
+      "leveled_price": 172250.0,
+      "deviations": 0,
+      "missing": 0,
+      "lead_time_weeks_min": 30.0,
+      "lead_time_weeks_max": 30.0,
+      "citations": [
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Total Proposal Price $172,250.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Delivery: 30 weeks ARO.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "1 Z-200C generator set 200 kW with aluminum enclosure, 48-hour UL 142 sub-base $155,850.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "2 Z-TS400 automatic transfer switch, 400 A, service entrance rated $9,900.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "3 Startup and 4-hour load bank test $3,000.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "4 Freight to site $3,500.00",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Exclusions: remote annunciator (by others); sales tax.",
+          "verified": true
+        },
+        {
+          "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+          "page": 1,
+          "quote": "Exclusions: remote annunciator (by others); sales tax.",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "lead_times": [
+    {
+      "vendor": "Vendor A (synthetic)",
+      "weeks_after_po_min": 22.0,
+      "weeks_after_po_max": 24.0,
+      "quoted": "22-24 weeks after receipt of purchase order",
+      "how": "Vendor A (synthetic): 22-24 weeks after PO (as quoted).",
+      "citation": {
+        "doc_id": "bid_riverside_vendora_synthetic.pdf",
+        "page": 1,
+        "quote": "Delivery: 22-24 weeks after receipt of purchase order.",
+        "verified": true
+      }
+    },
+    {
+      "vendor": "Vendor B (synthetic)",
+      "weeks_after_po_min": 24.0,
+      "weeks_after_po_max": 26.0,
+      "quoted": "24-26 weeks after receipt of purchase order",
+      "how": "Vendor B (synthetic): 24-26 weeks after PO (as quoted).",
+      "citation": {
+        "doc_id": "bid_riverside_vendorb_synthetic.pdf",
+        "page": 1,
+        "quote": "Delivery: 24-26 weeks after receipt of purchase order.",
+        "verified": true
+      }
+    },
+    {
+      "vendor": "Vendor C (synthetic)",
+      "weeks_after_po_min": 30.0,
+      "weeks_after_po_max": 30.0,
+      "quoted": "30-30 weeks ARO",
+      "how": "Vendor C (synthetic): 30-30 weeks after PO (as quoted).",
+      "citation": {
+        "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+        "page": 1,
+        "quote": "Delivery: 30 weeks ARO.",
+        "verified": true
+      }
+    }
+  ],
+  "scope": [
+    {
+      "scope": "Generator set (200 kW standby)",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+        "page": 1,
+        "quote": "The generator set shall be rated not less than 200 kW standby at 0.8 power factor.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Aluminum sound-attenuated enclosure",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+        "page": 1,
+        "quote": "The enclosure shall be aluminum, sound attenuated and weather protective.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "UL 142 sub-base fuel tank",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+        "page": 1,
+        "quote": "The UL 142 double-wall sub-base fuel tank shall hold at least 24 hours of operation at full load.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Main line circuit breaker (400 A, 100% rated)",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+        "page": 1,
+        "quote": "The main line circuit breaker shall be 400 A, 100% rated.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Main breaker shunt trip",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+        "page": 1,
+        "quote": "The main line circuit breaker shall have a shunt trip.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Battery charger",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+        "page": 1,
+        "quote": "The battery charger shall be 10 A minimum and NFPA 110 compliant.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Engine coolant heater",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+        "page": 1,
+        "quote": "An engine coolant heater, 120 V, thermostatically controlled, shall be provided.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Remote annunciator",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+        "page": 1,
+        "quote": "A remote annunciator meeting NFPA 110 Level 1 shall be provided.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "not_mentioned",
+        "Vendor C (synthetic)": "excluded"
+      }
+    },
+    {
+      "scope": "Automatic transfer switch (400 A, 3 pole, 480 V, service entrance rated)",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+        "page": 1,
+        "quote": "The automatic transfer switch shall be 400 A, 3 pole, 480 V and service entrance rated.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Startup and 4-hour load bank test",
+      "spec_status": "required",
+      "spec_citation": {
+        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+        "page": 1,
+        "quote": "Startup by a factory-authorized technician with a 4-hour load bank test shall be included.",
+        "verified": true
+      },
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Freight to site",
+      "spec_status": "not_in_spec",
+      "spec_citation": null,
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "priced",
+        "Vendor B (synthetic)": "priced",
+        "Vendor C (synthetic)": "priced"
+      }
+    },
+    {
+      "scope": "Sales tax",
+      "spec_status": "not_in_spec",
+      "spec_citation": null,
+      "status_by_vendor": {
+        "Vendor A (synthetic)": "excluded",
+        "Vendor B (synthetic)": "excluded",
+        "Vendor C (synthetic)": "excluded"
+      }
+    }
+  ],
+  "recommendation": "Vendor A (synthetic): lowest leveled price.",
+  "recommendation_reasons": [
+    "Vendor A (synthetic): quoted USD 168,400, leveled USD 168,400",
+    "Vendor B (synthetic): quoted USD 179,900, leveled USD 179,900",
+    "Vendor C (synthetic): quoted USD 172,250, leveled USD 172,250; 1 unpriced gap(s)"
+  ],
+  "conflicts": [],
+  "assumptions": [],
+  "notes": [
+    "Vendor A (synthetic): line items add up to the total (USD 168,400.00), checked by code.",
+    "Vendor A (synthetic): 22-24 weeks after PO (as quoted).",
+    "Vendor B (synthetic): line items add up to the total (USD 179,900.00), checked by code.",
+    "Vendor B (synthetic): 24-26 weeks after PO (as quoted).",
+    "Vendor C (synthetic): line items add up to the total (USD 172,250.00), checked by code.",
+    "Vendor C (synthetic): 30-30 weeks after PO (as quoted)."
+  ],
+  "clarifications": {
+    "Vendor B (synthetic)": [
+      "Remote annunciator: Vendor B (synthetic) does not mention it and no bid prices it separately. Ask Vendor B (synthetic) to confirm it is included."
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_about": "Saved SpecCheck results shown by app.py, in picker order (first = default). Committed to git (out/ is not). Copied unchanged from out/. Never put held-out results here. Follows Person B's demo data rules (Dec 1).",
+  "packages": [
+    {
+      "id": "riverside_illustrative",
+      "title": "Riverside Pump Station generator — ILLUSTRATIVE (synthetic documents)",
+      "kind": "package",
+      "package": "riverside_illustrative/package_riverside.json",
+      "s2_report": "riverside_illustrative/illustrative_s2_key_s2.json",
+      "about": "Full chain (S1 → S2 → S3 → Ripple Check) on a fictional project built to show how SpecCheck works.",
+      "banner": "ILLUSTRATIVE — synthetic documents (fictional project, vendors and products). Not used for any accuracy number.",
+      "make": "venv\\Scripts\\python.exe scripts\\run_illustrative_package.py   then copy out\\illustrative\\package_riverside.json to samples\\riverside_illustrative\\",
+      "source": "out/illustrative",
+      "live": {
+        "spec": "spec_synthetic_generator_riverside_263213.pdf",
+        "submittals": [
+          {"path": "ds_generator_synthetic_riverside_vendora.pdf", "model": "X-200D"},
+          {"path": "ds_generator_synthetic_riverside_vendorb.pdf", "model": "Y-200"},
+          {"path": "ds_generator_synthetic_riverside_vendorc.pdf", "model": "Z-200C"}
+        ],
+        "bids": ["bid_riverside_vendora_synthetic.pdf", "bid_riverside_vendorb_synthetic.pdf",
+                 "bid_riverside_vendorc_synthetic.pdf"],
+        "schedule": "schedule_riverside_synthetic.csv",
+        "submittal_log": "submittal_log_riverside_synthetic.csv",
+        "equipment_tag": "GEN-1"
+      }
+    },
+    {
+      "id": "vregen_4bids",
+      "title": "VRE — catalog data sheets (explains why catalog sheets need review)",
+      "kind": "package",
+      "package": "vregen_4bids/package_vregen_4bids_b.json",
+      "s2_report": "vregen_4bids/s2_report_vregen_4bids_b.json",
+      "about": "Real VRE spec against real Cummins catalog data sheets. A catalog sheet covers a product range, not one project, so many spec items need a person.",
+      "banner": "Partly synthetic: the bids, schedule and submittal log are synthetic (fictional vendors). The spec and the Cummins data sheets are real. Not used for any accuracy number.",
+      "source": "out/s2s3_r4_runB",
+      "live": {
+        "spec": "spec_generator_us_vre.pdf",
+        "submittals": [
+          {"path": "ds_generator_cummins_c60d6c_60hz.pdf", "model": "C60D6C"},
+          {"path": "ds_generator_cummins_c60d6r_60hz.pdf", "model": "C60D6R"}
+        ],
+        "bids": ["bid_vregen_vendora_synthetic.pdf", "bid_vregen_vendorb_synthetic.pdf",
+                 "bid_vregen_vendorc_synthetic.pdf", "bid_vregen_vendord_synthetic.pdf"],
+        "schedule": "schedule_vregen_synthetic.csv",
+        "submittal_log": "submittal_log_vregen_synthetic.csv",
+        "equipment_tag": "GEN-1"
+      }
+    }
+  ]
+}
