@@ -69,3 +69,37 @@ Check on Person A's round-4 dev results (out/r4_dev) and the P16 run:
 - `scripts/run_heldout.py --set v3` / `--set v4 --s2`: the only way to run a held-out set. Stops unless
   .env has LLM_CACHE=0, records commit + md5s, keeps all details in the private folder and prints only
   the overall numbers that may be sent to Person A.
+
+## Pairing fix for sentences with two requirements (2026-12-01, before any held-out run)
+
+Reported by Person A: in dev P17-11 and illustrative P20-13, S1's percent-rating finding was correctly
+"deviates", but the label paired with the amps finding from the same breaker sentence ("complies").
+
+- **P17-11** ("main circuit breaker (100% rated)"): the label's quote is exactly R12's quote ("...shall be
+  100 percent rated."), while R11 only shares the opening words ("...shall be rated 225 A."). The matcher
+  ranked by name similarity first, and the parenthesis in the label name is ignored, so R11 won.
+  **Rule 1:** among same-page quote matches, a quote that contains the label's quote (or sits inside
+  it) now beats one that only shares a stretch of words.
+- **P20-13** ("main line circuit breaker 400 A, 100% rated"): both S1 findings quote the whole sentence,
+  so no quote rule can choose. The row covered two requirements with different answers.
+  **Label split** (same spec sentence, no new spec line, PDFs unchanged byte for byte): P2x-13 is now
+  "main line circuit breaker (100% rated)" (verdicts unchanged: A deviates, B and C comply) and new rows
+  P20-23 / P21-23 / P22-23 "main line circuit breaker rating (400 A)" (complies for all three vendors).
+  Illustrative labels: 66 -> 69 rows (complies 55 -> 58; 57 after the P20-12 change below). Built by scripts/build_illustrative_package.py.
+  **Rule 2:** among same-page quote matches, a requirement whose own value and unit appear in the label's
+  name wins (value 100, unit % <-> "(100% rated)"). It applies only when the label name holds exactly
+  one number with a unit, so combined rows such as "transfer switch 400 A, 480 V, service entrance rated"
+  or "output 480/277 V, 3 phase, 4 wire, 60 Hz" keep their old pairing.
+
+Checked on all saved results before changing the file (B's out/all16 + P17-P19, out/illustrative):
+dev pairings changed on 3 of 208 rows, each to the sibling the label names: P08-03 (2500 kVA row instead
+of 75 kVA; verdict unchanged), P17-11 (now the 100%-rated finding), P18-04 (5-gallon box capacity instead
+of the fill location). Illustrative: no pairing changed before the split; after it P20-13 pairs with the
+100%-rated finding. No other row moved.
+
+## Illustrative P20-12 relabelled (2026-12-01): complies -> needs_review
+
+Reason: consistency with the dev rule used for P15-16 (a fuel runtime worked out from the tank size, only just
+above the 24 h minimum, is confirmed by a reviewer). P20-12: 360 gal / 14.2 gal/h = 25.4 h, only 6% above 24 h,
+and 360 gal is not stated as usable capacity. The label had been written as "complies" without applying that
+rule. P21-12 (Vendor B, larger margin) stays complies. Illustrative counts: complies 57, needs_review 3.

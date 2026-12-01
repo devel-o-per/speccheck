@@ -207,6 +207,30 @@ def evidence_overlap(label: dict, req: dict) -> int:
     return best
 
 
+_PERCENT_UNITS = {"%", "percent", "pct"}
+_VALUE_WITH_UNIT = re.compile(r"(?<![\d.])\d+(?:[.,]\d+)?\s*-?\s*(?:%|[a-z]+)")
+
+
+def value_in_name(name: str, req: dict) -> bool:
+    """True if the requirement's own value with its unit is written in the label's name,
+    e.g. name 'main line circuit breaker (100% rated)' and value 100, unit '%'.
+    Needs a unit, so a bare number such as '3' never decides a pairing, and the name must hold
+    exactly one number with a unit: a name such as '400 A, 480 V, service entrance' covers several
+    requirements, so a value in it says nothing about which one the label is about."""
+    if len(_VALUE_WITH_UNIT.findall((name or "").lower())) != 1:
+        return False
+    value, unit = req.get("value"), (req.get("unit") or "").strip().lower()
+    if value is None or not unit:
+        return False
+    try:
+        v = float(value)
+    except (TypeError, ValueError):
+        return False
+    num = str(int(v)) if v == int(v) else f"{v:g}"
+    units = "|".join(re.escape(u) for u in (_PERCENT_UNITS if unit in _PERCENT_UNITS else {unit}))
+    return re.search(rf"(?<![\d.]){re.escape(num)}(?:\.0+)?\s*-?\s*(?:{units})(?![a-z])", (name or "").lower()) is not None
+
+
 def match_finding(label: dict, findings: list[dict]):
     """Return (finding, method) for one label row, or (None, 'not_found')."""
     page = int(label["spec_page"])
@@ -224,7 +248,11 @@ def match_finding(label: dict, findings: list[dict]):
             # shared key words break ties between names that are both below the
             # similarity bar (e.g. 'rated voltage' vs 'operating voltage' / 'frequency')
             shared = len(_words(label["parameter"]) & _words(req.get("parameter", "")))
-            key = (ratio, shared, ov)
+            # A quote that contains the label's quote (or sits inside it) beats one that only
+            # shares a stretch of words; then a requirement whose own value and unit appear in
+            # the label's name (e.g. '100%' vs '400 A' in one sentence) beats a sibling from the
+            # same sentence. Added 2026-12-01 for P17-11 / P20-13, see eval/SCORER_NOTES.md.
+            key = (ov >= 10_000, value_in_name(label["parameter"], req), ratio, shared, ov)
             if by_quote_key is None or key > by_quote_key:
                 by_quote, by_quote_key = f, key
 
@@ -261,7 +289,7 @@ def match_finding(label: dict, findings: list[dict]):
     #    S1 often quotes only a short piece (e.g. '65° C rise') that is too short to
     #    count as quote overlap, while a sibling requirement from the same sentence does.
     if by_quote is not None:
-        quote_ratio = by_quote_key[0]
+        quote_ratio = by_quote_key[2]
         override = None
         # Tried 2026-11-30 and dropped: "a quote covering the label's whole sentence is never
         # overridden". It fixed P16-30/33/35 but broke 6 dev pairings (P03-03, P05-02, P06-02,

@@ -90,7 +90,7 @@ Each S1 case compares one specification with one data sheet or submittal. The fu
 | File | Pairs | Rows | complies | deviates | missing | needs_review | Trap cases |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `dev_labels.csv` | P01–P19 | 208 | 113 | 26 | 26 | 43 | 35 |
-| `illustrative_labels.csv` | P20–P22 (synthetic) | 66 | 55 | 7 | 2 | 2 | 7 |
+| `illustrative_labels.csv` | P20–P22 (synthetic) | 69 | 57 | 7 | 2 | 3 | 7 |
 | held-out rounds | private | 93 + 64 + 47 + 33 | published after each run | | | | |
 
 Every label row also has an edge-case tag (`eval/dev_tags.csv`, vocabulary in `eval/edge_case_tags.csv`), so scores are reported per edge case.

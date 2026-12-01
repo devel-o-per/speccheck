@@ -56,7 +56,7 @@ REQS = [
     ("encl", "aluminum sound-attenuated weather-protective enclosure", "The enclosure shall be aluminum, sound attenuated and weather protective."),
     ("wind", "enclosure wind rating min 150 mph", "The enclosure shall be rated for wind loads of at least 150 mph."),
     ("tank", "sub-base fuel tank min 24 hours at full load", "The UL 142 double-wall sub-base fuel tank shall hold at least 24 hours of operation at full load."),
-    ("cb", "main line circuit breaker 400 A, 100% rated", "The main line circuit breaker shall be 400 A, 100% rated."),
+    ("cb", "main line circuit breaker (100% rated)", "The main line circuit breaker shall be 400 A, 100% rated."),
     ("shunt", "main breaker shunt trip", "The main line circuit breaker shall have a shunt trip."),
     ("charger", "battery charger min 10 A, NFPA 110", "The battery charger shall be 10 A minimum and NFPA 110 compliant."),
     ("heater", "engine coolant heater 120 V", "An engine coolant heater, 120 V, thermostatically controlled, shall be provided."),
@@ -67,6 +67,10 @@ REQS = [
     ("ftest", "certified factory test report at full load", "A certified factory test report at full load and 0.8 power factor shall be submitted."),
     ("lbank", "startup and 4-hour load bank test", "Startup by a factory-authorized technician with a 4-hour load bank test shall be included."),
 ]
+# Extra label rows on a spec sentence that holds two requirements (no new spec line). The 400 A part of the
+# breaker sentence gets its own row (P2x-23), so the 100%-rated row (P2x-13) and the amps row each pair with
+# one S1 finding. Split on Dec 1, 2026; reason in eval/SCORER_NOTES.md.
+EXTRA_ROWS = [("cb", "main line circuit breaker rating (400 A)", "complies", "plain_value", "400 A as required.")]
 DELIVERY_LINE = "Delivery: the generator set shall be on site within 29 weeks after the purchase order."
 
 # Per vendor: key -> (product line or None, verdict, edge case, note). Lines go on the bill-of-material page (2)
@@ -87,8 +91,9 @@ VENDORS = {
             "sound": ("Sound level at full load: 78 dB(A) at 7 m", "deviates", "plain_value", "78 dB(A) exceeds 75 dB(A)."),
             "encl": ("X-ENC2 Aluminum sound attenuated weather protective enclosure", "complies", "bom_selection", ""),
             "wind": ("X-W180 Enclosure wind rating 180 mph", "complies", "limit_direction", ""),
-            "tank": ("X-T360 UL 142 double-wall sub-base tank, 360 gal", "complies", "derived_value",
-                     "360 gal / 14.2 gal/h at 100% load (data page) = 25.4 h, at least 24 h."),
+            "tank": ("X-T360 UL 142 double-wall sub-base tank, 360 gal", "needs_review", "derived_value",
+                     "360 gal / 14.2 gal/h at 100% load (data page) = 25.4 h, only 6% above 24 h, and 360 gal is not "
+                     "stated as usable capacity: a reviewer confirms with the supplier (same rule as dev P15-16)."),
             "fuel": ("Fuel consumption at 100% load: 14.2 gal/h", None, None, None),
             "cb": ("X-CB400-80 Main line circuit breaker 400 A, 80% rated", "deviates", "bom_selection", "80% rated, spec asks 100%."),
             "shunt": ("X-ST12 Shunt trip, 12 V DC", "complies", "bom_selection", ""),
@@ -304,6 +309,13 @@ def main():
                          "parameter": param, "spec_page": 1, "spec_quote": sent, "product_page": page or "",
                          "product_quote": line or "", "expected_verdict": verdict,
                          "is_trap": "yes" if case in ("derived_value", "option_only", "negative_line", "terms_and_warranty") else "no",
+                         "notes": ("SYNTHETIC. " + note).strip(), "_case": case})
+        sentences = {k: sent for k, _, sent in REQS}
+        for j, (key, param, verdict, case, note) in enumerate(EXTRA_ROWS, len(REQS) + 1):
+            line = v["facts"][key][0]
+            rows.append({"case_id": f"P{n}-{j:02d}", "spec_doc": SPEC, "submittal_doc": sub, "submitted_model": v["model"],
+                         "parameter": param, "spec_page": 1, "spec_quote": sentences[key], "product_page": 2,
+                         "product_quote": line, "expected_verdict": verdict, "is_trap": "no",
                          "notes": ("SYNTHETIC. " + note).strip(), "_case": case})
     if bad:
         sys.exit("Not written:\n  " + "\n  ".join(bad))
