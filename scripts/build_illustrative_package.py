@@ -328,7 +328,10 @@ def main():
                  "readable": True, "price": b["price"], "weeks_min": b["wk"][0], "weeks_max": b["wk"][1],
                  "delivery_as_written": b["lead"]}
         if code == "c":
-            entry["must_mention"] = ["escalat", "1% per month", "annunciator"]
+            # Escalation only. "annunciator" was here too, but must_mention passes on ANY one word, so the
+            # annunciator gap alone made this check pass while S2 never reported the escalation clause
+            # (found Dec 1 by the app chat). The annunciator gap is already checked by "incomplete".
+            entry["must_mention"] = ["escalat", "1% per month"]
             entry["incomplete"] = True
         key["bids"].append(entry)
     (ROOT / "eval" / "illustrative_s2_key.json").write_text(json.dumps(key, indent=2), encoding="utf-8")
