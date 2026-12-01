@@ -64,7 +64,9 @@ def main():
     for c in rep.compliance:
         print(f"S1 {c.model_number}: {c.counts}")
     for b in rep.bids:
-        print(f"S2 {b.vendor}: leveled {b.currency} {b.leveled_price:,.0f} | deviations {b.deviations} | "
+        lev = "n/a (no confirmed price; see the reasons)" if b.leveled_price is None else \
+            f"{b.currency} {b.leveled_price:,.0f}"
+        print(f"S2 {b.vendor}: leveled {lev} | deviations {b.deviations} | "
               f"plugs {[p['scope'] for p in b.plugs]} | gaps {len(b.unpriced_gaps)}")
     for r in rep.risks:
         print(f"S3 {r.vendor}: {r.expected_delivery_earliest} to {r.expected_delivery_latest} vs need-by {r.need_by} | "
