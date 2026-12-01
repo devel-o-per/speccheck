@@ -103,3 +103,22 @@ Reason: consistency with the dev rule used for P15-16 (a fuel runtime worked out
 above the 24 h minimum, is confirmed by a reviewer). P20-12: 360 gal / 14.2 gal/h = 25.4 h, only 6% above 24 h,
 and 360 gal is not stated as usable capacity. The label had been written as "complies" without applying that
 rule. P21-12 (Vendor B, larger margin) stays complies. Illustrative counts: complies 57, needs_review 3.
+
+
+## Rule 3 and the KBS bid key (2026-12-01 evening, before held-out round 1)
+
+- **Rule 3 (P17-11 on Person A's fresh3o):** rule 1 picked R12 ("...shall be 100 percent rated.", the label's
+  exact sentence), but R12's name ("generator main circuit breaker rating percentage") scored 0.59 against the
+  label name, just under the 0.6 bar, so the name override replaced it with R11 ("...shall be rated 225 A.",
+  name 0.70). New rule: when the quote match carries the one value the label names (100 % for "(100% rated)"),
+  the name override may only pick a finding that carries that value too. Checked on all saved results (208 dev rows,
+  69 illustrative): pairing changes on 3 dev rows, each to the finding that quotes the label's exact sentence
+  and value: P03-05 (93.5 %, verdict unchanged), P09-04 (6.25 %, verdict unchanged), P16-26 (two 4.8 kW unit
+  heaters: now the rating finding, deviates as labelled). Illustrative: no change. A's P17-11 case (R11 vs R12,
+  rebuilt from his message) now pairs with R12.
+- **KBS bid (eval/s2_real_keys/austin_multitap.json):** the key said "unreadable" (no text layer, OCR failed).
+  Read by eye from the page images on Dec 1: the scan is upside down; p.1 is the City price form with a
+  handwritten unit price, extended price and subtotal of $149,900 and "238 days" in the delivery field
+  (238 / 7 = 34 weeks); p.2 has company name "KBS". The same file attaches a supplier quotation (p.3) showing
+  $144,000.00 with "Freight Terms: FCA Factory". The key now expects $149,900 (the offered price on the
+  City's form, also on the City bid tabulation) and 34 weeks. Changed from the documents, not from S2 output.
