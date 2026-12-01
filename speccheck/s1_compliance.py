@@ -286,7 +286,12 @@ with the section number in value_text); test durations a submittal can state (e.
 hours'); items to provide ('Provide a second circuit breaker'). A sentence only about submittals, drawings, training
 or the contractor's own work gives no requirement."""
 _REQ_VERB = re.compile(r"\b(?:shall|must|is required|are required|to be provided)\b"
-                       r"|^\s*(?:[A-Z0-9]{1,2}[.)]\s*)?(?:provide|furnish|include|equip)\b", re.I)   # 'Provide a second ...'
+                       r"|^\s*(?:[A-Z0-9]{1,2}[.)]\s*)?(?:provide|furnish|include|equip|perform|conduct)\b",
+                       re.I)   # 'Provide a second ...', 'Perform a field load bank test of at least 4 hours'
+# deliverables a submittal can state (a warranty term, a test report, a start-up service, a load bank test). A sentence
+# about one of them is kept by the duty filters when it carries a number ('4-hour load bank test', 'at 0.8 power factor')
+_DELIVERABLE = re.compile(r"warrant|test\s+report|load\s*-?\s*bank|start-?up\s+(?:service|by|test)|factory\s+test|"
+                          r"acceptance\s+test", re.I)   # start-up as a SERVICE, not 'start-up initiation' logic
 
 
 
@@ -333,8 +338,8 @@ def uncovered_sentences(pages, reqs) -> list[tuple[int, str]]:
     for pg in pages:
         near = by_page.get(pg.page, []) + by_page.get(pg.page - 1, []) + by_page.get(pg.page + 1, [])
         for sent in _sentences(pg.text):
-            if 25 <= len(sent) <= 400 and _REQ_VERB.search(sent) and not _DUTY.search(sent) \
-                    and not _covered(sent, near):
+            duty = _DUTY.search(sent) and not (_DELIVERABLE.search(sent) and re.search(r"\d", sent))
+            if 25 <= len(sent) <= 400 and _REQ_VERB.search(sent) and not duty and not _covered(sent, near):
                 out.append((pg.page, sent))
     first = [x for x in out if _PRODUCTISH.search(x[1])]
     rest = [x for x in out if not _PRODUCTISH.search(x[1])]
@@ -421,6 +426,9 @@ def _is_contractor_item(r) -> bool:
     """Contractor duties (tests, training, spare parts, submittals) are not product properties a data
     sheet can confirm. Kept out of S1. Ratings like 'impulse test voltage' are kept."""
     p = r.parameter.lower()
+    if _DELIVERABLE.search(p) and "administ" not in p and \
+            (r.value is not None or re.search(r"\d", f"{r.value_text or ''} {r.citation.quote}")):
+        return False   # '4-hour load bank test', 'test report at 0.8 power factor': submittals state these
     return bool(_CONTRACTOR.search(p)) and not _PRODUCT_RATING.search(p)
 
 
@@ -1037,8 +1045,51 @@ _ID_PATTERNS = [
     (re.compile(r"\b(ul|nfpa|ieee|ansi|nema|iec|csa|iso|astm)\s*[-:]?\s*([a-z]{0,3})\s*(\d+)", re.I),
      lambda g: f"{g[0].upper()} {g[1].upper()}{g[2]}".replace("  ", " ")),
     (re.compile(r"\bIS\s*[-:]?\s*(\d{3,5})\b"), lambda g: f"IS {g[0]}"),  # Indian Standard (upper case only)
-    (re.compile(r"\btier\s*(\d)\b", re.I), lambda g: f"Tier {g[0]}"),
+    (re.compile(r"\btier\s*[-:]?\s*(\d{1,2}|[ivx]{1,4})\s*(i|f|interim|final)?\b", re.I),
+     lambda g: f"Tier {_tier_level(g[0], g[1])[2]}"),
 ]
+_ROMAN = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9, "x": 10}
+_TIER_RX = _ID_PATTERNS[-1][0]
+
+
+def _tier_level(num: str, suffix: str | None) -> tuple[float, float, str]:
+    """(lowest, highest, label) of an EPA tier: 'III' -> (3, 3, '3'); '4i' / '4 interim' -> (4, 4, '4i');
+    '4F' / '4 Final' -> (4.5, 4.5, '4 Final'); a plain '4' could be either -> (4, 4.5, '4')."""
+    n = int(num) if num.isdigit() else _ROMAN.get(num.lower(), 0)
+    s = (suffix or "").lower()
+    if n == 4 and s in ("i", "interim"):
+        return 4.0, 4.0, "4i"
+    if n == 4 and s in ("f", "final"):
+        return 4.5, 4.5, "4 Final"
+    if n == 4:
+        return 4.0, 4.5, "4"
+    return float(n), float(n), str(n)
+
+
+def _tier_check(req: Requirement, facts: list[ProductFact]) -> Optional[tuple[str, str]]:
+    """EPA tiers are ordered: 1 < 2 < 3 < 4 interim < 4 Final. ('verdict', note) when the spec names one tier and the
+    linked facts print tiers: every printed tier at or above it -> complies; every one below -> deviates; a plain
+    'Tier 4' against 4 interim (or several tiers that disagree) -> needs_review. None when there is nothing to compare."""
+    rt = f"{req.parameter} {req.value_text or ''} {req.citation.quote}"
+    if not re.search(r"\bepa\b|emission|tier", rt, re.I):
+        return None
+    need = {_tier_level(*m) for m in _TIER_RX.findall(rt)}
+    if len(need) != 1:
+        return None
+    r_lo, r_hi, r_lab = next(iter(need))
+    have = {_tier_level(*m) for f in facts if not _is_optional(f)
+            for m in _TIER_RX.findall(f"{f.parameter} {f.value_text or ''} {f.citation.quote}")}
+    if not have:
+        return None
+    ok = [lab == r_lab or lo >= r_hi for lo, hi, lab in have]
+    bad = [hi < r_lo for lo, hi, lab in have]
+    shown = ", ".join(sorted(f"Tier {lab}" for _, _, lab in have))
+    if all(ok):
+        return "complies", f"EPA {shown} printed; the spec requires Tier {r_lab} (tiers compared in order, checked by code)"
+    if all(bad):
+        return "deviates", f"EPA {shown} printed, below the required Tier {r_lab} (checked by code)"
+    return "needs_review", (f"EPA {shown} printed; the spec requires Tier {r_lab}: not provably the same or higher "
+                            f"(checked by code)")
 _COMPLIANCE_WORDS = ("standard", "listing", "listed", "emission", "certif", "complian", "code", "regulation")
 
 
@@ -1527,9 +1578,17 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
         elif read_from_text and verdict == "complies" and m.judgement in ("deviates", "missing"):
             conf = min(conf, 0.5)
             reasons.append(f"number read from text; AI did not confirm ({m.judgement})")
+        tier = _tier_check(req, facts)
+        if tier is not None:
+            if tier[0] != verdict:
+                expl = f"{tier[1][0].upper()}{tier[1][1:]}. AI note: {m.reason}"
+            verdict, conf = tier[0], (0.5 if tier[0] == "needs_review" else 0.85)
+            reasons.append(f"EPA tier compared as an ordered level (checked by code): {tier[1]}")
         text_judged = "text requirement judged by AI" in reasons
         missing_ids = _missing_ids(req, facts) if (verdict == "complies" or
                                                    (verdict == "deviates" and text_judged)) else set()
+        if tier is not None:
+            missing_ids = {i for i in missing_ids if not i.startswith("Tier")}   # the tier was compared above
         if missing_ids:
             verdict, conf = "needs_review", 0.5
             expl = (f"The spec names {', '.join(sorted(missing_ids))}; the data sheet does not print it, "

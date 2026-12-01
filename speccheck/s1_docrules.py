@@ -426,8 +426,8 @@ _HOURS = re.compile(r"\(?(\d[\d,]*)\)?\s*(?:hours|hrs)\b(?:\s+of\s+operation)?",
 
 def _rule_warranty(req, finding, sub_facts, sub_pages, spec_pages, doc_id):
     text = f"{req.parameter} {req.citation.quote}"
-    if "warrant" not in text.lower():
-        return None
+    if "warrant" not in text.lower() or re.search(r"start|commenc|begin", req.parameter, re.I):
+        return None   # a 'warranty start date' requirement is about the start event, not the duration
     y = _YEARS.search(req.citation.quote)
     if not y:
         return None
@@ -667,10 +667,29 @@ def _rule_footnote_condition(req, finding, sub_pages, spec_pages, doc_id):
 # ---------------------------------------------------------------------------
 # breaker rating: '225A,3P,600VAC,80%' against 'percent rated' / '100% rated'
 # ---------------------------------------------------------------------------
+_BREAKER = re.compile(r"breaker|\bL?CB\b", re.I)
+_ORDER_PAGE = re.compile(r"bill\s+of\s+materials?|selected\s+options?", re.I)
+
+
+def breaker_percent_lines(sub_pages: list[Page]) -> list[tuple[int, str, int, bool]]:
+    """(page, line, percent, on an order page) for every line that names a breaker and prints 'N%': a bill of
+    material line ('CB,Loc A,225A,3P,600VAC,80%,UL', 'Main line circuit breaker 400 A, 80% rated'), an order summary
+    ('400A LSI 100% RATED BREAKER', 'Rating, LCB 1 Right 100% Rated') or a catalog line ('80% rated circuit breakers')."""
+    out = []
+    for pg in sub_pages:
+        order = bool(_ORDER_PAGE.search(pg.text))
+        for ln in pg.text.split("\n"):
+            s = ln.strip()
+            if _BREAKER.search(s) and (mt := re.search(r"\b(\d{2,3})\s*%", s)):
+                out.append((pg.page, s, int(mt.group(1)), order))
+    return out
+
+
 def _rule_breaker_percent(req, finding, sub_pages, spec_pages, doc_id):
-    """A breaker the spec wants 'N percent rated', compared with the percent printed on the breaker line the bill of
-    material selects ('CB,Loc A,225A,3P,600VAC,80%,UL'). Below N -> deviates. At or above N -> complies, but only
-    when nothing else has decided the requirement yet."""
+    """A breaker the spec wants 'N percent rated', against every line of the submittal that states a breaker's percent
+    rating. Lines on an order page (bill of material, selected options) count first; when the requirement names the
+    amps, lines with those amps count first. All below N -> deviates. All at or above N -> complies (only when nothing
+    else decided it). The lines disagree -> needs_review."""
     q = f"{req.parameter} {req.value_text or ''} {req.citation.quote}"
     mt = re.search(r"(\d{2,3})\s*(?:%|percent)\s*rated", q, re.I)
     if not mt or not re.search(r"breaker", q, re.I) or finding.verdict == "deviates":
@@ -680,27 +699,34 @@ def _rule_breaker_percent(req, finding, sub_pages, spec_pages, doc_id):
     if not about_percent:
         return None   # a requirement for the breaker's amps or poles from the same sentence stays about amps or poles
     want = int(mt.group(1))
+    lines = breaker_percent_lines(sub_pages)
+    if not lines:
+        return None
+    group = [x for x in lines if x[3]] or lines
     amps = re.search(r"(\d{2,4})\s*a\b", q, re.I)
-    for p, d, line in bom_lines(sub_pages):
-        if not re.search(r"\bCB\b|breaker", d, re.I):
-            continue
-        if amps and not re.search(rf"\b{amps.group(1)}\s*A\b", d, re.I):
-            continue
-        got = re.search(r"\b(\d{2,3})\s*%", d)
-        if not got:
-            continue
-        fact = ProductFact(parameter="main circuit breaker (BOM)", value_text=line, citation=_cite(doc_id, p, line))
-        if int(got.group(1)) < want:
-            expl = (f"The spec requires a {want}% rated breaker; the bill of material selects '{d}' (p.{p}), "
-                    f"which is {got.group(1)}% rated.")
-            return _finding(req, fact, "deviates", 0.85, expl, ["breaker percent rating read from the BOM (checked by code)"],
-                            spec_pages, sub_pages)
-        if finding.verdict in ("needs_review", "missing"):
-            expl = (f"The spec requires a {want}% rated breaker; the bill of material selects '{d}' (p.{p}), "
-                    f"which is {got.group(1)}% rated.")
-            return _finding(req, fact, "complies", 0.85, expl, ["breaker percent rating read from the BOM (checked by code)"],
-                            spec_pages, sub_pages)
-    return None
+    if amps:
+        group = [x for x in group if re.search(rf"\b{amps.group(1)}\s*A\b", x[1], re.I)] or group
+    below = [x for x in group if x[2] < want]
+    page, line, got, order = (below or group)[0]
+    fact = ProductFact(parameter="circuit breaker percent rating (submittal)", value_text=line,
+                       citation=_cite(doc_id, page, line))
+    where = "the bill of material / selected options" if order else "the submittal"
+    reason = ["breaker percent rating read from the BOM (checked by code)"] if order else \
+        ["breaker percent rating read from a submittal line (checked by code)"]
+    if below and len(below) == len(group):
+        return _finding(req, fact, "deviates", 0.85,
+                        f"The spec requires a {want}% rated breaker; {where} states '{line}' (p.{page}), which is "
+                        f"{got}% rated.", reason, spec_pages, sub_pages)
+    if not below:
+        if finding.verdict not in ("needs_review", "missing"):
+            return None
+        return _finding(req, fact, "complies", 0.85,
+                        f"The spec requires a {want}% rated breaker; {where} states '{line}' (p.{page}).",
+                        reason, spec_pages, sub_pages)
+    shown = "; ".join(f"p.{p}: '{s[:60]}'" for p, s, _, _ in group[:3])
+    return _finding(req, fact, "needs_review", 0.5,
+                    f"The submittal states different breaker ratings ({shown}); the spec requires {want}% rated. "
+                    f"Ask which breaker is offered.", reason + ["breaker lines disagree"], spec_pages, sub_pages)
 
 
 # ---------------------------------------------------------------------------
@@ -952,10 +978,12 @@ def _new_req(parameter: str, operator: str, page: int, quote: str, doc_id: str, 
 _EVENTS = [(0, re.compile(r"\bship(?:ped|ment|ping)?\b|\bdispatch|\binvoice|\bmanufactur|\bdate of sale|\bpurchase", re.I)),
            (1, re.compile(r"\bdeliver|\breceipt\b|\barriv", re.I)),
            (2, re.compile(r"\binstall", re.I)),
-           (3, re.compile(r"start[\s-]?up|\binitial start|\bcommission|\bacceptance|substantial completion|"
-                          r"final completion|beneficial (?:use|occupancy)", re.I))]
-_EVENT_NAMES = {0: "shipment", 1: "delivery", 2: "installation", 3: "start-up / commissioning"}
-_FROM_EVENT = re.compile(r"\bfrom\s+(?:the\s+)?(?:date\s+of\s+)?(?:the\s+)?([^,.;]{3,80})", re.I)
+           (3, re.compile(r"start[\s-]?up|\binitial start|\bcommission", re.I)),
+           (4, re.compile(r"\bacceptance|substantial completion|final completion|beneficial (?:use|occupancy)", re.I))]
+_EVENT_NAMES = {0: "shipment", 1: "delivery", 2: "installation", 3: "start-up / commissioning",
+                4: "acceptance / completion"}
+_FROM_EVENT = re.compile(r"\b(?:from|(?:starting|beginning|commencing)\s+(?:at|from|on|with))\s+(?:the\s+)?"
+                         r"(?:date\s+of\s+)?(?:the\s+)?([^,.;]{3,80})", re.I)
 _SOONER = re.compile(r"whichever\s+(?:is|occurs|comes)?\s*(?:sooner|earlier|first|earliest)", re.I)
 _PRODUCT_START = re.compile(r"warranty\s+start(?:\s+date)?|warranty\s+(?:period\s+)?(?:begins|starts|commences|"
                             r"shall\s+begin|will\s+begin)", re.I)
@@ -996,43 +1024,77 @@ def warranty_start_requirements(reqs: list[Requirement], spec_pages: list[Page],
     return out
 
 
+def warranty_start_statements(sub_pages: list[Page]) -> list[tuple[int, str, frozenset]]:
+    """(page, text, event ranks) for each place the submittal says when its warranty starts: a sentence such as
+    'The warranty start date is the date of initial start up ... or 18 months after factory ship date', or a warranty
+    line such as 'Warranty 5 years / 2,500 hours, parts, labor and travel, from date of startup'."""
+    out = [(p, s, frozenset(_event_ranks(s))) for p, s, _ in _sentence_index(sub_pages)
+           if len(s) <= 400 and _PRODUCT_START.search(s) and _event_ranks(s)]
+    for page, ln in _lines(sub_pages):   # a warranty TERM line: it states a duration ('5 years') and its start
+        if "warrant" in ln.lower() and _YEARS.search(ln) and not _PRODUCT_START.search(ln) and (r := _from_ranks(ln)):
+            out.append((page, ln, frozenset(r)))
+    return out
+
+
 def _rule_warranty_start(req, finding, sub_pages, spec_pages, doc_id):
-    """The spec's start event against the submittal's own warranty-start sentence, by the order of events:
-    shipment < delivery < installation < start-up / commissioning."""
-    if not ("warrant" in req.parameter.lower() and re.search(r"start|commenc|begin", req.parameter, re.I)):
+    """The spec's start event against the submittal's own warranty-start statement, by the order of events:
+    shipment < delivery < installation < start-up / commissioning < acceptance / completion.
+    A 'warranty start date' requirement: same or later -> complies; a shipment-based start against a start-up or
+    later event -> deviates; any other earlier start -> needs_review.
+    A whole warranty requirement ('5 years ... starting at Owner acceptance') that the AI called a deviation: when the
+    offered term is not shorter and the start is earlier but not shipment-based -> needs_review (a person decides)."""
+    if "warrant" not in req.parameter.lower():
         return None
-    need = _event_ranks(req.value_text or "") or _from_ranks(req.citation.quote)
+    start_req = bool(re.search(r"start|commenc|begin", req.parameter, re.I))
+    text_dev = finding.verdict == "deviates" and "text requirement judged by AI" in finding.gate.reasons
+    if not start_req and not text_dev:
+        return None
+    need = (_event_ranks(req.value_text or "") if start_req else set()) or \
+        _from_ranks(f"{req.value_text or ''} {req.citation.quote}")
     if not need:
         return None
     spec_rank = min(need)
-    stated = [(p, s) for p, s, _ in _sentence_index(sub_pages) if _PRODUCT_START.search(s) and _event_ranks(s)]
+    stated = warranty_start_statements(sub_pages)
     if not stated:
         return None
-    ranks = {frozenset(_event_ranks(s)) for _, s in stated}
-    page, sent = stated[0]
+    page, sent, _ = stated[0]
     fact = ProductFact(parameter="warranty start (submittal)", value_text=sent[:200], citation=_cite(doc_id, page, sent))
-    if len(ranks) > 1:
+    reason = ["warranty start events compared by code"]
+    if len({r for _, _, r in stated}) > 1:
+        if not start_req:
+            return None
         return _finding(req, fact, "needs_review", 0.5,
                         f"The submittal states the warranty start in more than one way (e.g. p.{page}: '{sent[:90]}'). "
-                        f"Ask the supplier which applies.", ["warranty start events compared by code"],
-                        spec_pages, sub_pages)
-    have = set(next(iter(ranks)))
+                        f"Ask the supplier which applies.", reason, spec_pages, sub_pages)
+    have = set(stated[0][2])
     earliest = min(have)
+    shipment_start = earliest == 0 and spec_rank >= 3 and (len(have) == 1 or bool(_SOONER.search(sent)))
+    if not start_req:   # only soften an AI deviation whose term is met and whose start is earlier but not shipment
+        y_req, y_off = _YEARS.search(f"{req.value_text or ''} {req.citation.quote}"), _YEARS.search(sent)
+        h_req, h_off = _HOURS.search(f"{req.value_text or ''} {req.citation.quote}"), _HOURS.search(sent)
+        if earliest >= spec_rank or shipment_start or not (y_req and y_off):
+            return None
+        if to_base(float(y_off.group(1)), y_off.group(2))[1] < to_base(float(y_req.group(1)), y_req.group(2))[1]:
+            return None
+        if h_req and h_off and float(h_off.group(1).replace(",", "")) < float(h_req.group(1).replace(",", "")):
+            return None
+        return _finding(req, fact, "needs_review", 0.5,
+                        f"The offered term meets the spec, but the warranty starts at {_EVENT_NAMES[earliest]} "
+                        f"(p.{page}: '{sent[:100]}'), while the spec starts it at {_EVENT_NAMES[spec_rank]}. A person "
+                        f"decides. Proposed: deviates. {finding.explanation}", reason, spec_pages, sub_pages)
     if earliest >= spec_rank:
         return _finding(req, fact, "complies", 0.8,
                         f"The warranty starts at {_EVENT_NAMES[earliest]} (p.{page}), not before the spec's "
-                        f"start ({req.value_text or req.citation.quote[:60]}).",
-                        ["warranty start events compared by code"], spec_pages, sub_pages)
-    if spec_rank == 3 and (len(have) == 1 or _SOONER.search(sent)):
+                        f"start ({req.value_text or req.citation.quote[:60]}).", reason, spec_pages, sub_pages)
+    if shipment_start:
         return _finding(req, fact, "deviates", 0.85,
                         f"The spec runs the warranty {req.value_text or 'from a later event'}; the submittal starts it "
                         f"at {_EVENT_NAMES[earliest]} or earlier events (p.{page}: '{sent[:120]}'), so the cover can "
-                        f"end before the term the spec requires.", ["warranty start events compared by code"],
-                        spec_pages, sub_pages)
+                        f"end before the term the spec requires.", reason, spec_pages, sub_pages)
     return _finding(req, fact, "needs_review", 0.5,
                     f"The submittal ties the warranty start to {_EVENT_NAMES[earliest]} (p.{page}: '{sent[:120]}'); the "
                     f"spec runs it {req.value_text or ''}. Which comes first depends on the project schedule.",
-                    ["warranty start events compared by code"], spec_pages, sub_pages)
+                    reason, spec_pages, sub_pages)
 
 
 # ---------------------------------------------------------------------------
@@ -1067,9 +1129,10 @@ def breaker_percent_requirements(reqs: list[Requirement], spec_pages: list[Page]
 # ---------------------------------------------------------------------------
 # the submittal's own list of exceptions to the specification
 # ---------------------------------------------------------------------------
-_EXC_HEAD = re.compile(r"^\s*(?:exceptions?|deviations?)\s*(?:(?:to|from)\s+(?:the\s+)?(?:spec\w*|specified)\b.*|:)\s*$",
+_EXC_HEAD = re.compile(r"^\s*(?:exceptions?|deviations?)(?:\s+(?:and|&)\s+clarifications?\s*:?|"
+                       r"\s*(?:to|from)\s+(?:the\s+)?(?:spec\w*|specified)\b.*|\s*:)\s*$", re.I)
+_EXC_ITEM = re.compile(r"^\s*(?:[-•*·]|\d{1,2}[.)]|(?:exception|deviation|clarification)\s*\d{0,2}\s*[:.)-])\s+(.+)$",
                        re.I)
-_EXC_ITEM = re.compile(r"^\s*(?:[-•*·]|\d{1,2}[.)])\s+(.+)$")
 _SPEC_REF = re.compile(r"^\s*(\d{1,2}\.\d{1,2}(?:\.[A-Za-z0-9]{1,3})*)\.?\s+(.+)$")
 _OMIT = re.compile(r"\bnot\s+(?:be\s+)?(?:included|provided|supplied|furnished|offered)\b|\bby others\b|\bexcluded\b|"
                    r"\bomitted\b|\bdeleted\b", re.I)
@@ -1079,8 +1142,9 @@ _ENUM = re.compile(r"^\s*(?:\d{1,2}\.\d{2}\b|(?:\d{1,2}|[A-Z]|[a-z])[.)]\s)")
 
 
 def exception_items(sub_pages: list[Page]) -> list[tuple[int, Optional[str], str, str]]:
-    """(page, spec ref or None, item text, first line) for each item under an 'Exception(s) to the specification'
-    heading. Items start with a bullet or a number; following lines continue the item."""
+    """(page, spec ref or None, item text, first line) for each item under an 'Exception(s) to the specification' or
+    'Exceptions and clarifications' heading. Items start with a bullet, a number, or 'Exception 1:' / 'Clarification:';
+    following lines continue the item."""
     out = []
     for pg in sub_pages:
         lines = [ln.strip() for ln in pg.text.split("\n")]
@@ -1214,9 +1278,14 @@ def _coat_families(text: str) -> set[str]:
     return out
 
 
+_COAT_WORDS = {"finish", "coat", "coatin", "top", "topcoa", "final", "dry", "film", "thickn", "mils", "dft", "paint",
+                "primer", "color", "colour", "system", "materi"}
+
+
 def _rule_coating_material(req, finding, sub_pages, spec_pages, doc_id):
-    """The spec names the finish (top) coat material; the submittal's top coat is a different material family
-    -> deviates. Same family -> no verdict here (the thickness may still be unknown)."""
+    """The spec names the finish (top) coat material; the submittal's top coat is a different material family.
+    The item the requirement is about (tank, enclosure, doors...) must be named on the page of that coating line
+    -> deviates; otherwise the line may be about another item -> needs_review. Same family -> no verdict here."""
     if finding.verdict == "deviates":
         return None
     want = _coat_families(f"{req.value_text or ''} {req.citation.quote}")
@@ -1228,10 +1297,18 @@ def _rule_coating_material(req, finding, sub_pages, spec_pages, doc_id):
         return None
     page, sent, _ = hits[0]
     fact = ProductFact(parameter="finish coat (submittal)", value_text=sent[:200], citation=_cite(doc_id, page, sent))
-    return _finding(req, fact, "deviates", 0.85,
-                    f"The spec requires a {next(iter(want))} finish coat; the submittal's top coat is "
-                    f"{next(iter(have))} (p.{page}: '{sent[:100]}'), a different material.",
-                    ["finish coat material compared by code"], spec_pages, sub_pages)
+    item = _stems(req.parameter) - _COAT_WORDS
+    page_words = _stems(next((p.text for p in sub_pages if p.page == page), ""))
+    if item and item <= page_words:
+        return _finding(req, fact, "deviates", 0.85,
+                        f"The spec requires a {next(iter(want))} finish coat; the submittal's top coat is "
+                        f"{next(iter(have))} (p.{page}: '{sent[:100]}'), a different material.",
+                        ["finish coat material compared by code"], spec_pages, sub_pages)
+    return _finding(req, fact, "needs_review", 0.5,
+                    f"The spec requires a {next(iter(want))} finish coat for the {req.parameter}; the submittal's top "
+                    f"coat is {next(iter(have))} (p.{page}: '{sent[:100]}'), but that page does not show it covers this "
+                    f"item. A person checks.", ["finish coat material compared by code; item not shown on that page"],
+                    spec_pages, sub_pages)
 
 
 # ---------------------------------------------------------------------------
@@ -1273,6 +1350,59 @@ def _rule_labelled_duration(req, finding, sub_pages, spec_pages, doc_id):
     return None
 
 
+# ---------------------------------------------------------------------------
+# derived fuel runtime: tank capacity / fuel use at the same load, both printed in the submittal
+# ---------------------------------------------------------------------------
+_TANK_CAP = re.compile(r"(\d[\d,]*(?:\.\d+)?)(?:\s+(?:us|u\.s\.|usable|useable))*\s*(gallons?|gal|litres?|liters?|l)\b"
+                       r"(?!\s*/)", re.I)
+_FUEL_USE = re.compile(r"(\d+(?:\.\d+)?)\s*(gal(?:lons?)?|l(?:itres?|iters?)?)\s*/\s*h(?:r|our)?\b", re.I)
+_FULL_LOAD = re.compile(r"\b(?:100\s*%|full)\s*load\b", re.I)
+
+
+def _rule_fuel_runtime(req, finding, sub_pages, spec_pages, doc_id):
+    """'The sub-base fuel tank shall hold at least 24 hours of operation at full load' against two printed lines:
+    the tank capacity ('UL 142 double-wall sub-base tank, 360 gal') and the fuel use at full load ('Fuel consumption
+    at 100% load: 14.2 gal/h'). Runtime = capacity / use, by code. Only when exactly one capacity and one full-load
+    fuel use are printed. A capacity not stated as usable must beat the requirement by 10%, else a person checks."""
+    if finding.verdict in ("complies", "deviates") or req.value is None or not req.unit:
+        return None
+    rd = to_base(req.value, req.unit)
+    text = f"{req.parameter} {req.value_text or ''} {req.citation.quote}"
+    if not rd or rd[0] != "time_s" or not re.search(r"fuel|tank", text, re.I) or not _FULL_LOAD.search(text):
+        return None
+    caps, uses = [], []
+    for page, ln in _lines(sub_pages):
+        if re.search(r"\btank\b", ln, re.I) and not _FUEL_USE.search(ln) and (mt := _TANK_CAP.search(ln)):
+            caps.append((page, ln, float(mt.group(1).replace(",", "")), mt.group(2)))
+        if re.search(r"\bfuel\b", ln, re.I) and _FULL_LOAD.search(ln) and (mt := _FUEL_USE.search(ln)):
+            uses.append((page, ln, float(mt.group(1)), mt.group(2)))
+    if len({to_base(c[2], c[3])[1] for c in caps if to_base(c[2], c[3])}) != 1 or \
+            len({to_base(u[2], u[3])[1] for u in uses if to_base(u[2], u[3])}) != 1:
+        return None
+    (cp, cl, cv, cu), (up, ul, uv, uu) = caps[0], uses[0]
+    use_cite = _cite(doc_id, up, ul)
+    if not verify_citation(use_cite, sub_pages).verified:
+        return None
+    hours = to_base(cv, cu)[1] / to_base(uv, uu)[1]
+    need = rd[1] / 3600
+    usable = bool(re.search(r"\b(?:usable|useable)\b", cl, re.I))
+    fact = ProductFact(parameter="fuel tank capacity (submittal)", value=cv, unit=cu, value_text=cl,
+                       citation=_cite(doc_id, cp, cl))
+    calc = (f"{cv:g} {cu} (p.{cp}: '{cl[:70]}') / {uv:g} {uu}/h (p.{up}: '{ul[:70]}') = {hours:.1f} h; "
+            f"the spec requires {need:g} h")
+    reason = ["runtime worked out from two printed lines (checked by code)", "numeric check by code"]
+    if hours < need:
+        return _finding(req, fact, "deviates", 0.85, f"{calc}. Even the stated capacity does not reach it.",
+                        reason, spec_pages, sub_pages)
+    if usable or hours >= 1.1 * need:
+        return _finding(req, fact, "complies", 0.85,
+                        f"{calc}." + ("" if usable else " The capacity is not stated as usable, but the margin is "
+                                                         "at least 10%."), reason, spec_pages, sub_pages)
+    return _finding(req, fact, "needs_review", 0.5,
+                    f"{calc}. The usable capacity is not stated, and the margin is under 10%: a person confirms.",
+                    reason, spec_pages, sub_pages)
+
+
 # deviations read from the order itself: an unselected catalog option does not change them
 ORDER_REASONS = ("breaker percent rating read from the BOM (checked by code)",
                  "configuration line says NOT provided (checked by code)",
@@ -1306,6 +1436,7 @@ def apply_doc_rules(req: Requirement, finding: Finding, facts_r: list[ProductFac
                  lambda: _rule_warranty_start(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_coating_material(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_labelled_duration(req, finding, sub_pages, spec_pages, doc_id),
+                 lambda: _rule_fuel_runtime(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_rating_conflict(req, finding, sub_pages, spec_pages, doc_id),
                  lambda: _rule_rating_table(req, model, sub_pages, spec_pages, doc_id),
                  lambda: _rule_either_or(req, finding, sub_facts, sub_pages, spec_pages, doc_id),

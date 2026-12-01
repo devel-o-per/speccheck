@@ -19,7 +19,12 @@ DOCS = {"scf": Path("data/specs/spec_generator_us_scf_vnpcc.pdf"),
         "dsl600": Path("data/specs/spec_synthetic_generator_diesel600.pdf"),
         "kohler": Path("data/submittals/ds_generator_kohler_600reozvb_ellington_submittal.pdf"),
         "faypwc": Path("data/specs/spec_generator_us_faypwc.pdf"),
-        "dfek": Path("data/submittals/ds_generator_cummins_dfek_submittal_60hz.pdf")}
+        "dfek": Path("data/submittals/ds_generator_cummins_dfek_submittal_60hz.pdf"),
+        "riv_spec": Path("data/specs/spec_synthetic_generator_riverside_263213.pdf"),
+        "riv_a": Path("data/submittals/ds_generator_synthetic_riverside_vendora.pdf"),
+        "riv_b": Path("data/submittals/ds_generator_synthetic_riverside_vendorb.pdf"),
+        "riv_c": Path("data/submittals/ds_generator_synthetic_riverside_vendorc.pdf"),
+        "d200_spec": Path("data/specs/spec_synthetic_generator_diesel200.pdf")}
 pytestmark = pytest.mark.skipif(not all(p.exists() for p in DOCS.values()), reason="dev PDFs missing")
 _pages: dict = {}
 
@@ -88,21 +93,41 @@ def test_warranty_start_from_delivery_is_a_question_and_dispatch_clause_adds_not
 # --- breaker percent rating ------------------------------------------------------------------------------------
 
 def test_breaker_percent_rating_added_only_when_no_requirement_holds_it():
-    spec, sub = pg("ng150"), pg("c150")
-    q = "Provide a 225 A, 3-pole generator main circuit breaker, 100 percent rated."
-    amps = R("ng150", 1, q, "generator main circuit breaker current", "==", 225, "A", rid="R13")
-    poles = R("ng150", 1, "Provide a 225 A, 3-pole generator main circuit breaker", "generator main circuit breaker poles",
-              "==", 3, rid="R14")
-    rating = R("ng150", 1, "3-pole generator main circuit breaker, 100 percent rated.",
-               "generator main circuit breaker rating", "==", 100, "percent", rid="R15")
-    new = D.breaker_percent_requirements([amps, poles], spec, DOCS["ng150"].name)
+    """Riverside spec item M: 'The main line circuit breaker shall be 400 A, 100% rated.'"""
+    spec = pg("riv_spec")
+    q = "The main line circuit breaker shall be 400 A, 100% rated."
+    amps = R("riv_spec", 1, q, "main line circuit breaker current", "==", 400, "A", rid="R20")
+    rating = R("riv_spec", 1, q, "main line circuit breaker rating percent", "==", 100, "%", rid="R21")
+    new = D.breaker_percent_requirements([amps], spec, DOCS["riv_spec"].name)
     assert len(new) == 1 and new[0].value == 100 and new[0].unit == "%"
-    out = D._rule_breaker_percent(new[0], F(new[0]), sub, spec, DOCS["c150"].name)
+    assert D.breaker_percent_requirements([amps, rating], spec, DOCS["riv_spec"].name) == []
+    # a requirement for the breaker's amps stays about amps
+    assert D._rule_breaker_percent(amps, F(amps, "complies", 0.95), pg("riv_a"), spec, DOCS["riv_a"].name) is None
+
+
+def test_breaker_percent_read_from_any_order_or_summary_line():
+    # Cummins bill of material p.2: 'KV45-2 CB,Loc A,225A,3P,600VAC,80%,UL' (no amps in the spec sentence)
+    r = R("ng150", 1, "The generator main circuit breaker shall be 100 percent rated.",
+          "generator main circuit breaker rating percentage", "==", 100, "percent")
+    out = D._rule_breaker_percent(r, F(r, "complies", 0.8), pg("c150"), pg("ng150"), DOCS["c150"].name)
     assert out.verdict == "deviates" and "80%" in out.product_fact.citation.quote, out
-    assert D.breaker_percent_requirements([amps, poles, rating], spec, DOCS["ng150"].name) == []
-    # requirements for the breaker's poles or amps stay about poles and amps
-    assert D._rule_breaker_percent(poles, F(poles, "complies", 0.95), sub, spec, DOCS["c150"].name) is None
-    assert D._rule_breaker_percent(amps, F(amps, "complies", 0.95), sub, spec, DOCS["c150"].name) is None
+    # a bill of material that is not in feature-code format: 'X-CB400-80 Main line circuit breaker 400 A, 80% rated'
+    m_ = R("riv_spec", 1, "The main line circuit breaker shall be 400 A, 100% rated.",
+           "main line circuit breaker rating percent", "==", 100, "%")
+    out = D._rule_breaker_percent(m_, F(m_, "complies", 0.95), pg("riv_a"), pg("riv_spec"), DOCS["riv_a"].name)
+    assert out.verdict == "deviates" and "80% rated" in out.product_fact.citation.quote, out
+    assert D._rule_breaker_percent(m_, F(m_), pg("riv_b"), pg("riv_spec"), DOCS["riv_b"].name).verdict == "complies"
+    # Kohler p.7 lists three breakers, all '100% Rated', without amps on the same lines
+    k = R("dsl600", 1, "The main circuit breaker shall be 100 percent rated.", "main circuit breaker rating", "==", 100,
+          "percent")
+    assert D._rule_breaker_percent(k, F(k), pg("kohler"), pg("dsl600"), DOCS["kohler"].name).verdict == "complies"
+    # a vision-read order row: '1 | 400A LSI 100% RATED BREAKER'
+    cat = [page("ds_generator_cat_d200gc_csdg_submittal.pdf", 4, "1 | 400A LSI 100% RATED BREAKER\n1 | NO 2ND CIRCUIT BREAKER")]
+    assert D._rule_breaker_percent(k, F(k), cat, pg("dsl600"), cat[0].doc_id).verdict == "complies"
+    # catalog lines that disagree ('80% rated circuit breakers' standard, '100% rated LSI ...' option), no order line
+    cat5 = [p for p in pg("c150") if p.page == 5]
+    out = D._rule_breaker_percent(r, F(r, "complies", 0.8), cat5, pg("ng150"), DOCS["c150"].name)
+    assert out.verdict == "needs_review", out
 
 
 def test_deviation_read_from_the_order_is_marked():
@@ -170,9 +195,7 @@ def test_negative_line_in_a_table_row():
     """Cat D200 GC p.4 is a picture; vision reads it as 'qty | description' rows."""
     sub = [page("ds_generator_cat_d200gc_csdg_submittal.pdf", 4,
                 "1 | 400A LSI 100% RATED BREAKER\n1 | NO 2ND CIRCUIT BREAKER\n1 | NEUTRAL BAR 400A")]
-    spec = [page("spec_synthetic_generator_diesel200.pdf", 1,
-                 "F. Provide a 400 A, 100 percent rated main circuit breaker with LSI trip unit.\n"
-                 "H. Provide a second generator circuit breaker for a load bank connection.")]
+    spec = pg("d200_spec")
     second = Requirement(req_id="R11", parameter="generator circuit breaker for load bank connection", operator="present",
                          value_text="second generator circuit breaker for a load bank connection",
                          citation={"doc_id": spec[0].doc_id, "page": 1,
@@ -181,7 +204,7 @@ def test_negative_line_in_a_table_row():
     assert out.verdict == "deviates" and "NO 2ND CIRCUIT BREAKER" in out.product_fact.citation.quote, out
     main = Requirement(req_id="R9", parameter="main circuit breaker rating", operator="==", value=400, unit="A",
                        citation={"doc_id": spec[0].doc_id, "page": 1,
-                                 "quote": "Provide a 400 A, 100 percent rated main circuit breaker with LSI trip unit."})
+                                 "quote": "The main circuit breaker shall be rated 400 A."})
     assert D._rule_negative_line(main, F(main, "complies", 0.95), sub, spec, sub[0].doc_id) is None
 
 
@@ -231,3 +254,123 @@ def test_labelled_test_hours_line_is_compared():
           "field load bank test duration", ">=", 4, "hours")
     out = D._rule_labelled_duration(r, F(r), pg("kohler"), pg("dsl600"), DOCS["kohler"].name)
     assert out.verdict == "deviates" and out.product_fact.value == 2 and out.product_fact.citation.page == 5, out
+
+
+# --- EPA tier as an ordered level ------------------------------------------------------------------------------
+
+def _tier_req(text):
+    return Requirement(req_id="R9", parameter="emissions certification", operator="present", value_text=text,
+                       citation={"doc_id": DOCS["riv_spec"].name, "page": 1,
+                                 "quote": "The engine shall be EPA Tier 3 certified for stationary emergency use."})
+
+
+def _tier_fact(line):
+    return ProductFact(parameter="emission certification", value_text=line,
+                       citation={"doc_id": DOCS["riv_c"].name, "page": 2, "quote": line})
+
+
+@pytest.mark.parametrize("need,printed,expected", [
+    ("EPA Tier 3", "Z-T2 EPA Tier 2 certified, stationary emergency", "deviates"),
+    ("EPA Tier 3", "X-EPA3 EPA Tier 3 certified, stationary emergency", "complies"),
+    ("EPA Tier 3", "D200 GC 250 kVA, 200 ekW EPA TIER III", "complies"),
+    ("EPA Tier 3", "EPA Tier 4 Final", "complies"),
+    ("EPA Tier 4 Final", "EPA Tier 4i", "deviates"),
+    ("EPA Tier 4 Final", "EPA Tier 4 interim", "deviates"),
+    ("EPA Tier 4", "EPA Tier 4i", "needs_review"),
+    ("EPA Tier 4", "EPA Tier 4 Final", "complies"),
+    ("EPA Tier 4 Final", "EPA Tier 4", "needs_review"),
+])
+def test_epa_tier_is_an_ordered_level(need, printed, expected):
+    from speccheck.s1_compliance import _tier_check
+    req = _tier_req(need).model_copy(update={"citation": _tier_req(need).citation.model_copy(update={"quote": need})})
+    out = _tier_check(req, [_tier_fact(printed)])
+    assert out is not None and out[0] == expected, (need, printed, out)
+
+
+def test_tier_2_against_tier_3_deviates_in_decide():
+    r = R("riv_spec", 1, "The engine shall be EPA Tier 3 certified for stationary emergency use.",
+          "emissions certification", "present", text="EPA Tier 3")
+    f = fact("riv_c", 2, "Z-T2 EPA Tier 2 certified, stationary emergency", "emission certification",
+             text="EPA Tier 2 certified, stationary emergency")
+    out = _decide(r, m(judgement="unclear"), [f], pg("riv_spec"), pg("riv_c"))
+    assert out.verdict == "deviates" and out.gate.passed, out
+
+
+# --- warranty start: start-up vs Owner acceptance ----------------------------------------------------------------
+
+def test_warranty_starting_at_acceptance():
+    spec = pg("riv_spec")
+    w = R("riv_spec", 1, "Warranty shall be 5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance.",
+          "warranty", "present", text="5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance")
+    new = D.warranty_start_requirements([w], spec, DOCS["riv_spec"].name)
+    assert len(new) == 1 and "acceptance" in new[0].value_text.lower()
+    # vendor A: 'from date of startup' is earlier than acceptance, but not shipment -> a person decides
+    assert D._rule_warranty_start(new[0], F(new[0]), pg("riv_a"), spec, DOCS["riv_a"].name).verdict == "needs_review"
+    # vendor B: 'from Owner acceptance' -> complies
+    assert D._rule_warranty_start(new[0], F(new[0]), pg("riv_b"), spec, DOCS["riv_b"].name).verdict == "complies"
+    # the whole warranty requirement the AI called a deviation only because of the start -> needs_review
+    ai_dev = F(w, "deviates", 0.75, ["text requirement judged by AI"])
+    assert D._rule_warranty_start(w, ai_dev, pg("riv_a"), spec, DOCS["riv_a"].name).verdict == "needs_review"
+    # a shorter term is never softened here (vendor C: 2 years, no start stated)
+    assert D._rule_warranty_start(w, ai_dev, pg("riv_c"), spec, DOCS["riv_c"].name) is None
+
+
+def test_warranty_lines_without_a_term_are_not_start_statements():
+    stated = D.warranty_start_statements(pg("dqfac"))
+    assert [s[0] for s in stated] == [108], stated
+
+
+# --- exception and clarification lists ---------------------------------------------------------------------------
+
+def test_exceptions_and_clarifications_heading():
+    items_c = D.exception_items(pg("riv_c"))
+    assert items_c and "remote annunciator by others" in items_c[0][2], items_c
+    items_a = D.exception_items(pg("riv_a"))
+    assert items_a and "non-service entrance rated" in items_a[0][2], items_a
+    assert D.exception_items(pg("riv_b")) == []   # 'No exceptions are taken to Section 26 32 13.'
+    ann = R("riv_spec", 1, "A remote annunciator meeting NFPA 110 Level 1 shall be provided.", "remote annunciator",
+            "present", text="remote annunciator meeting NFPA 110 Level 1")
+    found = [F(ann)]
+    D.exception_findings([ann], found, pg("riv_spec"), pg("riv_c"), DOCS["riv_c"].name, 99)
+    assert found[0].verdict == "deviates" and "by others" in found[0].product_fact.citation.quote, found[0]
+
+
+# --- finish coat: the coating line must be about the same item ---------------------------------------------------
+
+def test_coating_line_must_name_the_item():
+    tank = R("scf", 6, "Finish coat two-part aliphatic urethane to 3.0 to 5.0 mils dft.",
+             "sub-base tank finish coat dry film thickness", "range", 3.0, "mils dft", text="two-part aliphatic urethane")
+    out = D._rule_coating_material(tank, F(tank, "missing", 0.8), pg("dqfac"), pg("scf"), DOCS["dqfac"].name)
+    assert out.verdict == "needs_review" and "polysiloxane" in out.product_fact.citation.quote, out
+
+
+# --- derived fuel runtime ----------------------------------------------------------------------------------------
+
+def test_fuel_runtime_from_tank_and_full_load_use():
+    r = R("riv_spec", 1, "The UL 142 double-wall sub-base fuel tank shall hold at least 24 hours of operation at full "
+          "load.", "sub-base fuel tank runtime at full load", ">=", 24, "hours")
+    # A: 360 gal / 14.2 gal/h = 25.4 h; capacity not stated as usable and margin under 10% -> a person confirms
+    out = D._rule_fuel_runtime(r, F(r), pg("riv_a"), pg("riv_spec"), DOCS["riv_a"].name)
+    assert out.verdict == "needs_review" and "25.4 h" in out.explanation, out
+    # B: 420 gal / 15.1 gal/h = 27.8 h, more than 10% above 24 h -> complies
+    out = D._rule_fuel_runtime(r, F(r), pg("riv_b"), pg("riv_spec"), DOCS["riv_b"].name)
+    assert out.verdict == "complies" and "27.8 h" in out.explanation, out
+    # C prints the runtime itself ('48-hour capacity'), no gallons: nothing to work out here
+    assert D._rule_fuel_runtime(r, F(r), pg("riv_c"), pg("riv_spec"), DOCS["riv_c"].name) is None
+    # too small even with the whole stated capacity -> deviates
+    small = [page("x.pdf", 2, "Sub-base tank, 300 gal"), page("x.pdf", 3, "Fuel consumption at 100% load: 14.2 gal/h")]
+    assert D._rule_fuel_runtime(r, F(r), small, pg("riv_spec"), "x.pdf").verdict == "deviates"
+
+
+# --- recall: deliverables with a number pass the duty filters ----------------------------------------------------
+
+def test_recall_keeps_deliverables_with_a_number():
+    from speccheck.s1_compliance import _REQ_VERB, _is_contractor_item, uncovered_sentences
+    sents = [s for _, s in uncovered_sentences(pg("riv_spec"), [])]
+    assert any("A certified factory test report at full load" in s for s in sents), sents
+    assert any("Startup by a factory-authorized technician with a 4-hour" in s for s in sents), sents
+    assert _REQ_VERB.search("A. Perform a field load bank test of at least 4 hours at the site.")
+    keep = R("riv_spec", 1, "Startup by a factory-authorized technician with a 4-hour load bank test shall be included.",
+             "startup and load bank test", "present")
+    duty = R("riv_spec", 1, "Start-up shall be coordinated with the Owner.", "start-up coordination", "present")
+    assert not _is_contractor_item(keep) and _is_contractor_item(duty)

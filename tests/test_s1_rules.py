@@ -840,8 +840,8 @@ def test_p17_05_footnote_condition_not_in_the_bom_is_a_deviation():
 def test_p17_08_breaker_percent_rating_from_the_bom():
     from speccheck.s1_docrules import _rule_breaker_percent
     r = _req("R8", "generator main circuit breaker", "present",
-             "Provide a 225 A, 3-pole generator main circuit breaker, 100 percent rated.", 1,
-             vt="225 A, 3-pole, 100 percent rated")
+             "The generator main circuit breaker shall be 100 percent rated.", 1,   # spec text as rewritten Dec 1
+             vt="100 percent rated")
     o = _rule_breaker_percent(r, _f(r), pages("c150"), pages("ng150"), "c150")
     assert o.verdict == "deviates" and "80%" in o.product_fact.citation.quote
 
