@@ -17,6 +17,7 @@ import os
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from string import Template
 
 import pandas as pd
 import streamlit as st
@@ -36,105 +37,121 @@ from app_data import (ACCURACY_COLUMNS, ACCURACY_METHOD, OUTCOMES, RISK_LABEL, V
                       ripple_impact, ripple_rows, save_decision, summary_sentence, sync_issues, timeline,
                       title_block, winner)
 
+import theme  # noqa: E402
+
+importlib.reload(theme)  # pick up edits to theme.py without restarting Streamlit
+from theme import CHART, PALETTE, VERDICT, apply_theme, logo_html, stat_html  # noqa: E402
+
 st.set_page_config(page_title="SpecCheck", page_icon="✅", layout="wide", initial_sidebar_state="expanded")
+apply_theme()
 
 # ---------------------------------------------------------------------------
 # Look: light page, blue sidebar and blue cards (colours from the team status page)
 # ---------------------------------------------------------------------------
-st.markdown("""<style>
-@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;500;600&display=swap');
-html, body, [data-testid="stAppViewContainer"], [data-testid="stSidebar"] { font-family:'Red Hat Text', system-ui, sans-serif; }
-h1, h2, h3, h4 { font-family:'Red Hat Display', system-ui, sans-serif !important; letter-spacing:-0.01em; }
+APP_CSS = Template("""
 [data-testid="stMainBlockContainer"], .block-container { padding-top:2rem; max-width:1400px; }
 #MainMenu, footer { visibility:hidden; }
-.stTabs [data-baseweb="tab"] { font-weight:600; font-size:15px; }
-.sc-brand { display:flex; align-items:center; gap:10px; margin:0 0 18px; }
-.sc-brand b { font-family:'Red Hat Display',sans-serif; font-size:22px; font-weight:800; color:#eef1fb; }
-.sc-brand span { display:block; font-size:12.5px; color:#aeb6d6; }
-.sc-kicker { font-size:13px; font-weight:600; color:#4a5378; margin:0; }
-.sc-title { font-family:'Red Hat Display',sans-serif; font-weight:800; font-size:32px; color:#0b1433; margin:2px 0 4px; line-height:1.1; }
-.sc-about { color:#4a5378; font-size:14px; margin:0 0 14px; }
-.sc-tb { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); background:#0e1a40; border-radius:12px; overflow:hidden; margin-bottom:8px; }
-.sc-tb div { padding:10px 16px; border-right:1px solid #2a3870; }
-.sc-tb small { display:block; color:#aeb6d6; font-size:12px; }
-.sc-tb strong { color:#eef1fb; font-weight:600; font-size:14px; overflow-wrap:anywhere; }
-.sc-card { background:#121d45; color:#eef1fb; border:1px solid #2a3870; border-radius:12px; padding:18px 20px; margin-bottom:14px; }
-.sc-card h3 { color:#eef1fb; margin:0 0 4px; font-size:19px; }
-.sc-card p { color:#aeb6d6; margin:0; font-size:13.5px; }
-.sc-empty { border:1.5px dashed #b9c0d4; border-radius:12px; padding:28px; text-align:center; color:#4a5378; }
-.sc-bar { display:flex; height:10px; border-radius:6px; overflow:hidden; background:#1b2757; margin:14px 0 10px; }
-.sc-legend { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13.5px; color:#eef1fb; }
+.sc-side-sub { color:$side_ink; font-size:12.5px; margin:-6px 0 14px; }
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"],
+section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p { color:$side_ink !important; opacity:1; }
+section[data-testid="stSidebar"] .sc-stat-label { color:$side_ink; font-weight:500; }
+.sc-kicker { font-size:13px; font-weight:600; color:$muted; margin:0; }
+.sc-title { font-family:'Plus Jakarta Sans',Arial,sans-serif; font-weight:800; font-size:32px; color:$ink; margin:2px 0 4px; line-height:1.1; }
+.sc-about { color:$body; font-size:14px; margin:0 0 14px; }
+.sc-banner { background:$r_tint; color:$r_ontint; border:1px solid $r_solid; border-radius:8px; padding:10px 16px; margin:0 0 14px; font-weight:600; font-size:14.5px; }
+.sc-tb { display:flex; flex-wrap:wrap; background:$card_alt; border:1px solid $border; border-radius:10px; overflow:hidden; margin-bottom:8px; }
+.sc-tb div { flex:1 1 auto; min-width:110px; padding:10px 16px; border-right:1px solid $border; }
+.sc-tb small { display:block; color:$muted; font-size:12px; }
+.sc-tb strong { color:$ink; font-weight:600; font-size:14px; overflow-wrap:anywhere; }
+.sc-card { background:$card; color:$ink; border:1px solid $border; border-radius:10px; padding:18px 20px; margin-bottom:14px; }
+.sc-card h3 { color:$ink; margin:0 0 4px; font-size:19px; font-family:'Plus Jakarta Sans',Arial,sans-serif; }
+.sc-card p { color:$body; margin:0; font-size:13.5px; }
+.sc-empty { background:$card; border:1.5px dashed $border; border-radius:10px; padding:28px; text-align:center; color:$muted; }
+.sc-bar { display:flex; height:10px; border-radius:6px; overflow:hidden; background:$card_alt; margin:14px 0 10px; }
+.sc-legend { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13.5px; color:$ink; }
 .sc-dot { display:inline-block; width:9px; height:9px; border-radius:3px; margin-right:6px; }
-.v-deviates { background:#e8452c; } .v-needs_review { background:#f7e463; } .v-complies { background:#4fc1c6; } .v-missing { background:#6b76a8; }
-.sc-muted { color:#aeb6d6; font-size:12.5px; margin-top:10px; }
-.sc-award { border-top:4px solid #4fc1c6; }
-.sc-award .who { font-family:'Red Hat Display',sans-serif; font-weight:800; font-size:30px; color:#eef1fb; margin:2px 0 12px; }
+.v-deviates { background:$d_solid; } .v-needs_review { background:$r_solid; } .v-complies { background:$c_solid; } .v-missing { background:$m_solid; }
+.sc-muted { color:$muted; font-size:12.5px; margin-top:10px; }
+.sc-award { border:2px solid $accent; }
+.sc-award .who { font-family:'Plus Jakarta Sans',Arial,sans-serif; font-weight:800; font-size:30px; color:$ink; margin:2px 0 12px; }
 .sc-facts { display:flex; flex-wrap:wrap; gap:8px 32px; }
-.sc-facts small { display:block; color:#aeb6d6; font-size:12px; } .sc-facts b { font-size:18px; color:#eef1fb; }
-.sc-cond { margin-top:14px; background:rgba(247,228,99,.14); color:#f7e463; border-radius:8px; padding:10px 14px; font-size:14px; }
+.sc-facts small { display:block; color:$muted; font-size:12px; } .sc-facts b { font-size:18px; color:$ink; }
+.sc-cond { margin-top:14px; background:$r_tint; color:$r_ontint; border-radius:8px; padding:10px 14px; font-size:14px; }
 .sc-ripwrap { overflow-x:auto; } .sc-ripin { min-width:760px; }
 .sc-riphead, .sc-rip { display:grid; grid-template-columns:140px repeat(6,minmax(0,1fr)); gap:6px; }
-.sc-riphead { padding:0 10px 8px; font-size:12px; font-weight:600; color:#aeb6d6; }
-.sc-rip { position:relative; padding:10px; border-radius:10px; background:#F7F8FB; margin-bottom:8px; align-items:stretch; }
-.sc-rip.win { background:#EEF8F8; box-shadow:inset 0 0 0 2px #4fc1c6; }
-.sc-rip .line { position:absolute; left:156px; right:20px; top:50%; height:2px; background:#C5CBDB; }
-.sc-rip .vend { position:relative; color:#0b1433; font-weight:700; font-size:14px; }
-.sc-rip .tag { display:inline-block; margin-top:4px; background:#0b1433; color:#f7e463; border-radius:999px; padding:1px 9px; font-size:11.5px; font-weight:600; }
+.sc-riphead { padding:0 10px 8px; font-size:12px; font-weight:600; color:$muted; }
+.sc-rip { position:relative; padding:10px; border-radius:10px; background:$card; border:1px solid $border; margin-bottom:8px; align-items:stretch; }
+.sc-rip.win { border:2px solid $accent; }
+.sc-rip .line { position:absolute; left:156px; right:20px; top:50%; height:2px; background:$border; }
+.sc-rip .vend { position:relative; color:$ink; font-weight:700; font-size:14px; }
+.sc-rip .tag { display:inline-block; margin-top:4px; background:$ink; color:$card; border-radius:999px; padding:1px 9px; font-size:11.5px; font-weight:600; }
 .sc-step { position:relative; border-radius:8px; padding:7px 8px; min-width:0; }
-.sc-step b { display:block; font-size:13.5px; } .sc-step span { display:block; font-size:11.5px; opacity:.92; overflow-wrap:anywhere; }
-.st-ok { background:#4fc1c6; color:#0b1433; } .st-bad { background:#ff8a76; color:#0b1433; } .st-warn { background:#f7e463; color:#0b1433; }
-.st-n { background:#121d45; color:#eef1fb; } .st-win { background:#0b1433; color:#4fc1c6; box-shadow:inset 0 0 0 2px #4fc1c6; }
+.sc-step b { display:block; font-size:13.5px; } .sc-step span { display:block; font-size:11.5px; opacity:.95; overflow-wrap:anywhere; }
+.st-ok { background:$c_solid; color:$c_on; } .st-bad { background:$d_solid; color:$d_on; } .st-warn { background:$r_solid; color:$r_on; }
+.st-n { background:$card_alt; color:$ink; } .st-win { background:$accent; color:$card; }
 .sc-ev h3 { font-size:20px; margin:2px 0 0; }
-.sc-evh { display:flex; justify-content:space-between; gap:12px; align-items:flex-start; margin-bottom:14px; }
-.sc-evh small { color:#aeb6d6; font-size:12.5px; font-weight:600; }
+.sc-evh { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; align-items:flex-start; margin-bottom:14px; }
+.sc-evh > div:first-child { flex:1 1 200px; min-width:0; }
+.sc-evh small { color:$muted; font-size:12.5px; font-weight:600; font-family:'JetBrains Mono',monospace; }
 .sc-stamp { border:3px double currentColor; border-radius:8px; padding:6px 12px; text-align:center; font-weight:800;
-  font-family:'Red Hat Display',sans-serif; font-size:15px; white-space:nowrap; }
-.sc-stamp small { display:block; font-family:'Red Hat Text',sans-serif; font-weight:600; font-size:11.5px; color:inherit; opacity:.9; }
-.s-deviates { color:#ff8a76; } .s-needs_review { color:#f7e463; } .s-complies { color:#4fc1c6; } .s-missing { color:#aeb6d6; }
+  font-family:'Plus Jakarta Sans',Arial,sans-serif; font-size:15px; white-space:nowrap; }
+.sc-stamp small { display:block; font-family:'Inter',Arial,sans-serif; font-weight:600; font-size:11.5px; color:inherit; opacity:.9; }
+.s-deviates { color:$d_solid; } .s-needs_review { color:$r_ontint; } .s-complies { color:$c_solid; } .s-missing { color:$m_ontint; }
 .sc-q { margin:0 0 14px; }
-.sc-qh { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; font-size:12.5px; color:#aeb6d6; }
-.sc-qh span:first-child { color:#eef1fb; font-weight:600; font-size:13.5px; }
-.sc-q blockquote { margin:6px 0 0; padding:10px 14px; background:#0e1a40; border-left:3px solid; border-radius:6px;
-  color:#eef1fb; font-style:italic; font-size:14.5px; line-height:1.5; }
-.sc-none { margin-top:6px; padding:10px 14px; border:1.5px dashed #34448a; border-radius:6px; color:#aeb6d6; font-size:13.5px; }
-.sc-ok { color:#4fc1c6; font-weight:600; margin-left:6px; } .sc-bad { color:#ff8a76; font-weight:600; margin-left:6px; }
-.sc-why { color:#eef1fb !important; font-size:14px !important; margin:2px 0 12px !important; }
-.sc-gate { background:#0e1a40; border-radius:8px; padding:10px 14px; font-size:13px; color:#aeb6d6; }
-.sc-gate b { color:#eef1fb; } .sc-gate ul { margin:6px 0 0; padding-left:18px; }
-.sc-lq { margin:4px 0 10px; padding:8px 12px; background:#fff; border-left:3px solid #3b4fd8; border-radius:6px; color:#1c2340; font-style:italic; font-size:14px; }
-.sc-lq small { display:block; font-style:normal; color:#4a5378; font-size:12px; margin-bottom:2px; }
-.sc-flag { background:#FBE3DE; color:#7a1a10; border-radius:8px; padding:10px 14px; margin:0 0 10px; font-size:14px; }
-.sc-note { background:#FBF3C8; color:#5c4a00; border-radius:8px; padding:8px 12px; margin:0 0 8px; font-size:13.5px; }
-.sc-asm { border:1.5px dashed #b7962a; border-radius:8px; padding:8px 12px; margin:0 0 8px; font-size:13.5px; color:#1c2340; background:#fffdf3; }
-.sc-banner { background:#FBF3C8; color:#4a3b00; border:1px solid #e2c75a; border-radius:10px; padding:10px 16px; margin:0 0 14px; font-weight:600; font-size:14.5px; }
-.sc-sum { font-size:16px; color:#1c2340; margin:4px 0 12px; } .sc-sum b { color:#0b1433; }
-.sc-grp { background:#fff; border:1px solid #d3d8e4; border-radius:10px; padding:10px 14px; margin:10px 0 4px; }
-.sc-grp b { color:#0b1433; font-size:15px; } .sc-grp .n { color:#4a5378; font-weight:600; margin-left:6px; }
-.sc-grp .eg { display:block; color:#4a5378; font-size:13px; font-style:italic; margin-top:2px; overflow-wrap:anywhere; }
-.sc-impact { background:rgba(232,69,44,.14); border-radius:8px; padding:10px 14px; font-size:13px; color:#eef1fb; margin-bottom:12px; }
-.sc-impact b { color:#ff8a76; }
-.sc-run { display:flex; flex-wrap:wrap; gap:10px 24px; margin-top:6px; }
-.sc-run small { display:block; font-size:12.5px; color:#aeb6d6; } .sc-run b { font-size:22px; color:#eef1fb; font-weight:700; }
-.sc-runm { font-size:12.5px; color:#aeb6d6; margin-top:6px; }
-.sc-evh { flex-wrap:wrap; } .sc-evh > div:first-child { flex:1 1 200px; min-width:0; }
-.sc-chart h3 { margin-bottom:2px; } .sc-key { display:flex; flex-wrap:wrap; gap:4px 16px; font-size:12.5px; color:#aeb6d6; margin:8px 0 12px; }
+.sc-qh { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; font-size:12.5px; color:$muted; }
+.sc-qh span:first-child { color:$ink; font-weight:600; font-size:13.5px; }
+.sc-q blockquote { margin:6px 0 0; padding:10px 14px; background:$page; border-left:3px solid; border-radius:6px;
+  color:$ink; font-style:italic; font-size:14.5px; line-height:1.5; }
+.sc-none { margin-top:6px; padding:10px 14px; border:1.5px dashed $border; border-radius:6px; color:$muted; font-size:13.5px; }
+.sc-ok { color:$c_solid; font-weight:600; margin-left:6px; } .sc-bad { color:$d_solid; font-weight:600; margin-left:6px; }
+.sc-why { color:$ink !important; font-size:14px !important; margin:2px 0 12px !important; }
+.sc-gate { background:$page; border-radius:8px; padding:10px 14px; font-size:13px; color:$body; }
+.sc-gate b { color:$ink; } .sc-gate ul { margin:6px 0 0; padding-left:18px; }
+.sc-impact { background:$d_tint; border-radius:8px; padding:10px 14px; font-size:13px; color:$d_ontint; margin-bottom:12px; }
+.sc-impact b { color:$d_ontint; }
+.sc-lq { margin:4px 0 10px; padding:8px 12px; background:$card; border:1px solid $border; border-left:3px solid $link; border-radius:6px; color:$ink; font-style:italic; font-size:14px; }
+.sc-lq small { display:block; font-style:normal; color:$muted; font-size:12px; margin-bottom:2px; }
+.sc-flag { background:$d_tint; color:$d_ontint; border-radius:8px; padding:10px 14px; margin:0 0 10px; font-size:14px; }
+.sc-note { background:$r_tint; color:$r_ontint; border-radius:8px; padding:8px 12px; margin:0 0 8px; font-size:13.5px; }
+.sc-asm { border:1.5px dashed $need_by; border-radius:8px; padding:8px 12px; margin:0 0 8px; font-size:13.5px; color:$ink; background:$r_tint; }
+.sc-plain { border:1px solid $border; border-radius:8px; padding:8px 12px; margin:0 0 8px; font-size:13.5px; color:$ink; background:$card; }
+.sc-sum { font-size:16px; color:$ink; margin:4px 0 12px; } .sc-sum b { color:$ink; }
+.sc-grp { background:$card; border:1px solid $border; border-radius:10px; padding:10px 14px; margin:10px 0 4px; }
+.sc-grp b { color:$ink; font-size:15px; } .sc-grp .n { color:$muted; font-weight:600; margin-left:6px; }
+.sc-grp .eg { display:block; color:$muted; font-size:13px; font-style:italic; margin-top:2px; overflow-wrap:anywhere; }
+.sc-key { display:flex; flex-wrap:wrap; gap:4px 16px; font-size:12.5px; color:$muted; margin:8px 0 12px; }
 .sc-key i { display:inline-block; width:11px; height:11px; border-radius:3px; margin-right:6px; vertical-align:-1px; }
-.sc-brow { display:grid; grid-template-columns:minmax(120px,190px) 1fr minmax(90px,120px); gap:12px; align-items:center; padding:9px 0; border-top:1px solid #2a3870; }
-.sc-brow .who { font-weight:600; font-size:14px; } .sc-brow .who span { display:inline-block; margin-left:6px; background:#4fc1c6; color:#0b1433; border-radius:999px; padding:0 8px; font-size:11.5px; }
-.sc-track { display:flex; height:20px; border-radius:5px; overflow:hidden; background:#1b2757; }
-.sc-brow .val { text-align:right; font-weight:700; font-variant-numeric:tabular-nums; } .sc-brow .val small { display:block; font-weight:400; font-size:11.5px; color:#aeb6d6; }
-.sc-tl { position:relative; margin-left:170px; padding-top:22px; } .sc-tlrow { display:flex; align-items:center; height:46px; border-top:1px solid #2a3870; }
-.sc-tlrow .who { width:170px; margin-left:-170px; flex:none; font-size:13.5px; font-weight:600; padding-right:10px; }
+.sc-brow { display:grid; grid-template-columns:minmax(120px,190px) 1fr minmax(90px,120px); gap:12px; align-items:center; padding:9px 0; border-top:1px solid $border; }
+.sc-brow .who { font-weight:600; font-size:14px; color:$ink; }
+.sc-brow .who span { display:inline-block; margin-left:6px; background:$c_solid; color:$c_on; border-radius:999px; padding:0 8px; font-size:11.5px; }
+.sc-track { display:flex; height:20px; border-radius:5px; overflow:hidden; background:$card_alt; }
+.sc-brow .val { text-align:right; font-weight:700; color:$ink; font-variant-numeric:tabular-nums; }
+.sc-brow .val small { display:block; font-weight:400; font-size:11.5px; color:$muted; }
+.sc-tl { position:relative; margin-left:170px; padding-top:22px; }
+.sc-tlrow { display:flex; align-items:center; height:46px; border-top:1px solid $border; }
+.sc-tlrow .who { width:170px; margin-left:-170px; flex:none; font-size:13.5px; font-weight:600; color:$ink; padding-right:10px; }
 .sc-tlrow .lane { position:relative; flex:1; height:100%; }
 .sc-tlrow .bar { position:absolute; top:12px; height:22px; border-radius:5px; }
-.sc-ticks { position:relative; height:24px; border-top:1px solid #2a3870; } .sc-ticks span { top:6px; } .sc-ticks span { position:absolute; font-size:11.5px; color:#aeb6d6; transform:translateX(-50%); white-space:nowrap; }
-.sc-vline { position:absolute; top:0; bottom:24px; border-left:2px dashed #aeb6d6; pointer-events:none; }
-.sc-vline.need { border-left:3px solid #f7e463; }
-.sc-vline span { position:absolute; top:2px; left:5px; font-size:11.5px; font-weight:700; white-space:nowrap; color:#aeb6d6; }
-.sc-vline.need span { color:#f7e463; } .sc-vline.flip span { left:auto; right:5px; }
-.r-low { background:#4fc1c6; } .r-medium { background:#f7e463; } .r-high { background:#ff8a76; } .r-unknown { background:#6b76a8; }
-.sc-plain { border-radius:8px; padding:8px 12px; margin:0 0 8px; font-size:13.5px; color:#1c2340; background:#fff; }
-</style>""", unsafe_allow_html=True)
+.sc-ticks { position:relative; height:24px; border-top:1px solid $border; }
+.sc-ticks span { position:absolute; top:6px; font-size:11.5px; color:$muted; transform:translateX(-50%); white-space:nowrap; }
+.sc-vline { position:absolute; top:0; bottom:24px; border-left:2px dashed $po; pointer-events:none; }
+.sc-vline.need { border-left:3px solid $need_by; }
+.sc-vline span { position:absolute; top:2px; left:5px; font-size:11.5px; font-weight:700; white-space:nowrap; color:$muted; }
+.sc-vline.need span { color:$r_ontint; } .sc-vline.flip span { left:auto; right:5px; }
+.r-low { background:$early; } .r-medium { background:$r_solid; } .r-high { background:$late; } .r-unknown { background:$m_solid; }
+""")
+
+
+def _css_values() -> dict:
+    v = dict(PALETTE)
+    for key, pre in (("complies", "c"), ("deviates", "d"), ("needs_review", "r"), ("missing", "m")):
+        c = VERDICT[key]
+        v.update({f"{pre}_solid": c["solid"], f"{pre}_on": c["on"], f"{pre}_tint": c["tint"], f"{pre}_ontint": c["on_tint"]})
+    v.update(CHART)
+    return v
+
+
+st.markdown("<style>" + APP_CSS.substitute(_css_values()) + "</style>", unsafe_allow_html=True)
 
 
 def esc(x) -> str:
@@ -222,11 +239,7 @@ except SampleError as e:
 # Sidebar
 # ---------------------------------------------------------------------------
 with st.sidebar:
-    md('<div class="sc-brand"><svg aria-hidden="true" width="28" height="32" viewBox="0 0 30 34">'
-       '<path d="M2 2h18l8 8v22H2z" fill="none" stroke="#eef1fb" stroke-width="2.2"/>'
-       '<path d="M20 2v8h8" fill="none" stroke="#eef1fb" stroke-width="2.2"/>'
-       '<path d="M8 20l4.5 4.5L22 15" fill="none" stroke="#4fc1c6" stroke-width="3"/></svg>'
-       '<div><b>SpecCheck</b><span>Procurement review for Amber</span></div></div>')
+    md(logo_html() + '<p class="sc-side-sub">Procurement review for Amber</p>')
     by_id = {e["id"]: e for e in entries}
     pick = st.selectbox("Package", list(by_id), format_func=lambda i: by_id[i]["title"])
     entry = by_id[pick]
@@ -268,9 +281,8 @@ with st.sidebar:
 
     meta = view["report"].get("meta") if view else None
     if meta:
-        md(f'<div class="sc-run"><div><small>Cost per run</small><b>${meta["cost_usd"]:.4f}</b></div>'
-           f'<div><small>Time per run</small><b>{meta["seconds"]:.1f} s</b></div></div>'
-           f'<div class="sc-runm">{esc(meta["model"])}, {esc(meta["llm_calls"])} AI calls</div>')
+        md(stat_html("Cost per run", f"${meta['cost_usd']:.4f}") + stat_html("Time per run", f"{meta['seconds']:.1f} s")
+           + stat_html("Model", meta["model"]) + stat_html("AI calls", meta["llm_calls"]))
 
 if missing:
     md(f'<p class="sc-kicker">Package review</p><div class="sc-title">{esc(entry.get("title") or pick)}</div>')
@@ -386,11 +398,8 @@ with tab_pkg:
 # ---------------------------------------------------------------------------
 # Compliance tab: every requirement with its evidence
 # ---------------------------------------------------------------------------
-VERDICT_CELL = {  # table cells on the light page: soft background, dark text
-    "deviates": "background-color:#FBE3DE;color:#7a1a10;font-weight:600",
-    "needs_review": "background-color:#FBF3C8;color:#5c4a00;font-weight:600",
-    "complies": "background-color:#DDF3F3;color:#0e5457;font-weight:600",
-    "missing": "background-color:#E8EAF2;color:#39424E",
+VERDICT_CELL = {  # table cells: the verdict's soft tint with its dark text (the word is always shown too)
+    v: f"background-color:{c['tint']};color:{c['on_tint']};font-weight:600" for v, c in VERDICT.items()
 }
 LABEL_TO_VERDICT = {lbl: v for v, lbl in VERDICTS}
 
@@ -414,8 +423,8 @@ def evidence_card(row: dict, impact: list[str] | None = None) -> str:
     return (f'<div class="sc-card sc-ev">'
             f'<div class="sc-evh"><div><small>{esc(row["id"])}</small><h3>{esc(row["requirement"])}</h3></div>'
             f'<div class="sc-stamp s-{row["verdict"]}">{esc(row["verdict_label"])}<small>confidence {g["confidence"]:.2f}</small></div></div>'
-            + quote_block(f'Spec requires: {row["requires"]}', f["requirement"]["citation"], "#3b4fd8")
-            + quote_block(f'Product offers: {row["offers"]}', (f.get("product_fact") or {}).get("citation"), "#4fc1c6")
+            + quote_block(f'Spec requires: {row["requires"]}', f["requirement"]["citation"], PALETTE["link"])
+            + quote_block(f'Product offers: {row["offers"]}', (f.get("product_fact") or {}).get("citation"), CHART["quoted"])
             + f'<p class="sc-why">{esc(f["explanation"])}</p>'
             + "".join(f'<div class="sc-impact"><b>Ripple Check:</b> {esc(x)}</div>' for x in (impact or []))
             + f'<div class="sc-gate"><b>{esc(gate)}</b>{"<ul>" + reasons + "</ul>" if reasons else ""}</div></div>')
@@ -496,13 +505,13 @@ with tab_bids:
                           "Lead time": weeks})
             rows_html += (f'<div class="sc-brow"><div class="who">{esc(b["vendor"])}'
                           + ('<span>Award</span>' if b["vendor"] == win else "") + '</div>'
-                          f'<div class="sc-track"><div style="width:{100 * q / top:.2f}%;background:#8fa0f5"></div>'
-                          f'<div style="width:{100 * add / top:.2f}%;background:#f7e463"></div></div>'
+                          f'<div class="sc-track"><div style="width:{100 * q / top:.2f}%;background:{CHART["quoted"]}"></div>'
+                          f'<div style="width:{100 * add / top:.2f}%;background:{CHART["leveled_add"]}"></div></div>'
                           f'<div class="val">{esc(fmt_money(lv))}<small>quoted {esc(fmt_money(q))}</small></div></div>')
         md(f'<div class="sc-card sc-chart"><h3>From quoted price to leveled price</h3>'
            f'<p>Leveled price = quoted price plus anything the bid left out, priced from another bid ({esc(cur)}).</p>'
-           f'<div class="sc-key"><span><i style="background:#8fa0f5"></i>Quoted</span>'
-           f'<span><i style="background:#f7e463"></i>Added by leveling</span></div>{rows_html}</div>')
+           f'<div class="sc-key"><span><i style="background:{CHART["quoted"]}"></i>Quoted</span>'
+           f'<span><i style="background:{CHART["leveled_add"]}"></i>Added by leveling</span></div>{rows_html}</div>')
         st.dataframe(pd.DataFrame(table), hide_index=True)
         if report.get("recommendation"):
             st.markdown(f"**Recommendation:** {report['recommendation']}")
