@@ -118,7 +118,7 @@
       "quoted_price": 172250.0,
       "plugs": [],
       "unpriced_gaps": [
-        "Remote annunciator: Vendor C (synthetic) excludes it and no other bid prices it separately. Ask Vendor C (synthetic) for a price."
+        "remote annunciator: Vendor C (synthetic) excludes it and no other bid prices it separately. Ask Vendor C (synthetic) for a price."
       ],
       "leveled_price": 172250.0,
       "deviations": 0,
@@ -220,7 +220,7 @@
   ],
   "scope": [
     {
-      "scope": "Generator set (200 kW standby)",
+      "scope": "generator set 200 kW",
       "spec_status": "required",
       "spec_citation": {
         "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
@@ -235,7 +235,7 @@
       }
     },
     {
-      "scope": "Aluminum sound-attenuated enclosure",
+      "scope": "aluminum sound-attenuated enclosure",
       "spec_status": "required",
       "spec_citation": {
         "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
@@ -265,7 +265,7 @@
       }
     },
     {
-      "scope": "Main line circuit breaker (400 A, 100% rated)",
+      "scope": "generator main line circuit breaker 400 A with shunt trip",
       "spec_status": "required",
       "spec_citation": {
         "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
@@ -280,22 +280,7 @@
       }
     },
     {
-      "scope": "Main breaker shunt trip",
-      "spec_status": "required",
-      "spec_citation": {
-        "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
-        "page": 1,
-        "quote": "The main line circuit breaker shall have a shunt trip.",
-        "verified": true
-      },
-      "status_by_vendor": {
-        "Vendor A (synthetic)": "priced",
-        "Vendor B (synthetic)": "priced",
-        "Vendor C (synthetic)": "priced"
-      }
-    },
-    {
-      "scope": "Battery charger",
+      "scope": "battery charger",
       "spec_status": "required",
       "spec_citation": {
         "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
@@ -310,7 +295,7 @@
       }
     },
     {
-      "scope": "Engine coolant heater",
+      "scope": "engine coolant heater",
       "spec_status": "required",
       "spec_citation": {
         "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
@@ -325,7 +310,7 @@
       }
     },
     {
-      "scope": "Remote annunciator",
+      "scope": "remote annunciator",
       "spec_status": "required",
       "spec_citation": {
         "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
@@ -340,7 +325,7 @@
       }
     },
     {
-      "scope": "Automatic transfer switch (400 A, 3 pole, 480 V, service entrance rated)",
+      "scope": "automatic transfer switch 400 A",
       "spec_status": "required",
       "spec_citation": {
         "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
@@ -355,7 +340,7 @@
       }
     },
     {
-      "scope": "Startup and 4-hour load bank test",
+      "scope": "startup and load bank test",
       "spec_status": "required",
       "spec_citation": {
         "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
@@ -370,7 +355,7 @@
       }
     },
     {
-      "scope": "Freight to site",
+      "scope": "freight to site",
       "spec_status": "not_in_spec",
       "spec_citation": null,
       "status_by_vendor": {
@@ -380,7 +365,7 @@
       }
     },
     {
-      "scope": "Sales tax",
+      "scope": "sales tax",
       "spec_status": "not_in_spec",
       "spec_citation": null,
       "status_by_vendor": {
@@ -408,7 +393,7 @@
   ],
   "clarifications": {
     "Vendor B (synthetic)": [
-      "Remote annunciator: Vendor B (synthetic) does not mention it (the spec requires it). Ask Vendor B (synthetic) to confirm it is included or to price it; not plugged."
+      "remote annunciator: Vendor B (synthetic) does not mention it (the spec requires it). Ask Vendor B (synthetic) to confirm it is included or to price it; not plugged."
     ],
     "Vendor C (synthetic)": [
       "Cost risk: the price can rise after award: 'Escalation: prices increase 1% per month if shipment is delayed beyond the quoted date.' (p.1). Ask Vendor C (synthetic) to fix the price or cap the increase."

@@ -98,7 +98,7 @@ All published numbers use **Claude Haiku 5.5** (`claude-haiku-5-5`) at $0.10 per
 
 | Run | AI calls | Tokens (in / out) | Cost | Time |
 | --- | --- | --- | --- | --- |
-| Full package review (S1 on 3 submittals + S2 on 3 bids + S3 + coordinator), Riverside illustrative, nothing reused | 17 | 54,451 / 26,409 | $0.019 | 85 s |
+| Full package review (S1 on 3 submittals + S2 on 3 bids + S3 + coordinator), Riverside illustrative, nothing reused (two measured runs, Dec 2) | 17–21 | 54,451–69,469 / 26,409–34,776 | $0.019–$0.024 | 85–109 s |
 | Package step only (S2 + S3 + coordinator, S1 reused), Riverside illustrative, 3 bids | 4 | 11,810 / 5,054 | $0.0037 | 19.5 s |
 | Package step only, VRE, 4 bids | 5 | 28,017 / 9,164 | $0.0074 | 38.5 s |
 | S1 check, VRE generator spec vs Cummins C60D6C data sheet (145 findings), no cache | 18 | 121,565 / 49,319 | $0.037 | 81 s (4 calls in parallel) |
