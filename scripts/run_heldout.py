@@ -12,8 +12,10 @@ What it does, in order:
 
 Usage (repo root; one round = one command, see heldout_private\\RUNBOOK.md):
   Round 1:  v3 was run on Dec 1 (missed) and moved to dev as P23-P26.
-  Round 2:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v4 --s2
-            venv\\Scripts\\python.exe scripts\\run_heldout.py --set v5 --s2
+  Round 2:  v4 was run on Dec 2 (missed) and moved to dev as P27 + the Austin switchgear bids.
+  Round 3:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v5 --s2
+  Progress check after every batch (repeatable, never published):
+            venv\\Scripts\\python.exe scripts\\run_heldout.py --set v7 --s2 --progress
   Round 3:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v6 --s2
   Round 4:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v7 --s2
   Each set is used ONCE: a second run of the same set stops unless --again is given (only for a run that
@@ -56,7 +58,15 @@ def main() -> None:
     ap.add_argument("--private", default="", help="private folder (default: ../heldout_private/<set>)")
     ap.add_argument("--s2", action="store_true", help="also score S2 on the set's private bid key")
     ap.add_argument("--again", action="store_true", help="allow a second run of a set (only after a crashed run)")
+    ap.add_argument("--progress", action="store_true",
+                    help="PROGRESS CHECK on the set kept for that purpose (see RUNBOOK): may be run after every batch, "
+                         "results go to results_progress_<time>, and the numbers are never published as accuracy")
     args = ap.parse_args()
+    PROGRESS_SET = "v7"   # decided Dec 2: v7 tracks progress after every batch; v5, v6 stay one-time held-out rounds
+    if args.progress and args.set != PROGRESS_SET:
+        sys.exit(f"STOP: --progress is only for {PROGRESS_SET}. {args.set} is a one-time held-out round.")
+    if args.set == PROGRESS_SET and not args.progress:
+        sys.exit(f"STOP: {PROGRESS_SET} is the progress-check set; run it with --progress (its numbers are never published).")
 
     private = Path(args.private) if args.private else ROOT.parent / "heldout_private" / args.set
     labels = private / f"heldout_{args.set}_labels.csv"
@@ -64,8 +74,9 @@ def main() -> None:
     if not labels.exists():
         sys.exit(f"No label file: {labels}")
 
-    earlier = [d for d in private.glob("results_*") if (d / "report.txt").exists()]
-    if earlier and not args.again:
+    earlier = [d for d in private.glob("results_*") if (d / "report.txt").exists()
+               and not d.name.startswith("results_progress_")]
+    if earlier and not args.again and not args.progress:
         sys.exit(f"STOP: held-out {args.set} was already run ({earlier[-1].name}). Each held-out set is used once; "
                  f"if that run crashed before scoring, run again with --again.")
 
@@ -75,7 +86,7 @@ def main() -> None:
                  f"ignored), run again, and set it back to 1 afterwards.")
 
     stamp = datetime.now().strftime("%Y%m%d_%H%M")
-    out = private / f"results_{stamp}"
+    out = private / (f"results_progress_{stamp}" if args.progress else f"results_{stamp}")
     out.mkdir(parents=True, exist_ok=True)
     commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     used = {"set": args.set, "time": stamp, "git_commit": commit,
@@ -123,7 +134,8 @@ def main() -> None:
     hi_txt = f"{hi[0]['correct']}/{hi[0]['rows']}" if hi and hi[0]["rows"] else "n/a"
     rec = s.get("deviation_recall")
     print("=" * 72)
-    print(f"SAFE TO SEND TO PERSON A (overall numbers only, held-out {args.set}):")
+    kind = "PROGRESS CHECK, repeatable, never published as accuracy" if args.progress else "held-out"
+    print(f"SAFE TO SEND TO PERSON A (overall numbers only, {kind} {args.set}):")
     print(f"  S1 accuracy {s['correct']}/{s['rows']} = {100 * s['accuracy']:.1f}%")
     print(f"  deviations caught {'n/a' if rec is None else f'{100 * rec:.0f}%'} | false alarms {s['false_alarms']} | "
           f"safe misses {s['safe_misses']} | not found {s['not_found']}")

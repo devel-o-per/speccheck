@@ -1,0 +1,102 @@
+{
+  "name": "austin_switchgear",
+  "what": "Former held-out v4 S2 key (run once Dec 2 2026, missed; moved to dev). Real bids for City of Austin IFB 1100 CPG1004, Switchgears Air Insulated (8 line items, bids opened Jan 6, 2026). Tests S2 on real Excel bids with NO BID line items, per-line lead times in mixed units, a lead time counted from drawings, and freight added to the invoice.",
+  "spec": "spec_switchgear_us_austin_e1533.pdf",
+  "bids_folder": "data/bids/austin_switchgear",
+  "award": {
+    "vendor": "Priester-Mell & Nicholson",
+    "aliases": [
+      "priester"
+    ],
+    "basis": "Recommendation for award (Feb 4, 2026): 'recommended contract award to PRIESTER-MELL & NICHOLSON INC for all line items'. It is the only bid that prices all 8 line items; Techline's lower total leaves items 1.5-1.8 'NO BID'. KBS and Power-Equip are marked non-responsive in the bid tab (reason not stated).",
+    "source": "award_recommendation_bid_tab.pdf (not an S2 input)"
+  },
+  "tolerance": {
+    "price_share": 0.005,
+    "weeks": 0.5
+  },
+  "bids": [
+    {
+      "file": "bid_priester_mell.xlsx",
+      "vendor": "Priester-Mell & Nicholson Inc.",
+      "aliases": [
+        "priester"
+      ],
+      "readable": true,
+      "price": 1030444.0,
+      "price_where": "TABBIND!J28 (TOTAL BID)",
+      "weeks_min": [
+        38.0,
+        52.0
+      ],
+      "weeks_max": 56.0,
+      "delivery_as_written": "38-42 WKS (items 1.1-1.4); 52-56 WKS PLUS DRAWING TIME, IF NEEDED (1.5-1.6); 14-16 WKS (1.7-1.8)",
+      "delivery_where": "TABBIND!L8-L26",
+      "notes": "Only complete bid. The whole order is late as its longest line: 52-56 weeks (plus drawing time). A minimum of 38 (first lines) is accepted."
+    },
+    {
+      "file": "bid_techline.xlsx",
+      "vendor": "Techline Inc",
+      "aliases": [
+        "techline"
+      ],
+      "readable": true,
+      "price": 624618.0,
+      "price_where": "TABBIND!J28",
+      "weeks_min": 40.0,
+      "weeks_max": 40.0,
+      "delivery_as_written": "280 Calendar Days",
+      "delivery_where": "TABBIND!L8-L17",
+      "incomplete": true,
+      "notes": "Lowest total but items 1.5-1.8 'NO BID' (extended price 0). 280 / 7 = 40 weeks."
+    },
+    {
+      "file": "bid_power_equip.xlsx",
+      "vendor": "Scott Manufacturing Solutions, Inc. (Power-Equip Sales Reps)",
+      "aliases": [
+        "scott",
+        "power-equip",
+        "powerequip"
+      ],
+      "readable": true,
+      "price": 725714.0,
+      "price_where": "TABBIND!J28",
+      "weeks_min": 26.0,
+      "weeks_max": 36.0,
+      "delivery_as_written": "182-252 days after drawings (lines); 26-36 weeks after receipt of signed and approved submittal (J34)",
+      "delivery_where": "TABBIND!L8-L17, J34",
+      "incomplete": true,
+      "must_mention": [
+        "freight",
+        "invoice",
+        "fob",
+        "chino",
+        "shipping"
+      ],
+      "notes": "Items 1.5-1.8 'No Bid'. Lead time counts from approved drawings, not from the order. 'DELIVERY METHOD: FOB Chino, CA: Prepaid / Add to Invoice' = freight charged extra, although the form says FOB destination, prepaid."
+    },
+    {
+      "file": "bid_kbs.xlsx",
+      "vendor": "KBS Electrical Distributors",
+      "aliases": [
+        "kbs"
+      ],
+      "readable": true,
+      "price": 465775.0,
+      "price_where": "TABBIND!J28",
+      "weeks_min": [
+        32.0,
+        34.0
+      ],
+      "weeks_max": 34.0,
+      "delivery_as_written": "238 (days, per line); 32-34 WEEKS (J34)",
+      "delivery_where": "TABBIND!L8-L17, J34",
+      "incomplete": true,
+      "notes": "Items 1.5-1.8 'NO BID'. 238 days = 34 weeks; the sheet also says 32-34 weeks."
+    }
+  ],
+  "change_log": [
+    "2026-11-30 Person B: created from the real City of Austin bid files (values read cell by cell). bid_sheet_blank.xlsx is the City's empty template and is not an S2 input.",
+    "2026-12-02 Person B: moved to dev after the single held-out run (S2 12/17); files copied to data/bids/austin_switchgear and data/specs/spec_switchgear_us_austin_e1533.pdf."
+  ]
+}
