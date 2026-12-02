@@ -253,12 +253,12 @@ def extract_spec(path: str | Path, llm: LLM | None = None, equipment: Optional[s
             items.append(r)
 
     merged = [r for r in _merge(items) if not _is_contractor_item(r)]
+    first_read = list(merged)
     missed = uncovered_sentences(pages, merged) if RECALL else []
     if missed:   # recall pass: 'shall' sentences no requirement cites get one more, smaller look
         print(f"  [S1] {doc_id}: {len(missed)} 'shall' sentence(s) not captured on the first read: second look")
         extra = []
-        for part in _run_chunks(llm, SPEC_INSTRUCTIONS + RECALL_NOTE, doc_id, chunk_pages(_sentence_pages(missed),
-                                max_chars=SPEC_CHUNK_CHARS), SpecExtraction):
+        for part in _run_chunks(llm, SPEC_INSTRUCTIONS + RECALL_NOTE, doc_id, recall_windows(missed), SpecExtraction):
             for r in part.requirements:
                 r.citation.doc_id = doc_id
                 extra.append(r)
@@ -270,6 +270,15 @@ def extract_spec(path: str | Path, llm: LLM | None = None, equipment: Optional[s
                 fh.write(f"\n\n{len(extra)} requirements found\n" + "\n".join(
                     f"p.{r.citation.page} {r.parameter!r} {r.operator} {r.value} {r.unit} {r.value_text!r} | "
                     f"{r.citation.quote[:120]}" for r in extra))
+    rc = recall_counts(pages, first_read, merged) if RECALL else None
+    if rc:
+        print(f"  [S1] {doc_id}: recall: {rc['sentences']} requirement sentences; captured {rc['first_read']} on the "
+              f"first read, {rc['after_second_look']} after the second look")
+        if RECALL_LOG:
+            Path(RECALL_LOG).mkdir(parents=True, exist_ok=True)
+            with open(Path(RECALL_LOG) / "recall_counts.tsv", "a", encoding="utf-8") as fh:
+                fh.write(f"{doc_id}\t{hint or 'any'}\t{rc['sentences']}\t{rc['first_read']}\t"
+                         f"{rc['after_second_look']}\n")
     merged += _core_ratings(pages, merged, doc_id, hint)
     for i, r in enumerate(merged, 1):
         r.req_id = f"R{i}"
@@ -290,7 +299,10 @@ its real page number. Extract the checkable requirements they state, with the sa
 exactly. Also extract: acceptable makers or models; warranty terms (a warranty 'specified in Section XX XX XX' is kept
 with the section number in value_text); test durations a submittal can state (e.g. 'load bank test of at least 4
 hours'); items to provide ('Provide a second circuit breaker'). A sentence only about submittals, drawings, training
-or the contractor's own work gives no requirement."""
+or the contractor's own work gives no requirement. Keep every requirement about a standard, a listing or certification
+(e.g. 'listed to UL 1008', 'certified to ISO 9001') and every required feature ('mechanically held contacts',
+'voltage sensing on all phases'), even when the sentence is short."""
+RECALL_WINDOW_CHARS = int(os.getenv("S1_RECALL_WINDOW", "2500"))   # one second-look prompt: a few pages of sentences
 _REQ_VERB = re.compile(r"\b(?:shall|must|is required|are required|to be provided)\b"
                        r"|^\s*(?:[A-Z0-9]{1,2}[.)]\s*)?(?:provide|furnish|include|equip|perform|conduct)\b",
                        re.I)   # 'Provide a second ...', 'Perform a field load bank test of at least 4 hours'
@@ -351,6 +363,44 @@ def uncovered_sentences(pages, reqs) -> list[tuple[int, str]]:
     rest = [x for x in out if not _PRODUCTISH.search(x[1])]
     keep = set((first + rest)[:RECALL_MAX_SENTENCES])
     return [x for x in out if x in keep]          # page order, for the prompt
+
+
+def recall_windows(missed: list[tuple[int, str]], max_chars: int | None = None) -> list[list[Page]]:
+    """S1-C: the sentences the first read missed, in small windows (a few pages, about RECALL_WINDOW_CHARS each), so
+    one second-look prompt holds few sentences and the AI drops fewer. A page's sentences stay in page order; a page
+    longer than one window is split."""
+    max_chars = max_chars or RECALL_WINDOW_CHARS
+    windows, cur, size = [], [], 0
+    for page, sent in missed:
+        if cur and size + len(sent) > max_chars:
+            windows.append(cur)
+            cur, size = [], 0
+        cur.append((page, sent))
+        size += len(sent) + 1
+    if cur:
+        windows.append(cur)
+    return [_sentence_pages(w) for w in windows]
+
+
+def recall_counts(pages, first_read, final) -> dict:
+    """Per document: requirement sentences ('shall', 'must', 'provide', no contractor duty) and how many a requirement
+    quotes after the first read and after the second look (no cap, unlike the sentences sent to the second look)."""
+    def uncovered(reqs):
+        by_page: dict[int, list[str]] = {}
+        for r in reqs:
+            by_page.setdefault(r.citation.page, []).append(r.citation.quote)
+        n_all, n_open = 0, 0
+        for pg in pages:
+            near = by_page.get(pg.page, []) + by_page.get(pg.page - 1, []) + by_page.get(pg.page + 1, [])
+            for sent in _sentences(pg.text):
+                duty = _DUTY.search(sent) and not (_DELIVERABLE.search(sent) and re.search(r"\d", sent))
+                if 25 <= len(sent) <= 400 and _REQ_VERB.search(sent) and not duty:
+                    n_all += 1
+                    n_open += not _covered(sent, near)
+        return n_all, n_open
+    total, open1 = uncovered(first_read)
+    _, open2 = uncovered(final)
+    return {"sentences": total, "first_read": total - open1, "after_second_look": total - open2}
 
 
 def _sentence_pages(missed: list[tuple[int, str]]) -> list[Page]:
@@ -450,7 +500,7 @@ def _model_instructions(model: str | None) -> str:
                 f"Set model_number to \"{model}\" only if that exact text is printed in the document.\n")
     return (SUBMITTAL_INSTRUCTIONS +
             "\nIf this document lists several models with different values, put the model name at the start "
-            "of the parameter (e.g. \"C60D6C standby rating 60 hz\").\n")
+            "of the parameter (e.g. \"MODEL-A standby rating 60 hz\").\n")
 
 
 _PLACEHOLDERS = {"", "unknown", "not stated", "not printed", "none", "null", "n/a", "na", "not specified", "various"}
@@ -546,6 +596,42 @@ Rules:
 - judgement: must agree with your reason. complies | deviates | missing (no fact addresses it, and then
   fact_ids is empty) | unclear (facts are ambiguous or partial).
 Return one entry per requirement, using the exact req_id.
+
+HOW TO JUDGE ONE REQUIREMENT AGAINST THE SUBMITTAL (follow these steps in order)
+In your answer: COMPLIES = complies, DEVIATES = deviates, MISSING = missing, NEEDS_REVIEW = unclear.
+
+Step 1 - Is the requirement's item mentioned anywhere in the submittal?
+  Look in all text, tables, bill-of-material (BOM) lines, standards/compliance lists and any picture page that was read.
+  Match meaning, not exact words: abbreviations, hyphens, plural/singular, unit spelling and synonyms count as the same item
+  ("ATS" = "automatic transfer switch", "dead-front" = "dead front", "UL1008" = "UL 1008").
+  - Not mentioned anywhere, and every page was read -> MISSING.
+  - Not mentioned, but some page was not read -> NEEDS_REVIEW (say which page).
+
+Step 2 - Is there ONE clear statement for THIS product as offered?
+  Clear means: a standard feature of the submitted model, or selected in its BOM/order, or a plain statement on its own data sheet.
+  A standard-feature line that lists alternatives including the required one ("55, 65 or 75 C rise", "Mineral oil or FR3")
+  counts as clear -> continue to step 3.
+  NOT clear (-> NEEDS_REVIEW, and name the reason) only when:
+    (a) the item is listed only as optional / available / extra cost / in an "available" column,
+    (b) two pages of the submittal disagree,
+    (c) the item is there but the detail the requirement asks for is not stated (e.g. fuse listed, fuse type not stated),
+    (d) a footnote or condition limits it ("with heavy-duty air cleaner option only"),
+    (e) it is in a generic "codes may apply / may not be available" list only,
+    (f) the answer needs an engineer's equivalence judgment or a calculation from two values that are not both stated.
+  Do NOT choose NEEDS_REVIEW for any other reason: not for different wording, not for a family sheet that includes the
+  submitted model, not because a certificate document is not attached when the listing itself is stated.
+
+Step 3 - Does the clear statement meet the requirement?
+  Yes -> COMPLIES.  No -> DEVIATES.  Compare numbers in the same unit; respect the direction (minimum vs maximum).
+  A "NO <item>" line, an exception list or a "by others" line for the required item -> DEVIATES.
+
+Examples (invented):
+  Spec: "Transfer switch shall be listed to UL 1008."  Sheet: "Listed to UL1008 (UL file E12345)."  -> COMPLIES (step 1-3).
+  Spec: "Contacts shall be mechanically held."  Sheet: "Mechanically held main contacts, double throw." -> COMPLIES.
+  Spec: "Provide a remote annunciator."  BOM: "NO REMOTE ANNUNCIATOR." -> DEVIATES.
+  Spec: "Battery charger 10 A."  Sheet: "Battery charger available: 6 A or 10 A (option)." -> NEEDS_REVIEW (reason a).
+  Spec: "Unit shall be seismically certified to IBC 2018."  Submittal: nothing about seismic, all pages read -> MISSING.
+Always give the reason letter when you answer NEEDS_REVIEW (start the reason with it, e.g. "(c) fuse type not stated").
 """
 
 
@@ -1218,7 +1304,7 @@ _LIST_TRIGGER = re.compile(r"(manufacturers?|makes?|models?|vendors?)\s+(are|is)
 MODEL_LIST_INSTRUCTIONS = """From these specification pages, extract ONLY the list of acceptable / approved manufacturers,
 makes or models for the MAIN equipment of this specification (the generator set, transformer or switchgear).
 Return one requirement: parameter "acceptable manufacturer/model", operator "one_of", value_text = the names exactly
-as printed, separated by "|" (e.g. "Bobcat PG70|Generac MDG75DF4|Cummins C60D6C"), citation = the line that introduces
+as printed, separated by "|" (e.g. "Maker One AB-70|Maker Two CD-75|Maker Three EF-60"), citation = the line that introduces
 or holds the list. Ignore lists for other items (cables, fittings, lamps...). If there is no such list, return no requirements.
 """
 
