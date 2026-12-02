@@ -1123,6 +1123,30 @@ def _evidence_fact(m: _Match, facts: list[ProductFact]) -> ProductFact | None:
 _SITE_WORDS = ("ambient", "site", "altitude", "elevation", "environment", "humidity", "operating temperature")
 
 
+# words of a site-condition requirement that name the condition, not the item it is about
+_SITE_GENERIC = {"ambient", "site", "altitude", "elevation", "environment", "environmental", "humidity", "operating",
+                 "operation", "temperature", "temperatures", "temp", "sizing", "sized", "outside", "outdoor", "air",
+                 "condition", "conditions", "capability", "capable", "limit", "limits", "range", "high", "low",
+                 "above", "below", "sea", "level", "full", "load", "continuous", "deg", "degrees", "design",
+                 "service", "installation", "location"}
+
+
+def _site_item_not_named(req: Requirement, facts: list[ProductFact]) -> Optional[str]:
+    """A site-condition check may only use a value from a printed line that names the requirement's item (or one
+    of its other names): 'radiator sizing ambient temperature' needs a line about the radiator. Returns the item
+    words when no linked line names them, else None. A requirement about the whole unit ('ambient temperature',
+    'generator altitude') names no item: None."""
+    from speccheck.s1_evidence import item_words, joined, names_for, norm, printed, stem_printed
+    words = [w for w in item_words(req) if w not in _SITE_GENERIC]
+    if not words:
+        return None
+    text = " | ".join(f.citation.quote for f in facts)
+    n, j = norm(text), joined(text)
+    if any(stem_printed(w, n) or any(printed(s, n, j) for s in names_for(w) if len(norm(s)) >= 3) for w in words):
+        return None
+    return " ".join(words)
+
+
 def _is_site_condition(req: Requirement) -> bool:
     """Ambient temperature, altitude/elevation...: the spec states the SITE, the product states its LIMIT."""
     return req.operator in ("range", "==", "<=", ">=") and any(w in req.parameter.lower() for w in _SITE_WORDS)
@@ -1442,6 +1466,12 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                 shown = ", ".join(sorted(set(printed_units.values())))
                 reasons.append(f"product number {m.product_value:g} is printed in {shown}, "
                                f"not {m.product_unit or 'no unit'}: wrong fact matched")
+            elif _is_site_condition(req) and (unnamed := _site_item_not_named(req, facts)):
+                # the number comes from a line about something else ('generator temperature rise is based on a 40 C
+                # ambient' for a radiator's ambient rating): code does not compare it
+                verdict, conf = "needs_review", min(conf, 0.5)
+                reasons.append(f"site-condition value is from a line that does not name the {unnamed} "
+                               f"(checked by code)")
             elif _is_site_condition(req) and not (req.operator == "range" and m.product_value_max is not None):
                 # site conditions: the product's rated limit must reach the site maximum
                 site_max = req.value_max if req.value_max is not None else req.value
