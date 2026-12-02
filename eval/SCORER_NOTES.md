@@ -122,3 +122,22 @@ rule. P21-12 (Vendor B, larger margin) stays complies. Illustrative counts: comp
   (238 / 7 = 34 weeks); p.2 has company name "KBS". The same file attaches a supplier quotation (p.3) showing
   $144,000.00 with "Freight Terms: FCA Factory". The key now expects $149,900 (the offered price on the
   City's form, also on the City bid tabulation) and 34 weeks. Changed from the documents, not from S2 output.
+
+## Label decisions after v3 moved to dev (2026-12-02, questions from Person A)
+
+All four changes apply the written labelling rule (Nov 28: (1) not mentioned -> missing; (2) not one clear
+value, i.e. only an option, pages disagree, key detail unstated ... -> needs_review). Each was checked on the
+document, not on S1 output. Dev counts now: complies 139, deviates 37, missing 41, needs_review 62.
+
+- **P16-17** deviates -> needs_review (tag in_doc_conflict). The label used only p.85 (Cummins: "2,230 US usable
+  gallon"). The same submittal's enclosure drawings say otherwise: drawing index p.71 lists 18-0393-4 as
+  "2,330 USEABLE US GALLON UL 142 FUEL TANK", revision 1 "FUEL TANK USEABLE VOLUME REVISED TO 2,330 USG"
+  (Feb 6, 2025), checked on the rendered page (no text layer). Pages disagree -> needs_review.
+- **P24-16** missing -> needs_review (detail_unstated): the nameplate is shown; the maximum short-circuit current
+  line is not.
+- **P25-02** missing -> needs_review (detail_unstated): the core is shown ("CUT STACK CORE"); the steel grade is not.
+- **P25-09** missing -> needs_review (option_only): HV fusing appears only as an optional feature.
+- **Choice lists (no change, policy confirmed):** a standard-feature line that lists alternatives including the
+  required one ("55, 65 or 75 C", "Mineral Oil or FR3", "Loop or Radial feed", "Up to 35 kV Delta or Wye")
+  -> complies, as in dev P05-02 ("up to 600 VAC"), P15-02 ("480V & 600V") and P16-16 ("208/240/480 Volts").
+  Anything marked optional / available / extra cost / in an "Available" column -> needs_review (P11-10, P12-08).
