@@ -328,10 +328,11 @@
           "explanation": "Product is EPA Tier 3 certified for stationary emergency use.",
           "gate": {
             "citations_verified": true,
-            "confidence": 0.8,
+            "confidence": 0.85,
             "passed": true,
             "reasons": [
-              "text requirement judged by AI"
+              "text requirement judged by AI",
+              "EPA tier compared as an ordered level (checked by code): EPA Tier 3 printed; the spec requires Tier 3 (tiers compared in order, checked by code)"
             ]
           }
         },
@@ -366,13 +367,13 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Insulation is Class H, matching the requirement.",
+          "explanation": "Insulation class H printed; the spec requires at least Class H.",
           "gate": {
             "citations_verified": true,
-            "confidence": 0.8,
+            "confidence": 0.9,
             "passed": true,
             "reasons": [
-              "text requirement judged by AI"
+              "insulation class is a minimum (A < E < B < F < H < N), checked by code"
             ]
           }
         },
@@ -495,6 +496,7 @@
             "confidence": 0.95,
             "passed": true,
             "reasons": [
+              "rule: a steady-state voltage regulation is a band: read as 'within 0.5' (size of the product's band)",
               "numeric check by code"
             ]
           }
@@ -722,7 +724,7 @@
             }
           },
           "product_fact": {
-            "parameter": "fuel tank",
+            "parameter": "fuel tank capacity (submittal)",
             "value": 360.0,
             "value_max": null,
             "value_text": "X-T360 UL 142 double-wall sub-base tank, 360 gal",
@@ -735,14 +737,14 @@
             }
           },
           "verdict": "needs_review",
-          "explanation": "Fuel consumption is 14.2 gal/h and tank is 360 gal, giving about 25 hours, but the sheet does not state a runtime figure.",
+          "explanation": "360 gal (p.2: 'X-T360 UL 142 double-wall sub-base tank, 360 gal') / 14.2 gal/h (p.3: 'Fuel consumption at 100% load: 14.2 gal/h') = 25.4 h; the spec requires 24 h. The usable capacity is not stated, and the margin is under 10%: a person confirms.",
           "gate": {
             "citations_verified": true,
-            "confidence": 0.4,
+            "confidence": 0.5,
             "passed": false,
             "reasons": [
-              "units could not be compared by code; AI judgement used",
-              "number requirement not checked by code (no comparable product number)"
+              "runtime worked out from two printed lines (checked by code)",
+              "numeric check by code"
             ]
           }
         },
@@ -1009,7 +1011,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Transfer switch fact F19 states 3 pole, matching the required 3 poles.",
+          "explanation": "Product transfer switch is 3 pole, as printed in F19 ('3 pole, 480 V'); the 3-pole count is stated in the facts' printed text.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.95,
@@ -1050,7 +1052,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Transfer switch fact F19 states 480 V, matching the required 480 V.",
+          "explanation": "Transfer switch is rated 480 V, matching the requirement.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.95,
@@ -1091,10 +1093,10 @@
             }
           },
           "verdict": "deviates",
-          "explanation": "The transfer switch is printed as non-service entrance rated, which contradicts the required service entrance rating.",
+          "explanation": "Product transfer switch is printed as non-service entrance rated, which contradicts the required service entrance rating.",
           "gate": {
             "citations_verified": true,
-            "confidence": 0.8,
+            "confidence": 0.75,
             "passed": true,
             "reasons": [
               "text requirement judged by AI"
@@ -1132,7 +1134,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Fact F20 states the transfer switch is a UL 1008 listed transfer switch.",
+          "explanation": "Product transfer switch is UL 1008 listed, as printed.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.8,
@@ -1141,12 +1143,176 @@
               "text requirement judged by AI"
             ]
           }
+        },
+        {
+          "requirement": {
+            "req_id": "R30",
+            "parameter": "factory test report",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "certified factory test report at full load and 0.8 power factor",
+            "unit": "%",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "A certified factory test report at full load and 0.8 power factor shall be submitted.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "factory test report",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-FT Certified factory test report, full load at 0.8 PF",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-FT Certified factory test report, full load at 0.8 PF",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product offers a certified factory test report at full load and 0.8 PF, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R31",
+            "parameter": "warranty",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Warranty shall be 5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "warranty start (submittal)",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-WAR5 Warranty 5 years / 2,500 hours, parts, labor and travel, from date of startup",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-WAR5 Warranty 5 years / 2,500 hours, parts, labor and travel, from date of startup",
+              "verified": true
+            }
+          },
+          "verdict": "needs_review",
+          "explanation": "The offered term meets the spec, but the warranty starts at start-up / commissioning (p.2: 'X-WAR5 Warranty 5 years / 2,500 hours, parts, labor and travel, from date of startup'), while the spec starts it at acceptance / completion. A person decides. Proposed: deviates. Product warranty is 5 years / 2,500 hours, parts, labor and travel, but it runs from date of startup rather than Owner acceptance, so the start point differs.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.5,
+            "passed": false,
+            "reasons": [
+              "warranty start events compared by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R32",
+            "parameter": "load bank test duration",
+            "operator": ">=",
+            "value": 4.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "hours",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Startup by a factory-authorized technician with a 4-hour load bank test shall be included.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "startup",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-SU Startup by factory-authorized technician with 2-hour load bank test",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-SU Startup by factory-authorized technician with 2-hour load bank test",
+              "verified": true
+            }
+          },
+          "verdict": "deviates",
+          "explanation": "Product startup includes a 2-hour load bank test, which is shorter than the required 4 hours.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R33",
+            "parameter": "warranty start date",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "starting at Owner acceptance",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Warranty shall be 5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "warranty start (submittal)",
+            "value": null,
+            "value_max": null,
+            "value_text": "X-WAR5 Warranty 5 years / 2,500 hours, parts, labor and travel, from date of startup",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendora.pdf",
+              "page": 2,
+              "quote": "X-WAR5 Warranty 5 years / 2,500 hours, parts, labor and travel, from date of startup",
+              "verified": true
+            }
+          },
+          "verdict": "needs_review",
+          "explanation": "The submittal ties the warranty start to start-up / commissioning (p.2: 'X-WAR5 Warranty 5 years / 2,500 hours, parts, labor and travel, from date of startup'); the spec runs it starting at Owner acceptance. Which comes first depends on the project schedule.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.5,
+            "passed": false,
+            "reasons": [
+              "warranty start events compared by code"
+            ]
+          }
         }
       ],
       "counts": {
-        "complies": 23,
-        "deviates": 3,
-        "needs_review": 1,
+        "complies": 24,
+        "deviates": 4,
+        "needs_review": 3,
         "missing": 1,
         "citations_blocked": 0
       }
@@ -1479,10 +1645,11 @@
           "explanation": "Product is EPA Tier 3 certified for stationary emergency use, matching the requirement.",
           "gate": {
             "citations_verified": true,
-            "confidence": 0.8,
+            "confidence": 0.85,
             "passed": true,
             "reasons": [
-              "text requirement judged by AI"
+              "text requirement judged by AI",
+              "EPA tier compared as an ordered level (checked by code): EPA Tier 3 printed; the spec requires Tier 3 (tiers compared in order, checked by code)"
             ]
           }
         },
@@ -1517,13 +1684,13 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Alternator insulation is Class H, matching the requirement.",
+          "explanation": "Insulation class H printed; the spec requires at least Class H.",
           "gate": {
             "citations_verified": true,
-            "confidence": 0.8,
+            "confidence": 0.9,
             "passed": true,
             "reasons": [
-              "text requirement judged by AI"
+              "insulation class is a minimum (A < E < B < F < H < N), checked by code"
             ]
           }
         },
@@ -1646,6 +1813,7 @@
             "confidence": 0.95,
             "passed": true,
             "reasons": [
+              "rule: a steady-state voltage regulation is a band: read as 'within 0.5' (size of the product's band)",
               "numeric check by code"
             ]
           }
@@ -1873,10 +2041,10 @@
             }
           },
           "product_fact": {
-            "parameter": "fuel tank",
+            "parameter": "fuel tank capacity (submittal)",
             "value": 420.0,
             "value_max": null,
-            "value_text": "UL 142 double-wall sub-base tank, 420 gal",
+            "value_text": "Y-T420 UL 142 double-wall sub-base tank, 420 gal",
             "unit": "gal",
             "citation": {
               "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
@@ -1885,15 +2053,15 @@
               "verified": true
             }
           },
-          "verdict": "needs_review",
-          "explanation": "No runtime in hours at full load is stated; only fuel consumption (15.1 gal/h) and tank size (420 gal) are given, which would need calculation and is not a stated runtime.",
+          "verdict": "complies",
+          "explanation": "420 gal (p.2: 'Y-T420 UL 142 double-wall sub-base tank, 420 gal') / 15.1 gal/h (p.3: 'Fuel consumption at 100% load: 15.1 gal/h') = 27.8 h; the spec requires 24 h. The capacity is not stated as usable, but the margin is at least 10%.",
           "gate": {
             "citations_verified": true,
-            "confidence": 0.4,
-            "passed": false,
+            "confidence": 0.85,
+            "passed": true,
             "reasons": [
-              "units could not be compared by code; AI judgement used",
-              "number requirement not checked by code (no comparable product number)"
+              "runtime worked out from two printed lines (checked by code)",
+              "numeric check by code"
             ]
           }
         },
@@ -2174,7 +2342,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Transfer switch is stated as 3 pole, matching the required 3 poles.",
+          "explanation": "Transfer switch is printed as 3 pole, matching the required 3 poles.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.95,
@@ -2215,7 +2383,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Transfer switch is rated 480 V, matching the required 480 V.",
+          "explanation": "Transfer switch is rated 480 V, matching the requirement.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.95,
@@ -2256,7 +2424,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Transfer switch is stated as service entrance rated.",
+          "explanation": "Transfer switch is printed as service entrance rated, matching the requirement.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.8,
@@ -2297,7 +2465,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Transfer switch is stated as UL 1008 listed.",
+          "explanation": "Transfer switch is printed as UL 1008 listed, matching the requirement.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.8,
@@ -2306,10 +2474,174 @@
               "text requirement judged by AI"
             ]
           }
+        },
+        {
+          "requirement": {
+            "req_id": "R30",
+            "parameter": "factory test report",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "certified factory test report at full load and 0.8 power factor",
+            "unit": "%",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "A certified factory test report at full load and 0.8 power factor shall be submitted.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "startup",
+            "value": null,
+            "value_max": null,
+            "value_text": "Startup by factory-authorized technician with 4-hour load bank test",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-SU4 Startup by factory-authorized technician with 4-hour load bank test",
+              "verified": true
+            }
+          },
+          "verdict": "needs_review",
+          "explanation": "The product offers a factory-authorized startup with a 4-hour load bank test, but no certified factory test report at full load and 0.8 power factor is stated; the only sound-level fact is unrelated.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.4,
+            "passed": false,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R31",
+            "parameter": "warranty",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Warranty shall be 5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "warranty",
+            "value": 5.0,
+            "value_max": null,
+            "value_text": "5 years / 2,500 hours, parts, labor and travel, from Owner acceptance",
+            "unit": "years",
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-W5 Warranty 5 years / 2,500 hours, parts, labor and travel, from Owner acceptance",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Warranty is 5 years / 2,500 hours covering parts, labor and travel from Owner acceptance, matching the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R32",
+            "parameter": "load bank test duration",
+            "operator": ">=",
+            "value": 4.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "hours",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Startup by a factory-authorized technician with a 4-hour load bank test shall be included.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "startup",
+            "value": null,
+            "value_max": null,
+            "value_text": "Startup by factory-authorized technician with 4-hour load bank test",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-SU4 Startup by factory-authorized technician with 4-hour load bank test",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Startup includes a 4-hour load bank test, meeting the 4-hour minimum.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R33",
+            "parameter": "warranty start date",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "starting at Owner acceptance",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Warranty shall be 5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "warranty start (submittal)",
+            "value": null,
+            "value_max": null,
+            "value_text": "Y-W5 Warranty 5 years / 2,500 hours, parts, labor and travel, from Owner acceptance",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorb.pdf",
+              "page": 2,
+              "quote": "Y-W5 Warranty 5 years / 2,500 hours, parts, labor and travel, from Owner acceptance",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "The warranty starts at acceptance / completion (p.2), not before the spec's start (starting at Owner acceptance).",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "warranty start events compared by code"
+            ]
+          }
         }
       ],
       "counts": {
-        "complies": 25,
+        "complies": 29,
         "needs_review": 3,
         "citations_blocked": 0
       }
@@ -2638,15 +2970,15 @@
               "verified": true
             }
           },
-          "verdict": "needs_review",
-          "explanation": "The spec names Tier 3; the data sheet does not print it, so compliance cannot be confirmed.",
+          "verdict": "deviates",
+          "explanation": "Product is EPA Tier 2 certified, not the Tier 3 required.",
           "gate": {
             "citations_verified": true,
-            "confidence": 0.5,
-            "passed": false,
+            "confidence": 0.85,
+            "passed": true,
             "reasons": [
               "text requirement judged by AI",
-              "standard named in the spec not printed in the data sheet (checked by code)"
+              "EPA tier compared as an ordered level (checked by code): EPA Tier 2 printed, below the required Tier 3 (checked by code)"
             ]
           }
         },
@@ -2681,13 +3013,13 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Insulation is Class H, matching the requirement.",
+          "explanation": "Insulation class H printed; the spec requires at least Class H.",
           "gate": {
             "citations_verified": true,
-            "confidence": 0.8,
+            "confidence": 0.9,
             "passed": true,
             "reasons": [
-              "text requirement judged by AI"
+              "insulation class is a minimum (A < E < B < F < H < N), checked by code"
             ]
           }
         },
@@ -2810,6 +3142,7 @@
             "confidence": 0.95,
             "passed": true,
             "reasons": [
+              "rule: a steady-state voltage regulation is a band: read as 'within 0.5' (size of the product's band)",
               "numeric check by code"
             ]
           }
@@ -3228,7 +3561,7 @@
             }
           },
           "product_fact": {
-            "parameter": "remote annunciator",
+            "parameter": "remote annunciator (not provided)",
             "value": null,
             "value_max": null,
             "value_text": "NO REMOTE ANNUNCIATOR",
@@ -3240,15 +3573,16 @@
               "verified": true
             }
           },
-          "verdict": "needs_review",
-          "explanation": "The spec names NFPA 110; the data sheet does not print it, so compliance cannot be confirmed.",
+          "verdict": "deviates",
+          "explanation": "The submittal's configuration says this is not provided: 'NO REMOTE ANNUNCIATOR' (p.2). The spec requires it ('A remote annunciator meeting NFPA 110 Level 1 shall be provided.').",
           "gate": {
             "citations_verified": true,
-            "confidence": 0.5,
-            "passed": false,
+            "confidence": 0.85,
+            "passed": true,
             "reasons": [
               "text requirement judged by AI",
-              "standard named in the spec not printed in the data sheet (checked by code)"
+              "standard named in the spec not printed in the data sheet (checked by code)",
+              "configuration line says NOT provided (checked by code)"
             ]
           }
         },
@@ -3324,7 +3658,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Transfer switch is stated as 3 pole, matching the required 3 poles.",
+          "explanation": "Product transfer switch is 3 pole, matching the required 3 poles.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.95,
@@ -3365,7 +3699,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Transfer switch is rated 480 V, matching the required 480 V.",
+          "explanation": "Product transfer switch is rated 480 V, matching the required 480 V.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.95,
@@ -3406,7 +3740,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Transfer switch is stated as service entrance rated.",
+          "explanation": "Product transfer switch is stated as service entrance rated, meeting the requirement.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.8,
@@ -3447,7 +3781,7 @@
             }
           },
           "verdict": "complies",
-          "explanation": "Transfer switch is stated as UL 1008 listed.",
+          "explanation": "Product transfer switch is UL 1008 listed, meeting the requirement.",
           "gate": {
             "citations_verified": true,
             "confidence": 0.8,
@@ -3456,11 +3790,164 @@
               "text requirement judged by AI"
             ]
           }
+        },
+        {
+          "requirement": {
+            "req_id": "R30",
+            "parameter": "factory test report",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "certified factory test report at full load and 0.8 power factor",
+            "unit": "%",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "A certified factory test report at full load and 0.8 power factor shall be submitted.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "certified factory test report",
+            "value": null,
+            "value_max": null,
+            "value_text": "Certified factory test report, full load at 0.8 PF",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-FTR Certified factory test report, full load at 0.8 PF",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product includes a certified factory test report at full load and 0.8 PF, meeting the requirement.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.8,
+            "passed": true,
+            "reasons": [
+              "text requirement judged by AI"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R31",
+            "parameter": "warranty",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Warranty shall be 5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "warranty (selected / base)",
+            "value": null,
+            "value_max": null,
+            "value_text": "2 years",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-WSTD Standard warranty 2 years / 1,500 hours",
+              "verified": true
+            }
+          },
+          "verdict": "deviates",
+          "explanation": "The offered warranty is 2 years, shorter than the required 5 years.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.85,
+            "passed": true,
+            "reasons": [
+              "warranty duration compared by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R32",
+            "parameter": "load bank test duration",
+            "operator": ">=",
+            "value": 4.0,
+            "value_max": null,
+            "value_text": null,
+            "unit": "hours",
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Startup by a factory-authorized technician with a 4-hour load bank test shall be included.",
+              "verified": true
+            }
+          },
+          "product_fact": {
+            "parameter": "startup",
+            "value": null,
+            "value_max": null,
+            "value_text": "Startup by factory-authorized technician with 4-hour load bank test",
+            "unit": null,
+            "citation": {
+              "doc_id": "ds_generator_synthetic_riverside_vendorc.pdf",
+              "page": 2,
+              "quote": "Z-SU Startup by factory-authorized technician with 4-hour load bank test",
+              "verified": true
+            }
+          },
+          "verdict": "complies",
+          "explanation": "Product startup includes a 4-hour load bank test, meeting the minimum of 4 hours.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.95,
+            "passed": true,
+            "reasons": [
+              "numeric check by code"
+            ]
+          }
+        },
+        {
+          "requirement": {
+            "req_id": "R33",
+            "parameter": "warranty start date",
+            "operator": "present",
+            "value": null,
+            "value_max": null,
+            "value_text": "starting at Owner acceptance",
+            "unit": null,
+            "mandatory": true,
+            "citation": {
+              "doc_id": "spec_synthetic_generator_riverside_263213.pdf",
+              "page": 1,
+              "quote": "Warranty shall be 5 years or 2,500 hours, parts, labor and travel, starting at Owner acceptance.",
+              "verified": true
+            }
+          },
+          "product_fact": null,
+          "verdict": "needs_review",
+          "explanation": "Added by code from the spec sentence ('Warranty shall be 5 years or 2,500 hours, parts, labor and travel, starting at O'); no line in the submittal could be compared with it by code. A person checks it.",
+          "gate": {
+            "citations_verified": true,
+            "confidence": 0.3,
+            "passed": false,
+            "reasons": [
+              "requirement added by code from the spec sentence; not decided by code"
+            ]
+          }
         }
       ],
       "counts": {
-        "complies": 24,
-        "needs_review": 3,
+        "complies": 26,
+        "needs_review": 2,
+        "deviates": 3,
         "missing": 1,
         "citations_blocked": 0
       }
@@ -3474,7 +3961,7 @@
       "plugs": [],
       "unpriced_gaps": [],
       "leveled_price": 168400.0,
-      "deviations": 3,
+      "deviations": 4,
       "missing": 1,
       "lead_time_weeks_min": 22.0,
       "lead_time_weeks_max": 24.0,
@@ -3588,7 +4075,7 @@
         "Remote annunciator: Vendor C (synthetic) excludes it and no other bid prices it separately. Ask Vendor C (synthetic) for a price."
       ],
       "leveled_price": 172250.0,
-      "deviations": 0,
+      "deviations": 3,
       "missing": 1,
       "lead_time_weeks_min": 30.0,
       "lead_time_weeks_max": 30.0,
@@ -3655,13 +4142,13 @@
       "slack_days_max": 7,
       "risk_level": "high",
       "drivers": [
-        "Lead time 22-24 weeks after receipt of purchase order (Vendor A (synthetic): 22-24 weeks after PO (as quoted).)",
-        "3 deviation(s) found by S1 -> 2 resubmittal cycle(s), adding 6-12 weeks (assumption).",
+        "Lead time 22-24 weeks after receipt of order (Vendor A (synthetic): 22-24 weeks after PO (as quoted).)",
+        "4 deviation(s) found by S1 -> 2 resubmittal cycle(s), adding 6-12 weeks (assumption).",
         "Worst case arrives 49 days after the need-by date (Aug 2, 2027).",
         "Submittal log status: Not yet submitted."
       ],
       "actions": [
-        "Resolve the 3 deviation(s) with Vendor A (synthetic) before the PO (RFI or clarification): without the resubmittal delay the worst case is Jun 28, 2027, 35 days before the need-by date.",
+        "Resolve the 4 deviation(s) with Vendor A (synthetic) before the PO (RFI or clarification): without the resubmittal delay the worst case is Jun 28, 2027, 35 days before the need-by date.",
         "The order would have had to be placed by Nov 23, 2026 to be on time in the worst case: ask Vendor A (synthetic) for an expedited delivery or move the need-by date."
       ],
       "assumptions": [
@@ -3710,7 +4197,7 @@
       "slack_days_max": 35,
       "risk_level": "low",
       "drivers": [
-        "Lead time 24-26 weeks after receipt of purchase order (Vendor B (synthetic): 24-26 weeks after PO (as quoted).)",
+        "Lead time 24-26 weeks after receipt of order (Vendor B (synthetic): 24-26 weeks after PO (as quoted).)",
         "Submittal log status: Not yet submitted."
       ],
       "actions": [],
@@ -3746,20 +4233,30 @@
       "vendor": "Vendor C (synthetic)",
       "need_by": "2027-08-02",
       "order_date": "2027-01-11",
-      "expected_delivery_earliest": "2027-08-09",
-      "expected_delivery_latest": "2027-08-09",
-      "slack_days_min": -7,
-      "slack_days_max": -7,
+      "expected_delivery_earliest": "2027-09-20",
+      "expected_delivery_latest": "2027-11-01",
+      "slack_days_min": -91,
+      "slack_days_max": -49,
       "risk_level": "high",
       "drivers": [
-        "Lead time 30-30 weeks ARO (Vendor C (synthetic): 30-30 weeks after PO (as quoted).)",
-        "Worst case arrives 7 days after the need-by date (Aug 2, 2027).",
+        "Lead time 30-30 weeks after receipt of order (Vendor C (synthetic): 30-30 weeks after PO (as quoted).)",
+        "3 deviation(s) found by S1 -> 2 resubmittal cycle(s), adding 6-12 weeks (assumption).",
+        "Worst case arrives 91 days after the need-by date (Aug 2, 2027).",
         "Submittal log status: Not yet submitted."
       ],
       "actions": [
-        "To be on time in the worst case, place the order by Jan 4, 2027 (planned Jan 11, 2027), or ask Vendor C (synthetic) for an expedited delivery."
+        "Resolve the 3 deviation(s) with Vendor C (synthetic) before the PO (RFI or clarification): without the resubmittal delay the worst case is Aug 9, 2027, still 7 days late.",
+        "The order would have had to be placed by Oct 12, 2026 to be on time in the worst case: ask Vendor C (synthetic) for an expedited delivery or move the need-by date."
       ],
-      "assumptions": [],
+      "assumptions": [
+        {
+          "name": "Vendor C (synthetic): resubmittal delay",
+          "value_min": 6.0,
+          "value_max": 12.0,
+          "unit": "weeks",
+          "note": "2 cycle(s) x 3-6 weeks (vendor revises 1-2 weeks + engineer re-reviews 2-4 weeks); 1-2 deviations = 1 cycle, 3+ = 2 cycles."
+        }
+      ],
       "citations": [
         {
           "doc_id": "schedule_riverside_synthetic.csv",
@@ -3791,20 +4288,21 @@
   "conflicts": [],
   "recommendation": "Award to Vendor B (synthetic) (leveled USD 179,900, 0 deviation(s), low delivery risk).",
   "recommendation_reasons": [
-    "Ripple Check: Vendor A (synthetic): leveled price USD 168,400 -> 3 deviation(s) on X-200D (sound level at 7 m at full load, spec p.1; main line circuit breaker rating percentage, spec p.1; automatic transfer switch service entrance rating, spec p.1) -> resubmittal adds 6-12 weeks (assumption) -> delivery Jul 26, 2027 - Sep 20, 2027 vs need-by Aug 2, 2027: between 49 days late and 7 days early (high risk).",
+    "Ripple Check: Vendor A (synthetic): leveled price USD 168,400 -> 4 deviation(s) on X-200D (sound level at 7 m at full load, spec p.1; main line circuit breaker rating percentage, spec p.1; automatic transfer switch service entrance rating, spec p.1) -> resubmittal adds 6-12 weeks (assumption) -> delivery Jul 26, 2027 - Sep 20, 2027 vs need-by Aug 2, 2027: between 49 days late and 7 days early (high risk).",
     "Ripple Check: Vendor B (synthetic): leveled price USD 179,900 -> no deviations found by S1 -> delivery Jun 28, 2027 - Jul 12, 2027 vs need-by Aug 2, 2027: 21 to 35 days of slack (low risk).",
     "Vendor A (synthetic) is USD 11,500 cheaper after leveling, but its deviations ripple into the award and the delivery date.",
-    "Vendor B (synthetic): ask before award: Remote annunciator: Vendor B (synthetic) does not mention it and no bid prices it separately. Ask Vendor B (synthetic) to confirm it is included.",
-    "Vendor A (synthetic): Resolve the 3 deviation(s) with Vendor A (synthetic) before the PO (RFI or clarification): without the resubmittal delay the worst case is Jun 28, 2027, 35 days before the need-by date.",
-    "Vendor C (synthetic): To be on time in the worst case, place the order by Jan 4, 2027 (planned Jan 11, 2027), or ask Vendor C (synthetic) for an expedited delivery."
+    "Vendor B (synthetic): ask before award: Remote annunciator: Vendor B (synthetic) does not mention it (the spec requires it). Ask Vendor B (synthetic) to confirm it is included or to price it; not plugged.",
+    "Vendor C (synthetic): ask before award: Cost risk: the price can rise after award: 'Escalation: prices increase 1% per month if shipment is delayed beyond the quoted date.' (p.1). Ask Vendor C (synthetic) to fix the price or cap the increase.",
+    "Vendor A (synthetic): Resolve the 4 deviation(s) with Vendor A (synthetic) before the PO (RFI or clarification): without the resubmittal delay the worst case is Jun 28, 2027, 35 days before the need-by date.",
+    "Vendor C (synthetic): Resolve the 3 deviation(s) with Vendor C (synthetic) before the PO (RFI or clarification): without the resubmittal delay the worst case is Aug 9, 2027, still 7 days late."
   ],
-  "review_queue_count": 10,
+  "review_queue_count": 11,
   "meta": {
     "model": "anthropic:claude-haiku-5-5",
-    "llm_calls": 4,
-    "input_tokens": 11810,
-    "output_tokens": 5054,
-    "cost_usd": 0.0037080000000000004,
-    "seconds": 19.5
+    "llm_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "seconds": 1.8
   }
 }

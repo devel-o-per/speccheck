@@ -182,7 +182,7 @@
       "vendor": "Vendor A (synthetic)",
       "weeks_after_po_min": 22.0,
       "weeks_after_po_max": 24.0,
-      "quoted": "22-24 weeks after receipt of purchase order",
+      "quoted": "22-24 weeks after receipt of order",
       "how": "Vendor A (synthetic): 22-24 weeks after PO (as quoted).",
       "citation": {
         "doc_id": "bid_riverside_vendora_synthetic.pdf",
@@ -195,7 +195,7 @@
       "vendor": "Vendor B (synthetic)",
       "weeks_after_po_min": 24.0,
       "weeks_after_po_max": 26.0,
-      "quoted": "24-26 weeks after receipt of purchase order",
+      "quoted": "24-26 weeks after receipt of order",
       "how": "Vendor B (synthetic): 24-26 weeks after PO (as quoted).",
       "citation": {
         "doc_id": "bid_riverside_vendorb_synthetic.pdf",
@@ -208,7 +208,7 @@
       "vendor": "Vendor C (synthetic)",
       "weeks_after_po_min": 30.0,
       "weeks_after_po_max": 30.0,
-      "quoted": "30-30 weeks ARO",
+      "quoted": "30-30 weeks after receipt of order",
       "how": "Vendor C (synthetic): 30-30 weeks after PO (as quoted).",
       "citation": {
         "doc_id": "bid_riverside_vendorc_synthetic.pdf",
@@ -408,7 +408,30 @@
   ],
   "clarifications": {
     "Vendor B (synthetic)": [
-      "Remote annunciator: Vendor B (synthetic) does not mention it and no bid prices it separately. Ask Vendor B (synthetic) to confirm it is included."
+      "Remote annunciator: Vendor B (synthetic) does not mention it (the spec requires it). Ask Vendor B (synthetic) to confirm it is included or to price it; not plugged."
+    ],
+    "Vendor C (synthetic)": [
+      "Cost risk: the price can rise after award: 'Escalation: prices increase 1% per month if shipment is delayed beyond the quoted date.' (p.1). Ask Vendor C (synthetic) to fix the price or cap the increase."
     ]
-  }
+  },
+  "unreadable": [],
+  "cost_risks": [
+    {
+      "vendor": "Vendor C (synthetic)",
+      "description": "Cost risk: the price can rise after award: 'Escalation: prices increase 1% per month if shipment is delayed beyond the quoted date.' (p.1). Ask Vendor C (synthetic) to fix the price or cap the increase.",
+      "citation": {
+        "doc_id": "bid_riverside_vendorc_synthetic.pdf",
+        "page": 1,
+        "quote": "Escalation: prices increase 1% per month if shipment is delayed beyond the quoted date.",
+        "verified": true
+      }
+    }
+  ],
+  "unconfirmed_prices": {},
+  "bid_files": [
+    "bid_riverside_vendora_synthetic.pdf",
+    "bid_riverside_vendorb_synthetic.pdf",
+    "bid_riverside_vendorc_synthetic.pdf"
+  ],
+  "s1_models": {}
 }
