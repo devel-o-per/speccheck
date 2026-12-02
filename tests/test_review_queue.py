@@ -55,9 +55,10 @@ def test_review_count_breakdown_adds_up():
     import pytest
     from speccheck.review_queue import review_count_breakdown
     from speccheck.schemas import PackageReport
-    paths = sorted(Path("out").glob("package_*.json"))
+    # a report saved by a local run in out/, else the committed sample (a fresh clone has no out/ reports)
+    paths = sorted(Path("out").glob("package_*.json")) + sorted(Path("samples").glob("*/package_*.json"))
     if not paths:
-        pytest.skip("no saved package report in out/")
+        pytest.skip("no saved package report in out/ or samples/")
     pkg = PackageReport.model_validate(json.loads(paths[0].read_text(encoding="utf-8")))
     b = review_count_breakdown(pkg)
     assert b["total"] == pkg.review_queue_count, b
