@@ -28,11 +28,13 @@ _add("apparent_kva", 1000.0, "mva")
 _add("voltage_v", 1.0, "v", "volt", "volts", "vac", "vdc", "v ac", "v dc", "volts ac", "volts dc")
 _add("voltage_v", 1000.0, "kv", "kilovolt", "kilovolts")
 _add("current_a", 1.0, "a", "amp", "amps", "ampere", "amperes", "amps per battery")
-_add("current_a", 1000.0, "ka", "kiloampere", "kiloamperes")
+_add("current_a", 1000.0, "ka", "kiloampere", "kiloamperes", "kaic", "ka ic", "kair", "ka rms", "ka sym",
+     "ka symmetrical", "ka rms sym", "ka rms symmetrical")
+_add("gauge", 1.0, "gauge", "ga", "gage", "awg")   # compared for equality only: a higher gauge number is thinner
 _add("frequency_hz", 1.0, "hz", "hertz")
 _add("percent", 1.0, "%", "percent", "pct")
 _add("volume_l", 1.0, "l", "liter", "liters", "litre", "litres")
-_add("volume_l", 3.78541, "gal", "gallon", "gallons", "us gallon", "us gallons")
+_add("volume_l", 3.78541, "gal", "gallon", "gallons", "us gallon", "us gallons", "us gal", "us gals", "usg", "usgal")
 _add("length_m", 1.0, "m", "meter", "meters", "metre", "metres")
 _add("length_m", 0.001, "mm", "millimeter", "millimeters")
 _add("length_m", 0.0254, "in", "inch", "inches")
@@ -52,7 +54,8 @@ _add("sound_dba", 1.0, "dba", "db(a)", "db")
 _add("speed_mph", 1.0, "mph")
 # counted things: "4 poles", "4-cycle", "3 phase", "4 wire" are plain counts
 _add("count", 1.0, "pole", "poles", "cycle", "cycles", "stroke", "phase", "phases", "ph",
-     "wire", "wires", "w/", "cylinder", "cylinders", "bearing", "bearings")
+     "wire", "wires", "w/", "cylinder", "cylinders", "bearing", "bearings",
+     "event", "events", "start", "starts", "attempt", "attempts", "operation", "operations")
 
 _TEMP_C = {"c", "°c", "ºc", "degc", "deg c", "degree c", "degrees c", "celsius"}
 _TEMP_F = {"f", "°f", "ºf", "degf", "deg f", "degree f", "degrees f", "fahrenheit"}
@@ -110,11 +113,13 @@ def voltage_options(text: str | None) -> list[frozenset[float]]:
 
 _WYE = re.compile(r"grd\.?\s*y|grounded[\s-]*(?:y\b|wye)|\bwye\b|\d\s*y\s*/|\by-connected", re.I)
 _DELTA = re.compile(r"\bdelta\b|Δ|\d\s*d\s*/", re.I)
+_DELTA_SUFFIX = re.compile(r"(?<!\d)\d{4,6}\s?D(?![A-Za-z])")   # 'HV 12470D 95 kV BIL': a system voltage marked D
 
 
 def connection(text: str | None) -> str | None:
-    """'12.47 Grounded Y/7.2kV' -> 'wye'; '12470 V Delta' -> 'delta'; both or neither printed -> None."""
-    w, d = bool(_WYE.search(text or "")), bool(_DELTA.search(text or ""))
+    """'12.47 Grounded Y/7.2kV' -> 'wye'; '12470 V Delta' or '12470D' -> 'delta'; both or neither printed -> None."""
+    w = bool(_WYE.search(text or ""))
+    d = bool(_DELTA.search(text or "") or _DELTA_SUFFIX.search(text or ""))
     return "wye" if w and not d else "delta" if d and not w else None
 
 
@@ -137,6 +142,9 @@ def compare(op: str, req_value: float | None, req_max: float | None, req_unit: s
     rmax = to_base(req_max, req_unit)[1] if req_max is not None and to_base(req_max, req_unit) else rv
     tol = abs(rv) * rel_tol + 1e-9
 
+    if r[0] == "gauge":   # wire / sheet gauge: equal is equal; 'at least 14 gauge' is not a number order
+        same = abs(pv - rv) <= tol and abs(pmax - rv) <= tol
+        return True if same else (False if op == "==" else None)
     if op == ">=":
         return pmax >= rv - tol
     if op == "<=":

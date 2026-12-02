@@ -97,3 +97,32 @@ def test_check_submittal_end_to_end_with_a_fake_llm(monkeypatch):
         if f.verdict in ("complies", "deviates"):
             assert f.gate.citations_verified and f.requirement.citation.quote, f
     assert set(fake.asked) <= {"SpecExtraction", "SubmittalExtraction", "_MatchPlan"}
+
+
+def test_a_page_not_read_blocks_missing_and_is_counted(monkeypatch):
+    """A submittal page nobody could read may hold the item: 'missing' is never concluded, the page is named."""
+    from speccheck import s1_compliance
+    def no_real_llm(*a, **k):
+        raise AssertionError("a real LLM call or cache write happened")
+    monkeypatch.setattr(L.LLM, "_call", no_real_llm)
+    monkeypatch.setattr(L.LLM, "_cache_put", no_real_llm)
+    wind = SpecExtraction.model_validate({"equipment_type": "generator", "spec_style": "US", "requirements": [
+        _req("enclosure wind load rating", ">=", "The enclosure shall be rated for wind loads of at least 150 mph.",
+             150, "mph")]}).requirements[0]
+    monkeypatch.setattr(SPEC_ANSWER, "requirements", SPEC_ANSWER.requirements + [wind])
+    monkeypatch.setitem(MATCHES, "enclosure wind load rating", (None, "missing", None, None))
+    plain = check_submittal(SPEC, SUB, "Z-200C", FakeLLM())
+    assert "pages_not_read" not in plain.counts and plain.counts.get("missing", 0) >= 1
+
+    real = s1_compliance.read_pdf
+
+    def with_unread_page(path, **kw):
+        pages = real(path, **kw)
+        if Path(path).name == SUB.name:
+            pages[-1].unread = True
+        return pages
+    monkeypatch.setattr(s1_compliance, "read_pdf", with_unread_page)
+    rep = check_submittal(SPEC, SUB, "Z-200C", FakeLLM())
+    assert rep.counts["pages_not_read"] == 1 and "missing" not in rep.counts
+    held = [f for f in rep.findings if "submittal pages not read: missing not concluded" in f.gate.reasons]
+    assert held and all(f.verdict == "needs_review" and "were not read" in f.explanation for f in held)

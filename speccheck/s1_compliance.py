@@ -18,7 +18,8 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 from speccheck.llm import LLM
-from speccheck.pdf_reader import Page, chunk_pages, is_scanned, pages_to_prompt, read_pdf
+from speccheck.pdf_reader import (Page, chunk_pages, garbled_tokens, is_scanned, page_list, pages_to_prompt,
+                                  read_pdf, scope_to_model, unread_pages)
 from speccheck.schemas import SpecExtraction, SubmittalExtraction
 
 # ---------------------------------------------------------------------------
@@ -105,11 +106,15 @@ How to fill each fact:
 # Extraction
 # ---------------------------------------------------------------------------
 
-def _load(path: str | Path) -> list[Page]:
-    pages = read_pdf(path)
+def _load(path: str | Path, model: str | None = None, submittal: bool = False) -> list[Page]:
+    """The pages to read. Refused only when no page has text (nothing could be read, vision included).
+    With a model: in a document that holds several products, only that model's pages (scope_to_model).
+    A submittal page whose text layer is unreadable is read by vision (its lines prove compliance)."""
+    pages = read_pdf(path, garbled_to_vision=submittal)
     if is_scanned(pages):
-        raise ValueError(f"{Path(path).name} looks like a scanned (image-only) PDF; out of scope for now.")
-    return pages
+        raise ValueError(f"{Path(path).name}: no page has text and no picture page could be read "
+                         f"(a scan without vision); nothing to check.")
+    return scope_to_model(pages, model)[0] if model else pages
 
 
 PARALLEL = int(os.getenv("LLM_PARALLEL", "4"))  # chunks sent to the model at the same time
@@ -460,7 +465,7 @@ def extract_submittal(path: str | Path, llm: LLM | None = None, model: str | Non
     """Read a whole product data sheet PDF and return one de-duplicated list of product facts.
     model = the model the vendor actually submitted (data sheets often cover a whole series)."""
     llm = llm or LLM()
-    pages = _load(path)
+    pages = _load(path, model, submittal=True)
     doc_id = Path(path).name
     parts = _run_chunks(llm, _model_instructions(model), doc_id, chunk_pages(pages), SubmittalExtraction)
 
@@ -1075,11 +1080,13 @@ def _number_from_facts(req: Requirement, facts: list[ProductFact]):
             if tail and (tail.group(2) is None or (to_base(1, _norm_unit(tail.group(2))) or ("",))[0] == b[0]):
                 vmax = float(tail.group(1))
             cands.append((v, vmax, unit, "text"))
-        # "4-cycle", "4 pole": the number sits before the word with a hyphen
+        # "4-cycle", "4 pole": the number sits before the word with a hyphen; "four poles": a number word
         if rd[0] == "count" and req.unit:
             word = re.escape(req.unit.lower().strip().rstrip("s"))
             for mt in re.finditer(rf"(\d+)\s*-\s*{word}s?\b", text.lower()):
                 cands.append((float(mt.group(1)), None, req.unit, "text"))
+            for mt in re.finditer(rf"\b({'|'.join(_NUMBER_WORDS)})\s+(?:[a-z]+\s+)?{word}s?\b", text.lower()):
+                cands.append((float(_NUMBER_WORDS[mt.group(1)]), None, req.unit, "text"))
     if not cands:
         return None
     if short_circuit:   # only kA ratings (never continuous amps like '2000A to 12,000A'); the lowest, to be safe
@@ -1247,6 +1254,31 @@ def _maker_word(manufacturer: str | None) -> str | None:
     return words[0] if words else None
 
 
+_MAKER_SKIP = {"inc", "ltd", "limited", "company", "corp", "corporation", "co", "industries", "the", "and", "power",
+               "electric", "electrical", "systems", "group", "rte"}
+
+
+def _listed_brand(options: list[str], sub_pages: list[Page]) -> ProductFact | None:
+    """A make from the list printed on the submittal's own lines as a brand or series ('COOPER POWER SERIES'):
+    the product's brand. A make named only in a component line ('Cooper Bayonet fusing') does not count."""
+    for o in options:
+        words = [w for w in re.findall(r"[A-Za-z]{3,}", o) if w.lower() not in _MAKER_SKIP]
+        if not words:
+            continue
+        w = words[0].lower()
+        for p in sub_pages:
+            for line in (p.raw_text or "").splitlines():
+                flat = re.sub(r"[^a-z]", "", line.lower())
+                if (re.search(rf"\b{re.escape(w)}\b", line, re.I) or (len(w) >= 5 and w in flat)) and \
+                        re.search(r"(?<!in)series|brand|manufacturedby", flat) and \
+                        not re.search(r"\b(?:no|not|without|by others)\b", line, re.I):
+                    fact = ProductFact(parameter="manufacturer", value_text=o,
+                                       citation={"doc_id": p.doc_id, "page": p.page, "quote": line.strip()[:200]})
+                    if verify_citation(fact.citation, sub_pages).verified:
+                        return fact
+    return None
+
+
 def _is_model_list(req: Requirement) -> bool:
     p = req.parameter.lower()
     return req.operator == "one_of" and any(w in p for w in ("manufacturer", "model", "make"))
@@ -1298,6 +1330,13 @@ def _decide_model_list(req: Requirement, model_fact: ProductFact | None, spec_pa
         expl = (f"Manufacturer {maker_fact.value_text} is on the approved makes list." if listed else
                 f"Manufacturer {maker_fact.value_text} is not on the approved makes list: approval needed.")
         model_fact = maker_fact
+        brand = None if listed else _listed_brand(options, sub_pages)
+        if brand is not None:   # a listed make printed as the product's brand / series ('COOPER POWER SERIES')
+            verdict, conf, model_fact = "complies", 0.85, brand
+            expl = (f"A listed make is printed as the product's brand or series: '{brand.citation.quote[:80]}' "
+                    f"(p.{brand.citation.page}). The name read elsewhere ({maker_fact.value_text}) is not a different "
+                    f"maker of this product.")
+            reasons.append("listed make printed as the product brand / series (checked by code)")
     elif model_fact is None:
         verdict, conf, expl = "needs_review", 0.4, "Submitted model not stated or not printed in the data sheet."
         cite_ok = cite_ok and True
@@ -1348,6 +1387,10 @@ def _silencer_grades(req: Requirement, facts: list[ProductFact]):
 def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
             spec_pages: list[Page], sub_pages: list[Page]) -> Finding:
     reasons: list[str] = []
+    if req.value is not None and not (req.unit or "").strip() and \
+            re.search(r"\bbil\b|basic\s+(?:lightning\s+)?impulse", f"{req.parameter} {req.citation.quote}", re.I):
+        req = req.model_copy(update={"unit": "kV"})   # a BIL is always in kV ('95 kV BIL')
+        reasons.append("rule: a BIL value with no unit is read in kV")
     if req.operator == "range" and req.value_max is None:   # AI kept only one end of '0-15 minute adjustable'
         mt = _RANGE_FULL.search(f"{req.citation.quote} {req.value_text or ''}".replace(",", "")) or re.search(
             r"(\d+(?:\.\d+)?)\s*(?:-|–|to)\s*(\d+(?:\.\d+)?)\s*([a-zA-Z°%]+)", req.citation.quote or "")
@@ -1850,7 +1893,8 @@ def _system_volts(value, unit, text) -> float | None:
     if not nums:
         return None
     n = max(nums)
-    return n * 1000 if re.search(r"\bkv", text or "", re.I) or n < 100 else n
+    # '12.47 kV' -> 12470; '138 kV' -> 138000; but in 'HV 12470D 95 kV BIL' the kV belongs to the BIL: 12470 stays
+    return n * 1000 if n < 100 or (n < 1000 and re.search(r"\bkv", text or "", re.I)) else n
 
 
 def _same_system_voltage(req: Requirement, f: ProductFact) -> bool:
@@ -1908,13 +1952,27 @@ def _spec_contradictions(reqs: list[Requirement]) -> dict[str, Requirement]:
     return out
 
 
+def _garbled_evidence(fact: ProductFact | None, sub_pages: list[Page], verdict: str) -> Optional[int]:
+    """The page number when a verdict rests on an unreadable text layer: the cited page is garbled and vision did
+    not read it (any verdict), or the cited line itself is run-together letters (a deviation: a name or maker read
+    from it, e.g. 'CREATEDBYEATON.ITWASDISCLOSEDIN', cannot prove a different maker)."""
+    if fact is None or verdict not in ("complies", "deviates"):
+        return None
+    pg = next((p for p in sub_pages if p.page == fact.citation.page), None)
+    if pg is not None and pg.garbled and not pg.from_image:
+        return pg.page
+    if verdict == "deviates" and garbled_tokens(fact.citation.quote):
+        return fact.citation.page
+    return None
+
+
 def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: str | None = None,
                     llm: LLM | None = None) -> ComplianceReport:
     """S1 end to end: extract both documents, match, decide, gate."""
     llm = llm or LLM()
     from speccheck import pdf_reader
     pdf_reader.VISION_LLM = llm   # picture pages are read with the run's own LLM, so their cost is counted
-    spec_pages, sub_pages = read_pdf(spec_path), read_pdf(submittal_path)
+    spec_pages, sub_pages = read_pdf(spec_path), _load(submittal_path, model, submittal=True)
     spec = extract_spec(spec_path, llm, equipment_of(sub_pages))
     sub = extract_submittal(submittal_path, llm, model)
     matches = _second_look(llm, spec, sub, _match(llm, spec, sub))
@@ -1928,9 +1986,15 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
         maker_fact.parameter, maker_fact.value_text = "manufacturer", sub.manufacturer
     from speccheck.s1_docrules import (ORDER_REASONS, apply_doc_rules, breaker_percent_requirements,
                                        exception_findings, is_alternate_only, warranty_start_requirements)
+    from speccheck.s1_evidence import (Lines, apply_evidence_rules, standard_requirements,
+                                       voltage_line_requirements)
+    kind = equipment_of(sub_pages)
+    own_spec = scope_pages(spec_pages, kind)[0]
     # parts of a spec sentence no extracted requirement holds, added by code (decided by the document rules)
     derived = warranty_start_requirements(spec.requirements, spec_pages, Path(spec_path).name) + \
         breaker_percent_requirements(spec.requirements, spec_pages, Path(spec_path).name)
+    derived += standard_requirements(spec.requirements + derived, own_spec, Path(spec_path).name)
+    derived += voltage_line_requirements(spec.requirements + derived, own_spec, Path(spec_path).name)
     for i, r in enumerate(derived, len(spec.requirements) + 1):
         r.req_id = f"R{i}"
     spec.requirements += derived
@@ -1943,8 +2007,8 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
                   and any(o.req_id != r.req_id and o.citation.quote == r.citation.quote and o.value is not None
                           and (to_base(1, o.unit) or ("",))[0] in ("power_kw", "apparent_kva")
                           for o in spec.requirements)}
-    kind = equipment_of(sub_pages)
     other = {r.req_id for r in spec.requirements if _other_equipment(r, kind)}
+    lines, unread = Lines(sub_pages), unread_pages(sub_pages)
     if other:
         print(f"  [S1] {len(other)} requirement(s) are about other equipment than the submitted {kind}: not checked")
     findings = []
@@ -1973,6 +2037,7 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
         f = _decide(r, m, facts_r, spec_pages, sub_pages)
         f = apply_doc_rules(r, f, facts_r, sub.facts, sub_pages, spec_pages, model or sub.model_number,
                             Path(submittal_path).name)
+        f = apply_evidence_rules(r, f, facts_r, sub.facts, sub_pages, lines, unread)
         if r.req_id in derived_ids and m is None and f.verdict == "needs_review" and f.product_fact is None:
             f.explanation = (f"Added by code from the spec sentence ('{r.citation.quote[:80]}'); no line in the "
                              f"submittal could be compared with it by code. A person checks it.")
@@ -2017,10 +2082,33 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
             f.gate.reasons.append(f"read from image ({', '.join(hits)} is a picture, read by Claude vision)")
             f.gate.confidence = min(f.gate.confidence, 0.75)
 
+    for f in findings:   # C9: a text layer nobody can read never proves anything
+        n = _garbled_evidence(f.product_fact, sub_pages, f.verdict)
+        if n is not None:
+            was = f.verdict
+            f.verdict = "needs_review"
+            f.explanation = (f"Text layer unreadable on page {n} ('{f.product_fact.citation.quote[:50]}'): the "
+                             f"{'name' if 'acceptable' in ' '.join(f.gate.reasons) else 'value'} cannot be read "
+                             f"reliably. Proposed: {was}. {f.explanation}")
+            f.gate.passed, f.gate.confidence = False, min(f.gate.confidence, 0.5)
+            f.gate.reasons.append(f"text layer unreadable on page {n} (checked by code)")
+
+    if unread:   # a page nobody read may hold the item: never conclude "not in the submittal"
+        print(f"  [S1] {Path(submittal_path).name}: pages not read: {page_list(unread)}")
+        for f in findings:
+            if f.verdict == "missing":
+                f.verdict = "needs_review"
+                f.explanation = (f"Not concluded missing: submittal pages {page_list(unread)} were not read "
+                                 f"(pictures beyond the vision cap or not readable). {f.explanation}")
+                f.gate.passed, f.gate.confidence = False, min(f.gate.confidence, 0.5)
+                f.gate.reasons.append("submittal pages not read: missing not concluded")
+
     counts: dict[str, int] = {}
     for f in findings:
         counts[f.verdict] = counts.get(f.verdict, 0) + 1
     counts["citations_blocked"] = sum(1 for f in findings if not f.gate.citations_verified)
+    if unread:
+        counts["pages_not_read"] = len(unread)
     return ComplianceReport(spec_doc=Path(spec_path).name, submittal_doc=Path(submittal_path).name,
                             vendor=sub.manufacturer, model_number=sub.model_number or model,
                             findings=findings, counts=counts)
