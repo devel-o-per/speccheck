@@ -78,10 +78,12 @@ def _ripple(vendor: str, s2: S2Report, risk: Optional[RiskItem], rep: Optional[C
     lb = next(b for b in s2.bids if b.vendor == vendor)
     parts = [f"{vendor}: leveled price {_money(lb.currency, lb.leveled_price)}"]
     if rep and lb.deviations:
-        devs = [f for f in rep.findings if f.verdict == "deviates"][:3]
-        parts.append(f"{lb.deviations} deviation(s) on {rep.model_number} ("
-                     + "; ".join(f"{f.requirement.parameter}, spec p.{f.requirement.citation.page}" for f in devs)
-                     + ")")
+        devs = [f for f in rep.findings if f.verdict == "deviates"]
+        shown = devs if len(devs) <= 4 else devs[:3]   # up to 4 named; more: 3 named and the rest counted
+        named = "; ".join(f"{f.requirement.parameter}, spec p.{f.requirement.citation.page}" for f in shown)
+        if len(devs) > len(shown):
+            named += f"; and {len(devs) - len(shown)} more"
+        parts.append(f"{lb.deviations} deviation(s) on {rep.model_number} ({named})")
     elif not lb.deviations:
         parts.append("no deviations found by S1")
     if risk and risk.assumptions:
@@ -152,6 +154,10 @@ def review_package(spec_path: str | Path, submittals: list, bid_paths: list, sch
             reasons.append("Ripple Check: " + _ripple(best.vendor, s2, rb, rep_of.get(best.vendor)))
             reasons.append(f"{cheapest.vendor} is {_money(cheapest.currency, best.leveled_price - cheapest.leveled_price)} "
                            f"cheaper after leveling, but its deviations ripple into the award and the delivery date.")
+        # every other vendor whose product has S1 deviations gets its own line too (cheapest first)
+        for b in sorted(priced, key=lambda b: b.leveled_price):
+            if b is not cheapest and b is not best and b.deviations:
+                reasons.append("Ripple Check: " + _ripple(b.vendor, s2, risk_of.get(b.vendor), rep_of.get(b.vendor)))
         for vendor, asks in (s2.clarifications or {}).items():
             reasons.append(f"{vendor}: ask before award: " + "; ".join(a.rstrip(". ") for a in asks[:3]) + ".")
         off_list = {v: [f for f in (rep.findings if rep else []) if f.verdict == "deviates"
