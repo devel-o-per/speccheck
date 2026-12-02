@@ -97,7 +97,7 @@ def main():
     pdf_reader.VISION_LLM = llm   # picture pages: same saved answers as the scored run
     for (spec_doc, sub_doc, model), items in by_pair.items():
         sp, sb = ROOT / "data/specs" / spec_doc, ROOT / "data/submittals" / sub_doc
-        spec_pages, sub_pages = read_pdf(sp), read_pdf(sb)
+        spec_pages, sub_pages = read_pdf(sp), s1._load(sb, model, submittal=True)   # same pages as the scored run
         kind = s1.equipment_of(sub_pages)
         spec = s1.extract_spec(sp, llm, s1.equipment_of(sub_pages))
         sub = s1.extract_submittal(sb, llm, model)
