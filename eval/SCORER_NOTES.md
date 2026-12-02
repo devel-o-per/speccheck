@@ -141,3 +141,19 @@ document, not on S1 output. Dev counts now: complies 139, deviates 37, missing 4
   required one ("55, 65 or 75 C", "Mineral Oil or FR3", "Loop or Radial feed", "Up to 35 kV Delta or Wye")
   -> complies, as in dev P05-02 ("up to 600 VAC"), P15-02 ("480V & 600V") and P16-16 ("208/240/480 Volts").
   Anything marked optional / available / extra cost / in an "Available" column -> needs_review (P11-10, P12-08).
+
+## Rules 4 and 5 (2026-12-02, before held-out round 2; P23-05, P24-01, P25-04 from Person A's batch-3 replay)
+
+- **Rule 4:** a quote too short for the normal overlap test (under 8 letters and digits) still counts as evidence
+  when it sits inside the label's sentence and the finding carries the one value the label names.
+  P23-05 "HV BIL (95 kV)": R7 quotes "(95kv BIL)" with 95 kV, so it now beats R6 (the whole HV sentence, 12,470 V).
+- **Rule 5:** when the matched finding quotes the label's sentence word for word and its own numbers are the ones the
+  label names, the name override may only choose a finding that also quotes that sentence.
+  P24-01 / P25-04 "high voltage (12470 GrdY/7200 V)": R3 quotes "12470 GRD Y/7200 VOLTS" (value text 12470 / 7200),
+  so the taps sentence (R12) can no longer replace it. A table row of numbers quoted by a sibling column does not
+  qualify (checked: P24-15, P25-10, P11-03 keep their pairing).
+- Checked on every saved result set in out/ (533 row checks, 9 folders) plus out/for_b (A's P23-P25 files):
+  pairings change on 6 dev rows, 0 illustrative rows. The 3 named rows above, plus the 3 "known pairing limits"
+  listed earlier in this file, which now pair as those notes said they should: P16-30 -> R159 (the UL 1236
+  sentence), P16-33 -> R186 (the label's sentence), P16-35 -> R11 (where S1's real 1,500 vs 2,500 h false alarm
+  sits). Dev correct rows on those saved results: 205 -> 207.

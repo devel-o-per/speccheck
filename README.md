@@ -13,6 +13,8 @@ SpecCheck reads the documents of an equipment purchase (the specification, the v
 
 **Ripple Check:** a deviation found by S1 is followed into the award decision (S2) and the delivery date (S3), so the team sees what a "small" exception costs in money and days, with every step cited.
 
+**What it reads:** specs and submittals as PDF, including picture and drawing pages (read with Claude vision, up to 40 pages per document; any page not read is listed in the result, and no finding is concluded "missing" from a page that was not read). In a drawing package covering several products, only the submitted model's pages are used. Bids can be PDF, Excel (`.xlsx`) or a `.zip` of bids; one unreadable bid never stops the others, it is reported as "could not read". Old `.xls` files are reported as unreadable.
+
 **Evidence Gate:** every finding must carry a citation (document, page and exact quote) that is checked against the PDF text before it is shown. Findings that fail the check, have low confidence or need an engineer's judgment go to a human review queue instead of being presented as answers. Assumptions are labelled and shown as ranges.
 
 ## MCP tools (for Amber)
@@ -48,6 +50,8 @@ Restart the client, then ask for example: "Use SpecCheck to list the documents, 
 
 ## Setup (Windows)
 
+Python 3.12 or newer (tested on 3.14). If `python` is not found, use `py -3.14 -m venv venv` in the first line.
+
 ```bat
 python -m venv venv
 venv\Scripts\activate
@@ -70,14 +74,17 @@ Notes:
 - `LLM_PROVIDER` can also be `gemini` or `nvidia` with their own keys (see `.env.example`).
 - `LLM_CACHE=1` reuses earlier AI answers so repeated runs are free. Set `LLM_CACHE=0` for held-out runs.
 
-On macOS or Linux, use `source venv/bin/activate` and `cp` instead of `copy`.
+On macOS or Linux, use `source venv/bin/activate` and `cp` instead of `copy`. After pulling new changes, run `pip install -r requirements.txt` again.
+
+**What works without an API key:** the unit tests and the demo app with its saved samples.
+**What needs `CLAUDE_API_KEY`:** "Run live" in the app, the agents themselves (`eval\score.py --run`, `scripts\run_illustrative_package.py`) and the MCP tools that run S1, S2 or S3.
 
 ## Running
 
 | What | Command |
 | --- | --- |
 | Unit tests | `venv\Scripts\python.exe -m pytest -q` |
-| Demo app (Streamlit) | `venv\Scripts\python.exe -m streamlit run app.py` |
+| Demo app (Streamlit) | `venv\Scripts\python.exe -m streamlit run app.py` (if it asks for an email on first run, just press Enter) |
 | MCP server | `venv\Scripts\python.exe mcp_server.py` |
 | MCP check (free) | `venv\Scripts\python.exe scripts\mcp_smoke_test.py` |
 | MCP check (runs all agents) | `venv\Scripts\python.exe scripts\mcp_smoke_test.py --full` |
@@ -87,12 +94,13 @@ Runs that use the AI cost a few cents each. Results are written to `out/` (git-i
 
 ### Model, cost and time per run
 
-All published numbers use **Claude Haiku 5.5** (`claude-haiku-5-5`) at $0.10 per million input tokens and $0.50 per million output tokens (prompts under 100,000 tokens). Every result file records its own model, AI calls, tokens, cost and time in `meta`.
+All published numbers use **Claude Haiku 5.5** (`claude-haiku-5-5`) at $0.10 per million input tokens and $0.50 per million output tokens (prompts under 100,000 tokens). Package reports (`review_package`) record their model, AI calls, tokens, cost and time in `meta`; a run that reuses saved answers shows 0 calls and $0.
 
 | Run | AI calls | Tokens (in / out) | Cost | Time |
 | --- | --- | --- | --- | --- |
-| Package step (S2 + S3 + coordinator), Riverside illustrative, 3 bids | 4 | 11,810 / 5,054 | $0.0037 | 19.5 s |
-| Package step, VRE, 4 bids | 5 | 28,017 / 9,164 | $0.0074 | 38.5 s |
+| Full package review (S1 on 3 submittals + S2 on 3 bids + S3 + coordinator), Riverside illustrative, nothing reused | 17 | 54,451 / 26,409 | $0.019 | 85 s |
+| Package step only (S2 + S3 + coordinator, S1 reused), Riverside illustrative, 3 bids | 4 | 11,810 / 5,054 | $0.0037 | 19.5 s |
+| Package step only, VRE, 4 bids | 5 | 28,017 / 9,164 | $0.0074 | 38.5 s |
 | S1 check, VRE generator spec vs Cummins C60D6C data sheet (145 findings), no cache | 18 | 121,565 / 49,319 | $0.037 | 81 s (4 calls in parallel) |
 
 ## Evaluation

@@ -231,6 +231,19 @@ def value_in_name(name: str, req: dict) -> bool:
     return re.search(rf"(?<![\d.]){re.escape(num)}(?:\.0+)?\s*-?\s*(?:{units})(?![a-z])", (name or "").lower()) is not None
 
 
+def _numbers(text) -> set:
+    return {x.replace(",", "") for x in re.findall(r"\d[\d,]*(?:\.\d+)?", str(text or ""))}
+
+
+def _carries_named_numbers(name: str, req: dict) -> bool:
+    """True if the requirement's own numbers (value, value text) all appear in the label's name."""
+    own = _numbers(req.get("value_text"))
+    if req.get("value") is not None:
+        v = float(req["value"])
+        own.add(str(int(v)) if v == int(v) else f"{v:g}")
+    return bool(own) and own <= _numbers(name)
+
+
 def match_finding(label: dict, findings: list[dict]):
     """Return (finding, method) for one label row, or (None, 'not_found')."""
     page = int(label["spec_page"])
@@ -243,6 +256,13 @@ def match_finding(label: dict, findings: list[dict]):
         if (req.get("citation") or {}).get("page") != page:
             continue
         ov = evidence_overlap(label, req)
+        # Rule 4 (2026-12-02): a short quote (too short for the normal overlap test) that sits inside
+        # the label's sentence still counts when the finding carries the one value the label names
+        # (P23-05: "(95kv BIL)" with 95 kV for "HV BIL (95 kV)").
+        if not ov and value_in_name(label["parameter"], req):
+            short = norm((req.get("citation") or {}).get("quote", ""))
+            if len(short) >= 4 and short in norm(label["spec_quote"]):
+                ov = 10_000 + len(short)
         if ov:
             ratio = round(param_ratio(label["parameter"], req.get("parameter", "")), 2)
             # shared key words break ties between names that are both below the
@@ -296,9 +316,19 @@ def match_finding(label: dict, findings: list[dict]):
         # P11-02, P11-03, P12-01), because a dev sentence such as "4 wire, 415 volt, 50 Hz" holds
         # several requirements and S1 quotes it for each. Known pairing limits are listed in
         # eval/SCORER_NOTES.md.
+        # Rule 5 (2026-12-02): when the matched quote IS the label's quote, word for word, and that
+        # finding's own numbers are the ones the label names, the name override may only pick a finding
+        # that also quotes that sentence (P24-01/P25-04: "12470 GRD Y/7200 VOLTS" must not be replaced by
+        # the taps sentence). A table row of numbers quoted by a sibling column (P24-15, P11-03) does not
+        # qualify, because that sibling's value is not the one the label names.
+        bq = by_quote.get("requirement") or {}
+        exact = (norm((bq.get("citation") or {}).get("quote", "")) == norm(label["spec_quote"])
+                 and _carries_named_numbers(label["parameter"], bq))
         if quote_ratio < PARAM_MIN_RATIO:
             for f in findings:
                 req = f.get("requirement") or {}
+                if exact and evidence_overlap(label, req) < 10_000:
+                    continue
                 # Rule 3 (2026-12-01): when the quote match carries the one value the label names
                 # (e.g. 100 % for "(100% rated)"), a finding with another value cannot override it by
                 # name (P17-11: "rated 225 A" must not replace "100 percent rated").
