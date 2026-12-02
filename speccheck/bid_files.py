@@ -122,7 +122,9 @@ class Delivery:
 
 def _parse_duration(line: str):
     """(lo, hi, unit word, qualifier) from one line, or None. A unit written in the value beats the label's
-    ('NUMBER OF DAYS ...: 13-15 Weeks' = weeks); a bare number takes the label's unit ('NUMBER OF DAYS ...: 90')."""
+    ('NUMBER OF DAYS ...: 13-15 Weeks' = weeks); a bare number takes the label's unit ('NUMBER OF DAYS ...: 90').
+    A table row ('1.1 | ... | 280 Calendar Days | 46716 | 233580'): the cell that prints a duration with its own unit
+    is the time; a bare amount in another cell never takes a unit from a neighbouring cell."""
     if re.search(r"[:|]", line):   # 'label: value' -> only the value may give the time
         label, value = (re.split(r"[:|]\s*(?=[^:|]*$)", line, maxsplit=1) + [""])[:2]
     else:
@@ -131,11 +133,22 @@ def _parse_duration(line: str):
     if mt:
         return float(mt.group(1)), float(mt.group(2) or mt.group(1)), mt.group(4).lower(), \
             (mt.group(3) or "").strip().lower()
+    if "|" in line:
+        for cell in reversed(line.split("|")):
+            mc = _DUR.match(cell.strip())
+            if mc:
+                return float(mc.group(1)), float(mc.group(2) or mc.group(1)), mc.group(4).lower(), \
+                    (mc.group(3) or "").strip().lower()
+        if not _DELIVERY.search(label):
+            return None   # a row of cells: a bare number is an amount unless the row names delivery
     mb = _BARE.match(value or "")
     lu = re.search(r"\b(days?|weeks?|months?)\b", label, re.I)
     if mb and lu:
         return float(mb.group(1)), float(mb.group(2) or mb.group(1)), lu.group(1).lower(), ""
     return None
+
+
+MAX_WEEKS = 260   # five years: a longer 'lead time' is a misread number, never a delivery time
 
 
 def _to_weeks(lo: float, hi: float, unit: str, qual: str) -> tuple[float, float, str]:
@@ -148,25 +161,97 @@ def _to_weeks(lo: float, hi: float, unit: str, qual: str) -> tuple[float, float,
     return round(lo * 52 / 12, 2), round(hi * 52 / 12, 2), "months x 52/12 (assumed 4.33 weeks per month)"
 
 
+_LEAD_HEAD = re.compile(r"lead\s*-?\s*time|deliver", re.I)
+_NO_BID = re.compile(r"^\s*no\s*-?\s*bid\s*$", re.I)
+
+
+def column_lead_times(pages: list[Page]) -> list[tuple[float, float, str, str, str, Citation]]:
+    """Per-line lead times printed in a table column headed 'LEAD TIME' / 'DELIVERY' (one per line item):
+    (weeks lo, weeks hi, how converted, item label, basis hint, citation of the row). A bare number takes the unit
+    printed in the column heading ('LEAD TIME (days)'); a cell without a unit and without one in the heading, and a
+    'NO BID' cell, give nothing."""
+    out = []
+    for p in pages:
+        for table in p.tables or []:
+            col, head_unit = None, None
+            for row in table:
+                if col is None:
+                    for j, cell in enumerate(row):
+                        if _LEAD_HEAD.search(cell or "") and len(cell) <= 40:
+                            col = j
+                            hu = re.search(r"\b(days?|weeks?|wks?|months?)\b", cell, re.I)
+                            head_unit = hu.group(1).lower() if hu else None
+                            break
+                    continue
+                cell = (row[col] if col < len(row) else "") or ""
+                if not cell.strip() or _NO_BID.match(cell):
+                    continue
+                mt = _DUR.match(cell.strip())
+                if mt:
+                    lo, hi, unit, qual = float(mt.group(1)), float(mt.group(2) or mt.group(1)), mt.group(4).lower(), \
+                        (mt.group(3) or "").strip().lower()
+                else:
+                    mb = _BARE.match(cell)
+                    if not (mb and head_unit):
+                        continue
+                    lo, hi, unit, qual = float(mb.group(1)), float(mb.group(2) or mb.group(1)), head_unit, ""
+                wlo, whi, how = _to_weeks(lo, hi, unit, qual)
+                if whi > MAX_WEEKS:
+                    continue
+                quote = " | ".join(c for c in row if c)
+                if quote not in (p.text or ""):
+                    continue
+                basis = "after approved drawings" if re.search(r"drawing|submittal|approv", cell, re.I) else None
+                out.append((wlo, whi, how, (row[0] or "").strip(), basis,
+                            Citation(doc_id=p.doc_id, page=p.page, quote=quote[:200], verified=True)))
+    return out
+
+
 def delivery_weeks(pages: list[Page], ai_citation: Optional[Citation], ai_basis: Optional[str]) -> tuple[
         Optional[Delivery], str]:
     """The delivery time printed in the bid, in weeks, by code. First the line the AI cited (if its quote was
     verified), else the one bid line that names delivery and gives a duration. Returns (Delivery or None, note).
-    No printed duration -> None (never invented); delivery lines that disagree -> None and the note says so."""
+    No printed duration -> None (never invented); delivery lines that disagree -> None and the note says so.
+    A duration that reads as more than MAX_WEEKS -> None, 'lead time unclear'.
+    Per-line lead times (a LEAD TIME column) that differ: the order is late as its longest line, so the line with the
+    longest time governs, and the note gives the range and the lines."""
+    unclear = []
+
     def found(page: Page, line: str, basis_hint: Optional[str]):
         got = _parse_duration(line)
         if not got:
             return None
         lo, hi, unit, qual = got
         wlo, whi, how = _to_weeks(lo, hi, unit, qual)
+        if whi > MAX_WEEKS:
+            unclear.append(f"'{line[:70]}' (p.{page.page}) reads as {whi:g} weeks")
+            return None
         if _AFTER_ORDER.search(line):
             basis = "after receipt of order"
-        elif re.search(r"submittal|approv", line, re.I):
+        elif re.search(r"submittal|approv|drawing", line, re.I):
             basis = basis_hint or "after approved submittals"
         else:
             basis = basis_hint
         return Delivery(wlo, whi, basis, Citation(doc_id=page.doc_id, page=page.page, quote=line[:200], verified=True),
                         how)
+
+    def by_line(d: Optional[Delivery]) -> Optional[Delivery]:
+        rows = column_lead_times(pages)
+        spans = {(r[0], r[1]) for r in rows}
+        if not rows or (d is not None and (len(spans) < 2 or max(r[1] for r in rows) <= d.weeks_max)):
+            return d
+        if len(spans) == 1:   # every line gives the same time: that is the lead time
+            r = rows[0]
+            return Delivery(r[0], r[1], r[4], r[5], r[2])
+        top = max(rows, key=lambda r: (r[1], r[0]))
+        groups = {}
+        for r in rows:
+            groups.setdefault((r[0], r[1]), []).append(r[3])
+        shown = "; ".join(f"{lo:g}-{hi:g} weeks ({', '.join(items)})" for (lo, hi), items in sorted(groups.items()))
+        basis = top[4] or (d.basis if d else None)
+        return Delivery(top[0], top[1], basis, top[5],
+                        f"per-line lead times {min(r[0] for r in rows):g}-{max(r[1] for r in rows):g} weeks: {shown}; "
+                        f"the longest line governs" + (f" ({top[2]})" if top[2] else ""))
 
     if ai_citation is not None and ai_citation.verified:
         q = " ".join(ai_citation.quote.split())
@@ -174,7 +259,7 @@ def delivery_weeks(pages: list[Page], ai_citation: Optional[Citation], ai_basis:
             if p.page == ai_citation.page and q and (q in " ".join(ln.split()) or " ".join(ln.split()) in q):
                 d = found(p, ln, ai_basis)
                 if d:
-                    return d, ""
+                    return by_line(d), ""
     cands = []
     for p, ln in _lines(pages):
         if _DELIVERY.search(ln) and not _NOT_DELIVERY.search(ln):
@@ -183,11 +268,32 @@ def delivery_weeks(pages: list[Page], ai_citation: Optional[Citation], ai_basis:
                 cands.append(d)
     spans = {(d.weeks_min, d.weeks_max) for d in cands}
     if len(spans) == 1:
-        return cands[0], ""
+        return by_line(cands[0]), ""
     if len(spans) > 1:
         shown = "; ".join(f"'{d.citation.quote[:70]}' (p.{d.citation.page})" for d in cands[:3])
         return None, f"delivery lines disagree: {shown}"
+    d = by_line(None)
+    if d is not None:
+        return d, ""
+    if unclear:
+        return None, "lead time unclear: " + "; ".join(unclear[:2])
     return None, "no delivery time printed"
+
+
+def not_bid_rows(pages: list[Page]) -> list[tuple[str, Citation]]:
+    """Line items the bidder did not bid: a table row with a 'NO BID' cell (item label, citation of the row).
+    Text that only explains what 'no bid' means (in quotes, in a sentence) is not a row."""
+    out = []
+    for p in pages:
+        for table in p.tables or []:
+            for row in table:
+                cells = [c for c in row if c]
+                if len(cells) >= 3 and any(_NO_BID.match(c) for c in cells):
+                    quote = " | ".join(cells)
+                    if quote in (p.text or ""):
+                        out.append((cells[0].strip(), Citation(doc_id=p.doc_id, page=p.page, quote=quote[:200],
+                                                                verified=True)))
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -212,6 +318,27 @@ def cost_risks(pages: list[Page]) -> list[Citation]:
     return out
 
 
+# freight, shipping or FOB terms that put the delivery cost on top of the price. 'FOB destination, prepaid and
+# allowed' (the buyer's standard term) is not a charge.
+_FREIGHT = re.compile(r"add(?:ed)?\s+to\s+(?:the\s+)?invoice|"
+                      r"\b(?:freight|shipping|delivery\s+charges?)\b[^.;|]{0,30}?\b(?:extra|additional|not\s+included|"
+                      r"excluded|billed|charged|added|prepaid\s*(?:/|and|&)\s*add)|"
+                      r"\bF\.?O\.?B\.?\s*[:\-]?\s*(?!dest)(?:origin|factory|plant|mill|works|shipping\s+point|"
+                      r"[A-Z][a-z]+,\s*[A-Z]{2}\b)", re.I)
+
+
+def freight_charges(pages: list[Page]) -> list[Citation]:
+    """Lines that add freight / shipping to the price ('FOB Chino, CA: Prepaid / Add to Invoice', 'Prices are FOB
+    factory; freight to site is not included'). A negated line ('shall not charge separately for ... shipping') is not
+    a charge."""
+    out, seen = [], set()
+    for p, ln in _lines(pages):
+        if _FREIGHT.search(ln) and not _NO_RISK.search(ln) and ln not in seen:
+            seen.add(ln)
+            out.append(Citation(doc_id=p.doc_id, page=p.page, quote=ln[:200], verified=True))
+    return out
+
+
 # ---------------------------------------------------------------------------
 # the bidder's name
 # ---------------------------------------------------------------------------
@@ -225,7 +352,7 @@ def _norm(t: str) -> str:
 
 
 def printed_vendor(pages: list[Page]) -> Optional[tuple[str, Citation]]:
-    """The bidder's name from a labelled line ('COMPANY NAME: | AKL Engineering Inc.'). A blank label gives None."""
+    """The bidder's name from a labelled line ('COMPANY NAME: | Example Engineering Inc.'). A blank label gives None."""
     for p, ln in _lines(pages):
         mt = _NAME_LABEL.match(ln)
         if mt:

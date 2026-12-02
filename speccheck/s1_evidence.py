@@ -253,7 +253,42 @@ def _set(f: Finding, verdict: str, conf: float, expl: str, reason: str, fact: Pr
     return f
 
 
+# ---------------------------------------------------------------------------
+# Standard and regulation IDs: the one reader every S1 file uses
+# ---------------------------------------------------------------------------
+# One table of standards bodies, three views of the same IDs:
+#   std_ids        ('ANSI', 'C57.12.26') pairs, edition year dropped        (evidence rules)
+#   std_keys       {'UL2200', 'IEEEC57.12.28'} compact keys                 (bill-of-material and listing rules)
+#   regulation_ids {'UL 2200', '40 CFR 60', 'Subpart IIII', 'Tier 2'}       (requirement merge, 'ID not printed')
 _STD = re.compile(r"\b(UL|CSA|NFPA|IEEE|ANSI|IEC|NEMA|ULC|ASTM)[\s\-/]*(?:Std\.?\s*)?([A-Z]?\d[\w.]*(?:-\d+)*)", re.I)
+_STD_KEY = re.compile(r"\b(UL|CSA|NFPA|IEEE|ANSI|IEC|NEMA|ULC)[\s\-]?([A-Z]?\d[\w.\-]*)", re.I)
+_ROMAN = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9, "x": 10}
+
+
+def tier_level(num: str, suffix: str | None) -> tuple[float, float, str]:
+    """(lowest, highest, label) of an EPA tier: 'III' -> (3, 3, '3'); '4i' / '4 interim' -> (4, 4, '4i');
+    '4F' / '4 Final' -> (4.5, 4.5, '4 Final'); a plain '4' could be either -> (4, 4.5, '4')."""
+    n = int(num) if num.isdigit() else _ROMAN.get(num.lower(), 0)
+    s = (suffix or "").lower()
+    if n == 4 and s in ("i", "interim"):
+        return 4.0, 4.0, "4i"
+    if n == 4 and s in ("f", "final"):
+        return 4.5, 4.5, "4 Final"
+    if n == 4:
+        return 4.0, 4.5, "4"
+    return float(n), float(n), str(n)
+
+
+_REG_PATTERNS = [
+    (re.compile(r"\bsubpart\s+([a-z]{1,5})\b", re.I), lambda g: f"Subpart {g[0].upper()}"),
+    (re.compile(r"\b(\d+)\s*cfr\s*,?\s*(?:part\s*)?(\d+)", re.I), lambda g: f"{g[0]} CFR {g[1]}"),
+    (re.compile(r"\b(ul|nfpa|ieee|ansi|nema|iec|csa|iso|astm)\s*[-:]?\s*([a-z]{0,3})\s*(\d+)", re.I),
+     lambda g: f"{g[0].upper()} {g[1].upper()}{g[2]}".replace("  ", " ")),
+    (re.compile(r"\bIS\s*[-:]?\s*(\d{3,5})\b"), lambda g: f"IS {g[0]}"),  # Indian Standard (upper case only)
+    (re.compile(r"\btier\s*[-:]?\s*(\d{1,2}|[ivx]{1,4})\s*(i|f|interim|final)?\b", re.I),
+     lambda g: f"Tier {tier_level(g[0], g[1])[2]}"),
+]
+TIER_RX = _REG_PATTERNS[-1][0]
 
 
 def std_ids(text: str | None) -> list[tuple[str, str]]:
@@ -263,6 +298,119 @@ def std_ids(text: str | None) -> list[tuple[str, str]]:
         core = re.sub(r"[-:]\s*(?:19|20)\d\d$", "", num.rstrip("."))
         out.append((org.upper(), core.upper()))
     return out
+
+
+def std_keys(text: str | None) -> set[str]:
+    """Compact keys for matching a spec's standard against a bill-of-material or listing line: 'UL2200'."""
+    return {f"{a.upper()}{b.upper()}" for a, b in _STD_KEY.findall(text or "")}
+
+
+def regulation_ids(text: str | None) -> set[str]:
+    """'40 CFR Part 60, Subpart IIII' -> {'40 CFR 60', 'Subpart IIII'}; 'Listed to UL2200' -> {'UL 2200'}."""
+    ids = set()
+    for pat, fmt in _REG_PATTERNS:
+        for g in pat.findall(text or ""):
+            ids.add(fmt(g if isinstance(g, tuple) else (g,)))
+    return ids
+
+
+# S1-A reads IDs in one canonical form: body, number, edition year (kept, not dropped)
+#   'UL2200' = 'UL-2200' = 'ANSI/UL 2200' = 'UL 2200';  'CSA C22.2 No. 282' keeps its 'No.';  'ISO 8528-4' = 'ISO 8528
+#   Part 4';  'IBC2006' / 'IBC 2018' is the code body with its edition year;  'NEMA ICS 10-1993' -> year 1993.
+_REF = re.compile(r"\b(UL|ULC|CSA|NFPA|IEEE|ANSI|IEC|NEMA|ASTM|ISO)[\s\-/]*(?:Std\.?\s*)?"
+                  r"((?:(?!UL|CSA|ANSI|IEEE)[A-Z]{1,3}\s?)?\d[\w.]*(?:\s*(?:-|part)\s*\d{1,2}(?!\d))*(?:\s*No\.?\s*\d+(?:\.\d+)?)?)"
+                  r"(?:\s*[-:]\s*((?:19|20)\d\d))?(?![\w])|\b(IBC)\s*[-:]?\s*((?:19|20)\d\d)?", re.I)
+_YEAR = re.compile(r"(?<!\d)((?:19|20)\d\d)(?!\d)")
+
+
+def std_refs(text: str | None) -> list[tuple[str, str, Optional[int]]]:
+    """[(body, number, edition year or None)]: ('NEMA', 'ICS 10', 1993) from 'NEMA ICS 10-1993'; ('IBC', '', 2006)."""
+    out = []
+    for m in _REF.finditer(text or ""):
+        if m.group(4):
+            out.append(("IBC", "", int(m.group(5)) if m.group(5) else None))
+            continue
+        org, num, yr = m.group(1).upper(), m.group(2).upper().rstrip("."), m.group(3)
+        if not yr:
+            tail = re.match(r"\s*[-:]\s*((?:19|20)\d\d)\b|,?\s*((?:19|20)\d\d)\s+edition", (text or "")[m.end():], re.I)
+            yr = (tail.group(1) or tail.group(2)) if tail else None
+        num = re.sub(r"\s+", " ", num)
+        if org == "IEC" and (mn := re.fullmatch(r"(\d{1,3})((?:[\s\-].*)?)", num)):
+            num = f"{60000 + int(mn.group(1))}{mn.group(2)}"   # IEC's 1997 renumbering: IEC 34-1 = IEC 60034-1
+        out.append((org, num, int(yr) if yr else None))
+    return out
+
+
+def _ref_pattern(org: str, core: str) -> re.Pattern:
+    """The ID on a normalized line: separators, 'Part', 'No.' and spacing do not matter; a plain number needs its
+    body next to it ('ul 2200', 'ansi ul 2200', 'ul2200'); the IBC needs only its name."""
+    if org == "IBC":
+        return re.compile(r"(?<![a-z0-9])ibc")
+    toks = [t for t in re.split(r"[\s.\-]+|(?<=\d)(?=[a-z])|(?<=[a-z])(?=\d)", core.lower().replace("part", " "))
+            if t]
+    parts = [re.escape(t) for t in toks]
+    if org == "IEC" and parts and re.fullmatch(r"600\d\d", toks[0]):
+        parts[0] = f"(?:{toks[0]}|{int(toks[0]) - 60000})"   # printed in the old or the new IEC number
+    body = r"(?:\s*part\s*|\s*no\s*|[\s.]?)".join(parts)
+    specific = bool(re.search(r"[a-z]", core.lower()) or "." in core)
+    return re.compile(rf"(?<![a-z0-9.]){body}(?![0-9])" if specific else
+                      rf"(?<![a-z0-9]){re.escape(org.lower())}\s*{body}(?![0-9])")
+
+
+def _years_on(line: str) -> list[int]:
+    return [int(y) for y in _YEAR.findall(line)]
+
+
+def edition_too_old(spec_year: Optional[int], line: str) -> Optional[int]:
+    """Guard 3: the newest year printed on the submittal line, when it is older than the year the spec writes for this
+    standard (then needs_review, never complies). No year in the spec, or none on the line: None (not older)."""
+    have = _years_on(line)
+    if spec_year is None or not have:
+        return None
+    return max(have) if max(have) < spec_year else None
+
+
+_NEGATED = re.compile(r"\b(?:not|without|excluded|excluding|deleted|by\s+others|n/a|not\s+available|"
+                      r"not\s+selected|optional|option)\b", re.I)
+
+
+# a word in the requirement's name that asks for more than the standard: a test, a construction, a rating, a category...
+_ASPECT = re.compile(r"\b(?:tests?|testing|construction|ratings?|category|class|containment|gauge|thickness|material|"
+                     r"finish|capacity|performance|connections?|loads?|design|type)\b", re.I)
+
+
+def standard_only(req: Requirement) -> bool:
+    """The requirement is the standard / listing itself ('listing standard: UL 2200'), not a detail the ID alone does
+    not prove ('UL 142 listed for both primary and secondary containment', 'rain test ... for NEMA 3R enclosures')."""
+    return _only_standards(req) and not _ASPECT.search(req.parameter or "")
+
+
+def order_page_listing(req: Requirement, sub_pages: list[Page]) -> Optional[tuple[str, Page, str]]:
+    """S1-A: a standard the requirement names printed on a line of an order page (bill of material, selected options,
+    order summary), whatever the code format ('XYZ_L090-2 Listing - UL 2200'). Returns ('ok' | 'negated' |
+    'older', page, line), or None when no order page prints it. Guard 1: 'not / without / excluded / deleted /
+    by others / N/A / not available / optional' on that line or the next -> 'negated'. Guard 3: an older edition
+    year than the spec's -> 'older'."""
+    refs = std_refs(f"{req.parameter} {req.value_text or ''} {req.citation.quote}")
+    if not refs or not standard_only(req):
+        return None   # extra-detail guard: the ID alone proves only the standard / listing itself
+    best = None
+    for p in sub_pages or []:
+        if not _ORDER_PAGE.search(p.raw_text or ""):
+            continue
+        raw = [ln.strip() for ln in (p.raw_text or "").splitlines()]
+        for i, ln in enumerate(raw):
+            n = norm(ln)
+            hit = [(o, c, y) for o, c, y in refs if _ref_pattern(o, c).search(n)]
+            if not hit:
+                continue
+            nxt = raw[i + 1] if i + 1 < len(raw) else ""
+            if _NEGATED.search(ln) or _NEGATED.search(nxt):
+                return "negated", p, ln
+            if any(edition_too_old(y, ln) for _, _, y in hit):
+                return "older", p, ln
+            best = best or ("ok", p, ln)
+    return best
 
 
 def _std_printed(org: str, core: str, lines: Lines) -> Optional[tuple[Page, str]]:
@@ -581,7 +729,75 @@ def _item_near(req: Requirement, page: Page, line: str) -> bool:
     return False
 
 
-def standard_ids(req: Requirement, f: Finding, lines: Lines) -> Finding:
+# ---------------------------------------------------------------------------
+# Standards and listings: one rule, three branches (each runs where the pipeline needs it)
+#   "caveat"  a listing claimed only in a codes list under 'may not be available in all configurations'
+#             -> needs_review (runs with the document rules, before any rule can confirm it)
+#   "bom"     the standard is a selected bill-of-material line -> complies 0.85 (document rules)
+#   "printed" every standard a pure-standard requirement names is printed word for word, next to its item
+#             -> complies 0.85 (evidence rules, only for findings the AI left open)
+# ---------------------------------------------------------------------------
+_NOT_ALL = re.compile(r"may not be available|not (?:be )?available (?:in|on|for) all|available (?:in|on) (?:some|select)|"
+                      r"depending on (?:the )?(?:model|configuration|option)", re.I)
+
+
+def standard_listing(branch: str, req: Requirement, f: Finding, lines: Optional["Lines"] = None,
+                     sub_pages: Optional[list[Page]] = None, spec_pages: Optional[list[Page]] = None,
+                     doc_id: Optional[str] = None):
+    """The caveat and bom branches return a Finding or None (None = not decided, the next rule runs); the printed
+    branch always returns the finding."""
+    from speccheck.s1_docrules import _cite, _finding, bom_lines
+    if branch == "caveat":
+        if f.verdict != "complies" or f.product_fact is None:
+            return None
+        need = std_keys(f"{req.parameter} {req.value_text or ''} {req.citation.quote}")
+        if not (need & std_keys(f"{f.product_fact.value_text or ''} {f.product_fact.citation.quote}")):
+            return None
+        if any(need & std_keys(desc) for _, desc, _ in bom_lines(sub_pages)):
+            return None   # the bill of material selects it: the bom branch confirms it
+        tied = order_page_listing(req, sub_pages)
+        if tied and tied[0] == "ok":
+            return None   # S1-A: printed on the order page, whatever the code format: tied to the product
+        pg = next((p for p in sub_pages if p.page == f.product_fact.citation.page), None)
+        line = next((ln.strip() for ln in (pg.text.split("\n") if pg else [])
+                     if _NOT_ALL.search(ln) and re.search(r"code|standard|complian|listing|option", ln, re.I)), None)
+        if not line:
+            return None
+        f.explanation = (f"The listing appears in a list of codes, but the same page says '{line[:100]}'. Confirm "
+                         f"it applies to the configuration ordered. Proposed: complies. {f.explanation}")
+        f.verdict, f.gate.passed = "needs_review", False
+        f.gate.confidence = min(f.gate.confidence, 0.5)
+        f.gate.reasons.append("listing claimed under a 'not available in all configurations' note (checked by code)")
+        return f
+    if branch == "bom":
+        if f.verdict == "complies":
+            return None
+        need = std_keys(f"{req.parameter} {req.citation.quote} {req.value_text or ''}")
+        if not need:
+            return None
+        years = [y for _, _, y in std_refs(f"{req.parameter} {req.citation.quote} {req.value_text or ''}")]
+        for page, desc, line in bom_lines(sub_pages):
+            if need & std_keys(desc):
+                pg = next((x for x in sub_pages if x.page == page), None)
+                if _negated_here(pg, line) or any(edition_too_old(y, line) for y in years):
+                    return None   # guards 1 and 3: a negated line, or an older edition than the spec's
+                fact = ProductFact(parameter="selected option (bill of materials)", value_text=desc,
+                                   citation=_cite(doc_id, page, line))
+                return _finding(req, fact, "complies", 0.85,
+                                f"The bill of materials selects it for this order: '{desc}'. The selected options "
+                                f"override generic 'available' text in the same package.",
+                                ["selected in the bill of materials (checked by code)"], spec_pages, sub_pages)
+        tied = order_page_listing(req, sub_pages)
+        if tied and tied[0] == "ok":
+            _, page, line = tied
+            fact = ProductFact(parameter="selected option (order page)", value_text=line,
+                               citation=_cite(doc_id, page.page, line))
+            return _finding(req, fact, "complies", 0.85,
+                            f"The order page (p.{page.page}) lists it for this order: '{line[:100]}'. A line on the "
+                            f"order page ties the standard to the product supplied, over generic 'available' text.",
+                            ["standard printed on the order page (checked by code)"], spec_pages, sub_pages)
+        return None
+    # branch == "printed"
     if not is_open(f) or not _only_standards(req):
         return f
     stds = std_ids(f"{req.parameter} {req.value_text or ''}")
@@ -590,11 +806,25 @@ def standard_ids(req: Requirement, f: Finding, lines: Lines) -> Finding:
     hits = [_std_printed(o, c, lines) for o, c in stds]
     if all(hits) and all(_item_near(req, p, line) for p, line in hits):
         p, line = hits[0]
+        years = [y for _, _, y in std_refs(f"{req.parameter} {req.value_text or ''} {req.citation.quote}")]
+        if any(edition_too_old(y, ln) for _, ln in hits for y in years):
+            return f   # guard 3: the submittal prints an older edition than the spec's year
         return _set(f, "complies", 0.85,
                     f"The standard{'s' if len(stds) > 1 else ''} {', '.join(f'{o} {c}' for o, c in stds)} "
                     f"{'are' if len(stds) > 1 else 'is'} printed word for word: '{line[:90]}' (p.{p.page}).",
                     "standard ID printed word for word (checked by code)", _fact(req.parameter, p, line))
     return f
+
+
+def _negated_here(page, line: str) -> bool:
+    """Guard 1: a negation word on the line or on the line right after it."""
+    raw = [ln.strip() for ln in (getattr(page, "raw_text", None) or "").splitlines()]
+    nxt = next((raw[i + 1] for i, ln in enumerate(raw[:-1]) if ln == line.strip()), "")
+    return bool(_NEGATED.search(line) or _NEGATED.search(nxt))
+
+
+def standard_ids(req: Requirement, f: Finding, lines: "Lines") -> Finding:
+    return standard_listing("printed", req, f, lines)
 
 
 def _side(text: str) -> Optional[str]:

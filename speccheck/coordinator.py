@@ -6,14 +6,15 @@ Coordinator - review_package: S1 -> S2 -> S3 in order, then the Ripple Check.
   S3  turns lead times + S1 deviations into delivery ranges against the need-by date (RiskItem).
   Coordinator (code only):
     - collects conflicts (a bid claims full compliance but S1 found deviations; the spec contradicts itself),
-    - ranks vendors: fewest deviations, then delivery risk, then unpriced gaps, then leveled price,
+    - ranks vendors: complete bids first (no line printed 'NO BID'), then fewest deviations, then delivery risk,
+      then unpriced gaps, then leveled price,
     - writes the Ripple Check: price -> deviations (cited) -> resubmittal delay (assumption) -> delivery vs need-by,
     - counts the human review queue.
 
 Public function:
   review_package(spec_path, submittals, bid_paths, schedule_path, submittal_log_path=None,
                  equipment_tag=None, package_name=None, llm=None) -> PackageReport
-  submittals: list of (submittal_path, model) pairs, e.g. [("data/submittals/x.pdf", "C60D6C"), ...]
+  submittals: list of (submittal_path, model) pairs, e.g. [("data/submittals/x.pdf", "MODEL-1"), ...]
 
 Person A owns this file.
 """
@@ -136,7 +137,8 @@ def review_package(spec_path: str | Path, submittals: list, bid_paths: list, sch
     if priced:
         def key(b):
             r = risk_of.get(b.vendor)
-            return (b.deviations, _RISK_ORDER[r.risk_level] if r else 3, len(b.unpriced_gaps), b.leveled_price)
+            return (b.vendor in s2.incomplete, b.deviations, _RISK_ORDER[r.risk_level] if r else 3,
+                    len(b.unpriced_gaps), b.leveled_price)   # a bid with lines not bid ranks after complete bids
         ranked = sorted(priced, key=key)
         best, cheapest = ranked[0], min(priced, key=lambda b: b.leveled_price)
         rb = risk_of.get(best.vendor)

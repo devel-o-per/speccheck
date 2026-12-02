@@ -26,6 +26,7 @@ from typing import Optional
 from speccheck.citations import verify_citation
 from speccheck.pdf_reader import Page
 from speccheck.schemas import Citation, Finding, GateResult, ProductFact, Requirement
+from speccheck.s1_evidence import standard_listing, std_keys
 from speccheck.units import compare, to_base
 
 THRESHOLD = 0.7
@@ -274,7 +275,7 @@ def _rule_either_or(req, finding, sub_facts, sub_pages, spec_pages, doc_id):
 _BOM_LINE = re.compile(r"^(\S{2,12})\s+(.+?)\s+(\d{1,3})$")
 
 
-_FCODE = re.compile(r"^[A-Z][A-Z0-9]{1,5}-\d{1,2}$")   # Cummins feature codes: A331-2, KV45-2, L193-2
+_FCODE = re.compile(r"^[A-Z][A-Z0-9]{1,5}-\d{1,2}$")   # option feature codes: A331-2, KV45-2, L193-2
 
 
 def _coded_lines(pg: Page) -> list[tuple[str, str, str]]:
@@ -312,29 +313,12 @@ def bom_codes(pages: list[Page]) -> set[str]:
     return {ln.split()[0] for _, _, ln in bom_lines(pages) if _FCODE.match(ln.split()[0])}
 
 
-_STD_ID = re.compile(r"\b(UL|CSA|NFPA|IEEE|ANSI|IEC|NEMA|ULC)[\s\-]?([A-Z]?\d[\w.\-]*)", re.I)
-
-
-def _ids(text: str) -> set[str]:
-    return {f"{a.upper()}{b.upper()}" for a, b in _STD_ID.findall(text or "")}
+_ids = std_keys   # the one standard-ID reader (s1_evidence)
 
 
 def _rule_bom_listing(req, finding, sub_pages, spec_pages, doc_id):
-    """A standard / listing the spec names that is a selected BOM line -> complies."""
-    if finding.verdict == "complies":
-        return None
-    need = _ids(f"{req.parameter} {req.citation.quote} {req.value_text or ''}")
-    if not need:
-        return None
-    for page, desc, line in bom_lines(sub_pages):
-        if need & _ids(desc):
-            fact = ProductFact(parameter="selected option (bill of materials)", value_text=desc,
-                               citation=_cite(doc_id, page, line))
-            return _finding(req, fact, "complies", 0.85,
-                            f"The bill of materials selects it for this order: '{desc}'. The selected options "
-                            f"override generic 'available' text in the same package.",
-                            ["selected in the bill of materials (checked by code)"], spec_pages, sub_pages)
-    return None
+    """A standard / listing the spec names that is a selected BOM line -> complies (one rule: s1_evidence)."""
+    return standard_listing("bom", req, finding, sub_pages=sub_pages, spec_pages=spec_pages, doc_id=doc_id)
 
 
 def _bom_confirms(req, sub_pages) -> Optional[str]:
@@ -576,7 +560,7 @@ _NUM = re.compile(r"(?<![\w.])\d+(?:\.\d+)?(?![\w.])")
 
 def column_value(req: Requirement, sub_pages: list[Page]):
     """For a numeric requirement: (value, unit, page, row line, code) read from the table column whose feature code
-    the BOM selects. Example (Cummins C150N6 p.11): 'Feature code BB88-2 B986-2 B946-2 B943-2 ...' and
+    the BOM selects. Example: 'Feature code BB88-2 B986-2 B946-2 B943-2 ...' and
     'Surge kW 152 156 156 156 ...'; the BOM selects B943-2, the 4th column, so surge = 156 kW (not 152)."""
     if req.value is None:
         return None
@@ -656,9 +640,9 @@ def _code_groups(row: list) -> list[tuple[set, float, float, float]]:
 
 
 def code_column_row(fact: ProductFact, sub_pages: list[Page]):
-    """The linked fact quotes a row of a table whose column HEADERS name feature codes (Cummins sound data:
+    """The linked fact quotes a row of a table whose column HEADERS name feature codes (a sound data table:
     'Weather protective enclosure (F200, F203)', 'QuietSite level 1 ... (F201, F204)', '... level 2 ... (F202,
-    F205)' over the row '500 DFEK 89 87 73'). Each header is lined up with one number of the row by its position
+    F205)' over the row '500 MODEL 89 87 73'). Each header is lined up with one number of the row by its position
     on the page (never by the AI's names for the columns). Returns (page, row, [(codes, value)], selected column
     or None, (page, line) of the selecting BOM line or None); the selected column is the one whose code the bill of
     material lists."""
@@ -703,7 +687,7 @@ _COND_SKIP = {"option", "instal", "requir", "only", "with", "when", "includ"}
 
 def _rule_footnote_condition(req, finding, sub_pages, spec_pages, doc_id):
     """A value that holds only under a footnote condition counts only when the bill of material shows that
-    condition. The BOM picks the same item without it -> deviates (P17-05); no BOM line on it -> needs_review."""
+    condition. The BOM picks the same item without it -> deviates; no BOM line on it -> needs_review."""
     if finding.verdict == "deviates":
         return None
     req_text = f" {req.parameter} {req.value_text or ''} {req.citation.quote} ".lower()
@@ -814,7 +798,7 @@ def rating_titles(sub_pages: list[Page]) -> list[tuple[int, str, float]]:
 
 def _rule_rating_conflict(req, finding, sub_pages, spec_pages, doc_id):
     """A power-rating requirement while the submittal's own title lines name two different ratings -> needs_review,
-    citing the line that disagrees with the spec and naming the other (B's S1-6, Cat D200 GC P18-01)."""
+    citing the line that disagrees with the spec and naming the other."""
     b = to_base(1, req.unit) if req.unit else None
     if req.value is None or not b or b[0] != "power_kw":
         return None
@@ -871,32 +855,10 @@ def _rule_referenced_section(req, finding, spec_pages):
 # ---------------------------------------------------------------------------
 # a listing claimed in a codes list that carries a 'may not be available in all configurations' note
 # ---------------------------------------------------------------------------
-_NOT_ALL = re.compile(r"may not be available|not (?:be )?available (?:in|on|for) all|available (?:in|on) (?:some|select)|"
-                      r"depending on (?:the )?(?:model|configuration|option)", re.I)
-
-
 def _rule_conditional_listing(req, finding, sub_pages):
-    """'UL2200' in a list of codes under 'Codes may not be available in all model configurations' (P15-08): the
-    listing depends on the configuration ordered, so it is a question for the supplier, not 'complies'."""
-    if finding.verdict != "complies" or finding.product_fact is None:
-        return None
-    if not (_ids(f"{req.parameter} {req.value_text or ''} {req.citation.quote}") & _ids(
-            f"{finding.product_fact.value_text or ''} {finding.product_fact.citation.quote}")):
-        return None
-    need = _ids(f"{req.parameter} {req.value_text or ''} {req.citation.quote}")
-    if any(need & _ids(desc) for _, desc, _ in bom_lines(sub_pages)):
-        return None   # the bill of material selects it: _rule_bom_listing confirms it
-    pg = next((p for p in sub_pages if p.page == finding.product_fact.citation.page), None)
-    line = next((ln.strip() for ln in (pg.text.split("\n") if pg else [])
-                 if _NOT_ALL.search(ln) and re.search(r"code|standard|complian|listing|option", ln, re.I)), None)
-    if not line:
-        return None
-    finding.explanation = (f"The listing appears in a list of codes, but the same page says '{line[:100]}'. Confirm "
-                           f"it applies to the configuration ordered. Proposed: complies. {finding.explanation}")
-    finding.verdict, finding.gate.passed = "needs_review", False
-    finding.gate.confidence = min(finding.gate.confidence, 0.5)
-    finding.gate.reasons.append("listing claimed under a 'not available in all configurations' note (checked by code)")
-    return finding
+    """A listing claimed only under a 'may not be available in all configurations' note -> needs_review
+    (one rule: s1_evidence)."""
+    return standard_listing("caveat", req, finding, sub_pages=sub_pages)
 
 
 # ---------------------------------------------------------------------------

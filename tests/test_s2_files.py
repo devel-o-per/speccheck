@@ -126,3 +126,76 @@ def test_zip_of_bids_is_unpacked_safely(tmp_path):
     assert not (tmp_path / "escape.pdf").exists()
     files2, skipped2 = expand_bids([tmp_path / "missing.zip"], out)
     assert files2 == [] and skipped2[0].startswith("could not read missing.zip")
+
+
+# --- lead-time units, per-line lead times, NO BID rows, freight (real rows from the Austin bid sheets) -------------
+SG = Path("data/bids/austin_switchgear")
+
+
+def _row_page(*rows, doc="bid.xlsx"):
+    """A sheet as the workbook reader returns it: one text line per row (cells joined by ' | ') and the table."""
+    table = [list(r) for r in rows]
+    text = "\n".join(" | ".join(c for c in r if c) for r in table)
+    return [Page(doc_id=doc, page=1, text=text, raw_text=text, tables=[table])]
+
+
+@pytest.mark.parametrize("line,lo,hi", [
+    # a bare amount in the last cell never takes 'Days' from a neighbouring cell: the unit cell is the time
+    ("1.1 | 1302 | SWITCHGEAR, DISTRIBUTION, URD, 3PH, 600A, 15KV | 5 | EA | 280 Calendar Days | 46716 | 233580", 40, 40),
+    ("1.4 | 16000 | SWITCHGEAR, PAD MOUNTED, 3 PHASE, DEADFRONT | 2 | EA | 38-42 WKS | 27205 | 54410", 38, 42),
+    (FORM + "13-15 Weeks", 13, 15),     # a labelled line still works as before
+])
+def test_duration_is_the_cell_with_its_own_unit(line, lo, hi):
+    d, _ = delivery_weeks(pages(line), Citation(doc_id="bid.pdf", page=1, quote=line, verified=True), None)
+    assert d is not None and (d.weeks_min, d.weeks_max) == (lo, hi), (d, line)
+
+
+def test_a_lead_time_over_five_years_is_unclear_never_used():
+    d, why = delivery_weeks(pages(FORM + "1700 weeks"), None, None)
+    assert d is None and why.startswith("lead time unclear")
+    d, why = delivery_weeks(pages("1.1 | 1302 | SWITCHGEAR | 5 | EA | 46716 | 233580"), None, None)
+    assert d is None   # a row of amounts with no unit gives no lead time at all
+
+
+def test_per_line_lead_times_the_longest_line_governs():
+    """Real columns: lines in weeks with a longer line (Priester-Mell), and days under a 'LEAD TIME (days)' heading
+    (KBS). The order is late as its longest line; the note gives the range and the lines."""
+    head = ("ITEM NO.", "AE STOCK NO.", "ITEM DESCRIPTION", "EST. QTY.", "U/M", "LEAD TIME (days)", "UNIT PRICE",
+            "EXTENDED PRICE")
+    pm = _row_page(head, ("1.4", "16000", "SWITCHGEAR, PAD MOUNTED", "2", "EA", "38-42 WKS", "27205", "54410"),
+                   ("1.5", "19954", "SWITCHGEAR, 15 KV, ATO", "1", "EA", "52-56 WKS PLUS DRAWING TIME, IF NEEDED",
+                    "119720", "119720"),
+                   ("1.7", "6920", "BLADE & HINGE, ASSEMBLY", "22", "EA", "14-16 WKS", "1330", "29260"))
+    d, _ = delivery_weeks(pm, None, None)
+    assert (d.weeks_min, d.weeks_max) == (52, 56) and "14-56 weeks" in d.note and "1.5" in d.citation.quote
+    kbs = _row_page(head, ("1.1", "1302", "SWITCHGEAR, DISTRIBUTION", "5", "EA", "238", "24625", "123125"),
+                    ("1.5", "19954", "SWITCHGEAR, 15 KV, ATO", "1", "EA", "NO BID", "NOBID", "NO BID"))
+    d, _ = delivery_weeks(kbs, None, None)
+    assert (d.weeks_min, d.weeks_max) == (34, 34)   # one line: 238 days under a (days) heading, NO BID gives nothing
+
+
+@pytest.mark.parametrize("name,items", [("bid_techline.xlsx", ["1.5", "1.6", "1.7", "1.8"]),
+                                        ("bid_kbs.xlsx", ["1.5", "1.6", "1.7", "1.8"]),
+                                        ("bid_power_equip.xlsx", ["1.5", "1.6", "1.7", "1.8"]),
+                                        ("bid_priester_mell.xlsx", [])])
+def test_no_bid_rows_read_from_the_sheet(name, items):
+    from speccheck.bid_files import not_bid_rows
+    rows = not_bid_rows(read_bid_pages(SG / name))
+    assert [r[0] for r in rows] == items and all(r[1].verified for r in rows)
+
+
+def test_text_explaining_no_bid_is_not_a_no_bid_row():
+    from speccheck.bid_files import not_bid_rows
+    assert not_bid_rows(read_bid_pages(Path("data/bids/austin_multitap/bid_twenty_percent_plus.pdf"))) == []
+    assert not_bid_rows(read_bid_pages(XLSX)) == []
+
+
+def test_freight_on_top_of_the_price_is_a_cost_risk_and_fob_destination_is_not():
+    from speccheck.bid_files import freight_charges
+    pe = freight_charges(read_bid_pages(SG / "bid_power_equip.xlsx"))
+    assert len(pe) == 1 and "FOB Chino, CA: Prepaid / Add to Invoice" in pe[0].quote
+    vd = freight_charges(read_bid_pages(Path("data/bids/bid_vregen_vendord_synthetic.pdf")))
+    assert len(vd) == 1 and "freight to site is not included" in vd[0].quote
+    for clean in (SG / "bid_priester_mell.xlsx", SG / "bid_techline.xlsx", XLSX,
+                  Path("data/bids/austin_multitap/bid_twenty_percent_plus.pdf"), PDF):
+        assert freight_charges(read_bid_pages(clean)) == [], clean   # 'FOB DESTINATION, PREPAID AND ALLOWED'
