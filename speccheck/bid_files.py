@@ -36,6 +36,23 @@ class BidReadError(Exception):
 # reading files
 # ---------------------------------------------------------------------------
 
+def _unrotate(path: Path, pages: list[Page]) -> list[Page]:
+    """A bid page saved rotated (90/180/270) loses its text order in the plain reader: read that page's text again
+    in reading order. Pages that are not rotated are left exactly as read."""
+    try:
+        import fitz
+        doc = fitz.open(str(path))
+    except Exception:
+        return pages
+    with doc:
+        for p in pages:
+            if 1 <= p.page <= len(doc) and doc[p.page - 1].rotation and not p.from_image:
+                t = doc[p.page - 1].get_text(sort=True) or ""
+                if t.strip():
+                    p.text = p.raw_text = t
+    return pages
+
+
 def read_bid_pages(path: str | Path) -> list[Page]:
     path = Path(path)
     try:
@@ -43,7 +60,7 @@ def read_bid_pages(path: str | Path) -> list[Page]:
             from speccheck.xlsx_reader import read_xlsx
             pages = read_xlsx(path)
         else:
-            pages = read_pdf(path)
+            pages = _unrotate(path, read_pdf(path))
     except BidReadError:
         raise
     except Exception as e:   # a broken file, a renamed file, an old .xls ...
@@ -107,6 +124,15 @@ _BARE = re.compile(r"^\s*(\d+(?:\.\d+)?)(?:\s*(?:-|–|to)\s*(\d+(?:\.\d+)?))?\s
 _DELIVERY = re.compile(r"deliver|lead\s*-?\s*time|\bARO\b|after\s+receipt|ship(?:ment|ping)?\s+(?:in|within)", re.I)
 _NOT_DELIVERY = re.compile(r"warrant|valid|payment|\bnet\s+\d|invoice|escalat|per\s+month|storage|demurrage|"
                            r"after\s+(?:the\s+)?(?:scheduled\s+|actual\s+)?delivery", re.I)   # counted FROM delivery
+# a sentence about issuing the submittals is not the delivery time ('Submittals will be issued within 3 weeks')
+_SUBMITTAL_ISSUE = re.compile(r"submittals?\s+(?:will\s+be\s+|are\s+|shall\s+be\s+)?(?:issued|submitted|provided)|"
+                              r"issue\s+(?:the\s+)?submittals?", re.I)
+
+
+def _delivery_sentences(line: str) -> list[str]:
+    """The sentences of a printed line that name delivery (a line may hold two sentences)."""
+    parts = [x for x in re.split(r"(?<=[.;])\s+(?=[A-Z])", line) if x.strip()]
+    return [x for x in parts if _DELIVERY.search(x) and not _NOT_DELIVERY.search(x) and not _SUBMITTAL_ISSUE.search(x)]
 _AFTER_ORDER = re.compile(r"after\s+(?:the\s+)?(?:receipt\s+of\s+)?(?:a\s+|the\s+)?(?:purchase\s+)?order|\bARO\b|"
                           r"after\s+(?:the\s+)?P\.?O\b", re.I)
 
@@ -120,11 +146,34 @@ class Delivery:
     note: str = ""
 
 
+_ONES = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen "
+                                     "fourteen fifteen sixteen seventeen eighteen nineteen".split())}
+_TENS = {w: 10 * i for i, w in enumerate("_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()) if i >= 2}
+_NUMWORD = re.compile(r"\b(?:(?P<tens>twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)(?:[\s-]+(?P<unit>one|two|three|"
+                      r"four|five|six|seven|eight|nine))?|(?P<ones>zero|one|two|three|four|five|six|seven|eight|nine|ten|"
+                      r"eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen))"
+                      r"(?P<half>\s+and\s+a\s+half)?\b(?:\s*\(\s*\d+(?:\.\d+)?\s*\))?", re.I)
+
+
+def numbers_from_words(text: str) -> str:
+    """'twelve (12) weeks' -> '12 weeks'; 'twenty-six weeks' -> '26 weeks'; 'six and a half months' -> '6.5 months';
+    'three to four months' -> '3 to 4 months'. A number written in brackets after the word is dropped (it repeats it)."""
+    def one(mt):
+        if mt.group("tens"):
+            v = _TENS[mt.group("tens").lower()] + (_ONES[mt.group("unit").lower()] if mt.group("unit") else 0)
+        else:
+            v = _ONES[mt.group("ones").lower()]
+        return f"{v + 0.5:g}" if mt.group("half") else str(v)
+    text = _NUMWORD.sub(one, text or "")
+    return re.sub(r"(\d+)\s+and\s+a\s+half\b", lambda m: f"{int(m.group(1)) + 0.5:g}", text, flags=re.I)
+
+
 def _parse_duration(line: str):
     """(lo, hi, unit word, qualifier) from one line, or None. A unit written in the value beats the label's
     ('NUMBER OF DAYS ...: 13-15 Weeks' = weeks); a bare number takes the label's unit ('NUMBER OF DAYS ...: 90').
     A table row ('1.1 | ... | 280 Calendar Days | 46716 | 233580'): the cell that prints a duration with its own unit
     is the time; a bare amount in another cell never takes a unit from a neighbouring cell."""
+    line = numbers_from_words(line)
     if re.search(r"[:|]", line):   # 'label: value' -> only the value may give the time
         label, value = (re.split(r"[:|]\s*(?=[^:|]*$)", line, maxsplit=1) + [""])[:2]
     else:
@@ -262,9 +311,10 @@ def delivery_weeks(pages: list[Page], ai_citation: Optional[Citation], ai_basis:
                     return by_line(d), ""
     cands = []
     for p, ln in _lines(pages):
-        if _DELIVERY.search(ln) and not _NOT_DELIVERY.search(ln):
-            d = found(p, ln, None)
+        for sent in _delivery_sentences(ln):
+            d = found(p, sent, None)
             if d:
+                d.citation = Citation(doc_id=p.doc_id, page=p.page, quote=ln[:200], verified=True)   # the printed line
                 cands.append(d)
     spans = {(d.weeks_min, d.weeks_max) for d in cands}
     if len(spans) == 1:
@@ -342,7 +392,9 @@ def freight_charges(pages: list[Page]) -> list[Citation]:
 # ---------------------------------------------------------------------------
 # the bidder's name
 # ---------------------------------------------------------------------------
-_NAME_LABEL = re.compile(r"^\s*(?:company|bidder|offeror|vendor|firm|supplier|proposer)(?:'s)?(?:\s+name)?\s*[:|]"
+_NAME_LABEL = re.compile(r"^\s*(?:(?:legal\s+)?name\s+of\s+(?:company|bidder|offeror|vendor|firm|supplier|proposer|"
+                         r"respondent)|(?:company|bidder|offeror|vendor|firm|supplier|proposer|respondent)(?:'s)?"
+                         r"(?:\s+(?:legal\s+)?name)?|submitted\s+by)\s*[:|]"
                          r"[\s|]*(?P<name>.*?)\s*$", re.I)
 GENERIC_VENDOR = {"", "unknown", "notstated", "na", "none", "null", "unnamed", "bidder", "vendor", "notprinted"}
 
@@ -351,15 +403,26 @@ def _norm(t: str) -> str:
     return re.sub(r"[^a-z0-9]", "", (t or "").lower())
 
 
+_TITLE = re.compile(r"^[^,]*\b(?:director|manager|president|engineer|representative|rep|sales|owner|ceo|officer|"
+                    r"estimator|agent|vp|principal|partner)\b[^,]*,\s*", re.I)
+
+
 def printed_vendor(pages: list[Page]) -> Optional[tuple[str, Citation]]:
-    """The bidder's name from a labelled line ('COMPANY NAME: | Example Engineering Inc.'). A blank label gives None."""
+    """The bidder's name from a labelled line ('COMPANY NAME: | Example Engineering Inc.'). A blank label gives None.
+    A name label ('Bidder's name', 'Company name') outranks 'Submitted by'; a job title before a comma
+    ('Submitted by: Sales Director, Example Power LLC') is not part of the company name."""
+    found = []
     for p, ln in _lines(pages):
         mt = _NAME_LABEL.match(ln)
         if mt:
-            name = mt.group("name").strip(" |")
+            name = _TITLE.sub("", mt.group("name").strip(" |"))
             if re.search(r"[A-Za-z]{2}", name) and "@" not in name and len(name) <= 80:
-                return name, Citation(doc_id=p.doc_id, page=p.page, quote=ln[:200], verified=True)
-    return None
+                rank = 1 if re.match(r"\s*submitted\s+by", ln, re.I) else 0
+                found.append((rank, name, Citation(doc_id=p.doc_id, page=p.page, quote=ln[:200], verified=True)))
+    if not found:
+        return None
+    rank, name, cite = min(found, key=lambda x: x[0])
+    return name, cite
 
 
 def vendor_name(ai_vendor: Optional[str], pages: list[Page], file_name: str) -> tuple[str, str]:

@@ -8,7 +8,8 @@ agents can read and cite a spreadsheet the same way as a PDF:
     doc_id   = file name
     text     = raw_text = sheet name on the first line, then one line per non-empty row,
                with that row's non-empty cells joined by " | "
-    tables   = [rows of that sheet], each row a list of cell strings by column position
+    tables   = [rows of that sheet], each row a list of cell strings by column position (hidden rows and
+               hidden columns are left out: they are not part of the sheet as printed)
                (A, B, C, ...; empty cells are ""; trailing empty cells dropped)
 
 Cell values:
@@ -238,6 +239,19 @@ def _cell_text(c: ET.Element, shared: list[str], kinds: list[str], date1904: boo
 
 
 # --------------------------------------------------------------------------- public
+def _hidden_columns(root: ET.Element) -> set[int]:
+    """0-based indexes of the columns a <col min max hidden="1"> entry hides."""
+    out: set[int] = set()
+    cols = _first(root, "cols")
+    for c in (_children(cols, "col") if cols is not None else []):
+        if c.get("hidden", "").lower() in ("1", "true"):
+            try:
+                out |= set(range(int(c.get("min", "0")) - 1, int(c.get("max", "0"))))
+            except ValueError:
+                pass
+    return out
+
+
 def read_xlsx(path: str | Path) -> list[Page]:
     """Read an .xlsx / .xlsm workbook: one Page per worksheet (see the module docstring)."""
     path = Path(path)
@@ -304,7 +318,10 @@ def read_xlsx(path: str | Path) -> list[Page]:
                 except zipfile.BadZipFile as e:
                     raise _fail(path, f"broken zip ({e})") from None
                 data = _first(root, "sheetData")
+                hidden_cols = _hidden_columns(root)
                 for row in (_children(data, "row") if data is not None else []):
+                    if row.get("hidden", "").lower() in ("1", "true"):
+                        continue   # a hidden row is not part of the sheet as the bidder sees and prints it
                     cells: dict[int, str] = {}
                     next_col = 0
                     for c in _children(row, "c"):
@@ -312,6 +329,8 @@ def read_xlsx(path: str | Path) -> list[Page]:
                         if col is None:
                             col = next_col
                         next_col = col + 1
+                        if col in hidden_cols:
+                            continue
                         txt = _clean(_cell_text(c, shared, kinds, date1904))
                         if txt:
                             cells[col] = txt

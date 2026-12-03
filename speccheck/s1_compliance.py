@@ -2054,13 +2054,35 @@ def _garbled_evidence(fact: ProductFact | None, sub_pages: list[Page], verdict: 
     return None
 
 
+def unreadable_report(spec_path, submittal_path, model, error: Exception) -> ComplianceReport:
+    """A spec or submittal that cannot be read (not a PDF, empty, a scan without vision, a broken file): one
+    needs_review finding that says which file and why, so the result is clean and a person takes over."""
+    which = Path(submittal_path).name
+    try:
+        read_pdf(spec_path)
+    except Exception:
+        which = Path(spec_path).name
+    reason = str(error).split(": ", 1)[-1][:160] or type(error).__name__
+    req = Requirement(req_id="R1", parameter="document could not be read", operator="present",
+                      value_text=which, citation=Citation(doc_id=which, page=1, quote=""))
+    f = Finding(requirement=req, verdict="needs_review",
+                explanation=f"Could not read {which}: {reason}. Nothing was checked; a person reviews this document.",
+                gate=GateResult(citations_verified=False, confidence=0.0, passed=False,
+                                reasons=["document could not be read (checked by code)"]))
+    return ComplianceReport(spec_doc=Path(spec_path).name, submittal_doc=Path(submittal_path).name,
+                            model_number=model, findings=[f], counts={"needs_review": 1, "unreadable_documents": 1})
+
+
 def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: str | None = None,
                     llm: LLM | None = None) -> ComplianceReport:
     """S1 end to end: extract both documents, match, decide, gate."""
     llm = llm or LLM()
     from speccheck import pdf_reader
     pdf_reader.VISION_LLM = llm   # picture pages are read with the run's own LLM, so their cost is counted
-    spec_pages, sub_pages = read_pdf(spec_path), _load(submittal_path, model, submittal=True)
+    try:
+        spec_pages, sub_pages = read_pdf(spec_path), _load(submittal_path, model, submittal=True)
+    except Exception as e:   # a file nobody can read is reported and sent to a person, never a crash
+        return unreadable_report(spec_path, submittal_path, model, e)
     spec = extract_spec(spec_path, llm, equipment_of(sub_pages))
     sub = extract_submittal(submittal_path, llm, model)
     matches = _second_look(llm, spec, sub, _match(llm, spec, sub))

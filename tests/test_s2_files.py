@@ -199,3 +199,33 @@ def test_freight_on_top_of_the_price_is_a_cost_risk_and_fob_destination_is_not()
     for clean in (SG / "bid_priester_mell.xlsx", SG / "bid_techline.xlsx", XLSX,
                   Path("data/bids/austin_multitap/bid_twenty_percent_plus.pdf"), PDF):
         assert freight_charges(read_bid_pages(clean)) == [], clean   # 'FOB DESTINATION, PREPAID AND ALLOWED'
+
+
+# --- lead times in words, and the bidder named on the bid form (made-up wording) ----------------------------------
+@pytest.mark.parametrize("line,lo,hi", [
+    ("Delivery: twelve (12) weeks after receipt of order", 12, 12),
+    ("Lead time: twenty-six weeks after approval of drawings", 26, 26),
+    ("Delivery: six and a half months ARO", 28.17, 28.17),        # months x 52/12, as before
+    ("Delivery: three to four months after receipt of order", 13, 17.33),
+    ("Shipment within 7 and a half weeks", 7.5, 7.5),
+])
+def test_lead_time_written_in_words(line, lo, hi):
+    d, _ = delivery_weeks(pages(line), None, None)
+    assert d is not None and (round(d.weeks_min, 2), round(d.weeks_max, 2)) == (lo, hi), (line, d)
+
+
+def test_number_words_never_touch_other_text():
+    from speccheck.bid_files import numbers_from_words
+    assert numbers_from_words("one (1) year warranty") == "1 year warranty"
+    assert numbers_from_words("Phase one complete; someone signed") == "Phase 1 complete; someone signed"
+    assert numbers_from_words("14-16 weeks") == "14-16 weeks"
+
+
+@pytest.mark.parametrize("label", ["Name of Bidder: Example Power LLC", "Bidder's Legal Name: | Example Power LLC",
+                                   "Submitted by: Example Power LLC", "Company Name: Example Power LLC"])
+def test_the_bidder_is_the_name_on_the_bid_form_not_the_maker_on_an_attached_quote(label):
+    """Page 1 is the bid form; page 2 is a maker's quotation attached to it. The bidder is the form's name."""
+    form = Page(doc_id="bid.pdf", page=1, text=f"BID FORM\n{label}\nTotal bid: $100,000", raw_text="")
+    quote = Page(doc_id="bid.pdf", page=2, text="QUOTATION\nMakerCo Generators Inc.\nModel MX-100", raw_text="")
+    name, how = vendor_name("MakerCo Generators Inc.", [form, quote], "bid.pdf")
+    assert name == "Example Power LLC" and "p.1" in how
