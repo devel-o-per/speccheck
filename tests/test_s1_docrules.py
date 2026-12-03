@@ -159,7 +159,9 @@ def test_code_does_not_overrule_unsure_ai_with_another_quantity():
                                                          "quote": "Maximum allowable combustion air inlet temperature 49°C 120° F"})
     m = _Match(req_id="R91", fact_ids=[24], judgement="unclear", reason="different parameter")
     out = _decide(r, m, [f], pg("spec"), pg("cat"))
-    assert out.verdict == "needs_review" and any("not the same quantity" in x for x in out.gate.reasons), out
+    # stopped by the site-condition guard (the line does not name the radiator) or by the same-quantity check
+    assert out.verdict == "needs_review" and any("not the same quantity" in x or "does not name the radiator" in x
+                                                 for x in out.gate.reasons), out
     # the same quantity (DFEK bill of materials radiator line) may still be overruled to complies
     f2 = ProductFact(parameter="engine cooling radiator ambient", value=50, unit="C",
                      value_text="Radiator, 50C Ambient",
