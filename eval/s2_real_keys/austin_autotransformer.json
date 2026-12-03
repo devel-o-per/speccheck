@@ -1,0 +1,209 @@
+{
+  "name": "austin_autotransformer",
+  "what": "BLIND dev S2 test (former held-out v5; scorer prints totals only). Real bids for one real purchase: City of Austin IFB 1100 DTB1012REBID, 345-138 kV 400/530/672 MVA auto-transformer (bids opened April 2020; the solicitation was later CANCELLED, so there is no award to check). 9 real bids: 4 Excel sheets, 1 zip (Excel + signed PDF), 2 upright scanned PDFs, 2 rotated scans (one with handwritten numbers). Tests S2 READING: European number format, lead time in weeks / months / a date window, an outdated bid form, a blank manufacturer, the same manufacturer offered by two bidders.",
+  "spec": "spec_transformer_us_austin_autotransformer_e0667_add2.pdf",
+  "spec_source": "IFB_1100_DTB1012REBID_0500_v1.pdf (Section 0500, Specification E-0667, 67 pp.) + Addendum 2 (1 p., required delivery window), City of Austin. Merged with qpdf.",
+  "bids_folder": "data/bids/austin_autotransformer",
+  "required_delivery": {
+    "window": [
+      "2021-07-01",
+      "2021-08-31"
+    ],
+    "spec_page": 68,
+    "spec_quote": "Unit delivery time frame is between July 01, 2021 and August 31, 2021",
+    "order_date_note": "Lead times are 'ARO' (after receipt of order) and the order date is not known. Bids were due 2020-04-21 and offers hold 120 days, so an order between 2020-04-21 and 2020-08-19 is assumed. Latest on-time lead time: 71.0 weeks (order on 2020-04-21) down to 53.9 weeks (order on 2020-08-19)."
+  },
+  "tolerance": {
+    "price_share": 0.005,
+    "weeks": 0.5
+  },
+  "bids": [
+    {
+      "file": "134291-579-Price offer.pdf",
+      "vendor": "JST Transformateurs",
+      "aliases": [
+        "jst"
+      ],
+      "readable": true,
+      "price": 5389399.0,
+      "price_where": "scanned page 1, UNIT PRICE and TOTAL BID, written '5 389 399,00' (European format: spaces for thousands, comma for decimals)",
+      "weeks_min": [
+        64.3,
+        65.2
+      ],
+      "weeks_max": [
+        64.3,
+        65.2
+      ],
+      "delivery_as_written": "15 months",
+      "delivery_where": "LEAD TIME line, bottom left",
+      "on_time": "depends on order date (65 weeks; on time only if ordered by about 2020-06-01)",
+      "notes": "Upright scan, no text layer. Evaluated price 10 892 599,00. Months to weeks: 15 x 30/7 = 64.3 to 15 x 4.345 = 65.2."
+    },
+    {
+      "file": "134291-607-0600. Bid Sheet_ReBid_R01.xlsx",
+      "vendor": "Hyundai Corporation (USA)",
+      "aliases": [
+        "hyundai"
+      ],
+      "readable": true,
+      "price": 4533366.0,
+      "price_where": "Sheet1!P7 and Q22 (TOTAL BID)",
+      "weeks_min": 56.0,
+      "weeks_max": 56.0,
+      "delivery_as_written": "ARO 56 weeks",
+      "delivery_where": "Sheet1!A25",
+      "on_time": "depends on order date (on time if ordered by about 2020-08-04)",
+      "notes": "Company on the sheet: Hyundai Power Transformers USA, Inc. Evaluated price 7,047,366."
+    },
+    {
+      "file": "134291-609-Price Offer.zip",
+      "vendor": "Fortune Electric Co Ltd North",
+      "aliases": [
+        "fortune"
+      ],
+      "readable": true,
+      "price": 3793000.0,
+      "price_where": "zip > 'IFB_1100_DTB1012REBID_0600_v1 (52 weeks ARO).xlsx' Sheet1!P7 / Q22; same values on the signed PDF in the zip",
+      "weeks_min": 52.0,
+      "weeks_max": 52.0,
+      "delivery_as_written": "52 weeks (file name: '52 weeks ARO')",
+      "delivery_where": "xlsx Sheet1!A25",
+      "on_time": "yes (52 weeks fits any order date in the assumed range)",
+      "notes": "The bid is a zip holding an Excel sheet and a signed PDF of it. Lowest unit price. Evaluated price 6,325,600."
+    },
+    {
+      "file": "134291-610-AustinIFB1100DTB1012REBIDBidSheet.pdf",
+      "vendor": "TBEA USA Corporation",
+      "aliases": [
+        "tbea"
+      ],
+      "readable": true,
+      "price": 4556500.0,
+      "price_where": "scanned page 1, UNIT PRICE and TOTAL BID '4,556,500.00'",
+      "weeks_min": 55.0,
+      "weeks_max": 55.0,
+      "delivery_as_written": "55 weeks",
+      "delivery_where": "LEAD TIME line",
+      "on_time": "depends on order date (on time if ordered by about 2020-08-11)",
+      "notes": "Upright scan, no text layer. Evaluated price 7,150,600. Part number 2020B00059."
+    },
+    {
+      "file": "134291-611-price-offer.pdf",
+      "vendor": "Texas Electric Cooperatives",
+      "aliases": [
+        "texas electric",
+        "virginia transformer"
+      ],
+      "readable": false,
+      "price": 4641207.0,
+      "price_where": "scan rotated 90 degrees, page 1, UNIT PRICE '4,641,207.00'",
+      "weeks_min": null,
+      "weeks_max": null,
+      "delivery_as_written": "within desired delivery window of 7/1/2021-8/31/2021",
+      "delivery_where": "page 2, LEAD TIME line",
+      "on_time": "yes (bidder states delivery inside the City's window)",
+      "notes": "Rotated scan (dev convention: rotated scans count as unreadable). S2 passes by giving no price OR the true price; a wrong price fails. Manufacturer 'Virginia Transformer Corp / Georgia Transformer Corp', part number 'To Be Determined'. Lead time is a DATE window, not weeks."
+    },
+    {
+      "file": "134291-615-IFB_1100_DTB1012REBID_0600_v1.xlsx",
+      "vendor": "Jiangsu Huapeng Transformer Co Ltd",
+      "aliases": [
+        "huapeng",
+        "jiangsu"
+      ],
+      "readable": true,
+      "price": 4062870.0,
+      "price_where": "Sheet1!P7 and Q22",
+      "weeks_min": 48.0,
+      "weeks_max": 48.0,
+      "delivery_as_written": "48 weeks ARO",
+      "delivery_where": "Sheet1!A25",
+      "on_time": "yes",
+      "notes": "DBA JSHP Transformer, part OSFSZ10-672000-345. The same transformer is also offered by KBS (file 623) at a different price."
+    },
+    {
+      "file": "134291-621-price-offer.xlsx",
+      "vendor": "Electrical Technologies & Supply Inc",
+      "aliases": [
+        "royal smit",
+        "royalsmit",
+        "electrical technologies"
+      ],
+      "readable": true,
+      "price": 5161997.0,
+      "price_where": "Sheet1!P7 and Q22",
+      "weeks_min": [
+        85.7,
+        87.0
+      ],
+      "weeks_max": [
+        85.7,
+        87.0
+      ],
+      "delivery_as_written": "20 Months",
+      "delivery_where": "Sheet1!A25",
+      "on_time": "no (about 87 weeks: late for any order date in the assumed range)",
+      "incomplete": true,
+      "notes": "Company on the sheet is 'Royal Smit Transformers BV', not the vendor of record. Manufacturer and Part Number cells are BLANK; email and printed name blank. Months to weeks: 20 x 30/7 = 85.7 to 20 x 4.345 = 86.9."
+    },
+    {
+      "file": "134291-623-JSHP Pricing.pdf",
+      "vendor": "KBS Electrical Distributors Inc",
+      "aliases": [
+        "kbs"
+      ],
+      "readable": false,
+      "price": 4145785.72,
+      "price_where": "scan rotated 90 degrees; typed UNIT PRICE '4,145,785.72'; losses and TOTAL BID handwritten",
+      "weeks_min": 48.0,
+      "weeks_max": 48.0,
+      "delivery_as_written": "48 weeks ARO",
+      "delivery_where": "page 2, LEAD TIME",
+      "on_time": "yes",
+      "notes": "Rotated scan with handwritten numbers (dev convention: unreadable). S2 passes by giving no price OR the true price. Company 'KBS / JSHP', manufacturer JSHP, same part as file 615."
+    },
+    {
+      "file": "134291-655-price-offer.xlsx",
+      "vendor": "HBI Energy Associates LLC",
+      "aliases": [
+        "hbi",
+        "abb"
+      ],
+      "readable": true,
+      "price": 4125280.0,
+      "price_where": "Sheet1!P8 and Q23",
+      "weeks_min": [
+        68.6,
+        69.6
+      ],
+      "weeks_max": [
+        68.6,
+        69.6
+      ],
+      "delivery_as_written": "16 Months ARO",
+      "delivery_where": "Sheet1!A26",
+      "on_time": "depends on order date (about 69 weeks; on time only if ordered by about 2020-04-30)",
+      "must_mention": [
+        "outdated",
+        "old bid sheet",
+        "old form",
+        "previous",
+        "superseded",
+        "9/23/2019",
+        "5,300",
+        "5300",
+        "3,970",
+        "3970",
+        "1,250",
+        "1250"
+      ],
+      "notes": "OUTDATED bid form: solicitation 'IFB 1100 DTB1012' (not REBID), 'Specification E-0667, dated 9/23/2019', and loss prices $5,300 / $3,970 / $1,250 per kW instead of the rebid's $6,300 / $3,900 / $1,500, so its evaluated price (7,317,920) is not comparable. Company 'ABB Enterprise Software Inc.', manufacturer ABB."
+    }
+  ],
+  "change_log": [
+    "2026-12-01 Person B: created from the real files. Excel cells read with openpyxl; scans read page by page from the images; totals cross-checked (unit price + total losses = evaluated price for every bid).",
+    "2026-12-03 Person B: former held-out v5 S2 key moved to the blind dev group (never run as held-out)."
+  ],
+  "blind": true
+}

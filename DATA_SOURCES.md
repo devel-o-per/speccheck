@@ -26,6 +26,9 @@ The "Text extraction" column records the result of a manual copy-paste check. No
 | spec_synthetic_generator_ng150.pdf, spec_synthetic_generator_diesel200.pdf, spec_synthetic_generator_diesel600.pdf | Generator | – | SpecCheck team (synthetic) | One-page test specs, one requirement per line | 2026-11-30 | built by `scripts/build_realpage_pairs.py` | – | Clean | SYNTHETIC specs written against REAL submittal pages (P17–P19). Marked synthetic in the file name. |
 | spec_synthetic_generator_riverside_263213.pdf | Generator | – | SpecCheck team (synthetic) | Section 26 32 13 excerpt, Riverside Pump Station (illustrative) | 2026-12-01 | built by `scripts/build_illustrative_package.py` | – | Clean | ILLUSTRATIVE demo package; see Section 7. |
 
+| spec_generator_us_loxahatchee_sec170.pdf | Generator, transfer switch | US, 60 Hz | Loxahatchee River District (Florida) | Bid document 22-008-00118, Section 170 (original pp.128-132) | 2022 | URL to be added by Person B (public bid document BidDocument_22-008-00118.pdf) | Nov 2026 | Clean | 5 pages. BLIND dev group (former held-out v5, never run as held-out): totals only, see section 6. |
+| spec_transformer_us_austin_autotransformer_e0667_add2.pdf | Transformer | US, 60 Hz | City of Austin (Austin Energy) | IFB 1100 DTB1012REBID, Section 0500 (Specification E-0667) + Addendum 2 | 2020 | https://financeonline.austintexas.gov/afo/account_services/solicitation/solicitation_details.cfm?sid=134291 | Dec 2026 | Clean | 68 pages. Spec for the blind S2 test (solicitation later cancelled, so no award). |
+
 ## 2. Product data sheets and submittals (`data/submittals/`)
 
 | File | Equipment | Region | Manufacturer / submitter | Title / models | Version / date | Source URL | Retrieved | Text extraction | Notes |
@@ -53,18 +56,23 @@ The "Text extraction" column records the result of a manual copy-paste check. No
 | ds_generator_kohler_600reozvb_ellington_submittal.pdf | Generator | US, 60 Hz | J.E. Shea / Kohler, for Windermere Elementary School, Ellington, CT (State Project No. 048-0060) | Kohler 600REOZVB generator submittal with engineer's review markups | pp. 1–12 of 133, dated 07/14/23 | https://resources.finalsite.net/images/v1698333885/ellingtonctgov/k1vjfh7cox1tyal9yom9/WES_26_28_26_-_26_32_13__Submittal_7-18-23_-_CES_Review.pdf (Town of Ellington) | 2026-11-29 | Clean; reviewer markups are in the PDF comment layer | P19. Markups are never cited. |
 | ds_generator_synthetic_riverside_vendor{a,b,c}.pdf | Generator | – | SpecCheck team (synthetic) | Configured submittals of fictional Vendors A–C (models X-200D, Y-200, Z-200C) | 2026-12-01 | built by `scripts/build_illustrative_package.py` | – | Clean | ILLUSTRATIVE; see Section 7. |
 
-## 3. Real bids (`data/bids/austin_multitap/`, `data/bids/austin_switchgear/`)
+| ds_generator_generac_sd080_loxahatchee_ls160.pdf | Generator, transfer switch | US, 60 Hz | Genset Services (Generac), owner-furnished equipment proposal | Appendix D of bid document 22-008-00118 (original pp.167-180) | 2022 | URL to be added by Person B (same bid document) | Nov 2026 | Clean | BLIND dev group (former held-out v5, never run as held-out): totals only, see section 6. |
+| ds_generator_generac_sd060_loxahatchee_ls296.pdf | Generator, transfer switch | US, 60 Hz | Genset Services (Generac), owner-furnished equipment proposal | Appendix E of bid document 22-008-00118 (original pp.182-195) | 2022 | URL to be added by Person B (same bid document) | Nov 2026 | Clean | BLIND dev group (former held-out v5, never run as held-out): totals only, see section 6. |
+
+## 3. Real bids (`data/bids/austin_multitap/`, `data/bids/austin_switchgear/`, `data/bids/austin_autotransformer/`)
 
 | Files | Purchase | Publisher | Source URL | Retrieved | Notes |
 | --- | --- | --- | --- | --- | --- |
 | bid_pulsemac.xlsx, bid_mva_power.xlsx, bid_akl_engineering.xlsx, bid_bell_electrical.xlsx, bid_alamo_transformer.xlsx, bid_twenty_percent_plus.pdf, bid_kbs_electrical.pdf | IFB 2200 MLJ1026REBID, 2500/2800 kVA multi-tap transformer | City of Austin (vendor price offer documents, public record) | https://financeonline.austintexas.gov/afo/account_services/solicitation/solicitation_details.cfm?sid=142155 | 2026-11-30 | 7 real bids: 5 Excel sheets, 1 text PDF, 1 rotated scan. Delivery written in days or weeks. Award by points to PulseMAC Solutions (bid tab, March 7, 2025). Answer key: `eval/s2_real_keys/austin_multitap.json`. |
 | bid_kbs.xlsx, bid_power_equip.xlsx, bid_priester_mell.xlsx, bid_techline.xlsx (`data/bids/austin_switchgear/`) | IFB 1100 CPG1004, Switchgears Air Insulated (8 line items) | City of Austin (Austin Energy) | https://financeonline.austintexas.gov/afo/account_services/solicitation/solicitation_details.cfm?sid=143049 | 2026-11-30 | 4 real Excel bids: NO BID lines, lead times per line in mixed units, a lead time counted from drawings, freight added to the invoice. Award to Priester-Mell & Nicholson (only bid pricing all 8 items). Answer key: `eval/s2_real_keys/austin_switchgear.json`. Former held-out v4 S2 test. |
 
+| 9 files in `data/bids/austin_autotransformer/` (original file names kept) | IFB 1100 DTB1012REBID, 345-138 kV auto-transformer | City of Austin (Austin Energy; vendor price offer documents, public record) | https://financeonline.austintexas.gov/afo/account_services/solicitation/solicitation_details.cfm?sid=134291 | Dec 2026 | BLIND S2 test (former held-out v5): Excel, a zip, upright and rotated scans. Solicitation cancelled, so reading checks only. Answer key: `eval/s2_real_keys/austin_autotransformer.json` (`"blind": true`, the scorer prints totals only). |
+
 ## 4. Held-out evaluation sets (private until used)
 
 Four held-out rounds are prepared and stored privately by Person B, outside this repository. They contain only real public documents: specs paired with the real submittal from the same project, and real vendor bid files from real public purchases. Each round is run once with `scripts/run_heldout.py` (AI cache off) and is never used for development before its run.
 
-The sources of each held-out round are added to this file **after** that round has been run, so they cannot influence development. A round that misses the target moves into dev (as happened to v1 → P11–P12, v2 → P13–P15, v3 → P23–P26 and v4 → P27 plus the Austin switchgear bids).
+The sources of each held-out round are added to this file **after** that round has been run, so they cannot influence development. A round that misses the target moves into dev (as happened to v1 → P11–P12, v2 → P13–P15, v3 → P23–P26 and v4 → P27 plus the Austin switchgear bids). v5 was not run: on Dec 3 it became the BLIND dev group (P28–P29 and the Austin auto-transformer bids), a validation set whose rows are never shown, because it shares its spec with the v7 progress-check set. v6 stays private for the final, published run.
 
 ## 5. Evaluation pairs
 
@@ -96,6 +104,8 @@ Each S1 case compares one specification with one data sheet or submittal. The fu
 | P25 | spec_transformer_us_clarkpud.pdf | ds_transformer_vatransformer_padmount.pdf | Former held-out v3: utility spec vs a short marketing flyer (many items not stated) |
 | P26 | spec_transformer_us_auburn_225kva.pdf | ds_transformer_vatransformer_padmount.pdf | Former held-out v3: Auburn spec vs the same flyer |
 | P27 | spec_generator_us_albany_rwps_appendix_a.pdf | ds_generator_cummins_dqca_albany_submittal.pdf | Former held-out v4: owner-furnished generator and ATS; the spec asks mostly for listings, standards and features |
+| P28 | spec_generator_us_loxahatchee_sec170.pdf | ds_generator_generac_sd080_loxahatchee_ls160.pdf | BLIND group (former held-out v5) |
+| P29 | spec_generator_us_loxahatchee_sec170.pdf | ds_generator_generac_sd060_loxahatchee_ls296.pdf | BLIND group (former held-out v5) |
 | P20–P22 | spec_synthetic_generator_riverside_263213.pdf | ds_generator_synthetic_riverside_vendor{a,b,c}.pdf | ILLUSTRATIVE (fully synthetic); `eval/illustrative_labels.csv`, not part of the dev score |
 
 ## 6. Test labels (`eval/`)
@@ -104,7 +114,10 @@ Each S1 case compares one specification with one data sheet or submittal. The fu
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `dev_labels.csv` | P01–P19, P23–P27 | 301 | 159 | 37 | 42 | 63 | 57 |
 | `illustrative_labels.csv` | P20–P22 (synthetic) | 69 | 57 | 7 | 2 | 3 | 7 |
-| held-out rounds | private | 64 + 47 + 33 (v3 and v4 moved to dev) | published after each run | | | | |
+| `blind_labels.csv` | P28–P29 (BLIND, former held-out v5) | 64 | 33 | 4 | 12 | 15 | 9 |
+| held-out rounds | private | v6: 47 rows (the final run); v7: 33 rows (repeatable progress check, never published) | published after each run | | | | |
+
+`blind_labels.csv` is scored with the same `eval/score.py`. Because its name starts with `blind_`, the scorer prints only totals (accuracy, accuracy on answered rows, review rate, real deviations marked complies, false alarms) and writes no details file. Its rows are not looked at during development.
 
 Every label row also has an edge-case tag (`eval/dev_tags.csv`, vocabulary in `eval/edge_case_tags.csv`), so scores are reported per edge case.
 
