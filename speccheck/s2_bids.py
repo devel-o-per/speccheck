@@ -28,8 +28,8 @@ from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
-from speccheck.bid_files import (BidReadError, cost_risks, delivery_weeks, expand_bids, malformed_amount,
-                                 read_bid_pages, vendor_name)
+from speccheck.bid_files import (BidReadError, cost_risks, delivery_weeks, expand_bids, freight_charges,
+                                 malformed_amount, not_bid_rows, read_bid_pages, vendor_name)
 from speccheck.citations import verify_citation
 from speccheck.llm import LLM
 from speccheck.pdf_reader import Page, pages_to_prompt, read_pdf
@@ -141,6 +141,7 @@ class S2Report(BaseModel):
     unreadable: list[str] = []                  # 'could not read <file>: <reason>' per bid that could not be read
     cost_risks: list[CostRisk] = []             # escalation / price-adjustment clauses
     unconfirmed_prices: dict[str, str] = {}     # vendor -> why its leveled price is unconfirmed (malformed amount)
+    incomplete: dict[str, int] = {}             # vendor -> line items printed 'NO BID' (ranked after complete bids)
     bid_files: list[str] = []                   # the file each leveled bid was read from, same order as bids
     s1_models: dict[str, str] = {}              # vendor -> model number of the S1 report joined to that bid
 
@@ -182,6 +183,18 @@ def _code_reads(bid: BidExtraction, pages: list[Page], doc_id: str) -> list[str]
         bid.lead_time_weeks_min = bid.lead_time_weeks_max = None
         bid.lead_time_basis, bid.lead_time_citation = None, None
     return notes
+
+
+def _not_bid_items(bid: BidExtraction, rows: list) -> frozenset:
+    """Indexes of the AI's line items whose printed row is a 'NO BID' row (matched by the row text, by code)."""
+    norm = lambda t: re.sub(r"\s+", " ", t or "").strip().lower()
+    keys = [norm(c.quote) for _, c in rows]
+    out = set()
+    for i, li in enumerate(bid.line_items):
+        q = norm(li.citation.quote)
+        if len(q) >= 10 and any(q in k or k.startswith(q[:40]) for k in keys):
+            out.add(i)
+    return frozenset(out)
 
 
 def _malformed(bid: BidExtraction) -> Optional[str]:
@@ -251,8 +264,11 @@ def _refs(row: _ScopeRow, b: int) -> tuple[list[int], list[int]]:
 # Step 3: code levels the prices
 # ---------------------------------------------------------------------------
 
-def _status(bid: BidExtraction, lines: list[int], excl: list[int]) -> str:
-    items = [bid.line_items[i] for i in lines if 0 <= i < len(bid.line_items)]
+def _status(bid: BidExtraction, lines: list[int], excl: list[int], not_bid: frozenset = frozenset()) -> str:
+    """not_bid: line items whose printed row says 'NO BID' (read by code): never 'included'."""
+    if any(i in not_bid for i in lines) and not any(i not in not_bid for i in lines):
+        return "excluded"
+    items = [bid.line_items[i] for i in lines if 0 <= i < len(bid.line_items) and i not in not_bid]
     if any(not _is_option(li.description) for li in items):
         return "priced" if any(li.amount is not None and not _is_option(li.description) for li in items) else "included"
     if items:
@@ -304,10 +320,12 @@ def _sum_check(bid: BidExtraction) -> Optional[str]:
             f"{max(s, bid.total_price):,.2f}) to be safe.")
 
 
-def _level(plan: _ScopePlan, bids: list[BidExtraction]) -> tuple[list[LeveledBid], list[ScopeLine]]:
+def _level(plan: _ScopePlan, bids: list[BidExtraction], not_bid: Optional[list[frozenset]] = None
+           ) -> tuple[list[LeveledBid], list[ScopeLine]]:
+    not_bid = not_bid or [frozenset()] * len(bids)
     scope_lines = []
     for row in plan.rows:
-        st = {bid.vendor: _status(bid, *_refs(row, b)) for b, bid in enumerate(bids)}
+        st = {bid.vendor: _status(bid, *_refs(row, b), not_bid[b]) for b, bid in enumerate(bids)}
         scope_lines.append(ScopeLine(scope=row.scope, spec_status=row.spec_status,
                                      spec_citation=row.spec_citation, status_by_vendor=st))
 
@@ -398,7 +416,7 @@ def _report_for(bid_pages: list[Page], reports: list[ComplianceReport]) -> Optio
     """The S1 report whose model number is printed in this bid (code, not AI)."""
     text = _norm(" ".join(p.raw_text for p in bid_pages))
     hits = [r for r in reports if r.model_number and _norm(r.model_number) in text]
-    return max(hits, key=lambda r: len(r.model_number)) if hits else None  # 'C60D6C' beats 'C60D6'
+    return max(hits, key=lambda r: len(r.model_number)) if hits else None  # 'AB60C' beats 'AB60'
 
 
 def _find_line(pages: list[Page], pattern: str) -> Optional[Citation]:
@@ -447,7 +465,10 @@ def _money(cur: str, x: Optional[float]) -> str:
 
 
 def _recommend(bids: list[LeveledBid], extracted: list[BidExtraction], pages: list[list[Page]],
-               reports: list[ComplianceReport]):
+               reports: list[ComplianceReport], incomplete: Optional[dict] = None):
+    """incomplete: vendor -> number of line items printed 'NO BID'. Such a bid ranks after every complete bid: it
+    cannot be awarded the whole scope, whatever its plugged total."""
+    incomplete = incomplete or {}
     reasons, conflicts, assumptions, notes = [], [], [], []
     for lb, bid, pg in zip(bids, extracted, pages):
         rep = _report_for(pg, reports) if reports else None
@@ -486,9 +507,19 @@ def _recommend(bids: list[LeveledBid], extracted: list[BidExtraction], pages: li
                        (f"; S1: {b.deviations} deviation(s)" if reports else ""))
     reasons += later
     cheapest = min(priced, key=lambda b: b.leveled_price)
-    best = min(priced, key=lambda b: (b.deviations, len(b.unpriced_gaps), b.leveled_price))
+    best = min(priced, key=lambda b: (b.vendor in incomplete, b.deviations, len(b.unpriced_gaps), b.leveled_price))
+    for b in sorted(priced, key=lambda b: b.leveled_price):
+        if b.vendor in incomplete and b is not best and b.leveled_price < best.leveled_price:
+            srcs = sorted({p["source_vendor"] for p in b.plugs})
+            reasons.append(f"{b.vendor} would be {_money(cur, best.leveled_price - b.leveled_price)} lower but "
+                           f"{incomplete[b.vendor]} line item(s) were not bid"
+                           + (f" (plugged with {', '.join(srcs)}'s prices)" if srcs else "")
+                           + "; price them before award. Bids with lines not bid rank after every complete bid.")
     if best is cheapest:
         rec = f"{best.vendor}: lowest leveled price" + (" and fewest deviations." if reports else ".")
+    elif cheapest.vendor in incomplete and best.vendor not in incomplete:
+        rec = (f"{best.vendor}: best of the complete bids ("
+               + ("fewest deviations, then " if reports else "") + "lowest leveled price).")
     else:
         diff = best.leveled_price - cheapest.leveled_price
         rec = (f"{best.vendor}: fewest deviations ({best.deviations} vs {cheapest.deviations}) "
@@ -554,8 +585,21 @@ def level_bids_report(spec_path: str | Path, bid_paths: list, compliance: list[C
                         notes=notes0, unreadable=unreadable)
     extracted, pages = [r[0] for r in read], [r[1] for r in read]
     plan = _align(spec_pages, extracted, llm)
-    bids, scope, clar = _level(plan, extracted)
-    rec, reasons, conflicts, assumptions, notes = _recommend(bids, extracted, pages, compliance or [])
+    not_bid, incomplete = [], {}
+    for bid, pg in zip(extracted, pages):
+        rows = not_bid_rows(pg)
+        not_bid.append(_not_bid_items(bid, rows))
+        if rows:
+            incomplete[bid.vendor] = (len(rows), f"Incomplete: {len(rows)} line item(s) not bid "
+                                      f"({', '.join(r[0] for r in rows[:8])}; p.{rows[0][1].page}: "
+                                      f"'{rows[0][1].quote[:80]}'). Leveled with a plug where another bid prices the "
+                                      f"line; the rest stays unpriced.")
+    bids, scope, clar = _level(plan, extracted, not_bid)
+    for vendor, (_, txt) in incomplete.items():
+        clar.setdefault(vendor, []).insert(0, txt)
+        notes0.append(f"{vendor}: {txt}")
+    rec, reasons, conflicts, assumptions, notes = _recommend(bids, extracted, pages, compliance or [],
+                                                             {v: n for v, (n, _) in incomplete.items()})
     assumptions += _plug_assumptions(bids)
     risks = []
     for bid, pg in zip(extracted, pages):
@@ -563,6 +607,12 @@ def level_bids_report(spec_path: str | Path, bid_paths: list, compliance: list[C
             risks.append(CostRisk(vendor=bid.vendor, citation=c,
                                   description=f"Cost risk: the price can rise after award: '{c.quote[:120]}' "
                                               f"(p.{c.page}). Ask {bid.vendor} to fix the price or cap the increase."))
+            clar.setdefault(bid.vendor, []).append(risks[-1].description)
+        for c in freight_charges(pg):
+            risks.append(CostRisk(vendor=bid.vendor, citation=c,
+                                  description=f"Cost risk: freight is charged on top of the price: '{c.quote[:120]}' "
+                                              f"(p.{c.page}). Ask {bid.vendor} for the freight cost or a delivered "
+                                              f"(FOB destination) price."))
             clar.setdefault(bid.vendor, []).append(risks[-1].description)
     unconfirmed = {lb.vendor: f"unconfirmed: {m}" for lb, bid in zip(bids, extracted) if (m := _malformed(bid))}
     s1_models = {}
@@ -582,7 +632,8 @@ def level_bids_report(spec_path: str | Path, bid_paths: list, compliance: list[C
     return S2Report(bids=bids, lead_times=lead_times, scope=scope, recommendation=rec,
                     recommendation_reasons=reasons, conflicts=conflicts, assumptions=assumptions,
                     notes=notes0 + notes, clarifications=clar, unreadable=unreadable, cost_risks=risks,
-                    unconfirmed_prices=unconfirmed, bid_files=files, s1_models=s1_models)
+                    unconfirmed_prices=unconfirmed, bid_files=files, s1_models=s1_models,
+                    incomplete={v: n for v, (n, _) in incomplete.items()})
 
 
 def level_bids(spec_path: str | Path, bid_paths: list, compliance: list[ComplianceReport] | None = None,

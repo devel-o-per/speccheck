@@ -20,6 +20,7 @@ from pathlib import Path
 from speccheck.llm import LLM
 from speccheck.pdf_reader import (Page, chunk_pages, garbled_tokens, is_scanned, page_list, pages_to_prompt,
                                   read_pdf, scope_to_model, unread_pages)
+from speccheck.s1_evidence import TIER_RX, regulation_ids, tier_level
 from speccheck.schemas import SpecExtraction, SubmittalExtraction
 
 # ---------------------------------------------------------------------------
@@ -276,8 +277,8 @@ def extract_spec(path: str | Path, llm: LLM | None = None, equipment: Optional[s
 
 
 # ---------------------------------------------------------------------------
-# Recall pass: the AI reading a long chunk sometimes drops a short "shall" sentence (FayPWC: "The engine-generator set
-# manufacturers shall be Power Secure, Cummins, or Caterpillar."; "...permanent magnet generator (PMG) excitation").
+# Recall pass: the AI reading a long chunk sometimes drops a short "shall" sentence (a list of acceptable
+# manufacturers in one line; "...permanent magnet generator (PMG) excitation").
 # Code finds the requirement sentences no extracted requirement cites, and the AI reads only those, once more.
 # ---------------------------------------------------------------------------
 RECALL = os.getenv("S1_RECALL", "1") == "1"
@@ -391,7 +392,7 @@ def _core_ratings(pages, reqs, doc_id, equipment: Optional[str] = None) -> list[
             if name == "rated capacity" or (name == "rated voltage" and equipment != "generator"):
                 continue   # a switchboard's breaker section or a transformer winding: the AI must read it
             # the AI found this kind of rating somewhere, but a printed 'Rated frequency : 50 Hz' line on a page
-            # where it took none is still added (P04-02: it took '50 Hz' from p.88, dropped the p.39 rating line)
+            # where it took none is still added (it may take '50 Hz' from one page and drop the rating line of another)
             lab = [(pg.page, ln.strip()) for pg in pages for ln in pg.text.split("\n")
                    if re.match(r"\s*rated\s", ln, re.I) and rx.search(ln) and (dim, pg.page) not in have_on]
             vals = {next(x for x in rx.search(l).groups() if x) for _, l in lab}
@@ -803,7 +804,7 @@ _SHORT_CIRCUIT = re.compile(r"short[- ]?circuit|fault level|withstand|interrupti
 _ALWAYS_MAX = re.compile(r"temperature\s+rise|\brise\b|sound|noise|voltage\s+dip|\bdip\b|harmonic|distortion|\bthd\b|"
                          r"\btif\b|telephone\s+influence|\blosses\b|(?:no[- ]?load|load|core|copper|total)\s+loss\b|"
                          r"partial\s+discharge", re.I)
-# a regulation / variation / unbalance band is a size: '2% voltage regulation' means 'within 2%' (P01-07: ±1.0% meets 2%)
+# a regulation / variation / unbalance band is a size: '2% voltage regulation' means 'within 2%' (±1.0% meets 2%)
 _ALWAYS_MAX_BAND = re.compile(r"regulation|variation|modulation|unbalance|imbalance|overshoot|deviation|tolerance|"
                               r"accuracy|droop|drift", re.I)
 _ALWAYS_MIN = re.compile(r"efficiency|warrant|\bbil\b|basic\s+(?:lightning\s+)?impulse|insulation\s+resistance", re.I)
@@ -1127,32 +1128,9 @@ def _is_site_condition(req: Requirement) -> bool:
     return req.operator in ("range", "==", "<=", ">=") and any(w in req.parameter.lower() for w in _SITE_WORDS)
 
 
-# Identifiers of standards/regulations. If the spec names one, the data sheet must print it.
-_ID_PATTERNS = [
-    (re.compile(r"\bsubpart\s+([a-z]{1,5})\b", re.I), lambda g: f"Subpart {g[0].upper()}"),
-    (re.compile(r"\b(\d+)\s*cfr\s*,?\s*(?:part\s*)?(\d+)", re.I), lambda g: f"{g[0]} CFR {g[1]}"),
-    (re.compile(r"\b(ul|nfpa|ieee|ansi|nema|iec|csa|iso|astm)\s*[-:]?\s*([a-z]{0,3})\s*(\d+)", re.I),
-     lambda g: f"{g[0].upper()} {g[1].upper()}{g[2]}".replace("  ", " ")),
-    (re.compile(r"\bIS\s*[-:]?\s*(\d{3,5})\b"), lambda g: f"IS {g[0]}"),  # Indian Standard (upper case only)
-    (re.compile(r"\btier\s*[-:]?\s*(\d{1,2}|[ivx]{1,4})\s*(i|f|interim|final)?\b", re.I),
-     lambda g: f"Tier {_tier_level(g[0], g[1])[2]}"),
-]
-_ROMAN = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9, "x": 10}
-_TIER_RX = _ID_PATTERNS[-1][0]
-
-
-def _tier_level(num: str, suffix: str | None) -> tuple[float, float, str]:
-    """(lowest, highest, label) of an EPA tier: 'III' -> (3, 3, '3'); '4i' / '4 interim' -> (4, 4, '4i');
-    '4F' / '4 Final' -> (4.5, 4.5, '4 Final'); a plain '4' could be either -> (4, 4.5, '4')."""
-    n = int(num) if num.isdigit() else _ROMAN.get(num.lower(), 0)
-    s = (suffix or "").lower()
-    if n == 4 and s in ("i", "interim"):
-        return 4.0, 4.0, "4i"
-    if n == 4 and s in ("f", "final"):
-        return 4.5, 4.5, "4 Final"
-    if n == 4:
-        return 4.0, 4.5, "4"
-    return float(n), float(n), str(n)
+# Identifiers of standards/regulations (one reader, in s1_evidence). If the spec names one, the data sheet must
+# print it.
+_tier_level, _TIER_RX = tier_level, TIER_RX
 
 
 def _tier_check(req: Requirement, facts: list[ProductFact]) -> Optional[tuple[str, str]]:
@@ -1182,13 +1160,7 @@ def _tier_check(req: Requirement, facts: list[ProductFact]) -> Optional[tuple[st
 _COMPLIANCE_WORDS = ("standard", "listing", "listed", "emission", "certif", "complian", "code", "regulation")
 
 
-def _standard_ids(text: str | None) -> set[str]:
-    """'40 CFR Part 60, Subpart IIII' -> {'40 CFR 60', 'Subpart IIII'}; 'Listed to UL2200' -> {'UL 2200'}."""
-    ids = set()
-    for pat, fmt in _ID_PATTERNS:
-        for g in pat.findall(text or ""):
-            ids.add(fmt(g if isinstance(g, tuple) else (g,)))
-    return ids
+_standard_ids = regulation_ids
 
 
 def _missing_ids(req: Requirement, facts: list[ProductFact]) -> set[str]:
@@ -1248,7 +1220,7 @@ def _find_model_list(spec_path, spec_pages: list[Page], llm: LLM, reqs: list[Req
 
 
 def _maker_word(manufacturer: str | None) -> str | None:
-    """'Cummins Power Generation' -> 'Cummins' (the word printed on the sheet's lines)."""
+    """'<Maker> Power Generation' -> '<Maker>' (the word printed on the sheet's lines)."""
     words = [w for w in re.findall(r"[A-Za-z]{3,}", manufacturer or "")
              if w.lower() not in {"power", "generation", "inc", "ltd", "limited", "company", "corp", "the", "and"}]
     return words[0] if words else None
@@ -1259,8 +1231,8 @@ _MAKER_SKIP = {"inc", "ltd", "limited", "company", "corp", "corporation", "co", 
 
 
 def _listed_brand(options: list[str], sub_pages: list[Page]) -> ProductFact | None:
-    """A make from the list printed on the submittal's own lines as a brand or series ('COOPER POWER SERIES'):
-    the product's brand. A make named only in a component line ('Cooper Bayonet fusing') does not count."""
+    """A make from the list printed on the submittal's own lines as a brand or series ('<MAKER> POWER SERIES'):
+    the product's brand. A make named only in a component line ('<Maker> Bayonet fusing') does not count."""
     for o in options:
         words = [w for w in re.findall(r"[A-Za-z]{3,}", o) if w.lower() not in _MAKER_SKIP]
         if not words:
@@ -1331,7 +1303,7 @@ def _decide_model_list(req: Requirement, model_fact: ProductFact | None, spec_pa
                 f"Manufacturer {maker_fact.value_text} is not on the approved makes list: approval needed.")
         model_fact = maker_fact
         brand = None if listed else _listed_brand(options, sub_pages)
-        if brand is not None:   # a listed make printed as the product's brand / series ('COOPER POWER SERIES')
+        if brand is not None:   # a listed make printed as the product's brand / series ('<MAKER> POWER SERIES')
             verdict, conf, model_fact = "complies", 0.85, brand
             expl = (f"A listed make is printed as the product's brand or series: '{brand.citation.quote[:80]}' "
                     f"(p.{brand.citation.page}). The name read elsewhere ({maker_fact.value_text}) is not a different "
@@ -1675,7 +1647,7 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
         if verdict is None:  # text requirement: AI judgement
             verdict = {"complies": "complies", "deviates": "deviates"}.get(m.judgement, "needs_review")
             conf = 0.75 if verdict == "deviates" else 0.8 if verdict == "complies" else 0.4
-            # AI-only text deviations were right 4/11 times at 0.8-0.85 on the real submittal (P16): lower bucket
+            # AI-only text deviations were right only about 4 times in 11 at 0.8-0.85 on a real submittal: lower bucket
             reasons.append("text requirement judged by AI")
         elif verdict == "complies" and m.judgement == "deviates" and "code used the full offered range" in reasons:
             conf = min(conf, 0.85)   # the AI judged one END of an offered range ('up to 35 kV') as the rating itself
@@ -1763,7 +1735,7 @@ def _decide(req: Requirement, m: Optional[_Match], facts: list[ProductFact],
                 break
 
     # A row of a size table ('impedance 100 kVA', 'run time at 270 gallon tank') for a size the requirement does not
-    # name: the AI may have picked the wrong row, so it cannot prove a deviation (P09-04, P13-16).
+    # name: the AI may have picked the wrong row, so it cannot prove a deviation.
     if verdict == "deviates" and facts:
         req_txt = f"{req.parameter} {req.value_text or ''} {req.citation.quote}".replace(",", "")
         for f in facts:
@@ -1955,7 +1927,7 @@ def _spec_contradictions(reqs: list[Requirement]) -> dict[str, Requirement]:
 def _garbled_evidence(fact: ProductFact | None, sub_pages: list[Page], verdict: str) -> Optional[int]:
     """The page number when a verdict rests on an unreadable text layer: the cited page is garbled and vision did
     not read it (any verdict), or the cited line itself is run-together letters (a deviation: a name or maker read
-    from it, e.g. 'CREATEDBYEATON.ITWASDISCLOSEDIN', cannot prove a different maker)."""
+    from it, e.g. 'CREATEDBYMAKER.ITWASDISCLOSEDIN', cannot prove a different maker)."""
     if fact is None or verdict not in ("complies", "deviates"):
         return None
     pg = next((p for p in sub_pages if p.page == fact.citation.page), None)

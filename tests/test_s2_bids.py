@@ -311,3 +311,42 @@ def test_malformed_amount_on_the_cheapest_bid_is_unconfirmed_and_never_recommend
                in r for r in reasons), reasons
     alone, why, *_ = _recommend(bids[:1], [cheap], [[]], [])
     assert alone is None and any("unconfirmed" in r for r in why)              # never recommended on its own either
+
+
+@pytest.mark.parametrize("name", ["bid_kbs.xlsx", "bid_power_equip.xlsx"])
+def test_a_line_item_printed_no_bid_is_never_included(name):
+    """The AI listed the NO BID rows as line items with no price; a line item with no price counts as 'included'
+    unless code reads 'NO BID' on its printed row. Real rows from two bid sheets."""
+    from pathlib import Path
+    from speccheck.bid_files import not_bid_rows, read_bid_pages
+    from speccheck.s2_bids import _not_bid_items, _status
+    from speccheck.schemas import BidExtraction, BidLineItem, Citation
+    pages = read_bid_pages(Path("data/bids/austin_switchgear") / name)
+    rows = not_bid_rows(pages)
+    row_15 = next(c for item, c in rows if item == "1.5")
+    priced = next(ln for ln in pages[0].text.split("\n") if ln.startswith("1.4 |"))
+    bid = BidExtraction(vendor="V", currency="USD", line_items=[
+        BidLineItem(description="1.4 switchgear", amount=1.0, citation=Citation(doc_id=name, page=1, quote=priced[:90])),
+        BidLineItem(description="1.5 switchgear", amount=None, citation=Citation(doc_id=name, page=1,
+                                                                                quote=row_15.quote[:60]))])
+    nb = _not_bid_items(bid, rows)
+    assert nb == {1}
+    assert _status(bid, [1], [], nb) == "excluded" and _status(bid, [1], []) == "included"
+    assert _status(bid, [0], [], nb) == "priced"
+
+
+def test_a_bid_with_lines_not_bid_ranks_after_every_complete_bid():
+    """General rule: a bid that leaves line items 'NO BID' cannot take the whole scope; it ranks after the complete
+    bids even when its plugged total is lower, and a note gives the difference from the data."""
+    from speccheck.s2_bids import _recommend
+    from speccheck.schemas import BidExtraction, LeveledBid
+    plug = {"scope": "line 1.5", "amount": 538110.0, "source_vendor": "Complete Co", "citation": {}, "why": "", "rule": ""}
+    bids = [LeveledBid(vendor="Complete Co", currency="USD", quoted_price=1030444, leveled_price=1030444),
+            LeveledBid(vendor="Partial Co", currency="USD", quoted_price=465775, leveled_price=1003885, plugs=[plug])]
+    ext = [BidExtraction(vendor=b.vendor, currency="USD") for b in bids]
+    rec, reasons, *_ = _recommend(bids, ext, [[], []], [], {"Partial Co": 4})
+    assert rec.startswith("Complete Co: best of the complete bids")
+    note = next(r for r in reasons if r.startswith("Partial Co would be"))
+    assert "USD 26,559 lower" in note and "4 line item(s) were not bid" in note and "Complete Co's prices" in note
+    rec, *_ = _recommend(bids, ext, [[], []], [], {})
+    assert rec.startswith("Partial Co: lowest leveled price")   # without NO BID lines: price decides as before

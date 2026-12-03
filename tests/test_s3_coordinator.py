@@ -84,6 +84,27 @@ def test_off_list_model_is_not_sent_to_rfi(files):
     assert "(RFI or clarification):" not in lines[0]
 
 
+@pytest.mark.parametrize("n,named,more", [(4, 4, None), (6, 3, "and 3 more")])
+def test_ripple_line_names_up_to_four_deviations(files, n, named, more):
+    """Up to 4 deviations: every one is named. More: 3 are named and the rest are counted."""
+    rep = review_package(SPEC, [], [BID_A, BID_B], files[0], files[1], llm=FakeLLM(),
+                         compliance=[s1_report("C60D6C", 0), s1_report("C60D6R", n)], today=TODAY)
+    rb = next(r for r in rep.recommendation_reasons if r.startswith("Ripple Check: Vendor B"))
+    assert sum(f"dev {i}, spec p." in rb for i in range(n)) == named, rb
+    assert (more in rb) if more else (" more" not in rb), rb
+
+
+def test_every_vendor_with_deviations_gets_a_ripple_line(files):
+    """The cheaper, clean bid wins; the dearer bid with deviations is neither cheapest nor recommended, and it
+    still gets its own Ripple line naming its deviations."""
+    rep = review_package(SPEC, [], [BID_A, BID_B], files[0], files[1], llm=FakeLLM(),
+                         compliance=[s1_report("C60D6C", 2), s1_report("C60D6R", 0)], today=TODAY)
+    assert rep.recommendation.startswith("Award to Vendor B")
+    ra = [r for r in rep.recommendation_reasons if r.startswith("Ripple Check: Vendor A")]
+    assert len(ra) == 1 and "2 deviation(s) on C60D6C (dev 0, spec p." in ra[0] and "dev 1, spec p." in ra[0]
+    assert sum(r.startswith("Ripple Check: ") for r in rep.recommendation_reasons) == 2
+
+
 @pytest.mark.parametrize("devs_a,devs_b,weeks_b,winner", [
     (0, 0, None, "Vendor B"),         # no deviations, no real gaps (a missing option is only a question): price wins
     (0, 2, "3-6 weeks", "Vendor A"),  # 1-2 deviations = 1 resubmittal cycle

@@ -1,5 +1,7 @@
 """Evidence rules: code settles what the AI left open, from the submittal's own printed lines. No AI here.
 Lines are copied from real submittals and specs (drawing packages, catalog sheets)."""
+import pytest
+
 from speccheck import s1_evidence as E
 from speccheck.pdf_reader import Page
 from speccheck.s1_compliance import _listed_brand
@@ -438,3 +440,100 @@ def test_d1_never_on_optional_or_conditional_lines_and_never_on_a_deviation():
     req = _req("insulating fluid", "==", text="FR3 Fluid")
     dev = _finding(req, "deviates", ["text requirement judged by AI"], conf=0.75)
     assert E.choice_list(req, dev, [], good).verdict == "deviates"
+
+
+# --- S1-A: standards read in one canonical form; a standard on the order page is tied to the product ------------
+# Real order-page lines from two submittals (a prefixed feature-code BOM, and a 'Bill of Materials' sheet).
+DQ_BOM = ("Bill of Material\nFeature Code Description Qty\nDQFAC_A331-2 Duty Rating - Standby Power (ESP)\n"
+          "DQFAC_L090-2 Listing - UL 2200\nDQFAC_L228-2 Cert - Seismic, IBC2000, IBC2003, IBC2006, IBC2009, IBC2011\n"
+          "DQFAC_R002-2 Voltage - 277/480, 3 Phase, Wye, 4 Wire")
+KO_BOM = ("Bill of Materials\nIncludes the following:\nLiterature Languages English\n"
+          "Approvals and Listings UL2200 Listing\nEngine 600REOZVB, TWD1644\nNameplate Rating Standby")
+UL2200 = dict(text="UL 2200", quote="The engine generator assembly shall be listed in accordance with UL 2200.")
+
+
+@pytest.mark.parametrize("text,want", [
+    ("UL2200", [("UL", "2200", None)]), ("ANSI/UL 2200", [("UL", "2200", None)]),
+    ("NEMA ICS 10-1993, AC Automatic Transfer Switches", [("NEMA", "ICS 10", 1993)]),
+    ("ISO 8528-4: 1993 compliance, controls and switchgear", [("ISO", "8528-4", 1993)]),
+    ("CSA C22.2 No. 282", [("CSA", "C22.2 NO. 282", None)]), ("IBC2006", [("IBC", "", 2006)]),
+    ("UL 1008, 2014 edition", [("UL", "1008", 2014)])])
+def test_standard_ids_in_one_canonical_form(text, want):
+    assert E.std_refs(text) == want
+
+
+def test_a_standard_number_is_matched_in_any_written_form_but_not_a_different_number():
+    n = E.norm
+    assert E._ref_pattern("UL", "2200").search(n("Approvals and Listings UL2200 Listing"))
+    assert E._ref_pattern("UL", "2200").search(n("DQFAC_L090-2 Listing - UL 2200"))
+    assert E._ref_pattern("ISO", "8528 PART 4").search(n("ISO 8528-4: 1993 compliance"))
+    assert not E._ref_pattern("CSA", "C22.2 NO. 282").search(n("CSA C22.2 No. 107.2"))
+    assert not E._ref_pattern("UL", "142").search(n("UL 1420 listed"))
+
+
+@pytest.mark.parametrize("page", [DQ_BOM, KO_BOM])
+def test_standard_on_the_order_page_is_tied_to_the_product(page):
+    """Two real BOM formats the old feature-code reader does not read ('DQFAC_L090-2', 'Approvals and Listings')."""
+    req = _req("listing standard", **UL2200)
+    got = E.order_page_listing(req, _pages("Codes or standards compliance may not be available with all models", page))
+    assert got is not None and got[0] == "ok" and "2200" in got[2] and got[1].page == 2
+    f = E.standard_listing("bom", req, _finding(req), sub_pages=_pages(page), spec_pages=_pages(UL2200["quote"]),
+                           doc_id="sub.pdf")
+    assert f.verdict == "complies" and "order page" in f.gate.reasons[-1]
+
+
+@pytest.mark.parametrize("page", [DQ_BOM, KO_BOM])
+def test_the_codes_caveat_steps_aside_when_the_order_page_lists_the_standard(page):
+    req = _req("listing standard", **UL2200)
+    codes = "Codes and Standards: UL 2200\nCodes or standards compliance may not be available with all models"
+    f = _finding(req, verdict="complies", fact=_fact("listing", "UL 2200", page=1), conf=0.8)
+    assert E.standard_listing("caveat", req, f, sub_pages=_pages(codes)) is not None      # the caveat alone: review
+    f = _finding(req, verdict="complies", fact=_fact("listing", "UL 2200", page=1), conf=0.8)
+    assert E.standard_listing("caveat", req, f, sub_pages=_pages(codes, page)) is None    # order page: it stays
+
+
+@pytest.mark.parametrize("page", [DQ_BOM, KO_BOM])
+@pytest.mark.parametrize("neg", ["{} - NOT INCLUDED", "{} (by others)", "{}\nDeleted: previous line", "{} N/A"])
+def test_a_negated_order_page_line_never_fires(page, neg):
+    """Guard 1: a negation on the line or the line right after it -> the rule does not fire (stays needs_review)."""
+    line = next(ln for ln in page.split("\n") if "2200" in ln)
+    neg_page = page.replace(line, neg.format(line))
+    req = _req("listing standard", **UL2200)
+    assert E.order_page_listing(req, _pages(neg_page))[0] == "negated"
+    assert E.standard_listing("bom", req, _finding(req), sub_pages=_pages(neg_page),
+                              spec_pages=_pages(UL2200["quote"]), doc_id="sub.pdf") is None
+
+
+def test_an_older_edition_than_the_spec_year_is_never_complies():
+    """Guard 3: the submittal's year same or newer -> complies; older than the spec's year -> not decided here."""
+    assert E.edition_too_old(2006, "DQFAC_L228-2 Cert - Seismic, IBC2000, IBC2003, IBC2006, IBC2009, IBC2011") is None
+    assert E.edition_too_old(2014, "Listed to UL 1008-2011") == 2011
+    assert E.edition_too_old(None, "UL 2200 listed 2010") is None
+    req = _req("transfer switch listing", text="UL 1008", quote="Transfer switches shall be listed to UL 1008-2014.")
+    page = "Bill of Material\nS043-7 Listing - UL 1008-2011"
+    assert E.order_page_listing(req, _pages(page))[0] == "older"
+
+
+@pytest.mark.parametrize("param,text,quote", [
+    ("sub-base tank listing", "UL 142 listed for both primary and secondary containment",
+     "The tank shall be UL 142 listed for both primary and secondary containment"),
+    ("rain test compliance for enclosure", "rain test and accumulation of water under abnormal conditions for NEMA 3R "
+     "enclosures", "comply with the requirements for the rain test and accumulation of water under abnormal conditions "
+     "for NEMA 3R enclosures"),
+    ("battery charger listing", "UL1236 for Category BBHH", "Battery charger shall comply with UL1236 for Category BBHH."),
+    ("transfer switch withstand rating", "UL 1008", "Transfer switch withstand rating shall be tested to UL 1008."),
+])
+def test_a_requirement_with_an_extra_detail_is_not_proved_by_the_id_alone(param, text, quote):
+    """Extra-detail guard: the order page may only prove the standard / listing itself. Real requirement texts."""
+    req = _req(param, text=text, quote=quote)
+    page = "Bill of Material\n18-0393-4 (2,330 USEABLE US GALLON UL 142 FUEL TANK)\nUL1236 charger\nNema 3R\nUL 1008 ATS"
+    assert E.order_page_listing(req, _pages(page)) is None
+    assert E.standard_listing("bom", req, _finding(req), sub_pages=_pages(page), spec_pages=_pages(quote),
+                              doc_id="sub.pdf") is None
+
+
+def test_iec_numbers_before_and_after_the_1997_renumbering_are_the_same_standard():
+    assert E.std_refs("IEC 34-1") == E.std_refs("IEC 60034-1") == [("IEC", "60034-1", None)]
+    pat = E._ref_pattern("IEC", "60034-1")
+    assert pat.search(E.norm("IEC 60034-1, BS 5000, IS 1460")) and pat.search(E.norm("to IEC 34-1"))
+    assert not E._ref_pattern("IEC", "60439-1").search(E.norm("IEC 60034-1"))

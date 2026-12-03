@@ -6,14 +6,15 @@ Coordinator - review_package: S1 -> S2 -> S3 in order, then the Ripple Check.
   S3  turns lead times + S1 deviations into delivery ranges against the need-by date (RiskItem).
   Coordinator (code only):
     - collects conflicts (a bid claims full compliance but S1 found deviations; the spec contradicts itself),
-    - ranks vendors: fewest deviations, then delivery risk, then unpriced gaps, then leveled price,
+    - ranks vendors: complete bids first (no line printed 'NO BID'), then fewest deviations, then delivery risk,
+      then unpriced gaps, then leveled price,
     - writes the Ripple Check: price -> deviations (cited) -> resubmittal delay (assumption) -> delivery vs need-by,
     - counts the human review queue.
 
 Public function:
   review_package(spec_path, submittals, bid_paths, schedule_path, submittal_log_path=None,
                  equipment_tag=None, package_name=None, llm=None) -> PackageReport
-  submittals: list of (submittal_path, model) pairs, e.g. [("data/submittals/x.pdf", "C60D6C"), ...]
+  submittals: list of (submittal_path, model) pairs, e.g. [("data/submittals/x.pdf", "MODEL-1"), ...]
 
 Person A owns this file.
 """
@@ -78,10 +79,12 @@ def _ripple(vendor: str, s2: S2Report, risk: Optional[RiskItem], rep: Optional[C
     lb = next(b for b in s2.bids if b.vendor == vendor)
     parts = [f"{vendor}: leveled price {_money(lb.currency, lb.leveled_price)}"]
     if rep and lb.deviations:
-        devs = [f for f in rep.findings if f.verdict == "deviates"][:3]
-        parts.append(f"{lb.deviations} deviation(s) on {rep.model_number} ("
-                     + "; ".join(f"{f.requirement.parameter}, spec p.{f.requirement.citation.page}" for f in devs)
-                     + ")")
+        devs = [f for f in rep.findings if f.verdict == "deviates"]
+        shown = devs if len(devs) <= 4 else devs[:3]   # up to 4 named; more: 3 named and the rest counted
+        named = "; ".join(f"{f.requirement.parameter}, spec p.{f.requirement.citation.page}" for f in shown)
+        if len(devs) > len(shown):
+            named += f"; and {len(devs) - len(shown)} more"
+        parts.append(f"{lb.deviations} deviation(s) on {rep.model_number} ({named})")
     elif not lb.deviations:
         parts.append("no deviations found by S1")
     if risk and risk.assumptions:
@@ -134,7 +137,8 @@ def review_package(spec_path: str | Path, submittals: list, bid_paths: list, sch
     if priced:
         def key(b):
             r = risk_of.get(b.vendor)
-            return (b.deviations, _RISK_ORDER[r.risk_level] if r else 3, len(b.unpriced_gaps), b.leveled_price)
+            return (b.vendor in s2.incomplete, b.deviations, _RISK_ORDER[r.risk_level] if r else 3,
+                    len(b.unpriced_gaps), b.leveled_price)   # a bid with lines not bid ranks after complete bids
         ranked = sorted(priced, key=key)
         best, cheapest = ranked[0], min(priced, key=lambda b: b.leveled_price)
         rb = risk_of.get(best.vendor)
@@ -152,6 +156,10 @@ def review_package(spec_path: str | Path, submittals: list, bid_paths: list, sch
             reasons.append("Ripple Check: " + _ripple(best.vendor, s2, rb, rep_of.get(best.vendor)))
             reasons.append(f"{cheapest.vendor} is {_money(cheapest.currency, best.leveled_price - cheapest.leveled_price)} "
                            f"cheaper after leveling, but its deviations ripple into the award and the delivery date.")
+        # every other vendor whose product has S1 deviations gets its own line too (cheapest first)
+        for b in sorted(priced, key=lambda b: b.leveled_price):
+            if b is not cheapest and b is not best and b.deviations:
+                reasons.append("Ripple Check: " + _ripple(b.vendor, s2, risk_of.get(b.vendor), rep_of.get(b.vendor)))
         for vendor, asks in (s2.clarifications or {}).items():
             reasons.append(f"{vendor}: ask before award: " + "; ".join(a.rstrip(". ") for a in asks[:3]) + ".")
         off_list = {v: [f for f in (rep.findings if rep else []) if f.verdict == "deviates"
