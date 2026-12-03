@@ -185,6 +185,19 @@ def main() -> None:
     rows = grade(key, report, rows_by_file, errors)
     ok = sum(r["ok"] for r in rows)
     line = "-" * 72
+    if key.get("blind"):
+        # BLIND dev key (a held-out round moved to dev without being run): totals only, no per-check lines,
+        # no details file and no S2 report file, so the key stays a fair test of generalisation.
+        print(line)
+        print(f"S2 on real bids  |  {key_path.name}  |  {datetime.now():%Y-%m-%d %H:%M}  |  BLIND: totals only")
+        print(line)
+        print(f"Run: {'all bids together' if report is not None else 'whole set failed; each bid tried alone'}")
+        print(f"CHECKS PASSED    {ok}/{len(rows)}")
+        print(line)
+        summary = {"key": key_path.name, "blind": True, "time": datetime.now().isoformat(timespec="seconds"),
+                   "passed": ok, "checks": len(rows), "files_failed": len(errors)}
+        (res / f"{key_path.stem}_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+        return
     print(line)
     print(f"S2 on real bids  |  {key_path.name}  |  {datetime.now():%Y-%m-%d %H:%M}")
     print(line)

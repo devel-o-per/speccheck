@@ -13,11 +13,12 @@ What it does, in order:
 Usage (repo root; one round = one command, see heldout_private\\RUNBOOK.md):
   Round 1:  v3 was run on Dec 1 (missed) and moved to dev as P23-P26.
   Round 2:  v4 was run on Dec 2 (missed) and moved to dev as P27 + the Austin switchgear bids.
-  Round 3:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v5 --s2
+  Final:    venv\\Scripts\\python.exe scripts\\run_heldout.py --set v6 --s2   (run ONCE; the published number)
+  v5 was NOT run: moved on Dec 3 to the BLIND dev group (eval/blind_labels.csv as P28-P29, and
+            eval/s2_real_keys/austin_autotransformer.json); the scorers print totals only for it.
+            Reason: v5 shares its spec with the v7 progress set, so v6 is the cleaner final test.
   Progress check after every batch (repeatable, never published):
             venv\\Scripts\\python.exe scripts\\run_heldout.py --set v7 --s2 --progress
-  Round 3:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v6 --s2
-  Round 4:  venv\\Scripts\\python.exe scripts\\run_heldout.py --set v7 --s2
   Each set is used ONCE: a second run of the same set stops unless --again is given (only for a run that
   crashed before scoring, e.g. no internet).
   (private folder default: ..\\heldout_private\\<set>; change with --private)
@@ -62,9 +63,12 @@ def main() -> None:
                     help="PROGRESS CHECK on the set kept for that purpose (see RUNBOOK): may be run after every batch, "
                          "results go to results_progress_<time>, and the numbers are never published as accuracy")
     args = ap.parse_args()
-    PROGRESS_SET = "v7"   # decided Dec 2: v7 tracks progress after every batch; v5, v6 stay one-time held-out rounds
+    PROGRESS_SET = "v7"   # decided Dec 2: v7 tracks progress after every batch; v6 is the one-time final round
     if args.progress and args.set != PROGRESS_SET:
         sys.exit(f"STOP: --progress is only for {PROGRESS_SET}. {args.set} is a one-time held-out round.")
+    if args.set == "v5":
+        sys.exit("STOP: v5 was moved to the blind dev group on Dec 3 (P28-P29, austin_autotransformer); "
+                 "it is no longer held-out. The final round is v6.")
     if args.set == PROGRESS_SET and not args.progress:
         sys.exit(f"STOP: {PROGRESS_SET} is the progress-check set; run it with --progress (its numbers are never published).")
 
@@ -137,6 +141,9 @@ def main() -> None:
     kind = "PROGRESS CHECK, repeatable, never published as accuracy" if args.progress else "held-out"
     print(f"SAFE TO SEND TO PERSON A (overall numbers only, {kind} {args.set}):")
     print(f"  S1 accuracy {s['correct']}/{s['rows']} = {100 * s['accuracy']:.1f}%")
+    if s.get("accuracy_answered") is not None:
+        print(f"  accuracy on answered rows {s['answered_correct']}/{s['answered_rows']} = "
+              f"{100 * s['accuracy_answered']:.1f}% (rows not sent to review and found)")
     print(f"  deviations caught {'n/a' if rec is None else f'{100 * rec:.0f}%'} | false alarms {s['false_alarms']} | "
           f"safe misses {s['safe_misses']} | not found {s['not_found']}")
     print(f"  needs_review rate (labeled rows) {100 * s['needs_review_rate_labeled']:.0f}% | confidence 0.9+ right {hi_txt}")

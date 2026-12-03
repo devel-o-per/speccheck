@@ -28,7 +28,7 @@
       "unpriced_gaps": [],
       "leveled_price": 73350.0,
       "deviations": 0,
-      "missing": 37,
+      "missing": 31,
       "lead_time_weeks_min": 14.0,
       "lead_time_weeks_max": 16.0,
       "citations": [
@@ -41,7 +41,7 @@
         {
           "doc_id": "bid_vregen_vendora_synthetic.pdf",
           "page": 1,
-          "quote": "Delivery to site 14-16 weeks after approved submittals.",
+          "quote": "Delivery to site 14-16 weeks after approved submittals. Submittals will be issued within 2 weeks after receipt of",
           "verified": true
         },
         {
@@ -107,7 +107,7 @@
         {
           "doc_id": "bid_vregen_vendora_synthetic.pdf",
           "page": 2,
-          "quote": "Prices do not include sales or use tax.",
+          "quote": "5.2 Sales and use tax.",
           "verified": true
         },
         {
@@ -124,7 +124,7 @@
       "quoted_price": 62400.0,
       "plugs": [
         {
-          "scope": "Operation and maintenance personnel training",
+          "scope": "Training of facility operation and maintenance personnel",
           "amount": 1200.0,
           "source_vendor": "Vendor A (synthetic)",
           "citation": {
@@ -146,7 +146,7 @@
       "unpriced_gaps": [],
       "leveled_price": 63600.0,
       "deviations": 3,
-      "missing": 41,
+      "missing": 44,
       "lead_time_weeks_min": 18.0,
       "lead_time_weeks_max": 22.0,
       "citations": [
@@ -244,7 +244,7 @@
       "unpriced_gaps": [],
       "leveled_price": 71925.0,
       "deviations": 0,
-      "missing": 37,
+      "missing": 31,
       "lead_time_weeks_min": 16.0,
       "lead_time_weeks_max": 18.0,
       "citations": [
@@ -263,7 +263,7 @@
         {
           "doc_id": "bid_vregen_vendorc_synthetic.pdf",
           "page": 1,
-          "quote": "$57,900.00",
+          "quote": "Cummins C60D6C generator set on permanent trailer, with sub-base 100-gallon $57,900.00",
           "verified": true
         },
         {
@@ -340,25 +340,6 @@
       "quoted_price": 59330.0,
       "plugs": [
         {
-          "scope": "Operation and maintenance personnel training",
-          "amount": 1200.0,
-          "source_vendor": "Vendor A (synthetic)",
-          "citation": {
-            "doc_id": "bid_vregen_vendora_synthetic.pdf",
-            "page": 1,
-            "quote": "4 Training of facility operation and maintenance personnel (one 4-hour session on $1,200.00",
-            "verified": true
-          },
-          "why": "Vendor D (synthetic) does not mention it; the spec requires it",
-          "spec_citation": {
-            "doc_id": "spec_generator_us_vre.pdf",
-            "page": 10,
-            "quote": "Provide training of facility operation and maintenance personnel.",
-            "verified": true
-          },
-          "rule": "highest price quoted for this scope by another bidder"
-        },
-        {
           "scope": "Freight to site",
           "amount": 2100.0,
           "source_vendor": "Vendor A (synthetic)",
@@ -376,9 +357,9 @@
       "unpriced_gaps": [
         "Air permit applications and fees: Vendor D (synthetic) excludes it and no other bid prices it separately. Ask Vendor D (synthetic) for a price."
       ],
-      "leveled_price": 62630.0,
+      "leveled_price": 61430.0,
       "deviations": 3,
-      "missing": 41,
+      "missing": 44,
       "lead_time_weeks_min": 20.0,
       "lead_time_weeks_max": 24.0,
       "citations": [
@@ -391,7 +372,7 @@
         {
           "doc_id": "bid_vregen_vendord_synthetic.pdf",
           "page": 1,
-          "quote": "Delivery to site 20-24 weeks after approval of submittals.",
+          "quote": "Delivery to site 20-24 weeks after approval of submittals. Submittals will be issued within 3 weeks after receipt of",
           "verified": true
         },
         {
@@ -479,7 +460,7 @@
       "citation": {
         "doc_id": "bid_vregen_vendora_synthetic.pdf",
         "page": 1,
-        "quote": "Delivery to site 14-16 weeks after approved submittals.",
+        "quote": "Delivery to site 14-16 weeks after approved submittals. Submittals will be issued within 2 weeks after receipt of",
         "verified": true
       }
     },
@@ -487,7 +468,7 @@
       "vendor": "Vendor B (synthetic)",
       "weeks_after_po_min": 18.0,
       "weeks_after_po_max": 22.0,
-      "quoted": "18-22 weeks after receipt of purchase order",
+      "quoted": "18-22 weeks after receipt of order",
       "how": "Vendor B (synthetic): 18-22 weeks after PO (as quoted).",
       "citation": {
         "doc_id": "bid_vregen_vendorb_synthetic.pdf",
@@ -500,7 +481,7 @@
       "vendor": "Vendor C (synthetic)",
       "weeks_after_po_min": 16.0,
       "weeks_after_po_max": 18.0,
-      "quoted": "16-18 weeks ARO",
+      "quoted": "16-18 weeks after receipt of order",
       "how": "Vendor C (synthetic): 16-18 weeks after PO (as quoted).",
       "citation": {
         "doc_id": "bid_vregen_vendorc_synthetic.pdf",
@@ -518,7 +499,7 @@
       "citation": {
         "doc_id": "bid_vregen_vendord_synthetic.pdf",
         "page": 1,
-        "quote": "Delivery to site 20-24 weeks after approval of submittals.",
+        "quote": "Delivery to site 20-24 weeks after approval of submittals. Submittals will be issued within 3 weeks after receipt of",
         "verified": true
       }
     }
@@ -546,7 +527,7 @@
       "spec_citation": {
         "doc_id": "spec_generator_us_vre.pdf",
         "page": 1,
-        "quote": "consisting of appropriately sized Type DLO (Diesel Locomotive Cable) conductors rated for the generator’s full load output",
+        "quote": "portable, flexible output cabling, consisting of appropriately sized Type DLO",
         "verified": true
       },
       "status_by_vendor": {
@@ -562,7 +543,7 @@
       "spec_citation": {
         "doc_id": "spec_generator_us_vre.pdf",
         "page": 10,
-        "quote": "Employ and pay for services of equipment manufacturer's field service representative(s) to:",
+        "quote": "Employ and pay for services of equipment manufacturer's field service representative(s)",
         "verified": true
       },
       "status_by_vendor": {
@@ -573,7 +554,7 @@
       }
     },
     {
-      "scope": "Operation and maintenance personnel training",
+      "scope": "Training of facility operation and maintenance personnel",
       "spec_status": "required",
       "spec_citation": {
         "doc_id": "spec_generator_us_vre.pdf",
@@ -585,7 +566,7 @@
         "Vendor A (synthetic)": "priced",
         "Vendor B (synthetic)": "excluded",
         "Vendor C (synthetic)": "priced",
-        "Vendor D (synthetic)": "not_mentioned"
+        "Vendor D (synthetic)": "priced"
       }
     },
     {
@@ -723,12 +704,12 @@
       }
     }
   ],
-  "recommendation": "Vendor C (synthetic): fewest deviations (0 vs 3) for USD 9,295 more than Vendor D (synthetic) after leveling. Conditional: confirm Vendor C (synthetic)'s total (printed USD 71,295 vs line items USD 71,925).",
+  "recommendation": "Vendor C (synthetic): fewest deviations (0 vs 3) for USD 10,495 more than Vendor D (synthetic) after leveling. Conditional: confirm Vendor C (synthetic)'s total (printed USD 71,295 vs line items USD 71,925).",
   "recommendation_reasons": [
     "Vendor A (synthetic): quoted USD 69,750, leveled USD 73,350 [Load bank test (4-hour, full load, independent testing agency) +USD 3,600 (from Vendor B (synthetic))]; S1: 0 deviation(s)",
-    "Vendor B (synthetic): quoted USD 62,400, leveled USD 63,600 [Operation and maintenance personnel training +USD 1,200 (from Vendor A (synthetic))]; S1: 3 deviation(s)",
+    "Vendor B (synthetic): quoted USD 62,400, leveled USD 63,600 [Training of facility operation and maintenance personnel +USD 1,200 (from Vendor A (synthetic))]; S1: 3 deviation(s)",
     "Vendor C (synthetic): quoted USD 71,295, leveled USD 71,925; S1: 0 deviation(s)",
-    "Vendor D (synthetic): quoted USD 59,330, leveled USD 62,630 [Operation and maintenance personnel training +USD 1,200 (from Vendor A (synthetic)), Freight to site +USD 2,100 (from Vendor A (synthetic))]; 1 unpriced gap(s); S1: 3 deviation(s)",
+    "Vendor D (synthetic): quoted USD 59,330, leveled USD 61,430 [Freight to site +USD 2,100 (from Vendor A (synthetic))]; 1 unpriced gap(s); S1: 3 deviation(s)",
     "Vendor D (synthetic) is cheapest after leveling but has 3 deviation(s): the low price does not buy the specified product.",
     "2 conflict(s) sent to human review."
   ],
@@ -736,7 +717,7 @@
     {
       "kind": "bid_claims_compliance_but_deviations_found",
       "vendor": "Vendor B (synthetic)",
-      "description": "Vendor B (synthetic) states full compliance, but S1 found 3 deviation(s) for C60D6R: engine generator manufacturer; stator and rotor temperature rise; cool down time delay",
+      "description": "Vendor B (synthetic) states full compliance, but S1 found 3 deviation(s) for C60D6R: engine generator unit manufacturer; stator and rotor temperature rise; remote monitoring",
       "citations": [
         {
           "doc_id": "bid_vregen_vendorb_synthetic.pdf",
@@ -758,8 +739,8 @@
         },
         {
           "doc_id": "spec_generator_us_vre.pdf",
-          "page": 7,
-          "quote": "Cool down time delay 0-15 minute adjustable.",
+          "page": 8,
+          "quote": "System shall support remote monitoring via web-based interface.",
           "verified": true
         }
       ]
@@ -767,7 +748,7 @@
     {
       "kind": "bid_claims_compliance_but_deviations_found",
       "vendor": "Vendor D (synthetic)",
-      "description": "Vendor D (synthetic) states full compliance, but S1 found 3 deviation(s) for C60D6R: engine generator manufacturer; stator and rotor temperature rise; cool down time delay",
+      "description": "Vendor D (synthetic) states full compliance, but S1 found 3 deviation(s) for C60D6R: engine generator unit manufacturer; stator and rotor temperature rise; remote monitoring",
       "citations": [
         {
           "doc_id": "bid_vregen_vendord_synthetic.pdf",
@@ -789,8 +770,8 @@
         },
         {
           "doc_id": "spec_generator_us_vre.pdf",
-          "page": 7,
-          "quote": "Cool down time delay 0-15 minute adjustable.",
+          "page": 8,
+          "quote": "System shall support remote monitoring via web-based interface.",
           "verified": true
         }
       ]
@@ -831,17 +812,32 @@
   ],
   "clarifications": {
     "Vendor A (synthetic)": [
-      "Air permit applications and fees: Vendor A (synthetic) does not mention it and no bid prices it separately. Ask Vendor A (synthetic) to confirm it is included."
+      "Air permit applications and fees: Vendor A (synthetic) does not mention it (the spec requires it). Ask Vendor A (synthetic) to confirm it is included or to price it; not plugged."
     ],
     "Vendor B (synthetic)": [
       "Option not offered: Extended warranty (5 years total) through generator manufacturer (spec asks for it as an option).",
-      "Air permit applications and fees: Vendor B (synthetic) does not mention it and no bid prices it separately. Ask Vendor B (synthetic) to confirm it is included."
+      "Air permit applications and fees: Vendor B (synthetic) does not mention it (the spec requires it). Ask Vendor B (synthetic) to confirm it is included or to price it; not plugged."
     ],
     "Vendor C (synthetic)": [
-      "Air permit applications and fees: Vendor C (synthetic) does not mention it and no bid prices it separately. Ask Vendor C (synthetic) to confirm it is included."
+      "Air permit applications and fees: Vendor C (synthetic) does not mention it (the spec requires it). Ask Vendor C (synthetic) to confirm it is included or to price it; not plugged."
     ],
     "Vendor D (synthetic)": [
       "Option not offered: Extended warranty (5 years total) through generator manufacturer (spec asks for it as an option)."
     ]
+  },
+  "unreadable": [],
+  "cost_risks": [],
+  "unconfirmed_prices": {},
+  "bid_files": [
+    "bid_vregen_vendora_synthetic.pdf",
+    "bid_vregen_vendorb_synthetic.pdf",
+    "bid_vregen_vendorc_synthetic.pdf",
+    "bid_vregen_vendord_synthetic.pdf"
+  ],
+  "s1_models": {
+    "Vendor A (synthetic)": "C60D6C",
+    "Vendor B (synthetic)": "C60D6R",
+    "Vendor C (synthetic)": "C60D6C",
+    "Vendor D (synthetic)": "C60D6R"
   }
 }

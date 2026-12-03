@@ -374,7 +374,8 @@ def load_vocab(path: Path) -> list[str]:
 
 
 def score(labels: list[dict], results_dir: Path, details_path: Path, summary_path: Path,
-          labels_name: str, tags: dict[str, str] | None = None, vocab: list[str] | None = None) -> dict:
+          labels_name: str, tags: dict[str, str] | None = None, vocab: list[str] | None = None,
+          blind: bool = False) -> dict:
     tags, vocab = tags or {}, vocab or []
     pairs = defaultdict(list)
     for r in labels:
@@ -441,6 +442,43 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
                       "correct": sum(x["correct"] for x in b),
                       "avg_confidence": sum(x["confidence"] for x in b) / len(b) if b else None})
 
+    # accuracy on answered rows: rows where S1 gave its own verdict (complies, deviates or missing), i.e. it
+    # did not send the row to a person and did not miss the requirement. Shows what the Evidence Gate does.
+    answered = [r for r in rows_out if r["got"] in ("complies", "deviates", "missing")]
+    answered_ok = sum(r["correct"] for r in answered)
+    marked_complies = sum(r["expected"] == "deviates" and r["got"] == "complies" for r in rows_out)
+
+    if blind:
+        # BLIND validation group (a held-out round moved to dev without being run): totals only.
+        # No rows, no pair names, no details file, so the group stays a fair test of generalisation.
+        line = "-" * 72
+        print()
+        print(line)
+        print(f"BLIND group  |  {labels_name}  |  {datetime.now():%Y-%m-%d %H:%M}  |  totals only")
+        print(line)
+        if not n:
+            print(f"No result files for the blind group (pairs skipped: {len(skipped)}).")
+            return {}
+        print(f"Pairs scored   : {len(pairs) - len(skipped)} of {len(pairs)}   |   label rows scored: {n}")
+        print(f"ACCURACY                          {correct}/{n}  = {pct(correct, n)}")
+        print(f"Accuracy on answered rows         {answered_ok}/{len(answered)}  = {pct(answered_ok, len(answered))}")
+        print(f"needs_review rate, labeled rows   {nr_labeled}/{n} = {pct(nr_labeled, n)}"
+              f"   (answer sheet {pct(per['needs_review']['expected'], n)})")
+        print(f"Real deviations marked complies   {marked_complies}   |   false alarms {len(false_alarms)}")
+        print(line)
+        summary = {"labels": labels_name, "blind": True, "time": datetime.now().isoformat(timespec="seconds"),
+                   "pairs_scored": len(pairs) - len(skipped), "pairs_total": len(pairs), "rows": n,
+                   "correct": correct, "accuracy": correct / n,
+                   "answered_rows": len(answered), "answered_correct": answered_ok,
+                   "accuracy_answered": answered_ok / len(answered) if answered else None,
+                   "needs_review_rate_labeled": nr_labeled / n,
+                   "needs_review_rate_expected": per["needs_review"]["expected"] / n,
+                   "deviations_marked_complies": marked_complies, "false_alarms": len(false_alarms)}
+        summary_path.parent.mkdir(parents=True, exist_ok=True)
+        with open(summary_path, "w", encoding="utf-8") as f:
+            json.dump(summary, f, indent=2)
+        return summary
+
     # ---------------------------------------------------------------- printed report
     line = "-" * 72
     print(line)
@@ -459,6 +497,8 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
         print(f"  WARNING model: {w}")
     print()
     print(f"ACCURACY                     {correct}/{n}  = {pct(correct, n)}")
+    print(f"Accuracy on answered rows    {answered_ok}/{len(answered)}  = {pct(answered_ok, len(answered))}"
+          f"   (rows S1 did not send to review and did find)")
     d = per["deviates"]
     print(f"Deviations caught (recall)   {d['correct']}/{d['expected']}  = {pct(d['correct'], d['expected'])}")
     print(f"False alarms (said deviates, was not)   {len(false_alarms)}")
@@ -556,6 +596,8 @@ def score(labels: list[dict], results_dir: Path, details_path: Path, summary_pat
         "labels": labels_name, "time": datetime.now().isoformat(timespec="seconds"),
         "pairs_scored": len(pairs) - len(skipped), "pairs_total": len(pairs), "skipped": skipped,
         "rows": n, "correct": correct, "accuracy": correct / n,
+        "answered_rows": len(answered), "answered_correct": answered_ok,
+        "accuracy_answered": answered_ok / len(answered) if answered else None,
         "deviation_recall": per["deviates"]["recall"], "false_alarms": len(false_alarms),
         "safe_misses": len(safe_misses), "not_found": len(not_found),
         "needs_review_rate_labeled": nr_labeled / n,
@@ -631,8 +673,9 @@ def main() -> None:
         print(f"Edge-case tags: {tags_path.name} ({len(tags)} rows)")
 
     stem = labels_path.stem
+    blind = labels_path.name.lower().startswith("blind_")   # eval/blind_labels.csv: totals only
     score(labels, results_dir, results_dir / f"score_details_{stem}.csv",
-          results_dir / f"score_summary_{stem}.json", labels_path.name, tags, vocab)
+          results_dir / f"score_summary_{stem}.json", labels_path.name, tags, vocab, blind=blind)
 
 
 if __name__ == "__main__":
