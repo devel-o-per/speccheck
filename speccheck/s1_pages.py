@@ -12,7 +12,9 @@ checks each requirement against the submittal's own page text, the way an engine
   4. hand-over    the answer becomes one ProductFact (cited page + quote) and one _Match, so _decide, the document
                   rules, the evidence rules and the Evidence Gate run unchanged
   5. missing      the judge saw only some pages: if it says missing but another page holds 2+ of the requirement's
-                  key words, the next 4 such pages are judged once more; still missing -> review
+                  key words, the next 4 such pages are judged once more; the second answer stands (still missing ->
+                  missing; the unread-page safety in check_submittal still turns missing into review when a page
+                  could not be read)
 Picture pages carry their vision transcription as text (read by _load), like every other page."""
 import atexit
 import os
@@ -108,7 +110,7 @@ _EXTRA_GENERIC = {"provide", "furnish", "include", "equip", "perform", "specifie
                   "contractor", "submittal", "submit", "following", "shall", "each", "unit", "units", "supplied",
                   "manufacturer", "product", "products", "item", "items", "system"}
 
-_STATS = {"pairs": 0, "judge_calls": 0, "kind_calls": 0, "no_page": 0, "missing_safety": 0, "safety_review": 0}
+_STATS = {"pairs": 0, "judge_calls": 0, "kind_calls": 0, "no_page": 0, "missing_safety": 0, "safety_still_missing": 0}
 _STATS_LOCK = threading.Lock()
 
 
@@ -230,12 +232,9 @@ def judge_one(llm, r: Requirement, pages: list[Page], page_words, kinds, header)
     _bump("missing_safety")
     again = near[:RETRY_PAGES]
     ans2 = _ask(llm, r, again, by_num, kinds, header)
-    if ans2.judgement != "missing":
-        return ans2, nums + again
-    _bump("safety_review")
-    where = ", ".join(f"p.{n}" for n in near[:6])
-    return _PageAnswer(reason=f"Item words found on {where}, not confirmed by the page judge: a person checks.",
-                       judgement="unclear"), nums + again
+    if ans2.judgement == "missing":
+        _bump("safety_still_missing")   # the second look found nothing either: missing stands
+    return ans2, nums + again
 
 
 # --- 4. hand-over ------------------------------------------------------------------------------------------------------

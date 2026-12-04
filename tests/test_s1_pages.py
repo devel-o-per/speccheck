@@ -87,15 +87,27 @@ def test_judge_prompt_holds_requirement_spec_sentence_and_marked_pages():
     assert "--- PAGE 2 (ORDER) ---" in pr and "--- PAGE 6 (DATASHEET) ---" in pr
 
 
-def test_missing_triggers_one_more_look_on_the_next_pages_then_review():
+def _spare_pages():
     pages = PAGES + [page(n, f"Spare sheet {n}\nbattery charger mounting bracket") for n in range(7, 12)]
-    words = {p.page: P._words(p.text) for p in pages}
-    kinds = {**KINDS, **{n: "CATALOG" for n in range(7, 12)}}
+    return pages, {p.page: P._words(p.text) for p in pages}, {**KINDS, **{n: "CATALOG" for n in range(7, 12)}}
+
+
+def test_missing_twice_stays_missing_after_one_more_look():
+    pages, words, kinds = _spare_pages()
     miss = P._PageAnswer(reason="Not on these pages.", judgement="missing")
     llm = FakeLLM([miss, miss.model_copy()])
     ans, shown = P.judge_one(llm, req(), pages, words, kinds, "h")
-    assert len(llm.prompts) == 2 and ans.judgement == "unclear" and "Item words found on p." in ans.reason
-    assert len(shown) == len(set(shown))
+    assert len(llm.prompts) == 2 and ans.judgement == "missing"   # no review only because words appear elsewhere
+    assert len(shown) == len(set(shown)) and set(shown) & set(range(7, 12))   # the second look saw other pages
+
+
+def test_the_second_look_answer_stands_when_it_finds_the_item():
+    pages, words, kinds = _spare_pages()
+    found = P._PageAnswer(reason="On the spare sheet.", judgement="unclear", page=7,
+                          quote="battery charger mounting bracket")
+    llm = FakeLLM([P._PageAnswer(reason="Not here.", judgement="missing"), found])
+    ans, _ = P.judge_one(llm, req(), pages, words, kinds, "h")
+    assert ans.judgement == "unclear" and ans.page == 7
 
 
 def test_missing_stands_when_no_other_page_holds_the_words():
