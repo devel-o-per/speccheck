@@ -9,6 +9,12 @@ from speccheck import llm as L
 from speccheck.s1_compliance import SECOND_LOOK, _MatchPlan, check_submittal
 from speccheck.schemas import SpecExtraction, SubmittalExtraction
 
+
+@pytest.fixture(autouse=True)
+def _fact_list_judge(monkeypatch):
+    """These tests check the default fact-list judge; the page judge (S1_JUDGE=pages) has its own tests."""
+    monkeypatch.delenv("S1_JUDGE", raising=False)
+
 SPEC = Path("data/specs/spec_synthetic_generator_riverside_263213.pdf")
 SUB = Path("data/submittals/ds_generator_synthetic_riverside_vendorc.pdf")
 pytestmark = pytest.mark.skipif(not (SPEC.exists() and SUB.exists()), reason="Riverside documents missing")

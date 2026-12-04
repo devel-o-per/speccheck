@@ -2085,7 +2085,14 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
         return unreadable_report(spec_path, submittal_path, model, e)
     spec = extract_spec(spec_path, llm, equipment_of(sub_pages))
     sub = extract_submittal(submittal_path, llm, model)
-    matches = _second_look(llm, spec, sub, _match(llm, spec, sub))
+    from speccheck import s1_pages
+    judged: list[ProductFact] = []   # page judge: one cited fact per judged requirement (S1_JUDGE=pages)
+    if s1_pages.enabled():
+        matches, judged = s1_pages.judge(llm, spec, sub, sub_pages, Path(submittal_path).name, equipment_of(sub_pages),
+                                         len(sub.facts))
+    else:
+        matches = _second_look(llm, spec, sub, _match(llm, spec, sub))
+    pool = sub.facts + judged   # what match fact ids point to; the passes over all facts still read sub.facts only
 
     extra = _find_model_list(spec_path, spec_pages, llm, spec.requirements)
     if extra:
@@ -2129,14 +2136,14 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
             findings.append(_decide_model_list(r, model_fact, spec_pages, sub_pages, maker_fact))
             continue
         m = matches.get(r.req_id)
-        ids = [i for i in (m.fact_ids if m else []) if 0 <= i < len(sub.facts)]
-        facts_r = [sub.facts[i] for i in ids]
+        ids = [i for i in (m.fact_ids if m else []) if 0 <= i < len(pool)]
+        facts_r = [pool[i] for i in ids]
         set_aside = 0
         if len(facts_r) > 1:   # one unverifiable extra quote should not block a row that a verified quote supports
             ok = [x for x in facts_r if verify_citation(x.citation, sub_pages).verified]
             if ok and len(ok) < len(facts_r):
                 set_aside, facts_r = len(facts_r) - len(ok), ok
-                m = m.model_copy(update={"fact_ids": [i for i in ids if sub.facts[i] in ok]})
+                m = m.model_copy(update={"fact_ids": [i for i in ids if pool[i] in ok]})
         rdim = to_base(1, r.unit) if r.unit else None
         if rdim and r.value_max is None and _capability_fact(facts_r, rdim[0]) is None:
             cap_all = _capability_fact(sub.facts, rdim[0])
@@ -2212,6 +2219,11 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
                                  f"(pictures beyond the vision cap or not readable). {f.explanation}")
                 f.gate.passed, f.gate.confidence = False, min(f.gate.confidence, 0.5)
                 f.gate.reasons.append("submittal pages not read: missing not concluded")
+
+    if s1_pages.enabled():
+        mt = llm.meta
+        print(f"  [S1 pages] {Path(submittal_path).name}: AI use for this pair: {mt.llm_calls} calls, "
+              f"{mt.input_tokens:,} in / {mt.output_tokens:,} out tokens, ${mt.cost_usd:.4f}")
 
     counts: dict[str, int] = {}
     for f in findings:
