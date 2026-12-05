@@ -112,7 +112,7 @@ Each S1 case compares one specification with one data sheet or submittal. The fu
 
 | File | Pairs | Rows | complies | deviates | missing | needs_review | Trap cases |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `dev_labels.csv` | P01–P19, P23–P27 | 301 | 159 | 37 | 42 | 63 | 57 |
+| `dev_labels.csv` | P01–P19, P23–P27 | 301 | 158 | 36 | 41 | 66 | 57 |
 | `illustrative_labels.csv` | P20–P22 (synthetic) | 69 | 57 | 7 | 2 | 3 | 7 |
 | `blind_labels.csv` | P28–P29 (BLIND, former held-out v5) | 64 | 33 | 4 | 12 | 15 | 9 |
 | held-out rounds | private | v6: 47 rows (the final run); v7: 33 rows (repeatable progress check, never published) | published after each run | | | | |
