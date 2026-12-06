@@ -1143,8 +1143,11 @@ def material_only_deviation(req: Requirement, f: Finding, facts: list[ProductFac
 
 def apply_evidence_rules(req: Requirement, f: Finding, facts: list[ProductFact], sub_facts: list[ProductFact],
                          sub_pages: list[Page], lines: Lines, unread: list[int]) -> Finding:
+    from speccheck.s1_compliance import _page_judge_on
+    pages_mode = _page_judge_on()   # the page judge's evidence check and ORDER-page rule replace two rules below
     f = conflict_check(req, f, sub_facts, sub_pages)
-    f = ai_complies_guard(req, f, facts)
+    if not pages_mode:
+        f = ai_complies_guard(req, f, facts)
     f = material_only_deviation(req, f, facts, lines)
     f = search_before_missing(req, f, lines)
     if not is_open(f):
@@ -1156,7 +1159,7 @@ def apply_evidence_rules(req: Requirement, f: Finding, facts: list[ProductFact],
                  lambda: standard_ids(req, f, lines),
                  lambda: stated_term(req, f, related, lines),
                  lambda: choice_list(req, f, related, lines),
-                 lambda: order_page(req, f, lines),
+                 lambda: f if pages_mode else order_page(req, f, lines),
                  lambda: derived_kva(req, f, lines),
                  lambda: printed_nowhere(req, f, related, lines, unread)):
         f = rule()

@@ -110,7 +110,8 @@ def test_the_second_look_answer_stands_when_it_finds_the_item():
     assert ans.judgement == "unclear" and ans.page == 7
 
 
-def test_missing_stands_when_no_other_page_holds_the_words():
+def test_missing_stands_when_no_other_page_holds_the_words(monkeypatch):
+    monkeypatch.setattr(P, "SHOW_ALL", 3)   # a longer submittal: only the matched pages are shown
     r = req(param="seismic certification", op="present", value=None, unit=None,
             quote="Unit shall be seismically certified to IBC 2018.", value_text="IBC 2018")
     llm = FakeLLM([P._PageAnswer(reason="Nothing about seismic.", judgement="missing")])
@@ -118,7 +119,8 @@ def test_missing_stands_when_no_other_page_holds_the_words():
     assert ans.judgement == "missing" and shown == [2, 5] and len(llm.prompts) == 1   # only the ORDER pages shown
 
 
-def test_no_word_and_no_order_page_means_missing_without_a_call():
+def test_no_word_and_no_order_page_means_missing_without_a_call(monkeypatch):
+    monkeypatch.setattr(P, "SHOW_ALL", 3)
     r = req(param="seismic certification", op="present", value=None, unit=None,
             quote="Unit shall be seismically certified to IBC 2018.", value_text="IBC 2018")
     llm = FakeLLM()

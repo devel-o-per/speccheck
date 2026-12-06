@@ -190,6 +190,85 @@ def _undouble(text: str) -> str:
     return "\n".join(out)
 
 
+TIGHT_X = 1.5          # word spacing (points) for a page whose words ran together at pdfplumber's default (3)
+RUN_TOGETHER_MIN = 5   # run-together words on a page before it is re-read
+
+
+def respace_on() -> bool:
+    """Re-reading run-together pages is part of the page judge (S1_JUDGE=pages); the default path reads as before."""
+    return os.getenv("S1_JUDGE", "").strip().lower() == "pages"
+
+
+def run_together(text: str | None) -> list[str]:
+    """Words a text layer printed without spaces: 'Overalltransformercabinetdimensionsshallnotexceed',
+    'QuotedImpedanceVoltage(IZ)'. Web links and unmapped glyph codes '(cid:12)' are not counted."""
+    return [w for w in (text or "").split() if len(w) >= 15 and "(cid:" not in w and "/" not in w
+            and (len(re.findall(r"[a-z][A-Z]", w)) >= 2 or re.search(r"[A-Za-z]{20,}", w))]
+
+
+def _respace(pdf_pages, raw: list[str], words: list, cols: list[str]) -> list[int]:
+    """Pages whose words ran together are read again with tighter word spacing; kept only when that halves the
+    run-together words (a drawing whose labels have no spaces at all stays as it is). Changes the lists in place."""
+    done = []
+    for i, p in enumerate(pdf_pages):
+        before = len(run_together(raw[i]))
+        if before < RUN_TOGETHER_MIN:
+            continue
+        try:
+            text = _undouble(p.extract_text(x_tolerance=TIGHT_X) or "")
+            w = p.extract_words(x_tolerance=TIGHT_X)
+        except Exception:
+            continue
+        if 2 * len(run_together(text)) <= before:
+            raw[i], words[i] = text, w
+            cols[i] = _undouble(_column_text(p, w))
+            done.append(i)
+    return done
+
+
+def _gutter(words: list[dict], width: float) -> float:
+    """The vertical line in the middle third crossed by the fewest words (as in _column_text)."""
+    best_x, best_cross, x = width * 0.33, None, width * 0.33
+    while x <= width * 0.67:
+        cross = sum(1 for w in words if w["x0"] < x < w["x1"])
+        if best_cross is None or cross < best_cross:
+            best_x, best_cross = x, cross
+        x += 2
+    return best_x
+
+
+ROW_GAP, ROW_SHARE, ROW_CELL = 40.0, 0.6, 4   # points; share of two-sided lines; words in the shorter cell
+_BULLET = set("�•▪●■–-*o")
+
+
+def is_table_page(p: Page) -> bool:
+    """A page the two-column reader split, although its 'columns' are a label | value table ('Voltage regulation
+    ... ± 0.5%'): most lines with words on both sides of the gutter have a wide gap between the two sides, the shorter
+    side is a short cell, and the lines are not bullet lists (bulleted columns are real columns). Such a page reads
+    right row by row (raw_text keeps each visual row whole)."""
+    if not p.column_text or p.from_image or not p.words or not p.size[0]:
+        return False
+    W = [{"text": t, "x0": a, "x1": b, "top": c} for t, a, b, c in p.words]
+    g = _gutter(W, p.size[0])
+    two, wide, cells, bullets = 0, 0, [], 0
+    for line in _lines(W):
+        if any(w["x0"] < g < w["x1"] for w in line):
+            continue
+        left = [w for w in line if w["x1"] <= g]
+        right = [w for w in line if w["x0"] >= g]
+        if not (left and right):
+            continue
+        two += 1
+        bullets += any(len(w["text"]) <= 2 and w["text"][:1] in _BULLET for w in line)
+        if right[0]["x0"] - left[-1]["x1"] >= ROW_GAP:
+            wide += 1
+            cells.append(min(len(left), len(right)))
+    if not two or wide < ROW_SHARE * two or bullets > 0.2 * two:
+        return False
+    cells.sort()
+    return cells[len(cells) // 2] <= ROW_CELL
+
+
 def read_pdf(path: str | Path, garbled_to_vision: bool = False) -> list[Page]:
     """garbled_to_vision: a page whose text layer is unreadable (is_garbled) is read by vision and marked garbled.
     Used for submittals, whose lines prove compliance; specs and bids are read as before."""
@@ -199,8 +278,12 @@ def read_pdf(path: str | Path, garbled_to_vision: bool = False) -> list[Page]:
         tables = [_tables(p) for p in pdf.pages]
         words = [_words(p) for p in pdf.pages]
         cols = [_undouble(_column_text(p, w)) for p, w in zip(pdf.pages, words)]
+        respaced = _respace(pdf.pages, raw, words, cols) if respace_on() else []
         pictures = [i for i, p in enumerate(pdf.pages) if _is_picture_page(p, raw[i])]
         sizes = [(float(p.width), float(p.height)) for p in pdf.pages]
+    if respaced:
+        print(f"  [pdf] {path.name}: words run together on pages {page_list([i + 1 for i in respaced])}: "
+              f"re-read with tighter word spacing")
     repeated = _find_repeated(raw)
     pages = []
     for i in range(len(raw)):

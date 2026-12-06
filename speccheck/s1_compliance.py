@@ -107,6 +107,13 @@ How to fill each fact:
 # Extraction
 # ---------------------------------------------------------------------------
 
+def _page_judge_on() -> bool:
+    """S1_JUDGE=pages. Two evidence rules that only repeat what the page judge's verdict definitions and evidence check
+    already decide are off in that mode (measured on dev answers: they turned more right verdicts wrong than the
+    reverse): ai_complies_guard and order_page (s1_evidence)."""
+    return os.getenv("S1_JUDGE", "").strip().lower() == "pages"
+
+
 def _load(path: str | Path, model: str | None = None, submittal: bool = False) -> list[Page]:
     """The pages to read. Refused only when no page has text (nothing could be read, vision included).
     With a model: in a document that holds several products, only that model's pages (scope_to_model).
@@ -2089,7 +2096,7 @@ def check_submittal(spec_path: str | Path, submittal_path: str | Path, model: st
     judged: list[ProductFact] = []   # page judge: one cited fact per judged requirement (S1_JUDGE=pages)
     if s1_pages.enabled():
         matches, judged = s1_pages.judge(llm, spec, sub, sub_pages, Path(submittal_path).name, equipment_of(sub_pages),
-                                         len(sub.facts))
+                                         len(sub.facts), spec_pages, model)
     else:
         matches = _second_look(llm, spec, sub, _match(llm, spec, sub))
     pool = sub.facts + judged   # what match fact ids point to; the passes over all facts still read sub.facts only
