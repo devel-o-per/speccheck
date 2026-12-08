@@ -324,8 +324,7 @@ class LLM:
     def _call_anthropic_once(self, prompt: str, schema: Type[BaseModel], model: str):
         """Claude API (Messages). Structured output via a forced tool call whose input schema is our form,
         so the answer is always JSON in our format."""
-        # Named CLAUDE_API_KEY (not ANTHROPIC_API_KEY) on purpose: if ANTHROPIC_API_KEY ends up in the terminal,
-        # Claude Code would bill API credits instead of the Claude Pro subscription.
+        # Named CLAUDE_API_KEY on purpose, so it never collides with other tools that read ANTHROPIC_API_KEY.
         key = os.getenv("CLAUDE_API_KEY")
         if not key:
             raise LLMError("CLAUDE_API_KEY is missing. Put it in .env")
