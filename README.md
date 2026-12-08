@@ -11,6 +11,8 @@ Before awarding an equipment order, a procurement team has to answer three quest
 | S3: Delivery risk | Will the equipment arrive before it is needed? | Expected delivery as a date range against the schedule's need-by date |
 | Coordinator | Which vendor should get the award, and why? | A recommendation plus the Ripple Check |
 
+**Live demo:** [speccheck-kaya.streamlit.app](https://speccheck-kaya.streamlit.app). Saved results open instantly; "Run live" calls Claude Haiku 5.5 (about $0.02 per run) with a key stored in the host's settings, not in this repository.
+
 **Ripple Check.** A deviation found by S1 is followed into the bid comparison and the delivery date. A cheaper bid with a non-compliant product needs a resubmittal, which adds weeks and may make the equipment late. The team sees what a "small" exception costs in money and days, with every step cited.
 
 ## Quick start (about 5 minutes, no API key needed)
@@ -124,6 +126,10 @@ Notes: answers vary between runs because the model's output is not deterministic
 | Some PDFs print words without spaces; family catalogs list many models on one page. | Better text repair and model-row selection. |
 | Old binary Excel bids (`.xls`) are reported as unreadable. | Add an `.xls` reader. |
 | When S1 splits a spec sentence into several checks, the scorer pairs an answer-sheet row with only one of them, which can under-count caught deviations. | Pair by value as well as by sentence (see `eval/SCORER_NOTES.md`). |
+| The Ripple Check (bids, delivery, award) is shown on illustrative bids and schedules. We found no public package with real bids, a real schedule and real submittals for the same equipment; the real bids we have are in the held-out test set and cannot be shown. | Run it on a real procurement package from a project team (Procore submittal log and P6 schedule export). |
+| The resubmittal delay after a deviation is an assumed range (6 to 12 weeks), labeled as an assumption in the app. | Learn it from the project's own submittal log history. |
+| Tested on three equipment types (generators, transformers, switchgear) and on US and India spec styles. | Add equipment types one at a time, each with its own labelled test set. |
+| The hosted demo runs saved results and live runs with our key; the MCP tools run locally (Claude Desktop) and need your own Claude API key. | Host the MCP server with its own key, so Amber can call it without a local install. |
 
 ## Evaluation (reproducing the numbers)
 
