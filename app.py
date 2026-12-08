@@ -14,6 +14,8 @@ from __future__ import annotations
 import html
 import json
 import os
+import re
+import threading
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -229,6 +231,108 @@ def run_live(entry: dict, saved: dict) -> dict:
     return {**saved, "report": result, "s2": None, "files": [str(out.relative_to(ROOT))]}
 
 
+UPLOAD_ID = "__upload__"
+UPLOAD_MAX_PAGES, UPLOAD_MAX_MB = 120, 25
+
+
+@st.cache_resource
+def _upload_lock() -> threading.Lock:
+    return threading.Lock()  # one uploaded check at a time on this server
+
+
+def _pdf_pages(data: bytes) -> int:
+    try:
+        import pymupdf
+    except ImportError:  # older PyMuPDF
+        import fitz as pymupdf
+    with pymupdf.open(stream=data, filetype="pdf") as doc:
+        return doc.page_count
+
+
+def _safe_name(name: str) -> str:
+    stem = re.sub(r"[^A-Za-z0-9._-]+", "_", Path(name).name).strip("._")
+    return (stem or "document")[:80] + ("" if stem.lower().endswith(".pdf") else ".pdf")
+
+
+def run_upload(spec_file, sheet_file, model: str | None) -> dict:
+    """S1 (the same check_submittal the MCP tool runs) on two uploaded PDFs. Files are kept under out/uploads/."""
+    from speccheck.llm import LLM
+    from speccheck.s1_compliance import check_submittal
+    from speccheck.schemas import PackageReport
+    folder = ROOT / "out" / "uploads" / datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S_%f")
+    paths = []
+    for sub, f in (("spec", spec_file), ("submittal", sheet_file)):
+        p = folder / sub / _safe_name(f.name)
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(f.getvalue())
+        paths.append(p)
+    llm = LLM()
+    t0 = time.perf_counter()
+    with _upload_lock():
+        rep = check_submittal(paths[0], paths[1], model or None, llm=llm)
+    meta = llm.meta.model_copy()
+    meta.seconds = round(time.perf_counter() - t0, 1)
+    pkg = PackageReport(package_name="your_documents", compliance=[rep], meta=meta,
+                        review_queue_count=sum(1 for f in rep.findings if f.verdict == "needs_review"))
+    try:
+        from speccheck.audit_log import log_call
+        log_call("app_upload_check", {"spec": paths[0].name, "submittal": paths[1].name, "model": model},
+                 seconds=meta.seconds, meta=meta)
+    except Exception:
+        pass
+    return {"id": UPLOAD_ID, "title": "Your documents", "kind": "compliance",
+            "about": f"{paths[0].name} checked against {paths[1].name}" + (f" (model {model})." if model else "."),
+            "banner": "Live result on your documents. Every finding cites a page and quote; anything the Evidence "
+                      "Gate is not sure about is in the Review queue.",
+            "report": pkg.model_dump(mode="json"), "s2": None, "files": []}
+
+
+def upload_form() -> None:
+    st.markdown("Upload a specification and the product data sheet or submittal offered against it (PDF). "
+                "S1 checks every requirement it finds in the spec and cites the page and quote for each finding. "
+                "Anything it cannot confirm goes to the Review queue.")
+    with st.form("upload_form"):
+        c1, c2 = st.columns(2)
+        spec_f = c1.file_uploader("Specification (PDF)", type=["pdf"], key="up_spec")
+        sheet_f = c2.file_uploader("Data sheet or submittal (PDF)", type=["pdf"], key="up_sheet")
+        model = st.text_input("Model offered (optional)", placeholder="for example C60D6C",
+                              help="One data sheet often covers several models. With the model, ratings are "
+                                   "taken only for that model.")
+        go = st.form_submit_button("Check the documents", type="primary")
+    st.caption(f"Up to {UPLOAD_MAX_PAGES} pages and {UPLOAD_MAX_MB} MB per file. A short pair takes about a minute; "
+               "a 100-page pair can take several minutes (about $0.25). Runs Claude Haiku 5.5; the files are sent "
+               "to the Claude API for the check. Bids and delivery risk: see the sample packages.")
+    if not go:
+        return
+    if not spec_f or not sheet_f:
+        st.error("Please upload both files: the specification and the data sheet or submittal.")
+        return
+    for label, f in (("Specification", spec_f), ("Data sheet", sheet_f)):
+        data = f.getvalue()
+        if len(data) > UPLOAD_MAX_MB * 1024 * 1024:
+            st.error(f"{label} is larger than {UPLOAD_MAX_MB} MB.")
+            return
+        try:
+            pages = _pdf_pages(data)
+        except Exception:
+            st.error(f"{label} could not be opened as a PDF.")
+            return
+        if pages > UPLOAD_MAX_PAGES:
+            st.error(f"{label} has {pages} pages; the limit here is {UPLOAD_MAX_PAGES}. "
+                     "Upload the relevant section instead.")
+            return
+    try:
+        with st.spinner("Reading both documents and checking each requirement. This can take a few minutes…"):
+            st.session_state["upload_view"] = run_upload(spec_f, sheet_f, (model or "").strip())
+        st.rerun()
+    except Exception as e:  # show the problem instead of a crash
+        st.error(f"The check stopped: {type(e).__name__}: {e}")
+
+
+def money(x: float) -> str:
+    return "under $0.01" if 0 < x < 0.01 else f"${x:.2f}"
+
+
 try:
     entries = _manifest(_stamp("samples.json"))
 except SampleError as e:
@@ -241,16 +345,23 @@ except SampleError as e:
 with st.sidebar:
     md(logo_html() + '<p class="sc-side-sub">Procurement review for Amber</p>')
     by_id = {e["id"]: e for e in entries}
-    pick = st.selectbox("Package", list(by_id), format_func=lambda i: by_id[i]["title"])
+    by_id[UPLOAD_ID] = {"id": UPLOAD_ID, "title": "Check your own documents", "kind": "upload"}
+    pick = st.selectbox("Package", list(by_id), format_func=lambda i: by_id[i]["title"], key="pick")
+    if pick != UPLOAD_ID:
+        st.button("Check your own documents", width="stretch", on_click=st.session_state.update,
+                  kwargs={"pick": UPLOAD_ID}, help="Upload a spec and a data sheet (PDF) and run S1 live.")
     entry = by_id[pick]
     missing = None
-    try:
-        saved = _entry(entry, _stamp(entry.get("package"), entry.get("s2_report"), *(entry.get("reports") or [])))
-    except ResultMissing as e:
-        missing, saved = str(e), None
-    except SampleError as e:
-        st.error(str(e))
-        st.stop()
+    if pick == UPLOAD_ID:
+        saved = st.session_state.get("upload_view")
+    else:
+        try:
+            saved = _entry(entry, _stamp(entry.get("package"), entry.get("s2_report"), *(entry.get("reports") or [])))
+        except ResultMissing as e:
+            missing, saved = str(e), None
+        except SampleError as e:
+            st.error(str(e))
+            st.stop()
     if missing:
         st.caption("This sample's result has not been generated yet.")
 
@@ -275,14 +386,14 @@ with st.sidebar:
                     st.rerun()
                 except Exception as e:  # show the problem, keep the saved results on screen
                     st.error(f"The live run stopped: {type(e).__name__}: {e}")
-    else:
+    elif pick != UPLOAD_ID:
         st.button("Run live", width="stretch", disabled=True,
                   help="Live runs are set up for full packages (with bids and a schedule).")
 
     meta = view["report"].get("meta") if view else None
     if meta and meta.get("llm_calls"):
         model = "Claude Haiku 5.5" if "haiku-5-5" in str(meta["model"]) else str(meta["model"]).split(":")[-1]
-        md(stat_html("Cost of this run", f"${meta['cost_usd']:.2f}") + stat_html("Time", f"{meta['seconds']:.0f} s")
+        md(stat_html("Cost of this run", money(meta['cost_usd'])) + stat_html("Time", f"{meta['seconds']:.0f} s")
            + stat_html("Model", model) + stat_html("AI calls", meta["llm_calls"]))
 
 if missing:
@@ -292,6 +403,11 @@ if missing:
     st.info(f"Result not generated yet — run {entry.get('make') or 'the script that makes it'}\n\n(missing: {missing})")
     st.stop()
 
+if pick == UPLOAD_ID and not view:
+    md('<p class="sc-kicker">Your documents</p><div class="sc-title">Check your own documents</div>')
+    upload_form()
+    st.stop()
+
 report = view["report"]
 s2 = view.get("s2")
 has_bids = bool(report.get("bids"))
@@ -299,12 +415,16 @@ has_bids = bool(report.get("bids"))
 # ---------------------------------------------------------------------------
 # Header
 # ---------------------------------------------------------------------------
-md(f'<p class="sc-kicker">Package review</p><div class="sc-title">{esc(view["title"])}</div>'
+md(f'<p class="sc-kicker">{"Your documents" if pick == UPLOAD_ID else "Package review"}</p><div class="sc-title">{esc(view["title"])}</div>'
    f'<p class="sc-about">{esc(view["about"])}</p>')
 if view.get("banner"):
     md(f'<div class="sc-banner">{esc(view["banner"])}</div>')
 md('<div class="sc-tb">' + "".join(f"<div><small>{esc(k)}</small><strong>{esc(v)}</strong></div>"
                                     for k, v in title_block(view)) + "</div>")
+
+if pick == UPLOAD_ID:
+    with st.expander("Check other documents"):
+        upload_form()
 
 tab_pkg, tab_comp, tab_bids, tab_del, tab_rev = st.tabs(["Package", "Compliance", "Bids", "Delivery", "Review queue"])
 
@@ -381,7 +501,7 @@ with tab_pkg:
     else:
         for c in report.get("compliance") or []:
             md(product_card(c))
-        st.caption("This sample is a compliance check only: no bids, so no award or delivery risk.")
+        st.caption("This is a compliance check only: no bids, so no award or delivery risk.")
 
     with st.expander("How accurate is SpecCheck?"):
         rounds = load_accuracy(ROOT)
