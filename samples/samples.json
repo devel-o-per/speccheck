@@ -3,12 +3,12 @@
   "packages": [
     {
       "id": "riverside_illustrative",
-      "title": "Riverside Pump Station generator — ILLUSTRATIVE (synthetic documents)",
+      "title": "Riverside pump station generator (illustrative)",
       "kind": "package",
       "package": "riverside_illustrative/package_riverside.json",
       "s2_report": "riverside_illustrative/illustrative_s2_key_s2.json",
-      "about": "Full chain (S1 → S2 → S3 → Ripple Check) on a fictional project built to show how SpecCheck works.",
-      "banner": "ILLUSTRATIVE — synthetic documents (fictional project, vendors and products). Not used for any accuracy number.",
+      "about": "The full review on one package: compliance, bid leveling, delivery risk and the Ripple Check.",
+      "banner": "Illustrative example: the project, vendors and products are fictional.",
       "make": "venv\\Scripts\\python.exe scripts\\run_illustrative_package.py   then copy out\\illustrative\\package_riverside.json to samples\\riverside_illustrative\\",
       "source": "out/illustrative",
       "live": {
@@ -27,12 +27,12 @@
     },
     {
       "id": "vregen_4bids",
-      "title": "VRE — catalog data sheets (explains why catalog sheets need review)",
+      "title": "VRE generator: real spec, real Cummins data sheets",
       "kind": "package",
       "package": "vregen_4bids/package_vregen_4bids_b.json",
       "s2_report": "vregen_4bids/s2_report_vregen_4bids_b.json",
-      "about": "Real VRE spec against real Cummins catalog data sheets. A catalog sheet covers a product range, not one project, so many spec items need a person.",
-      "banner": "Partly synthetic: the bids, schedule and submittal log are synthetic (fictional vendors). The spec and the Cummins data sheets are real. Not used for any accuracy number.",
+      "about": "A catalog sheet describes a product range, not one order, so many items go to review.",
+      "banner": "The spec and data sheets are real; the bids and schedule are fictional.",
       "source": "out/for_b_vre (Person A re-run Dec 2, s1-ready-2 code: S1, then S2, S3, coordinator; S2 test 43/43; meta shows only the coordinator replay, the S1 run cost is in README)",
       "live": {
         "spec": "spec_generator_us_vre.pdf",

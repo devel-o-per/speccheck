@@ -26,7 +26,7 @@ MANIFEST = "samples.json"
 # Verdict words shown to people. needs_review is a hand-off to a person, not a failure.
 VERDICTS = [
     ("deviates", "Deviates"),
-    ("needs_review", "Sent for human review"),
+    ("needs_review", "Needs review"),
     ("complies", "Complies"),
     ("missing", "Not on data sheet"),
 ]
@@ -240,11 +240,30 @@ def date_range(a: str | None, b: str | None) -> str:
 
 
 def day_range(lo, hi) -> str:
+    """Days of slack before the need-by date, in words: '21 to 35 days spare', '49 to 91 days late'."""
     if lo is None and hi is None:
         return "—"
-    if lo == hi or hi is None:
-        return f"{lo} days"
-    return f"{lo} to {hi} days"
+    if hi is None or lo is None or lo == hi:
+        x = lo if lo is not None else hi
+        return "on time" if x == 0 else (f"{-x} days late" if x < 0 else f"{x} days spare")
+    if lo >= 0:
+        return f"{lo} to {hi} days spare"
+    if hi <= 0:
+        return f"{-hi} to {-lo} days late"
+    return f"{-lo} days late to {hi} days spare"
+
+
+def clean_vendor(name: str | None) -> str:
+    """Vendor name for display: the '(synthetic)' tag is already in the sample's banner."""
+    return (name or "").replace(" (synthetic)", "")
+
+
+def short_list(text: str, keep: int = 2) -> str:
+    """'a; b; c; d' -> 'a; b; +2 more' so a table cell stays readable."""
+    parts = [p.strip() for p in text.split(";") if p.strip()]
+    if len(parts) <= keep:
+        return "; ".join(parts)
+    return "; ".join(parts[:keep]) + f"; +{len(parts) - keep} more"
 
 
 def deviation_names(report: dict, vendor: str) -> str:
@@ -287,9 +306,10 @@ def ripple_rows(report: dict) -> list[dict]:
         assum = (rk or {}).get("assumptions") or []
         level = (rk or {}).get("risk_level", "unknown")
         steps = [
-            ("n", fmt_money(b.get("leveled_price"), b.get("currency", "")), f"quoted {fmt_money(b.get('quoted_price'))}"),
+            ("n", fmt_money(b.get("leveled_price"), b.get("currency", "")),
+             "" if b.get("quoted_price") == b.get("leveled_price") else f"quoted {fmt_money(b.get('quoted_price'))}"),
             ("bad" if dev else "ok", f"{dev} deviation{'' if dev == 1 else 's'}",
-             names or ("see the Compliance tab" if dev else "none found by S1")),
+             short_list(names) if names else ("see the Compliance tab" if dev else "none found")),
             ("warn" if assum else "ok",
              f"+{_num(assum[0]['value_min'])} to {_num(assum[0]['value_max'])} {assum[0]['unit']}" if assum else "No delay",
              "assumption" if assum else "nothing to resubmit"),
@@ -399,8 +419,8 @@ def review_groups(c: dict) -> list[dict]:
 def summary_sentence(c: dict) -> str:
     pc = product_counts(c)
     k = pc["counts"]
-    return (f"{pc['total']} requirements checked — {k['complies']} comply, {k['deviates']} deviate (each cited), "
-            f"{k['missing']} missing in the submittal, {k['needs_review']} need your decision.")
+    return (f"{pc['total']} requirements checked: {k['complies']} comply, {k['deviates']} deviate, "
+            f"{k['needs_review']} need review, {k['missing']} not on the data sheet.")
 
 
 def ripple_impact(report: dict, model: str | None) -> list[str]:

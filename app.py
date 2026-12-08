@@ -35,7 +35,7 @@ from app_data import (ACCURACY_COLUMNS, ACCURACY_METHOD, OUTCOMES, RISK_LABEL, V
                       fmt_date, fmt_money,
                       load_accuracy, load_decisions, load_entry, load_manifest, product_counts, review_groups,
                       ripple_impact, ripple_rows, save_decision, summary_sentence, sync_issues, timeline,
-                      title_block, winner)
+                      title_block, winner, clean_vendor)
 
 import theme  # noqa: E402
 
@@ -262,7 +262,7 @@ with st.sidebar:
         which = st.segmented_control("Results", ["Saved", "Live run"], default="Live run", key=f"which_{pick}")
         view = st.session_state[live_key] if which == "Live run" else saved
     else:
-        st.caption("Saved results open instantly and cost nothing.")
+        pass
 
     if entry.get("live") and not missing:
         with st.popover("Run live", width="stretch"):
@@ -281,8 +281,9 @@ with st.sidebar:
 
     meta = view["report"].get("meta") if view else None
     if meta:
-        md(stat_html("Cost per run", f"${meta['cost_usd']:.4f}") + stat_html("Time per run", f"{meta['seconds']:.1f} s")
-           + stat_html("Model", meta["model"]) + stat_html("AI calls", meta["llm_calls"]))
+        model = "Claude Haiku 5.5" if "haiku-5-5" in str(meta["model"]) else str(meta["model"]).split(":")[-1]
+        md(stat_html("Cost of this run", f"${meta['cost_usd']:.2f}") + stat_html("Time", f"{meta['seconds']:.0f} s")
+           + stat_html("Model", model) + stat_html("AI calls", meta["llm_calls"]))
 
 if missing:
     md(f'<p class="sc-kicker">Package review</p><div class="sc-title">{esc(entry.get("title") or pick)}</div>')
@@ -316,7 +317,7 @@ def product_card(c: dict) -> str:
                      for v, lbl in VERDICTS)
     name = c.get("model_number") or Path(c["submittal_doc"]).stem
     blocked = f' Quotes blocked by the citation checker: {pc["blocked"]}.' if pc["blocked"] else ""
-    return (f'<div class="sc-card"><h3>{esc(name)}</h3><p>{esc(c.get("vendor"))}, {esc(Path(c["submittal_doc"]).name)}</p>'
+    return (f'<div class="sc-card"><h3>{esc(name)}</h3><p>{esc(clean_vendor(c.get("vendor")))}</p>'
             f'<div class="sc-bar">{bar}</div><div class="sc-legend">{legend}</div>'
             f'<div class="sc-muted">{esc(summary_sentence(c))}{blocked}</div></div>')
 
@@ -344,30 +345,29 @@ with tab_pkg:
             facts += f'<div><small>Spec deviations</small><b>{esc(wb.get("deviations", 0))}</b></div>'
         if wr:
             facts += f'<div><small>Delivery risk</small><b>{esc(RISK_LABEL.get(wr["risk_level"], wr["risk_level"]))}</b></div>'
-            facts += f'<div><small>Slack to need-by</small><b>{esc(day_range(wr.get("slack_days_min"), wr.get("slack_days_max")))}</b></div>'
+            facts += f'<div><small>Against need-by date</small><b>{esc(day_range(wr.get("slack_days_min"), wr.get("slack_days_max")))}</b></div>'
         cond = condition(report)
-        md(f'<div class="sc-card sc-award"><p>Recommended award</p><div class="who">{esc(win or report.get("recommendation") or "No award")}</div>'
+        md(f'<div class="sc-card sc-award"><p>Recommended award</p><div class="who">{esc(clean_vendor(win) or report.get("recommendation") or "No award")}</div>'
            f'<div class="sc-facts">{facts}</div>'
            + (f'<div class="sc-cond"><b>Before you award:</b> {esc(cond)}</div>' if cond else "") + "</div>")
 
         rows = ripple_rows(report)
         head = "".join(f"<span>{h}</span>" for h in ["Vendor", "Leveled price", "Spec deviations", "Resubmittal delay",
-                                                       "Expected delivery", "Slack to need-by", "Award"])
+                                                       "Expected delivery", "Against need-by", "Award"])
         body = ""
         for i, r in enumerate(rows):
             tag = '<span class="tag">Cheapest after leveling</span>' if i == 0 and len(rows) > 1 else ""
             steps = "".join(f'<div class="sc-step st-{cls}"><b>{esc(t)}</b><span>{esc(sub)}</span></div>'
                             for cls, t, sub in r["steps"])
             body += (f'<div class="sc-rip{" win" if r["is_winner"] else ""}"><div class="line"></div>'
-                     f'<div class="vend">{esc(r["vendor"])}<br>{tag}</div>{steps}</div>')
-        md(f'<div class="sc-card"><h3>Ripple Check</h3><p>A spec deviation means a resubmittal, the resubmittal '
-           f'moves the delivery date, and the delivery date decides whether a low price is still worth it. '
-           f'Bids are sorted from cheapest.</p><div style="height:14px"></div>'
+                     f'<div class="vend">{esc(clean_vendor(r["vendor"]))}<br>{tag}</div>{steps}</div>')
+        md(f'<div class="sc-card"><h3>Ripple Check</h3><p>A deviation means a resubmittal, which can push delivery past the '
+           f'need-by date. Bids are sorted from cheapest.</p><div style="height:14px"></div>'
            f'<div class="sc-ripwrap"><div class="sc-ripin"><div class="sc-riphead">{head}</div>{body}</div></div></div>')
 
         with st.expander("How the coordinator reached this, with page citations"):
             for line in report.get("recommendation_reasons") or []:
-                st.markdown(f"- {line}")
+                st.markdown(f"- {clean_vendor(line).replace(' (synthetic)', '').replace(' -> ', ' → ')}")
         if report.get("conflicts"):
             n = len(report["conflicts"])
             with st.expander(f"Sent to a person: {n} conflict{'' if n == 1 else 's'} between the agents"):
@@ -393,7 +393,6 @@ with tab_pkg:
             st.markdown("**Held-out result: pending**")
         st.markdown(ACCURACY_METHOD)
         st.caption("Illustrative and catalog samples in this app are never used for an accuracy number.")
-    st.caption("Files: " + ", ".join(view["files"]))
 
 # ---------------------------------------------------------------------------
 # Compliance tab: every requirement with its evidence
@@ -419,14 +418,16 @@ def evidence_card(row: dict, impact: list[str] | None = None) -> str:
     f = row["finding"]
     g = f["gate"]
     gate = "Passed the Evidence Gate" if g["passed"] else "Sent to a person: the Evidence Gate was not sure enough"
-    reasons = "".join(f"<li>{esc(x)}</li>" for x in g.get("reasons") or [])
+    reasons = "" if g["passed"] else "".join(f"<li>{esc(x)}</li>" for x in g.get("reasons") or [])
     return (f'<div class="sc-card sc-ev">'
             f'<div class="sc-evh"><div><small>{esc(row["id"])}</small><h3>{esc(row["requirement"])}</h3></div>'
             f'<div class="sc-stamp s-{row["verdict"]}">{esc(row["verdict_label"])}<small>confidence {g["confidence"]:.2f}</small></div></div>'
             + quote_block(f'Spec requires: {row["requires"]}', f["requirement"]["citation"], PALETTE["link"])
             + quote_block(f'Product offers: {row["offers"]}', (f.get("product_fact") or {}).get("citation"), CHART["quoted"])
             + f'<p class="sc-why">{esc(f["explanation"])}</p>'
-            + "".join(f'<div class="sc-impact"><b>Ripple Check:</b> {esc(x)}</div>' for x in (impact or []))
+            + "".join(f'<div class="sc-impact"><b>Ripple Check:</b> this affects '
+                      f'{esc(clean_vendor(x.split(":", 1)[0]))}\'s award and delivery date (see the Package tab).</div>'
+                      for x in (impact or []))
             + f'<div class="sc-gate"><b>{esc(gate)}</b>{"<ul>" + reasons + "</ul>" if reasons else ""}</div></div>')
 
 
@@ -446,10 +447,11 @@ with tab_comp:
             format_func=lambda x: f"{x} {pc['total'] if x == 'All' else pc['counts'][LABEL_TO_VERDICT[x]]}") or "All"
         shown = rows if flt == "All" else [r for r in rows if r["verdict_label"] == flt]
         md(f'<p class="sc-sum"><b>{esc(summary_sentence(c))}</b></p>')
-        note = f"{c.get('vendor') or ''} {c.get('model_number') or ''}, {Path(c['submittal_doc']).name}."
+        note = ""
         if pc["blocked"]:
             note += f" {pc['blocked']} quote{'s' if pc['blocked'] != 1 else ''} blocked by the citation checker."
-        st.caption(note.strip())
+        if note.strip():
+            st.caption(note.strip())
 
         left, right = st.columns([3, 2], gap="medium")
         with left:
@@ -497,13 +499,13 @@ with tab_bids:
             lt = lead.get(b["vendor"])
             weeks = (f"{lt['weeks_after_po_min']:g} to {lt['weeks_after_po_max']:g} weeks after PO" if lt else
                      f"{b.get('lead_time_weeks_min') or 0:g} to {b.get('lead_time_weeks_max') or 0:g} weeks")
-            table.append({"Vendor": b["vendor"] + ("  (award)" if b["vendor"] == win else ""),
+            table.append({"Vendor": clean_vendor(b["vendor"]) + ("  (award)" if b["vendor"] == win else ""),
                           "Quoted": fmt_money(b.get("quoted_price"), b.get("currency", "")),
                           "Added by leveling": fmt_money(add),
                           "Leveled": fmt_money(b.get("leveled_price"), b.get("currency", "")),
                           "Spec deviations": b.get("deviations", 0),
                           "Lead time": weeks})
-            rows_html += (f'<div class="sc-brow"><div class="who">{esc(b["vendor"])}'
+            rows_html += (f'<div class="sc-brow"><div class="who">{esc(clean_vendor(b["vendor"]))}'
                           + ('<span>Award</span>' if b["vendor"] == win else "") + '</div>'
                           f'<div class="sc-track"><div style="width:{100 * q / top:.2f}%;background:{CHART["quoted"]}"></div>'
                           f'<div style="width:{100 * add / top:.2f}%;background:{CHART["leveled_add"]}"></div></div>'
@@ -567,7 +569,7 @@ with tab_del:
                          f'style="left:{ln["left"]:.2f}%">'
                          f'<span>{esc(ln["label"])}</span></div>' for ln in tl["lines"])
         rows_html = "".join(
-            f'<div class="sc-tlrow"><div class="who">{esc(r["vendor"])}</div><div class="lane">'
+            f'<div class="sc-tlrow"><div class="who">{esc(clean_vendor(r["vendor"]))}</div><div class="lane">'
             + (f'<div class="bar r-{r["level"]}" style="left:{r["left"]:.2f}%;width:{r["width"]:.2f}%" '
                f'title="{esc(r["range"])}, slack {esc(r["slack"])}"></div>' if r["left"] is not None else "")
             + '</div></div>' for r in tl["rows"])
@@ -577,9 +579,9 @@ with tab_del:
            f'<span><i class="r-high"></i>High risk</span></div>'
            f'<div class="sc-ripwrap"><div style="min-width:640px"><div class="sc-tl">'
            f'{rows_html}<div class="sc-ticks">{ticks}</div>{vlines}</div></div></div></div>')
-        st.dataframe(pd.DataFrame([{"Vendor": r["vendor"],
+        st.dataframe(pd.DataFrame([{"Vendor": clean_vendor(r["vendor"]),
                                     "Expected delivery": date_range(r.get("expected_delivery_earliest"), r.get("expected_delivery_latest")),
-                                    "Slack to need-by (negative = late)": day_range(r.get("slack_days_min"), r.get("slack_days_max")),
+                                    "Against need-by": day_range(r.get("slack_days_min"), r.get("slack_days_max")),
                                     "Risk": RISK_LABEL.get(r["risk_level"], r["risk_level"])} for r in risks]),
                      hide_index=True)
 
