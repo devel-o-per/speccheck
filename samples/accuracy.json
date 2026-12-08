@@ -1,0 +1,19 @@
+{
+  "_about": "Held-out results shown in the app's accuracy panel. Only the final held-out round (v6) is listed: it was run once, on the submitted version (tag s1-r3c, commit a4738e4), on 2026-12-08. Earlier held-out rounds missed the target and were moved into the dev set (see README).",
+  "heldout_rounds": [
+    {
+      "round": "Final held-out round (2 real generator projects + 9 real bids)",
+      "date": "2026-12-08",
+      "rows": 47,
+      "s1_accuracy": "42.6% (20/47)",
+      "accuracy_on_answered_rows": "68.8% (11/16)",
+      "deviations_caught": "1 of 4 (3 more sent to human review)",
+      "deviations_marked_complies": "0",
+      "false_alarms": "1",
+      "review_rate_vs_answer_sheet": "43% vs 30%",
+      "s2_checks_passed": "20/26",
+      "result": "MISS (target 70%)",
+      "labels_note": "Scored with the answer sheet after a pre-run consistency check (2 rows corrected before the run). With the original answer sheet: 38.3% (18/47); all other numbers are the same."
+    }
+  ]
+}
