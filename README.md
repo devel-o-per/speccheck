@@ -120,6 +120,7 @@ Notes: answers vary between runs because the model's output is not deterministic
 | Limit | Next step |
 | --- | --- |
 | The judge compares an extracted list of facts, so it can confuse a catalog option with the ordered configuration, or a value for one component with another. | Page-based judging: the AI reads the submittal pages that mention each item and must quote the line it used. A prototype (`S1_JUDGE=pages`, off by default) was more accurate on a validation set but raised more false alarms, so it is not enabled yet. Next: combine it with the existing code safety checks. |
+| A value can be matched to a different quantity with the same unit (for example a heater's kW compared with the generator's kW rating). | Check that the matched fact describes the same component as the requirement, using the page-based judge. |
 | Requirements written as commands without "shall" ("Provide ..."), items in lettered lists and requirements in brackets are sometimes not extracted. | Read requirements by the spec's structure (sections, list items), not only by keywords. |
 | A single model answer varies between runs. | Ask the model more than once and send disagreements to review. |
 | Calculated values (for example run time from tank size and fuel rate) and equivalence calls go to review. | Simple, cited calculations done by code. |
