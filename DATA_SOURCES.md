@@ -72,7 +72,7 @@ The "Text extraction" column records the result of a manual copy-paste check. No
 
 Four held-out rounds are prepared and stored privately by Person B, outside this repository. They contain only real public documents: specs paired with the real submittal from the same project, and real vendor bid files from real public purchases. Each round is run once with `scripts/run_heldout.py` (AI cache off) and is never used for development before its run.
 
-The sources of each held-out round are added to this file **after** that round has been run, so they cannot influence development. A round that misses the target moves into dev (as happened to v1 → P11–P12, v2 → P13–P15, v3 → P23–P26 and v4 → P27 plus the Austin switchgear bids). v5 was not run: on Dec 3 it became the BLIND dev group (P28–P29 and the Austin auto-transformer bids), a validation set whose rows are never shown, because it shares its spec with the v7 progress-check set. v6 stays private for the final, published run.
+The sources of each held-out round are added to this file **after** that round has been run, so they cannot influence development. A round that misses the target moves into dev (as happened to v1 → P11–P12, v2 → P13–P15, v3 → P23–P26 and v4 → P27 plus the Austin switchgear bids). v5 was not run: on Dec 3 it became the BLIND dev group (P28–P29 and the Austin auto-transformer bids), a validation set whose rows are never shown, because it shares its spec with the v7 progress-check set. v6 was run once on 2026-12-08 as the final, published round (tag `s1-r3c`; results in the README). Its sources: City of Tampa, Lantana stormwater pump station (contract 27-C-00004, Section 16216 Engine Generator, with the reviewed Caterpillar D40GC submittal); City of Winnipeg, Burrows Avenue pumping station (bid opportunity 803-2016, Sections 26 32 10 and 26 36 23, with the Kohler 45REZG shop drawings); and City of Austin IFB 1100 DTB1020 (3-phase pad-mounted transformers, 9 vendor bid files, https://financeonline.austintexas.gov/afo/account_services/solicitation/solicitation_details.cfm?sid=134687). These files stay in the private folder.
 
 ## 5. Evaluation pairs
 
@@ -112,7 +112,7 @@ Each S1 case compares one specification with one data sheet or submittal. The fu
 
 | File | Pairs | Rows | complies | deviates | missing | needs_review | Trap cases |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `dev_labels.csv` | P01–P19, P23–P27 | 301 | 159 | 37 | 42 | 63 | 57 |
+| `dev_labels.csv` | P01–P19, P23–P27 | 301 | 158 | 36 | 41 | 66 | 57 |
 | `illustrative_labels.csv` | P20–P22 (synthetic) | 69 | 57 | 7 | 2 | 3 | 7 |
 | `blind_labels.csv` | P28–P29 (BLIND, former held-out v5) | 64 | 33 | 4 | 12 | 15 | 9 |
 | held-out rounds | private | v6: 47 rows (the final run); v7: 33 rows (repeatable progress check, never published) | published after each run | | | | |
@@ -142,5 +142,9 @@ Synthetic files have "synthetic" in the file name and a footer on every page. Ve
 | Riverside illustrative package: spec, 3 submittals, 3 bids, schedule and submittal log | Full package | Patterns from real public submittals and bids (configured BOMs, exception lists, "NO ..." lines, option-only items, warranty start dates, escalation clauses) | Dec 1 | `scripts/build_illustrative_package.py`; answer sheets `eval/illustrative_labels.csv` and `eval/illustrative_s2_key.json`; run with `scripts/run_illustrative_package.py`. Used for the Ripple Check demo. |
 
 ## 8. Usage
+
+## Rights and redistribution
+
+All documents in `data/` are publicly available: specifications, bid files and submittals from public agencies' procurement pages, and manufacturer data sheets from the manufacturers' own websites (the source of each file is listed above). They are included unchanged, without charge, only so that SpecCheck's results can be reproduced and checked. If you hold the rights to a file and want it removed, open an issue and we will replace it with a link.
 
 The documents are used only to test SpecCheck for the Kaya AI Grand Challenge. Each finding produced by SpecCheck cites the source file, page number and an exact quote. Copyright remains with the original publishers and owners.
