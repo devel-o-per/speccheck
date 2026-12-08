@@ -283,7 +283,8 @@ def run_upload(spec_file, sheet_file, model: str | None) -> dict:
     return {"id": UPLOAD_ID, "title": "Your documents", "kind": "compliance",
             "about": f"{paths[0].name} checked against {paths[1].name}" + (f" (model {model})." if model else "."),
             "banner": "Live result on your documents. Every finding cites a page and quote; anything the Evidence "
-                      "Gate is not sure about is in the Review queue.",
+                      "Gate is not sure about is in the Review queue. \"Not on data sheet\" means the submittal does "
+                      "not state that item.",
             "report": pkg.model_dump(mode="json"), "s2": None, "files": []}
 
 
@@ -415,7 +416,7 @@ has_bids = bool(report.get("bids"))
 # ---------------------------------------------------------------------------
 # Header
 # ---------------------------------------------------------------------------
-md(f'<p class="sc-kicker">{"Your documents" if pick == UPLOAD_ID else "Package review"}</p><div class="sc-title">{esc(view["title"])}</div>'
+md(f'<p class="sc-kicker">{"Check your own documents" if pick == UPLOAD_ID else "Package review"}</p><div class="sc-title">{esc(view["title"])}</div>'
    f'<p class="sc-about">{esc(view["about"])}</p>')
 if view.get("banner"):
     md(f'<div class="sc-banner">{esc(view["banner"])}</div>')
