@@ -184,12 +184,12 @@ def assumption(a: dict) -> str:
 # Data (cached; reloads when a sample file changes)
 # ---------------------------------------------------------------------------
 @st.cache_data(show_spinner=False)
-def _manifest(_stamp: float) -> list[dict]:
+def _manifest(stamp: float) -> list[dict]:
     return load_manifest(ROOT)
 
 
 @st.cache_data(show_spinner="Opening saved results…")
-def _entry(entry: dict, _stamp: float) -> dict:
+def _entry(entry: dict, stamp: float) -> dict:
     return load_entry(ROOT, entry)
 
 
@@ -280,7 +280,7 @@ with st.sidebar:
                   help="Live runs are set up for full packages (with bids and a schedule).")
 
     meta = view["report"].get("meta") if view else None
-    if meta:
+    if meta and meta.get("llm_calls"):
         model = "Claude Haiku 5.5" if "haiku-5-5" in str(meta["model"]) else str(meta["model"]).split(":")[-1]
         md(stat_html("Cost of this run", f"${meta['cost_usd']:.2f}") + stat_html("Time", f"{meta['seconds']:.0f} s")
            + stat_html("Model", model) + stat_html("AI calls", meta["llm_calls"]))
@@ -367,7 +367,7 @@ with tab_pkg:
 
         with st.expander("How the coordinator reached this, with page citations"):
             for line in report.get("recommendation_reasons") or []:
-                st.markdown(f"- {clean_vendor(line).replace(' (synthetic)', '').replace(' -> ', ' → ')}")
+                st.markdown(f"- {clean_vendor(line).replace(' (synthetic)', '').replace(' -> ', ' → ').replace('deviation(s)', 'deviations')}")
         if report.get("conflicts"):
             n = len(report["conflicts"])
             with st.expander(f"Sent to a person: {n} conflict{'' if n == 1 else 's'} between the agents"):
@@ -386,9 +386,18 @@ with tab_pkg:
     with st.expander("How accurate is SpecCheck?"):
         rounds = load_accuracy(ROOT)
         if rounds:
-            st.dataframe(pd.DataFrame([{label: r.get(key, "—") for key, label in ACCURACY_COLUMNS} for r in rounds]),
-                         hide_index=True)
-            st.caption("Held-out rounds only: every round is shown, including misses.")
+            for r in rounds:
+                st.markdown(f"**{r.get('round', 'Final test')}**, {r.get('date', '')}")
+                shown = [("S1 accuracy, all requirements", r.get("s1_accuracy")),
+                         ("S1 accuracy on the requirements it decided itself", r.get("accuracy_on_answered_rows")),
+                         ("Real deviations marked complies", r.get("deviations_marked_complies")),
+                         ("Deviations caught", r.get("deviations_caught")),
+                         ("False alarms", r.get("false_alarms")),
+                         ("Sent to review vs answer sheet", r.get("review_rate_vs_answer_sheet")),
+                         ("Bid checks passed (S2)", r.get("s2_checks_passed")),
+                         ("Result", r.get("result"))]
+                st.dataframe(pd.DataFrame([{"Measure": k, "Result": v} for k, v in shown if v not in (None, "")]),
+                             hide_index=True, width="stretch")
         else:
             st.markdown("**Held-out result: pending**")
         st.markdown(ACCURACY_METHOD)
@@ -509,14 +518,14 @@ with tab_bids:
                           + ('<span>Award</span>' if b["vendor"] == win else "") + '</div>'
                           f'<div class="sc-track"><div style="width:{100 * q / top:.2f}%;background:{CHART["quoted"]}"></div>'
                           f'<div style="width:{100 * add / top:.2f}%;background:{CHART["leveled_add"]}"></div></div>'
-                          f'<div class="val">{esc(fmt_money(lv))}<small>quoted {esc(fmt_money(q))}</small></div></div>')
+                          f'<div class="val">{esc(fmt_money(lv))}' + ("" if q == lv else f'<small>quoted {esc(fmt_money(q))}</small>') + '</div></div>')
         md(f'<div class="sc-card sc-chart"><h3>From quoted price to leveled price</h3>'
            f'<p>Leveled price = quoted price plus anything the bid left out, priced from another bid ({esc(cur)}).</p>'
            f'<div class="sc-key"><span><i style="background:{CHART["quoted"]}"></i>Quoted</span>'
            f'<span><i style="background:{CHART["leveled_add"]}"></i>Added by leveling</span></div>{rows_html}</div>')
         st.dataframe(pd.DataFrame(table), hide_index=True)
         if report.get("recommendation"):
-            st.markdown(f"**Recommendation:** {report['recommendation']}")
+            st.markdown(f"**Recommendation:** {clean_vendor(report['recommendation']).replace(' (synthetic)', '').replace('deviation(s)', 'deviations')}")
 
         st.markdown("#### Each bid in detail")
         conflicts = {cf.get("vendor"): cf for cf in report.get("conflicts") or []}
@@ -532,7 +541,7 @@ with tab_bids:
                 flags.append(f"{k} unpriced gap{'s' if k != 1 else ''}")
             if any(n.startswith(v) and "but the total says" in n for n in notes):
                 flags.append("total does not match its line items")
-            label = f"{v}: {fmt_money(b.get('leveled_price'), b.get('currency', ''))}" + (f" ({'; '.join(flags)})" if flags else "")
+            label = f"{clean_vendor(v)}: {fmt_money(b.get('leveled_price'), b.get('currency', ''))}" + (f" ({'; '.join(flags)})" if flags else "")
             with st.expander(label):
                 if v in conflicts:
                     md(f'<div class="sc-flag"><b>Claims full compliance, but S1 found deviations.</b> {esc(conflicts[v]["description"])}</div>')
@@ -587,7 +596,7 @@ with tab_del:
 
         st.markdown("#### What drives each date")
         for r in risks:
-            with st.expander(f"{r['vendor']}: {RISK_LABEL.get(r['risk_level'], r['risk_level']).lower()}"):
+            with st.expander(f"{clean_vendor(r['vendor'])}: {RISK_LABEL.get(r['risk_level'], r['risk_level']).lower()}"):
                 for d in r.get("drivers") or []:
                     st.markdown(f"- {d}")
                 for a in r.get("assumptions") or []:
@@ -609,8 +618,7 @@ with tab_rev:
     st.markdown(f"#### {len(mine)} of {total} reviewed")
     st.progress(min(len(mine) / total, 1.0) if total else 0.0)
     st.caption("When the Evidence Gate is not sure, it hands the item to a person instead of guessing. Items are "
-               "grouped by the reason they need a person. Decisions are saved to out/review_decisions.json and "
-               "the audit log.")
+               "grouped by the reason they need a person. Each decision is saved and logged.")
     if not comp:
         empty("Nothing to review.")
     else:

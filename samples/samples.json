@@ -14,16 +14,39 @@
       "live": {
         "spec": "spec_synthetic_generator_riverside_263213.pdf",
         "submittals": [
-          {"path": "ds_generator_synthetic_riverside_vendora.pdf", "model": "X-200D"},
-          {"path": "ds_generator_synthetic_riverside_vendorb.pdf", "model": "Y-200"},
-          {"path": "ds_generator_synthetic_riverside_vendorc.pdf", "model": "Z-200C"}
+          {
+            "path": "ds_generator_synthetic_riverside_vendora.pdf",
+            "model": "X-200D"
+          },
+          {
+            "path": "ds_generator_synthetic_riverside_vendorb.pdf",
+            "model": "Y-200"
+          },
+          {
+            "path": "ds_generator_synthetic_riverside_vendorc.pdf",
+            "model": "Z-200C"
+          }
         ],
-        "bids": ["bid_riverside_vendora_synthetic.pdf", "bid_riverside_vendorb_synthetic.pdf",
-                 "bid_riverside_vendorc_synthetic.pdf"],
+        "bids": [
+          "bid_riverside_vendora_synthetic.pdf",
+          "bid_riverside_vendorb_synthetic.pdf",
+          "bid_riverside_vendorc_synthetic.pdf"
+        ],
         "schedule": "schedule_riverside_synthetic.csv",
         "submittal_log": "submittal_log_riverside_synthetic.csv",
         "equipment_tag": "GEN-1"
       }
+    },
+    {
+      "id": "snopud_transformer",
+      "title": "Pad-mount transformer: real spec, real data sheet",
+      "kind": "compliance",
+      "reports": [
+        "snopud_transformer/spec_transformer_us_snopud__ds_transformer_cws_750kva_60hz.compliance.json"
+      ],
+      "about": "A short catalog data sheet covers only part of the spec, so many requirements are marked not on the data sheet.",
+      "banner": "Real public documents: a published utility spec and a public manufacturer data sheet. Used while SpecCheck was built, so not counted in the accuracy numbers.",
+      "source": "out/real_samples (eval/score.py --run --pairs P07, s1-r3c code, Dec 8)"
     },
     {
       "id": "vregen_4bids",
@@ -37,11 +60,21 @@
       "live": {
         "spec": "spec_generator_us_vre.pdf",
         "submittals": [
-          {"path": "ds_generator_cummins_c60d6c_60hz.pdf", "model": "C60D6C"},
-          {"path": "ds_generator_cummins_c60d6r_60hz.pdf", "model": "C60D6R"}
+          {
+            "path": "ds_generator_cummins_c60d6c_60hz.pdf",
+            "model": "C60D6C"
+          },
+          {
+            "path": "ds_generator_cummins_c60d6r_60hz.pdf",
+            "model": "C60D6R"
+          }
         ],
-        "bids": ["bid_vregen_vendora_synthetic.pdf", "bid_vregen_vendorb_synthetic.pdf",
-                 "bid_vregen_vendorc_synthetic.pdf", "bid_vregen_vendord_synthetic.pdf"],
+        "bids": [
+          "bid_vregen_vendora_synthetic.pdf",
+          "bid_vregen_vendorb_synthetic.pdf",
+          "bid_vregen_vendorc_synthetic.pdf",
+          "bid_vregen_vendord_synthetic.pdf"
+        ],
         "schedule": "schedule_vregen_synthetic.csv",
         "submittal_log": "submittal_log_vregen_synthetic.csv",
         "equipment_tag": "GEN-1"

@@ -1,0 +1,2926 @@
+{
+  "spec_doc": "spec_transformer_us_snopud.pdf",
+  "submittal_doc": "ds_transformer_cws_750kva_60hz.pdf",
+  "vendor": "CWS Engineering",
+  "model_number": "CWS-750-3P-12.4-480Y",
+  "findings": [
+    {
+      "requirement": {
+        "req_id": "R1",
+        "parameter": "phases",
+        "operator": "==",
+        "value": 3.0,
+        "value_max": null,
+        "value_text": "three-phase",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 1,
+          "quote": "three-phase, 60-Hz, mineral-oil-immersed, self-cooled, compartmental-type, pad-mounted distribution transformer(s)",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "phase",
+        "value": null,
+        "value_max": null,
+        "value_text": "Three-Phase Units",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "1.4 Phase Three-Phase Units",
+          "verified": true
+        }
+      },
+      "verdict": "complies",
+      "explanation": "Product is three-phase (F2), matching the required 3 phases.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.95,
+        "passed": true,
+        "reasons": [
+          "numeric check by code"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R2",
+        "parameter": "frequency",
+        "operator": "==",
+        "value": 60.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "Hz",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 1,
+          "quote": "three-phase, 60-Hz, mineral-oil-immersed",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "frequency",
+        "value": 60.0,
+        "value_max": null,
+        "value_text": "60 Hz",
+        "unit": "Hz",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.4 Frequency Hz 60 Hz",
+          "verified": true
+        }
+      },
+      "verdict": "complies",
+      "explanation": "Product frequency is 60 Hz (F10), matching the requirement.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.95,
+        "passed": true,
+        "reasons": [
+          "numeric check by code"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R3",
+        "parameter": "cooling type",
+        "operator": "==",
+        "value": null,
+        "value_max": null,
+        "value_text": "self-cooled, mineral-oil-immersed",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 1,
+          "quote": "mineral-oil-immersed, self-cooled, compartmental-type",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "cooling",
+        "value": null,
+        "value_max": null,
+        "value_text": "Mineral Oil Cooled",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "Ratings Mineral Oil Cooled",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "Product is mineral oil cooled (F23); the requirement asks for self-cooled, mineral-oil-immersed, and the fact states mineral oil cooling without explicitly saying self-cooled.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R4",
+        "parameter": "enclosure construction",
+        "operator": "==",
+        "value": null,
+        "value_max": null,
+        "value_text": "compartmental-type pad-mounted",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 1,
+          "quote": "compartmental-type, pad-mounted distribution transformer(s)",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "transformer type",
+        "value": null,
+        "value_max": null,
+        "value_text": "Pad Mount Transformer",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "1.2 Transformer Type Pad Mount Transformer",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "Product is a pad-mounted transformer (F0, F1) but no fact states it is compartmental-type construction.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R5",
+        "parameter": "kVA rating maximum",
+        "operator": "<=",
+        "value": 2500.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "kVA",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 1,
+          "quote": "rated 2500kVA and smaller",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "capacity",
+        "value": 750.0,
+        "value_max": null,
+        "value_text": "750 KVA",
+        "unit": "KVA",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.1 Capacity KVA 750 KVA",
+          "verified": true
+        }
+      },
+      "verdict": "complies",
+      "explanation": "Product capacity is 750 kVA (F3), which is below the 2500 kVA maximum.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.95,
+        "passed": true,
+        "reasons": [
+          "numeric check by code"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R6",
+        "parameter": "system voltage",
+        "operator": "==",
+        "value": null,
+        "value_max": null,
+        "value_text": "12.47GrdY/7.2 kV",
+        "unit": "kV",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 1,
+          "quote": "suitable for use on a 12.47GroundedY/7.2kV electrical distribution system",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "primary voltage",
+        "value": 12470.0,
+        "value_max": null,
+        "value_text": "12470 V Delta",
+        "unit": "V",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.2a Primary Voltage V 12470 V Delta",
+          "verified": true
+        }
+      },
+      "verdict": "deviates",
+      "explanation": "Checked by code: voltage options checked by code. (AI note, overruled: Product primary voltage is 12470 V delta (F4, F6) and secondary is 480Y/277 V; the spec's system voltage 12.47GrdY/7.2 kV is not stated and would require an engineer's equivalence judgment.)",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.9,
+        "passed": true,
+        "reasons": [
+          "voltage options checked by code"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R7",
+        "parameter": "bushing configuration",
+        "operator": "==",
+        "value": null,
+        "value_max": null,
+        "value_text": "loop feed",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 1,
+          "quote": "Transformers shall be loop feed type unless otherwise specified",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "bushing configuration",
+        "value": null,
+        "value_max": null,
+        "value_text": "3.9 Dead Front, Loop Feed, Fused & Non-PCB",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.9 Dead Front, Loop Feed, Fused & Non-PCB",
+          "verified": true
+        }
+      },
+      "verdict": "complies",
+      "explanation": "Offered as one of the listed configurations: '3.9 Dead Front, Loop Feed, Fused & Non-PCB' (p.1); confirm the required one on the order.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": [
+          "text requirement judged by AI",
+          "required value is one of the alternatives on a standard-feature line (checked by code)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R8",
+        "parameter": "no-load losses quoted basis",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "no-load losses quoted in watts referenced at 20°C",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "No-load losses (core losses) shall be quoted in watts, referenced at 20°C",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No-load loss quoting basis (watts at 20°C) is not stated in the product facts.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R9",
+        "parameter": "efficiency",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "meets DOE efficiency requirements (10 CFR Part 431)",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "Transformers shall meet the efficiency requirements of the U.S. Department of Energy",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "complies",
+      "explanation": "The data sheet states DOE compliance ('2.7 Efficiency 2016 DOE Compliant'); the regulation reference itself is not printed.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.85,
+        "passed": true,
+        "reasons": [
+          "text requirement judged by AI",
+          "standard named in the spec not printed in the data sheet (checked by code)",
+          "DOE compliance stated on the data sheet (checked by code)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R10",
+        "parameter": "finish corrosion resistance",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "corrosion resistant finish meeting or exceeding ANSI C57.12.28-2014 coating system requirements",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 4,
+          "quote": "The transformer shall have a corrosion resistant finish that meets or exceeds the coating system requirements of ANSI C57.12.28-2014.",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "finish",
+        "value": null,
+        "value_max": null,
+        "value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.4 Finish Munsell 7.0 GY 3.29/1.5 Bell Green",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "Finish is Munsell 7.0 GY 3.29/1.5 Bell Green (F20), but no fact states corrosion resistance or ANSI C57.12.28-2014 coating compliance.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R11",
+        "parameter": "number of kVA sizes",
+        "operator": "present",
+        "value": 75.0,
+        "value_max": null,
+        "value_text": "75 kVA",
+        "unit": "kVA",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "75 12.47GrdY/7.2 208Y/120 636318 99.03%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "capacity",
+        "value": 750.0,
+        "value_max": null,
+        "value_text": "750 KVA",
+        "unit": "KVA",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.1 Capacity KVA 750 KVA",
+          "verified": true
+        }
+      },
+      "verdict": "missing",
+      "explanation": "Not printed anywhere in the submittal (every page read; searched text, tables and bill-of-material lines with spelling variants and other names for 'sizes').",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.75,
+        "passed": true,
+        "reasons": [
+          "text requirement judged by AI",
+          "item printed nowhere in the submittal (searched by code)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R12",
+        "parameter": "DOE minimum efficiency for 75 kVA",
+        "operator": "==",
+        "value": 99.03,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "75 12.47GrdY/7.2 208Y/120 636318 99.03%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Sheet only says 2016 DOE Compliant; the 99.03% efficiency figure at 75 kVA is not stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R13",
+        "parameter": "DOE minimum efficiency for 112.5 kVA",
+        "operator": "==",
+        "value": 99.11,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "112.5 12.47GrdY/7.2 208Y/120 636516 99.11%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Sheet only says 2016 DOE Compliant; the 99.11% efficiency figure at 112.5 kVA is not stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R14",
+        "parameter": "DOE minimum efficiency for 150 kVA",
+        "operator": "==",
+        "value": 99.16,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "150 12.47GrdY/7.2 208Y/120 636714 99.16%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Sheet only says 2016 DOE Compliant; the 99.16% efficiency figure at 150 kVA is not stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R15",
+        "parameter": "DOE minimum efficiency for 225 kVA",
+        "operator": "==",
+        "value": 99.23,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "225 12.47GrdY/7.2 208Y/120 636912 99.23%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Sheet only says 2016 DOE Compliant; the 99.23% efficiency figure at 225 kVA is not stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R16",
+        "parameter": "DOE minimum efficiency for 300 kVA",
+        "operator": "==",
+        "value": 99.27,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "300 12.47GrdY/7.2 208Y/120 637019 99.27%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Sheet only says 2016 DOE Compliant; the 99.27% efficiency figure at 300 kVA is not stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R17",
+        "parameter": "DOE minimum efficiency for 500 kVA",
+        "operator": "==",
+        "value": 99.35,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "500 12.47GrdY/7.2 208Y/120 637217 99.35%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Sheet only says 2016 DOE Compliant; the 99.35% efficiency figure at 500 kVA is not stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R18",
+        "parameter": "DOE minimum efficiency for 750 kVA",
+        "operator": "==",
+        "value": 99.4,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "750 12.47GrdY/7.2 208Y/120 637415 99.40%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "Product efficiency is only given as '2016 DOE Compliant' (F13), with no 99.4% value stated at 750 kVA.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R19",
+        "parameter": "DOE minimum efficiency for 1000 kVA",
+        "operator": "==",
+        "value": 99.43,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "1000 12.47GrdY/7.2 208Y/120 637605 99.43%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Sheet only says 2016 DOE Compliant; the 99.43% efficiency figure at 1000 kVA is not stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R20",
+        "parameter": "DOE minimum efficiency for 1500 kVA",
+        "operator": "==",
+        "value": 99.48,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "1500 12.47GrdY/7.2 480Y/277 637811 99.48%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Sheet only says 2016 DOE Compliant; the 99.48% efficiency figure at 1500 kVA is not stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R21",
+        "parameter": "DOE minimum efficiency for 2000 kVA",
+        "operator": "==",
+        "value": 99.51,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "2000 12.47GrdY/7.2 480Y/277 638017 99.51%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Sheet only says 2016 DOE Compliant; the 99.51% efficiency figure at 2000 kVA is not stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R22",
+        "parameter": "DOE minimum efficiency for 2500 kVA",
+        "operator": "==",
+        "value": 99.53,
+        "value_max": null,
+        "value_text": null,
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 2,
+          "quote": "2500 12.47GrdY/7.2 480Y/277 638215 99.53%",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "efficiency",
+        "value": null,
+        "value_max": null,
+        "value_text": "2016 DOE Compliant",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.7 Efficiency 2016 DOE Compliant",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Sheet only says 2016 DOE Compliant; the 99.53% efficiency figure at 2500 kVA is not stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R23",
+        "parameter": "equipment type",
+        "operator": "==",
+        "value": null,
+        "value_max": null,
+        "value_text": "padmounted transformer",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "The padmounted transformer shall consist of the transformer tank, high-voltage cable termination compartment and low-voltage cable termination compartment.",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "transformer type",
+        "value": null,
+        "value_max": null,
+        "value_text": "Pad Mount Transformer",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "1.2 Transformer Type Pad Mount Transformer",
+          "verified": true
+        }
+      },
+      "verdict": "complies",
+      "explanation": "Product is a pad mount transformer (F0), which matches a padmounted transformer.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R24",
+        "parameter": "enclosure feature: weather resistant",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "weather resistant construction",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "tamperresistant,andweatherresistant,designedforflushmountingonarigidpad",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "enclosure material",
+        "value": null,
+        "value_max": null,
+        "value_text": "NEMA Type 3R Heavy Duty Ventilated",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.3 Enclosure Material NEMA Type 3R Heavy Duty Ventilated",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "Product is NEMA Type 3R Heavy Duty Ventilated enclosure (F19); weather resistance is not stated directly, and NEMA types are only partial evidence.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R25",
+        "parameter": "transformer cover",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "bolted or welded cover with provisions for access to internal weak link fuses and replacement of bushings",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "The transformer cover shall be either bolted or welded, with provisions for access to the internal weaklink fuses and replacement of bushings.",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "construction feature",
+        "value": null,
+        "value_max": null,
+        "value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.9 Dead Front, Loop Feed, Fused & Non-PCB",
+          "verified": true
+        }
+      },
+      "verdict": "missing",
+      "explanation": "Not printed anywhere in the submittal (every page read; searched text, tables and bill-of-material lines with spelling variants and other names for 'cover').",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.75,
+        "passed": true,
+        "reasons": [
+          "text requirement judged by AI",
+          "item printed nowhere in the submittal (searched by code)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R26",
+        "parameter": "tank roof",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "crowned to shed water",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "The transformer tank roof shall be crowned so as to shed water.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not state a tank roof shape or crowning to shed water.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R27",
+        "parameter": "cabinet roof load capacity",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "support approximately 500 pounds distributed over entire top with concentrated load of 200 pounds at any point",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "The roof(s) shall be sufficiently strong to support approximately 500 pounds of weight distributed over the entire top with a concentrated load of 200 pounds applied at any point.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not state a cabinet roof load capacity.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R28",
+        "parameter": "removable barrier between HV and LV compartments",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "removable rigid metal barrier",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "shall be separated by a removable rigid metal barrier.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not mention a removable barrier between high- and low-voltage compartments.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R29",
+        "parameter": "door hinge type",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "side-hinged, swinging open horizontally; top-hinged clam-shell doors unacceptable",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "Side-hinged to swing open horizontally. Top-hinged, clam-shell type doors are unacceptable.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not state the door hinge type.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R30",
+        "parameter": "door latch in open position",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "equipped for latching in the open position",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "Equipped for latching in the open position.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not state a door latch for the open position.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R31",
+        "parameter": "bolt material",
+        "operator": "one_of",
+        "value": null,
+        "value_max": null,
+        "value_text": "stainless steel|bronze",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "Bolts shall be stainless steel or bronze",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not state the bolt material.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R32",
+        "parameter": "padlocking provision",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "padlock cannot be inserted until pentahead bolt is fully engaged",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "All transformers shall include provisions for padlocking designed so the padlock cannot be inserted until the pentahead bolt is fully engaged.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not mention a padlocking provision with pentahead bolt.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R33",
+        "parameter": "overall cabinet width for 75-500 kVA",
+        "operator": "<=",
+        "value": 5.8333,
+        "value_max": null,
+        "value_text": null,
+        "unit": "ft",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "75-500 5'-10\" 5'-10\" 6'-6\"",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "dimensions",
+        "value": null,
+        "value_max": null,
+        "value_text": "72.00\"H x 74.00\"W x 48.00\"D",
+        "unit": "inch",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.5 Dimensions inch 72.00\"H x 74.00\"W x 48.00\"D",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "Proposed: deviates. Product width is 74.00 inches (about 6.17 ft), which exceeds the 5.8333 ft (70 inch) maximum.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.5,
+        "passed": false,
+        "reasons": [
+          "numeric check by code",
+          "matched fact 'dimensions' may not be the same quantity as 'overall cabinet width for 75-500 kVA'"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R34",
+        "parameter": "overall cabinet height for 75-500 kVA",
+        "operator": "<=",
+        "value": 6.5,
+        "value_max": null,
+        "value_text": null,
+        "unit": "ft",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "75-500 5'-10\" 5'-10\" 6'-6\"",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "dimensions",
+        "value": null,
+        "value_max": null,
+        "value_text": "72.00\"H x 74.00\"W x 48.00\"D",
+        "unit": "inch",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.5 Dimensions inch 72.00\"H x 74.00\"W x 48.00\"D",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "The only number found is 'dimensions' (3.5 Dimensions inch 72.00\"H x 74.00\"W x 48.00\"D), a different quantity. (c) Product facts give no overall cabinet height in a comparable form; only 72.00\"H is printed in the dimensions, which is 6.0 ft and within the 6.5 ft limit.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.5,
+        "passed": false,
+        "reasons": [
+          "numeric check by code",
+          "code's number came from 'dimensions', which is not the same quantity as 'overall cabinet height for 75-500 kVA': a person confirms"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R35",
+        "parameter": "overall cabinet width for 750-2500 kVA",
+        "operator": "<=",
+        "value": 7.5,
+        "value_max": null,
+        "value_text": null,
+        "unit": "ft",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "750-2500 7'-6\" 8'-10 6'-6\"",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "dimensions",
+        "value": null,
+        "value_max": null,
+        "value_text": "72.00\"H x 74.00\"W x 48.00\"D",
+        "unit": "inch",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.5 Dimensions inch 72.00\"H x 74.00\"W x 48.00\"D",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "The only number found is 'dimensions' (3.5 Dimensions inch 72.00\"H x 74.00\"W x 48.00\"D), a different quantity. (c) Product facts give no overall cabinet width for 750-2500 kVA; the printed 74.00\"W is 6.17 ft, which would be within 7.5 ft but applies to a different range check, so it needs confirmation.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.5,
+        "passed": false,
+        "reasons": [
+          "numeric check by code",
+          "code's number came from 'dimensions', which is not the same quantity as 'overall cabinet width for 750-2500 kVA': a person confirms"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R36",
+        "parameter": "overall cabinet depth for 750-2500 kVA",
+        "operator": "<=",
+        "value": 8.8333,
+        "value_max": null,
+        "value_text": null,
+        "unit": "ft",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 3,
+          "quote": "750-2500 7'-6\" 8'-10 6'-6\"",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "dimensions",
+        "value": null,
+        "value_max": null,
+        "value_text": "72.00\"H x 74.00\"W x 48.00\"D",
+        "unit": "inch",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.5 Dimensions inch 72.00\"H x 74.00\"W x 48.00\"D",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "The only number found is 'dimensions' (3.5 Dimensions inch 72.00\"H x 74.00\"W x 48.00\"D), a different quantity. (f) Depth is printed as 48.00\"D (4.0 ft), which is within 8.8333 ft, but the requirement needs an engineer's comparison of the printed value.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.5,
+        "passed": false,
+        "reasons": [
+          "numeric check by code",
+          "code's number came from 'dimensions', which is not the same quantity as 'overall cabinet depth for 750-2500 kVA': a person confirms"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R37",
+        "parameter": "grounding pad thread protection",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "removable plastic plugs prior to shipment",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 4,
+          "quote": "The grounding pad threads shall be fitted with removable plastic plugs prior to transformer shipment.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not mention grounding pad thread protection.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R38",
+        "parameter": "grounding lug material",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "compatible bronze grounding lug in each tapped hole",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 4,
+          "quote": "Each tapped hole shall be preinstalled with a compatible bronze grounding lug",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not mention grounding lugs.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R39",
+        "parameter": "top coat color",
+        "operator": "==",
+        "value": null,
+        "value_max": null,
+        "value_text": "semi-gloss Munsell 7GY3.29/1.5, pad-mount green",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 4,
+          "quote": "The top coat color of paint shall be semi-gloss Munsell Number 7GY3.29/1.5, pad-mount green.",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "finish",
+        "value": null,
+        "value_max": null,
+        "value_text": "Munsell 7.0 GY 3.29/1.5 Bell Green",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.4 Finish Munsell 7.0 GY 3.29/1.5 Bell Green",
+          "verified": true
+        }
+      },
+      "verdict": "complies",
+      "explanation": "Checked by code: code(s) 7gy3.29/1.5 printed on the data sheet (checked by code). (AI note, overruled: (c) Product facts state the finish as Munsell 7.0 GY 3.29/1.5 Bell Green, but do not state semi-gloss.)",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.85,
+        "passed": true,
+        "reasons": [
+          "code(s) 7gy3.29/1.5 printed on the data sheet (checked by code)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R40",
+        "parameter": "finish lead content",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "all finish components lead free",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 4,
+          "quote": "All finish components shall be lead free.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not state lead content of the finish.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R41",
+        "parameter": "high-voltage connectors",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "bushing wells conforming to IEEE 386 for units 2500 kVA and smaller",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 4,
+          "quote": "Bushing wells conforming to IEEE 386, latest revision",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not mention bushing wells or IEEE 386.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R42",
+        "parameter": "high-voltage bushing rating",
+        "operator": "==",
+        "value": 200.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "A",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 4,
+          "quote": "designed to accommodate 8.3/14.4kV 200A load-break bushings.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not state the high-voltage bushing current rating.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R43",
+        "parameter": "bushing removable from outside",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "removable from the outside for maintenance and replacement",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 4,
+          "quote": "Bushings shall be removable from the outside for maintenance and replacement.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not state whether bushings are removable from the outside.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R44",
+        "parameter": "parking stand",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "parking stand for each phase position",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 4,
+          "quote": "Each phase position shall be provided with a parking stand.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not mention a parking stand.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R45",
+        "parameter": "bushing insert dust caps",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "dust caps prior to shipment",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 4,
+          "quote": "Bushing inserts shall be covered with dust caps prior to shipment to prevent contamination or damage.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not mention dust caps.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R46",
+        "parameter": "low-voltage spades for 500 kVA and larger",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "one-piece NEMA tinned copper spades with minimum twelve usable holes",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 5,
+          "quote": "Transformers 500kVA and larger shall be equipped with one-piece NEMA tinned copper spades with a minimum of twelve usable holes",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "secondary termination",
+        "value": null,
+        "value_max": null,
+        "value_text": "Spade Terminals",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.1b Secondary Termination (Std) Spade Terminals",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(c) Product facts do not state low-voltage spade construction or hole count; spades are listed only as standard spade terminals.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R47",
+        "parameter": "spade bushing supports",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "bushing supports",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 5,
+          "quote": "Spades shall be equipped with bushing supports.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not mention bushing supports.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R48",
+        "parameter": "taps for 480Y/277 V units",
+        "operator": "==",
+        "value": 2.5,
+        "value_max": null,
+        "value_text": "two (2) 2.5% taps above and below rated voltage",
+        "unit": "%",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 5,
+          "quote": "Transformer(s) with 480Y/277 volt low-voltage ratings shall have two (2) 2.5% taps above and below rated voltage",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "taps",
+        "value": null,
+        "value_max": null,
+        "value_text": "5 Taps Center @ 100%",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.6 Taps 5 Taps Center @ 100%",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "Proposed: deviates. Checked by code: product number read by code from the matched fact text. (AI note, overruled: (c) Product facts give the 480Y/277 V taps only as 5 taps at center 100%, with no 2.5% step stated.)",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.6,
+        "passed": false,
+        "reasons": [
+          "product number read by code from the matched fact text",
+          "numeric check by code",
+          "deviation based on a number read from printed text: a person confirms"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R49",
+        "parameter": "tap changer operation",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "externally operable",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 5,
+          "quote": "Tap changers when furnished shall be externally operable.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not state how the tap changer is operated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R50",
+        "parameter": "insulating oil standard",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "ASTM D3487 Type II (inhibited) oil",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 5,
+          "quote": "Oil shall meet the requirements of ASTM D3487 for Type II (inhibited) oil.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts state mineral oil cooling but do not state the ASTM D3487 Type II oil standard.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R51",
+        "parameter": "PCB content in oil",
+        "operator": "<=",
+        "value": 1.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "ppm",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 5,
+          "quote": "shall contain less than (1) ppm PCB certifiable by a laboratory test",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "construction feature",
+        "value": null,
+        "value_max": null,
+        "value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.9 Dead Front, Loop Feed, Fused & Non-PCB",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "Product facts do not state PCB content in oil; only 'Non-PCB' in construction feature is listed, no ppm value.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R52",
+        "parameter": "MSDS sheet per oil formulation",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "MSDS sheet for each distinct formulation of insulating oil",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 5,
+          "quote": "supply an MSDS sheet for each distinct formulation of insulating oil supplied to the District.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No fact mentions an MSDS sheet for the insulating oil.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R53",
+        "parameter": "fuse holder type",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "bayonet style fuse holder assemblies equipped with a valve to minimize oil spillage",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 6,
+          "quote": "provided with a bayonet style fuseholder assemblies equipped with a valve to minimize oil spillage",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "construction feature",
+        "value": null,
+        "value_max": null,
+        "value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.9 Dead Front, Loop Feed, Fused & Non-PCB",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "Product lists fused construction but no fact states bayonet-style fuse holders with an oil-spillage valve.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R54",
+        "parameter": "fuse holder removal",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "externally removable with a hotstick",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 6,
+          "quote": "Fuseholders shall be externally removable with a hotstick.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No fact states fuse holders are externally removable with a hotstick.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R55",
+        "parameter": "oil-catching drain or drip plate",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "oil-catching drain or drip plate on each fuseholder assembly",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 6,
+          "quote": "Each fuseholder assembly shall be provided with an oil-catching drain or drip plate.",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "accessories",
+        "value": null,
+        "value_max": null,
+        "value_text": "Drian Valve and Oil Level Gauge",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.2 Accessories Drian Valve and Oil Level Gauge",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "No fact mentions an oil-catching drain or drip plate on fuseholder assemblies; only a drain valve accessory is listed.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R56",
+        "parameter": "drip shield extension from tank",
+        "operator": "==",
+        "value": 4.0,
+        "value_max": null,
+        "value_text": "approximately four inches",
+        "unit": "inches",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 6,
+          "quote": "The drip shield shall extend out from the transformer tank approximately four inches.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No fact states the drip shield extension from the tank.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R57",
+        "parameter": "fuse holder compatibility",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "fully compatible with Cooper Bay-O-Net fuses",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 6,
+          "quote": "Fuseholder shall be fully compatible with Cooper Bay-O-Net fuses.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No fact states fuse holder compatibility with Cooper Bay-O-Net fuses.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R58",
+        "parameter": "fuse assembly contacts for 1000 kVA and larger",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "silver plated contacts",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 6,
+          "quote": "Fuse assemblies for 1000 kVA and larger transformers shall have silver plated contacts.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No fact states fuse assembly contact plating.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R59",
+        "parameter": "load sensing fusing for 750 kVA and smaller",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "Cooper Bay-O-Net dual sensing fuses in series with isolation links per table",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 6,
+          "quote": "Transformers 750 kVA and smaller shall be provided with Cooper Bay-O-Net dual sensing fuses in series with isolation links",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "construction feature",
+        "value": null,
+        "value_max": null,
+        "value_text": "Dead Front, Loop Feed, Fused & Non-PCB",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.9 Dead Front, Loop Feed, Fused & Non-PCB",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "Product is fused but no fact states dual sensing Bay-O-Net fuses with isolation links.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R60",
+        "parameter": "load sensing fusing for 1000 kVA and larger",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "Cooper High Ampere Overload Bay-O-Net fuses in series with Cooper ELSP current-limiting backup fuses per table",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 6,
+          "quote": "Transformers 1,000 kVA and larger shall be provided with Cooper High Ampere Overload Bay-O-Net fuses in series with Cooper ELSP current-limiting backup fuses",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "Product is 750 kVA, so this 1000 kVA and larger requirement does not apply; no fact on ELSP backup fuses.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R61",
+        "parameter": "sound level for 75 kVA",
+        "operator": "<=",
+        "value": 48.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "decibels",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "0-50 48",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No sound level fact is provided for 75 kVA; product is 750 kVA.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R62",
+        "parameter": "sound level for 112.5 kVA",
+        "operator": "<=",
+        "value": 51.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "decibels",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "51-100 51",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No sound level fact is provided for 112.5 kVA; product is 750 kVA.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R63",
+        "parameter": "sound level for 150 kVA",
+        "operator": "<=",
+        "value": 55.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "decibels",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "101-300 55",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No sound level fact is provided for 150 kVA; product is 750 kVA.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R64",
+        "parameter": "sound level for 500 kVA",
+        "operator": "<=",
+        "value": 56.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "decibels",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "301-500 56",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No sound level fact is provided for 500 kVA; product is 750 kVA.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R65",
+        "parameter": "sound level for 750 kVA",
+        "operator": "<=",
+        "value": 57.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "decibels",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "750 57",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "capacity",
+        "value": 750.0,
+        "value_max": null,
+        "value_text": "750 KVA",
+        "unit": "KVA",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.1 Capacity KVA 750 KVA",
+          "verified": true
+        }
+      },
+      "verdict": "missing",
+      "explanation": "Not printed anywhere in the submittal (every page read; searched text, tables and bill-of-material lines with spelling variants and other names for 'sound').",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.75,
+        "passed": true,
+        "reasons": [
+          "number requirement not checked by code (no comparable product number)",
+          "item printed nowhere in the submittal (searched by code)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R66",
+        "parameter": "sound level for 1000 kVA",
+        "operator": "<=",
+        "value": 58.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "decibels",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "1000 58",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No sound level fact is provided for 1000 kVA.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R67",
+        "parameter": "sound level for 1500 kVA",
+        "operator": "<=",
+        "value": 60.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "decibels",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "1500 60",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No sound level fact is provided for 1500 kVA.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R68",
+        "parameter": "sound level for 2000 kVA",
+        "operator": "<=",
+        "value": 61.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "decibels",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "2000 61",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No sound level fact is provided for 2000 kVA.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R69",
+        "parameter": "sound level for 2500 kVA",
+        "operator": "<=",
+        "value": 62.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "decibels",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "2500 62",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No sound level fact is provided for 2500 kVA.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R70",
+        "parameter": "nameplate content",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "gallons of oil and total transformer weight with oil",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "the nameplate shall show gallons of oil and total transformer weight with oil.",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "weight",
+        "value": 9100.0,
+        "value_max": null,
+        "value_text": "9100 lbs",
+        "unit": "lbs",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "3.6 Weight lbs 9100 lbs",
+          "verified": true
+        }
+      },
+      "verdict": "missing",
+      "explanation": "Not printed anywhere in the submittal (every page read; searched text, tables and bill-of-material lines with spelling variants and other names for 'nameplate content').",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.75,
+        "passed": true,
+        "reasons": [
+          "text requirement judged by AI",
+          "item printed nowhere in the submittal (searched by code)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R71",
+        "parameter": "nameplate PCB statement",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "Contains less than 1 ppm PCB at the time of manufacture",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 7,
+          "quote": "Contains less than 1 ppm PCB at the time of manufacture",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No fact states a nameplate PCB statement.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R72",
+        "parameter": "short-circuit test standard",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "ANSI/IEEE C57.12.00-2010 and C57.12.90-2010",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 9,
+          "quote": "Short-circuittestsshallbeinaccordancewithANSI/IEEEC57.12.00-2010andC57.12.90-2010.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No fact states the short-circuit test standard.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R73",
+        "parameter": "guarantee period after energization",
+        "operator": "<=",
+        "value": 12.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "months",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 9,
+          "quote": "within12monthsafterbeingenergized",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No fact states a guarantee period.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R74",
+        "parameter": "transport for transformers 300 kVA and smaller",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "shipped in an enclosed van",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 9,
+          "quote": "300kVAandsmallertransformersshallbeshippedinanenclosedvan.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No fact states transport method for transformers.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R75",
+        "parameter": "transport for transformers 500 kVA and larger",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "shipped on flatbed or soft-sided carriers",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 9,
+          "quote": "Transformers500kVAandupshall beshippedonflatbedorsoft-sidedcarriers.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No fact states transport method for transformers.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R76",
+        "parameter": "overhead lifting accessibility for transformers 2,000 kVA and larger",
+        "operator": "present",
+        "value": null,
+        "value_max": null,
+        "value_text": "accessible for overhead lifting",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 9,
+          "quote": "2,000kVAandlargertransformersmustbeaccessibleforoverheadlifting.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Product facts do not state overhead lifting accessibility; no fact addresses it.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R77",
+        "parameter": "number of phases",
+        "operator": "one_of",
+        "value": null,
+        "value_max": null,
+        "value_text": "1|2|3",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 10,
+          "quote": "NumberofPhases Int(1) 1 1,2or3",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "phase",
+        "value": null,
+        "value_max": null,
+        "value_text": "Three-Phase Units",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "1.4 Phase Three-Phase Units",
+          "verified": true
+        }
+      },
+      "verdict": "complies",
+      "explanation": "Product is three-phase, which is one of the allowed phase counts (1, 2, or 3).",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R78",
+        "parameter": "kVA rating basis",
+        "operator": "==",
+        "value": null,
+        "value_max": null,
+        "value_text": "nominal ONAN kVA",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 10,
+          "quote": "NominalONANkVAto1decimalpoint.",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "capacity",
+        "value": 750.0,
+        "value_max": null,
+        "value_text": "750 KVA",
+        "unit": "KVA",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.1 Capacity KVA 750 KVA",
+          "verified": true
+        }
+      },
+      "verdict": "missing",
+      "explanation": "Not printed anywhere in the submittal (every page read; searched text, tables and bill-of-material lines with spelling variants and other names for 'basis').",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.75,
+        "passed": true,
+        "reasons": [
+          "text requirement judged by AI",
+          "item printed nowhere in the submittal (searched by code)"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R79",
+        "parameter": "polarity",
+        "operator": "one_of",
+        "value": null,
+        "value_max": null,
+        "value_text": "A (additive)|S (subtractive)|Null (3-phase)",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 10,
+          "quote": "A(Additive),S(Subtractive),Null(3Ø).",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "(c) Polarity is not stated in the product facts; no polarity fact is given.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R80",
+        "parameter": "cooling class",
+        "operator": "one_of",
+        "value": null,
+        "value_max": null,
+        "value_text": "ONAN|ONAN/ONAF|KNAN/KNAF|LNAN/LNAF",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 11,
+          "quote": "ONAN,ONAN/ONAF,KNAN/KNAForLNAN/LNAF.",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "cooling",
+        "value": null,
+        "value_max": null,
+        "value_text": "Mineral Oil Cooled",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "Ratings Mineral Oil Cooled",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(f) Product is listed as Mineral Oil Cooled, but ONAN cooling class is not explicitly stated.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R81",
+        "parameter": "average winding temperature rise",
+        "operator": "one_of",
+        "value": null,
+        "value_max": null,
+        "value_text": "55|55/65|65",
+        "unit": "degrees C",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 11,
+          "quote": "55,55/65,65orotherasspecified.",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "temperature rise",
+        "value": 65.0,
+        "value_max": null,
+        "value_text": "65°C",
+        "unit": "°C",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.5 Temperature Rise °C 65°C",
+          "verified": true
+        }
+      },
+      "verdict": "complies",
+      "explanation": "Product temperature rise is 65 °C, which matches one of the allowed values (65 degrees C).",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R82",
+        "parameter": "type of insulating fluid",
+        "operator": "one_of",
+        "value": null,
+        "value_max": null,
+        "value_text": "MIN_OIL|FR3|EnviroTemp|RTEMP",
+        "unit": null,
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 11,
+          "quote": "MIN_OIL,FR3,EnviroTemp,RTEMPorasspe-",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "cooling",
+        "value": null,
+        "value_max": null,
+        "value_text": "Mineral Oil Cooled",
+        "unit": null,
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "Ratings Mineral Oil Cooled",
+          "verified": true
+        }
+      },
+      "verdict": "needs_review",
+      "explanation": "(f) Product is mineral oil cooled, which matches MIN_OIL, but the fluid is only indicated by the cooling line and not stated explicitly as mineral oil insulating fluid.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.4,
+        "passed": false,
+        "reasons": [
+          "text requirement judged by AI"
+        ]
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R83",
+        "parameter": "no-load loss reference temperature",
+        "operator": "==",
+        "value": 20.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "degrees C",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 11,
+          "quote": "Tested no-load losses in watts at nominal kVA, Pri. voltage & 20°C.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "No-load loss reference temperature is not stated in the product facts.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R84",
+        "parameter": "load loss reference temperature",
+        "operator": "==",
+        "value": 85.0,
+        "value_max": null,
+        "value_text": null,
+        "unit": "degrees C",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 11,
+          "quote": "Tested load losses in watts at nominal kVA, Pri. voltage & 85°C.",
+          "verified": true
+        }
+      },
+      "product_fact": null,
+      "verdict": "missing",
+      "explanation": "Load loss reference temperature is not stated in the product facts.",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.8,
+        "passed": true,
+        "reasons": []
+      }
+    },
+    {
+      "requirement": {
+        "req_id": "R85",
+        "parameter": "high voltage rating",
+        "operator": "==",
+        "value": 12470.0,
+        "value_max": null,
+        "value_text": "11 PrimaryVoltage Char(47) 12470GrdY/7200 SeeANSIC57.12.00-2006.",
+        "unit": "V",
+        "mandatory": true,
+        "citation": {
+          "doc_id": "spec_transformer_us_snopud.pdf",
+          "page": 10,
+          "quote": "11 PrimaryVoltage Char(47) 12470GrdY/7200 SeeANSIC57.12.00-2006.",
+          "verified": true
+        }
+      },
+      "product_fact": {
+        "parameter": "primary voltage",
+        "value": 12470.0,
+        "value_max": null,
+        "value_text": "12470 V Delta",
+        "unit": "V",
+        "citation": {
+          "doc_id": "ds_transformer_cws_750kva_60hz.pdf",
+          "page": 1,
+          "quote": "2.2a Primary Voltage V 12470 V Delta",
+          "verified": true
+        }
+      },
+      "verdict": "deviates",
+      "explanation": "The spec requires a wye system ('11 PrimaryVoltage Char(47) 12470GrdY/7200 SeeANSIC57.12.00-2'); the submittal prints delta for the same voltage ('2.2a Primary Voltage V 12470 V Delta', p.1).",
+      "gate": {
+        "citations_verified": true,
+        "confidence": 0.85,
+        "passed": true,
+        "reasons": [
+          "connection checked by code: the spec requires wye, the data sheet states delta"
+        ]
+      }
+    }
+  ],
+  "counts": {
+    "complies": 9,
+    "needs_review": 27,
+    "deviates": 2,
+    "missing": 47,
+    "citations_blocked": 0
+  }
+}

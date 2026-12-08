@@ -378,13 +378,13 @@ REVIEW_REASONS = [
     ("Referenced section not supplied", ("referenced section", "per section")),
     ("Matched detail may be a different thing", ("may not be the same quantity", "different things counted",
                                                   "wrong fact matched")),
-    ("Number not comparable by code", ("not checked by code", "could not be compared", "not printed in the matched",
+    ("Numbers need a person to compare", ("not checked by code", "could not be compared", "not printed in the matched",
                                        "no comparable")),
     ("Quote could not be checked", ("not found in", "citation not verified")),
     ("Model not stated in the submittal", ("model not stated",)),
     ("Detail not clearly stated in the submittal", ("judgement without matching", "not assessed", "judged by ai")),
 ]
-OTHER_REASON = "Other — needs your decision"
+OTHER_REASON = "Needs your decision"
 _OPTION = REVIEW_REASONS[2]
 
 
